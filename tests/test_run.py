@@ -73,6 +73,16 @@ def test_private_tabs_are_never_built(tmp_path):
         run_tab("calendario", root=news_root(tmp_path), out_dir=tmp_path / "out", now=NOW, fetch=ok_fetch)
 
 
+def test_only_tabs_marked_exactly_public_are_built(tmp_path):
+    root = news_root(tmp_path)
+    tabs = json.loads((root / "tabs.json").read_text())
+    tabs["tabs"][0]["visibility"] = "Private"
+    (root / "tabs.json").write_text(json.dumps(tabs), encoding="utf-8")
+    with pytest.raises(ValueError, match="pública"):
+        run_tab("adtech", root=root, out_dir=tmp_path / "out", now=NOW, fetch=ok_fetch)
+    assert not (tmp_path / "out" / "adtech.json").exists()
+
+
 def test_unknown_tabs_are_refused(tmp_path):
     with pytest.raises(ValueError, match="no existe"):
         run_tab("nope", root=news_root(tmp_path), out_dir=tmp_path / "out", now=NOW, fetch=ok_fetch)

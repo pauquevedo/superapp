@@ -75,10 +75,6 @@ def select(items: list[Item], cfg: ModuleConfig, now: datetime) -> tuple[list[It
     def stories_within(hours: float) -> list[_Story]:
         return _merge_duplicates([i for i in pool if now - i.published <= timedelta(hours=hours)], weights)
 
-    stories = stories_within(cfg.max_age_hours)
-    if len(stories) < cfg.max_items:
-        stories = stories_within(cfg.fallback_age_hours)
-
     def score(s: _Story) -> float:
         age_h = max(0.0, (now - s.item.published).total_seconds() / 3600)
         recency = 0.5 ** (age_h / cfg.half_life_hours)
@@ -86,28 +82,35 @@ def select(items: list[Item], cfg: ModuleConfig, now: datetime) -> tuple[list[It
         coverage = 1 + 0.3 * (len(s.sources) - 1)
         return weights.get(s.item.source_id, 1.0) * recency * boost * coverage
 
-    ranked = sorted(stories, key=lambda s: (score(s), s.item.published), reverse=True)
-    per_source: Counter = Counter()
-    chosen: set[int] = set()
+    def pick(stories: list[_Story]) -> tuple[list[_Story], list[_Story]]:
+        ranked = sorted(stories, key=lambda s: (score(s), s.item.published), reverse=True)
+        per_source: Counter = Counter()
+        chosen: set[int] = set()
 
-    def take(s: _Story, into: list[_Story]) -> None:
-        into.append(s)
-        chosen.add(id(s))
-        per_source[s.item.source_id] += 1
+        def take(s: _Story, into: list[_Story]) -> None:
+            into.append(s)
+            chosen.add(id(s))
+            per_source[s.item.source_id] += 1
 
-    highlights: list[_Story] = []
-    for s in ranked:  # first pass: one per source
-        if len(highlights) < cfg.highlights and per_source[s.item.source_id] == 0:
-            take(s, highlights)
-    for s in ranked:  # second pass: fill up if there are fewer sources than highlights
-        if len(highlights) < cfg.highlights and id(s) not in chosen and per_source[s.item.source_id] < cfg.max_per_source:
-            take(s, highlights)
-    rest: list[_Story] = []
-    for s in ranked:
-        if len(highlights) + len(rest) >= cfg.max_items:
-            break
-        if id(s) not in chosen and per_source[s.item.source_id] < cfg.max_per_source:
-            take(s, rest)
+        highlights: list[_Story] = []
+        for s in ranked:  # first pass: one per source
+            if len(highlights) < cfg.highlights and per_source[s.item.source_id] == 0:
+                take(s, highlights)
+        for s in ranked:  # second pass: fill up if there are fewer sources than highlights
+            if len(highlights) < cfg.highlights and id(s) not in chosen and per_source[s.item.source_id] < cfg.max_per_source:
+                take(s, highlights)
+        rest: list[_Story] = []
+        for s in ranked:
+            if len(highlights) + len(rest) >= cfg.max_items:
+                break
+            if id(s) not in chosen and per_source[s.item.source_id] < cfg.max_per_source:
+                take(s, rest)
+        return highlights, rest
+
+    # Widen the window when what can actually be shown (after the per-source cap) falls short.
+    highlights, rest = pick(stories_within(cfg.max_age_hours))
+    if len(highlights) + len(rest) < cfg.max_items:
+        highlights, rest = pick(stories_within(cfg.fallback_age_hours))
 
     highlights.sort(key=lambda s: (score(s), s.item.published), reverse=True)
     rest.sort(key=lambda s: s.item.published, reverse=True)

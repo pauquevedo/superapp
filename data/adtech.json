@@ -3,8 +3,8 @@
  "tab": "adtech",
  "title": "AdTech",
  "description": "Programática, móvil, CTV y medición",
- "generated": "2026-12-09T15:54:39Z",
- "checked": "2026-12-09T15:54:39Z",
+ "generated": "2026-12-09T16:32:24Z",
+ "checked": "2026-12-09T16:32:24Z",
  "status": "ok",
  "sources": [
   {
@@ -40,7 +40,7 @@
    "home": "https://videoweek.com/",
    "status": "ok",
    "items": 12,
-   "newest": "2026-12-09T11:45:16Z",
+   "newest": "2026-12-09T16:12:38Z",
    "error": null
   },
   {
@@ -67,7 +67,7 @@
    "home": "https://adage.com/",
    "status": "ok",
    "items": 100,
-   "newest": "2026-12-09T15:33:46Z",
+   "newest": "2026-12-09T16:00:00Z",
    "error": null
   },
   {
@@ -100,6 +100,15 @@
    "also": []
   },
   {
+   "id": "a9821bbaa9d0",
+   "title": "How AI is Helping Balance Media and Marketing KPIs",
+   "url": "https://videoweek.com/2026/12/09/how-ai-is-helping-balance-media-and-marketing-kpis/",
+   "source": "VideoWeek",
+   "source_id": "videoweek",
+   "published": "2026-12-09T16:12:38Z",
+   "also": []
+  },
+  {
    "id": "dffdba256a03",
    "title": "Programmatic Trends and Predictions for 2027",
    "url": "https://www.exchangewire.com/blog/2026/12/09/programmatic-trends-and-predictions-for-2027/",
@@ -107,7 +116,9 @@
    "source_id": "exchangewire",
    "published": "2026-12-09T09:35:23Z",
    "also": []
-  },
+  }
+ ],
+ "items": [
   {
    "id": "24c1429da194",
    "title": "Magnite wins Zee 5 ad mediation deal, six months after JioHotstar",
@@ -116,9 +127,7 @@
    "source_id": "ppcland",
    "published": "2026-12-09T13:52:28Z",
    "also": []
-  }
- ],
- "items": [
+  },
   {
    "id": "8899d6d3060d",
    "title": "Is Your Measurement Model Undervaluing Commerce Media?",
@@ -168,15 +177,6 @@
    "id": "169a5fd4419b",
    "title": "Future of TV Briefing: CTV ads need to stop being graded like Google & Meta",
    "url": "https://digiday.com/future-of-tv/future-of-tv-briefing-ctv-ads-need-to-stop-being-graded-like-google-meta/",
-   "source": "Digiday",
-   "source_id": "digiday",
-   "published": "2026-12-09T05:01:00Z",
-   "also": []
-  },
-  {
-   "id": "e6c1b04c7b63",
-   "title": "What Disney’s Marvel movie deal with Kai Cenat could mean for creator streaming",
-   "url": "https://digiday.com/media/what-disneys-marvel-movie-deal-with-kai-cenat-could-mean-for-creator-streaming/",
    "source": "Digiday",
    "source_id": "digiday",
    "published": "2026-12-09T05:01:00Z",

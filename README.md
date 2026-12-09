@@ -1,7 +1,6 @@
 # Superapp
 
 App personal de Pau: un único `index.html` con pestañas, que se abre cada día en el PC, el Mac y el Galaxy Z Fold.
-No es un producto de Smadex ni de Falken.
 
 **Web:** https://pauquevedo.github.io/superapp/ (cuando GitHub Pages esté activado, ver `docs/ESTADO.md`).
 

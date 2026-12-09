@@ -40,8 +40,8 @@ def run_tab(tab_id: str, *, root: Path, out_dir: Path, now: datetime, fetch) -> 
     tab = next((t for t in load_tabs(root / "tabs.json") if t.get("id") == tab_id), None)
     if tab is None:
         raise ValueError(f"la pestaña '{tab_id}' no existe en tabs.json")
-    if tab.get("visibility") == "private":
-        raise ValueError(f"'{tab_id}' es privada: sus datos nunca se publican")
+    if tab.get("visibility") != "public":  # fail closed: anything not exactly "public" is never built
+        raise ValueError(f"'{tab_id}' no es pública ({tab.get('visibility')!r}): una pestaña privada nunca publica datos")
     kind = tab.get("kind")
     if kind == "news":
         cfg = load_module_config(root / "modules" / tab_id / "sources.yaml")

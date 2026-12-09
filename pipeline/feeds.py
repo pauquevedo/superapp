@@ -4,6 +4,7 @@ from __future__ import annotations
 import calendar
 import html
 import re
+import time
 from datetime import datetime, timezone
 from typing import Callable
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
@@ -14,10 +15,12 @@ import requests
 from .model import Item
 
 USER_AGENT = "Mozilla/5.0 (compatible; superapp-news/1.0; +https://github.com/pauquevedo/superapp)"
-TIMEOUT_S = 20
+TIMEOUT_S = 20          # per connection / per read
+TOTAL_S = 45            # whole download, so a feed that trickles cannot hold the job
+MAX_BYTES = 5_000_000   # no real feed is this big
 MAX_TITLE = 300
 TRACKING_PARAMS = {"fbclid", "gclid", "mc_cid", "mc_eid", "cmpid", "ocid"}
-_TAG = re.compile(r"<[^>]+>")
+_TAG = re.compile(r"</?[A-Za-z][^<>]*>")  # a real tag starts with a letter: "Spend < $5M" is not a tag
 _SPACE = re.compile(r"\s+")
 
 
@@ -25,18 +28,30 @@ class FetchError(Exception):
     """A feed could not be downloaded; the message is shown as the source's error."""
 
 
-def fetch_bytes(url: str, get: Callable = requests.get) -> bytes:
+def fetch_bytes(url: str, get: Callable = requests.get, now: Callable[[], float] = time.monotonic) -> bytes:
     resp = get(url, headers={"User-Agent": USER_AGENT, "Accept": "application/rss+xml, application/atom+xml, application/xml;q=0.9, */*;q=0.5"},
-               timeout=TIMEOUT_S)
-    if resp.status_code != 200:
-        raise FetchError(f"HTTP {resp.status_code}")
-    return resp.content
+               timeout=TIMEOUT_S, stream=True)
+    try:
+        if resp.status_code != 200:
+            raise FetchError(f"HTTP {resp.status_code}")
+        start, size, chunks = now(), 0, []
+        for chunk in resp.iter_content(chunk_size=65536):
+            size += len(chunk)
+            if size > MAX_BYTES:
+                raise FetchError("feed demasiado grande")
+            chunks.append(chunk)
+            if now() - start > TOTAL_S:
+                raise FetchError("tiempo agotado")
+        return b"".join(chunks)
+    finally:
+        resp.close()
 
 
 def clean_title(raw: str | None) -> str:
+    """Plain text: entities decoded (up to three levels of escaping) and any tag they reveal removed."""
     text = raw or ""
-    for _ in range(2):
-        text = html.unescape(_TAG.sub(" ", text))
+    for _ in range(3):
+        text = _TAG.sub(" ", html.unescape(text))
     text = _SPACE.sub(" ", text).strip()
     if len(text) > MAX_TITLE:
         text = text[: MAX_TITLE - 1].rstrip() + "…"

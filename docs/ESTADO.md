@@ -10,8 +10,8 @@ Actualizado el 9 de diciembre de 2026, al cerrar F0.
 | AdTech, de punta a punta | 9 fuentes (`modules/adtech/sources.yaml`), ranking sin IA, 3 destacados + 7 titulares, estado de cada fuente. Si fallan todas, conserva los titulares anteriores |
 | Finanzas | Enlace al radar (`cfo-app-html5`) con el aviso "En construcción" |
 | Resto de pestañas | Aviso "Llega en F1/F3/F4". Calendario y Cerca de mí, marcadas como privadas |
-| Job diario | `.github/workflows/superapp.yml`: tests, un job por pestaña, commit de `data/*.json` y publicación en Pages, cada día a las 04:37 UTC |
-| Tests | 64 pruebas (pytest): feeds, ranking, pestaña completa, registro, runner y controles de seguridad del HTML |
+| Job diario | `.github/workflows/superapp.yml`: tests, un job por pestaña, commit de `data/*.json` y publicación en Pages, cada día a las 04:37 UTC. Pages solo recibe los datos de pestañas públicas (`pipeline/site.py`) |
+| Tests | 74 pruebas (pytest): feeds, ranking, pestaña completa, registro, runner, montaje de la web y controles de seguridad del HTML. Además, 23 comprobaciones en Chrome sin cabeza y una revisión QA independiente |
 
 Cómo elige los destacados sin IA: peso de la fuente × antigüedad (cada 12 h vale la mitad) × palabras clave (CTV, móvil, SDK, DSP…) × cuántas fuentes cuentan la misma historia. Los 3 destacados salen de fuentes distintas y ninguna fuente ocupa más de 3 huecos. Los medios generalistas (Ad Age, Adweek, PPC Land, TV Technology) solo entran con titulares de adtech.
 
@@ -50,6 +50,13 @@ Cómo elige los destacados sin IA: peso de la fuente × antigüedad (cada 12 h v
 3. **Resultados de LaLiga**: football-data.org pide una clave gratuita. Llega con F1.
 4. **Finanzas**: cuando el radar publique su web, se añade `embed_url` en `tabs.json` y se verá dentro de la pestaña.
 5. **Hora del job**: 04:37 UTC (05:37 en Berlín en invierno, 06:37 en verano). ¿Quieres una segunda pasada por la tarde?
+
+## A tener en cuenta (de la revisión QA del 9 de diciembre)
+
+- **Sin ninguna conexión** la app aún no abre: falta el service worker (F4). Si la página carga pero los datos no, enseña lo último guardado y lo avisa.
+- **Mismo origen**: todas las webs de `pauquevedo.github.io` comparten origen, así que pueden leer lo que la app guarda en el navegador. Hoy solo guarda titulares públicos. En F3 el login de Google no debe guardar nada en `localStorage`, y si el radar se incrusta en Finanzas, el marco no le aísla de la app (son webs tuyas, pero conviene saberlo). Un dominio propio lo evitaría.
+- **main protegida**: si algún día se protege `main` para aceptar solo PRs, el commit diario de datos fallará y habrá que dar permiso al bot.
+- **"Run workflow" en otra rama** guarda los datos en esa rama y no publica la web.
 
 ## Cómo saber si todo va bien
 

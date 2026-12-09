@@ -145,6 +145,13 @@ def test_module_config_never_allows_more_than_ten_headlines(tmp_path):
         load_module_config(path)
 
 
+def test_module_config_never_allows_more_highlights_than_headlines(tmp_path):
+    path = tmp_path / "sources.yaml"
+    path.write_text(SOURCES_YAML.replace("max_items: 10", "max_items: 10\nhighlights: 12"), encoding="utf-8")
+    with pytest.raises(ValueError, match="highlights"):
+        load_module_config(path)
+
+
 def test_module_config_refuses_weights_outside_zero_to_one(tmp_path):
     path = tmp_path / "sources.yaml"
     path.write_text(SOURCES_YAML.replace("weight: 0.6", "weight: 3"), encoding="utf-8")

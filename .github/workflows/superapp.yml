@@ -75,7 +75,8 @@ jobs:
   commit:
     name: guardar datos
     needs: [tests, tab]
-    if: always() && needs.tests.result == 'success' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+    # !cancelled(): runs even if one tab failed (the others still get saved), but not if the run was cancelled
+    if: "!cancelled() && needs.tests.result == 'success' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')"
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
@@ -112,19 +113,22 @@ jobs:
             if git pull --rebase origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME"; then
               exit 0
             fi
+            git rebase --abort 2>/dev/null || true
             sleep 5
           done
+          echo "::error::No se han podido guardar los datos (¿main protegida o un conflicto?)"
           exit 1
 
   pages:
     name: publicar en Pages
     needs: [tests, commit]
     if: >-
-      always() && github.ref == 'refs/heads/main' && needs.tests.result == 'success' &&
+      !cancelled() && github.ref == 'refs/heads/main' && needs.tests.result == 'success' &&
       (github.event_name == 'push' || needs.commit.result == 'success')
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
+      contents: read
       pages: write
       id-token: write
     environment:
@@ -134,11 +138,13 @@ jobs:
       - uses: actions/checkout@v7
         with:
           ref: ${{ github.ref_name }}  # el main más reciente, con el commit de datos de arriba
-      - name: Montar la web (solo lo que ve el navegador)
-        run: |
-          mkdir -p _site
-          cp index.html tabs.json _site/
-          cp -r assets data _site/
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Montar la web (solo lo que ve el navegador y los datos de pestañas públicas)
+        run: python -m pipeline.site --out _site
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site

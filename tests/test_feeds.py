@@ -66,6 +66,16 @@ def test_clean_title_unescapes_twice_strips_tags_and_caps_length():
     assert clean_title("a" * 500).endswith("…")
 
 
+def test_clean_title_never_leaves_markup_even_when_escaped_twice():
+    assert clean_title("&amp;lt;b&amp;gt;Bold&amp;lt;/b&amp;gt; news") == "Bold news"
+    assert "<" not in clean_title("Triple &amp;amp;lt;script&amp;amp;gt;alert(3)&amp;amp;lt;/script&amp;amp;gt; three")
+
+
+def test_clean_title_keeps_real_comparison_signs():
+    assert clean_title("Spend &lt; $5M as CPMs &gt; $10") == "Spend < $5M as CPMs > $10"
+    assert clean_title("Spend < $5M as CPMs > $10") == "Spend < $5M as CPMs > $10"
+
+
 def test_normalize_url_removes_tracking_and_fragment():
     url = "https://Example.com/x?utm_campaign=a&id=3&fbclid=z&gclid=q#top"
     assert normalize_url(url) == "https://example.com/x?id=3"
@@ -81,14 +91,37 @@ def test_safe_url_accepts_only_web_links():
 
 
 class _Resp:
-    def __init__(self, status, content=b"<rss/>"):
-        self.status_code, self.content = status, content
+    def __init__(self, status, chunks=(b"<rss/>",), on_chunk=None):
+        self.status_code, self._chunks, self._on_chunk, self.closed = status, list(chunks), on_chunk, False
+
+    def iter_content(self, chunk_size):
+        for chunk in self._chunks:
+            if self._on_chunk:
+                self._on_chunk()
+            yield chunk
+
+    def close(self):
+        self.closed = True
 
 
 def test_fetch_bytes_returns_body_on_200():
-    assert fetch_bytes("https://a.test/feed", get=lambda url, **kw: _Resp(200, b"ok")) == b"ok"
+    assert fetch_bytes("https://a.test/feed", get=lambda url, **kw: _Resp(200, [b"o", b"k"])) == b"ok"
 
 
 def test_fetch_bytes_raises_readable_error_on_http_error():
     with pytest.raises(FetchError, match="HTTP 403"):
         fetch_bytes("https://a.test/feed", get=lambda url, **kw: _Resp(403))
+
+
+def test_fetch_bytes_gives_up_on_a_feed_that_trickles_forever():
+    clock = iter(range(0, 1000, 10))  # every chunk "takes" 10 seconds
+    resp = _Resp(200, [b"x"] * 50)
+    with pytest.raises(FetchError, match="tiempo"):
+        fetch_bytes("https://a.test/feed", get=lambda url, **kw: resp, now=lambda: next(clock))
+    assert resp.closed
+
+
+def test_fetch_bytes_refuses_huge_responses():
+    resp = _Resp(200, [b"x" * 1_000_000] * 10)
+    with pytest.raises(FetchError, match="grande"):
+        fetch_bytes("https://a.test/feed", get=lambda url, **kw: resp)

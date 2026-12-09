@@ -58,6 +58,14 @@ def test_window_widens_to_a_week_when_news_is_scarce_but_never_further():
     assert {i.source_id for i in everything(hl, rest)} == {"a", "b", "c"}
 
 
+def test_window_widens_when_the_per_source_cap_leaves_too_few_headlines():
+    # 11 fresh stories but only from two sources: the cap of 3 each would leave 6 on screen
+    fresh = [mk("a", n, n) for n in range(1, 7)] + [mk("b", n, n) for n in range(1, 6)]
+    older = [mk("c", n, 100 + n) for n in range(1, 4)] + [mk("d", n, 100 + n) for n in range(1, 4)]
+    hl, rest = select(fresh + older, cfg(), NOW)
+    assert len(everything(hl, rest)) == 10
+
+
 def test_filtered_source_only_passes_items_that_match_a_keyword():
     srcs = (Source(id="a", name="A", url="https://a.test/f"),
             Source(id="w", name="W", url="https://w.test/f", filter=True))

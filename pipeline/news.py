@@ -34,11 +34,14 @@ def load_module_config(path: Path) -> ModuleConfig:
     if not sources:
         raise ValueError(f"{path}: no hay fuentes")
     max_items = int(raw.get("max_items", MAX_ITEMS_ALLOWED))
-    if max_items > MAX_ITEMS_ALLOWED:
-        raise ValueError(f"{path}: max_items no puede pasar de {MAX_ITEMS_ALLOWED}")
+    if not 1 <= max_items <= MAX_ITEMS_ALLOWED:
+        raise ValueError(f"{path}: max_items tiene que estar entre 1 y {MAX_ITEMS_ALLOWED}")
+    highlights = int(raw.get("highlights", 3))
+    if not 0 <= highlights <= max_items:
+        raise ValueError(f"{path}: highlights tiene que estar entre 0 y max_items ({max_items})")
     return ModuleConfig(
         id=str(raw["id"]), title=str(raw["title"]), sources=tuple(sources), description=str(raw.get("description", "")),
-        max_items=max_items, highlights=int(raw.get("highlights", 3)), max_per_source=int(raw.get("max_per_source", 3)),
+        max_items=max_items, highlights=highlights, max_per_source=int(raw.get("max_per_source", 3)),
         max_age_hours=float(raw.get("max_age_hours", 36)), fallback_age_hours=float(raw.get("fallback_age_hours", 168)),
         half_life_hours=float(raw.get("half_life_hours", 12)),
         boost_keywords=tuple(str(k) for k in raw.get("boost_keywords") or ()),
