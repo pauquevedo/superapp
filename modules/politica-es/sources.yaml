@@ -1,0 +1,24 @@
+# Pestaña Política España: líneas editoriales distintas a propósito.
+# Fuentes verificadas el 8-9 de diciembre de 2026 (ver docs/FUENTES.md).
+# Para añadir una fuente, copia un bloque de "sources" y cambia id, name, url y home.
+# weight: importancia de 0 a 1. filter: true = solo entran sus titulares con alguna palabra de filter_keywords.
+
+id: politica-es
+title: Política de España
+description: Gobierno, Congreso y partidos
+
+max_items: 10
+highlights: 3
+max_per_source: 3
+max_age_hours: 36
+fallback_age_hours: 168
+half_life_hours: 12
+
+boost_keywords: [gobierno, congreso, senado, sánchez, feijóo, presupuestos, elecciones, moncloa, pp, psoe, vox, sumar, tribunal supremo]
+
+sources:
+  - {id: elpais, name: El País, url: "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/espana/portada", home: "https://elpais.com/espana/", weight: 1.0}
+  - {id: elmundo, name: El Mundo, url: "https://e00-elmundo.uecdn.es/elmundo/rss/espana.xml", home: "https://www.elmundo.es/espana.html", weight: 1.0}
+  - {id: abc, name: ABC, url: "https://www.abc.es/rss/2.0/espana/", home: "https://www.abc.es/espana/", weight: 0.9}
+  - {id: eldiario, name: elDiario.es, url: "https://www.eldiario.es/rss/politica/", home: "https://www.eldiario.es/politica/", weight: 0.9}
+  - {id: elconfidencial, name: El Confidencial, url: "https://rss.elconfidencial.com/espana/", home: "https://www.elconfidencial.com/espana/", weight: 0.9}

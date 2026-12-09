@@ -1,6 +1,11 @@
 # Estado de la Superapp
 
-Actualizado el 9 de diciembre de 2026, al terminar la pestaña Radio.
+Actualizado el 9 de diciembre de 2026: Política dividida en dos pestañas y Finanzas con el radar dentro.
+
+## Hecho: Política en dos pestañas y Finanzas (rama `politica-es-de`)
+
+- **Política ES** (El País, El Mundo, ABC, elDiario.es, El Confidencial) y **Política DE** (tagesschau, Spiegel, FAZ, Zeit, DW): 10 titulares cada una, como máximo 3 por medio.
+- **Finanzas**: el radar ya está publicado (https://pauquevedo.github.io/cfo-app-html5/) y se ve dentro de la pestaña, con un enlace para abrirlo aparte. El repo del radar no se ha tocado.
 
 Web en vivo: https://pauquevedo.github.io/superapp/ (F0 publicado el 9 de diciembre).
 
@@ -98,7 +103,6 @@ Cómo elige los destacados sin IA: peso de la fuente × antigüedad (cada 12 h v
 1. **Cerca de mí**: con Berlín y Potsdam ya no revela dónde vives. ¿Sigue privada o pasa a pública? Si pasa a pública, puede ser una pestaña de noticias normal en F1.
 2. **Índices de bolsa en Hoy** (DAX, IBEX, S&P 500): Stooq dejó de servirlos gratis (404 el 9 de diciembre). Opciones: una clave gratuita (Twelve Data o Alpha Vantage, en GitHub Secrets) o dejarlos solo en Finanzas.
 3. **Resultados de LaLiga**: football-data.org pide una clave gratuita. Deporte ya tiene noticias; la tabla y los partidos esperan a esa clave.
-4. **Finanzas**: cuando el radar publique su web, se añade `embed_url` en `tabs.json` y se verá dentro de la pestaña.
 5. **Hora del job**: 04:37 UTC (05:37 en Berlín en invierno, 06:37 en verano). ¿Quieres una segunda pasada por la tarde?
 6. **Europa FM**: su stream oficial está bloqueado fuera de España. Hay copias no oficiales en Radio Browser; no se usan. ¿La cambiamos por otra emisora (por ejemplo Cadena Dial o Melodía FM) o se queda por si suena desde Alemania?
 7. **Logos de RTVE**: RNE, Radio 3 y Radio Clásica usan el favicon de rtve.es, que se ve algo borroso. RTVE no publica un icono mejor; se podría poner uno a mano con `logo`.
