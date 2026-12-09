@@ -52,7 +52,8 @@ Regla que comprueban los tests: una pestaña `private` nunca puede ser `news` ni
 
 1. Crea `modules/<id>/sources.yaml` copiando el de AdTech y cambiando las fuentes.
 2. En `tabs.json`, cambia el `kind` de esa pestaña de `soon` a `news` (o añade una línea nueva).
-3. Ejecuta `python -m pipeline.registry check` y `pytest`.
+3. Genera sus primeros datos con `python -m pipeline.run --tab <id> --out data` y súbelos con el resto: al aprobar el PR la web se publica sin pasar por las fuentes, y un test avisa si falta el archivo.
+4. Ejecuta `python -m pipeline.registry check` y `pytest`.
 
 No hace falta tocar el workflow ni el `index.html`: el job lee la lista de pestañas de `tabs.json`.
 

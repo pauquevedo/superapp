@@ -1,0 +1,205 @@
+{
+ "schema_version": "1.0",
+ "tab": "juegos",
+ "title": "Juegos",
+ "description": "Lanzamientos y noticias de Switch 2, PS5, PC y Xbox",
+ "generated": "2026-12-09T18:07:11Z",
+ "checked": "2026-12-09T18:07:11Z",
+ "status": "ok",
+ "sources": [
+  {
+   "id": "vandal",
+   "name": "Vandal",
+   "home": "https://vandal.elespanol.com/",
+   "status": "ok",
+   "items": 30,
+   "newest": "2026-12-09T17:47:00Z",
+   "error": null
+  },
+  {
+   "id": "3djuegos",
+   "name": "3DJuegos",
+   "home": "https://www.3djuegos.com/",
+   "status": "ok",
+   "items": 27,
+   "newest": "2026-12-09T17:46:54Z",
+   "error": null
+  },
+  {
+   "id": "eurogamer-es",
+   "name": "Eurogamer.es",
+   "home": "https://www.eurogamer.es/",
+   "status": "ok",
+   "items": 100,
+   "newest": "2026-12-09T16:00:00Z",
+   "error": null
+  },
+  {
+   "id": "nintenderos",
+   "name": "Nintenderos",
+   "home": "https://www.nintenderos.com/",
+   "status": "ok",
+   "items": 9,
+   "newest": "2026-12-09T17:33:06Z",
+   "error": null
+  },
+  {
+   "id": "eurogamer",
+   "name": "Eurogamer",
+   "home": "https://www.eurogamer.net/",
+   "status": "ok",
+   "items": 100,
+   "newest": "2026-12-09T17:45:40Z",
+   "error": null
+  },
+  {
+   "id": "nintendolife",
+   "name": "Nintendo Life",
+   "home": "https://www.nintendolife.com/",
+   "status": "ok",
+   "items": 25,
+   "newest": "2026-12-09T18:00:00Z",
+   "error": null
+  },
+  {
+   "id": "pcgamer",
+   "name": "PC Gamer",
+   "home": "https://www.pcgamer.com/",
+   "status": "ok",
+   "items": 50,
+   "newest": "2026-12-09T17:56:40Z",
+   "error": null
+  },
+  {
+   "id": "rps",
+   "name": "Rock Paper Shotgun",
+   "home": "https://www.rockpapershotgun.com/",
+   "status": "ok",
+   "items": 100,
+   "newest": "2026-12-09T17:30:00Z",
+   "error": null
+  },
+  {
+   "id": "polygon",
+   "name": "Polygon",
+   "home": "https://www.polygon.com/",
+   "status": "ok",
+   "items": 10,
+   "newest": "2026-12-09T18:01:05Z",
+   "error": null
+  },
+  {
+   "id": "psblog",
+   "name": "PlayStation Blog",
+   "home": "https://blog.playstation.com/",
+   "status": "ok",
+   "items": 10,
+   "newest": "2026-12-09T16:30:34Z",
+   "error": null
+  },
+  {
+   "id": "xboxwire",
+   "name": "Xbox Wire",
+   "home": "https://news.xbox.com/en-us/",
+   "status": "ok",
+   "items": 10,
+   "newest": "2026-12-09T18:00:00Z",
+   "error": null
+  }
+ ],
+ "highlights": [
+  {
+   "id": "4353acb230ae",
+   "title": "Ya disponible el PlayStation 2026 Wrap-Up: así puedes ver tu resumen anual de PS5 y PS4 con novedades",
+   "url": "https://vandal.elespanol.com/noticia/2026343011/hoy-podras-ver-tu-resumen-anual-de-playstation-y-este-ano-llega-con-novedades/",
+   "source": "Vandal",
+   "source_id": "vandal",
+   "published": "2026-12-09T17:47:00Z",
+   "also": []
+  },
+  {
+   "id": "31cf3870782e",
+   "title": "PlayStation anuncia los 9 juegos de PS4 y PS5 de diciembre de 2026 para miembros de PS Plus Extra y Premium",
+   "url": "https://www.3djuegos.com/ps5/noticias/playstation-anuncia-9-juegos-ps4-ps5-diciembre-2026-para-miembros-ps-plus-extra-premium",
+   "source": "3DJuegos",
+   "source_id": "3djuegos",
+   "published": "2026-12-09T17:00:56Z",
+   "also": []
+  },
+  {
+   "id": "46c5e5a713b2",
+   "title": "Twin Peaks confirma su propio videojuego oficial para Nintendo Switch 2",
+   "url": "https://www.nintenderos.com/nintendo-switch-2/twin-peaks-confirma-su-propio-videojuego-para-nintendo-switch-2/",
+   "source": "Nintenderos",
+   "source_id": "nintenderos",
+   "published": "2026-12-09T17:33:06Z",
+   "also": []
+  }
+ ],
+ "items": [
+  {
+   "id": "5e5a0998f0dd",
+   "title": "An Official Twin Peaks Game Has Been Announced For Switch 2",
+   "url": "https://www.nintendolife.com/news/2026/12/an-official-twin-peaks-game-has-been-announced-for-switch-2",
+   "source": "Nintendo Life",
+   "source_id": "nintendolife",
+   "published": "2026-12-09T18:00:00Z",
+   "also": []
+  },
+  {
+   "id": "239079954a67",
+   "title": "EA SPORTS Week Returns to XBOX",
+   "url": "https://news.xbox.com/en-us/2026/12/09/ea-sports-week/",
+   "source": "Xbox Wire",
+   "source_id": "xboxwire",
+   "published": "2026-12-09T18:00:00Z",
+   "also": []
+  },
+  {
+   "id": "9fccbee44923",
+   "title": "Here are our PS Plus Premium and Extra games for December",
+   "url": "https://www.eurogamer.net/playstation-plus-december-2026-games",
+   "source": "Eurogamer",
+   "source_id": "eurogamer",
+   "published": "2026-12-09T17:45:40Z",
+   "also": []
+  },
+  {
+   "id": "e4ba9efce24d",
+   "title": "¿GTA 6 para PC en The Game Awards? Un extraño movimiento de Rockstar en Steam dispara los rumores",
+   "url": "https://vandal.elespanol.com/noticia/2026343028/gta-6-para-pc-en-the-game-awards-un-extrano-movimiento-de-rockstar-en-steam-dispara-los-rumores/",
+   "source": "Vandal",
+   "source_id": "vandal",
+   "published": "2026-12-09T17:21:00Z",
+   "also": []
+  },
+  {
+   "id": "139cc91db340",
+   "title": "Los creadores de Batman Ninja cambian Gotham por Ghost of Tsushima, y en su nuevo anime los mongoles ya no son el mayor peligro",
+   "url": "https://www.3djuegos.com/juegos/ghost-of-tsushima/noticias/creadores-batman-ninja-cambian-gotham-ghost-of-tsushima-su-nuevo-anime-mongoles-no-mayor-peligro",
+   "source": "3DJuegos",
+   "source_id": "3djuegos",
+   "published": "2026-12-09T16:16:53Z",
+   "also": []
+  },
+  {
+   "id": "d5e629b7a288",
+   "title": "Mini Review: Well Dweller (Switch 2) - A Snappy, Approachable, Pitch-Perfect Metroidvania",
+   "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/well-dweller",
+   "source": "Nintendo Life",
+   "source_id": "nintendolife",
+   "published": "2026-12-09T16:10:00Z",
+   "also": []
+  },
+  {
+   "id": "09579d8c835e",
+   "title": "Rumor: Más detalles de Spyro: A Realm Beyond, incluyendo cartucho normal, fecha y más",
+   "url": "https://www.nintenderos.com/nintendo-switch-2/rumor-mas-detalles-de-spyro-a-realm-beyond-incluyendo-cartucho-normal-fecha-y-mas/",
+   "source": "Nintenderos",
+   "source_id": "nintenderos",
+   "published": "2026-12-09T14:18:26Z",
+   "also": []
+  }
+ ],
+ "summary": null
+}

@@ -19,7 +19,7 @@ Solo se muestra titular, fuente, hora y enlace, nunca el texto. Los términos de
 
 Descartadas: MobileDevMemo (feed vacío), Business of Apps (HTTP 403), AdMonsters (sin publicar desde abril de 2026), StreamTV Insider (desde octubre), MediaPost (403), The Drum (404), Mobile Marketing Magazine (desde octubre).
 
-## Gaming profesional (F1)
+## Gaming profesional (en uso, `modules/gaming-pro/sources.yaml`)
 
 | Fuente | Feed |
 |---|---|
@@ -32,7 +32,7 @@ Descartadas: MobileDevMemo (feed vacío), Business of Apps (HTTP 403), AdMonster
 | Deconstructor of Fun | https://www.deconstructoroffun.com/blog?format=rss |
 | 80 Level | https://80.lv/feed/ |
 
-## Juegos (F1)
+## Juegos (en uso, `modules/juegos/sources.yaml`)
 
 | Fuente | Feed |
 |---|---|
@@ -50,7 +50,7 @@ Descartadas: MobileDevMemo (feed vacío), Business of Apps (HTTP 403), AdMonster
 
 Descartadas: IGN (403), Steam News (sin publicar desde el 26 de noviembre).
 
-## SDKs (F1)
+## SDKs (en uso, `modules/sdks/sources.yaml`)
 
 | Fuente | Feed |
 |---|---|
@@ -64,7 +64,7 @@ Descartadas: IGN (403), Steam News (sin publicar desde el 26 de noviembre).
 Por verificar desde GitHub Actions (desde la sesión de Claude dan 403): versiones publicadas de `googleads/googleads-mobile-unity`, `googleads/googleads-mobile-flutter`, `AppLovin/AppLovin-MAX-Unity-Plugin`, `prebid/prebid-mobile-android` y `prebid/prebid-mobile-ios` (`https://github.com/<repo>/releases.atom`).
 Descartadas: Google Ads Developer Blog (se ha mudado), blog de Flutter en Medium (sin publicar desde julio), Apple Developer releases (503).
 
-## Política (F1): España y Alemania
+## Política (en uso, `modules/politica/sources.yaml`): España y Alemania
 
 | Fuente | Feed |
 |---|---|
@@ -81,7 +81,7 @@ Descartadas: Google Ads Developer Blog (se ha mudado), blog de Flutter en Medium
 
 Mezcla de líneas editoriales a propósito. Descartada: RTVE (feed congelado en 2022).
 
-## Noticias de España (F1)
+## Noticias de España (en uso, `modules/espana/sources.yaml`)
 
 | Fuente | Feed |
 |---|---|
@@ -93,7 +93,7 @@ Mezcla de líneas editoriales a propósito. Descartada: RTVE (feed congelado en 
 | La Vanguardia | https://www.lavanguardia.com/rss/home.xml |
 | Europa Press | https://www.europapress.es/rss/rss.aspx?ch=00066 |
 
-## Noticias de Madrid (F1)
+## Noticias de Madrid (en uso, `modules/madrid/sources.yaml`)
 
 | Fuente | Feed |
 |---|---|
@@ -107,7 +107,7 @@ Mezcla de líneas editoriales a propósito. Descartada: RTVE (feed congelado en 
 
 Descartadas: Madridiario y Somos Madrid (feeds vacíos).
 
-## Deporte (F1): Real Madrid y LaLiga, tenis, MotoGP y esports
+## Deporte (en uso, `modules/deporte/sources.yaml`): Real Madrid y LaLiga, tenis, MotoGP y esports
 
 | Tema | Fuente | Feed |
 |---|---|---|
@@ -115,7 +115,6 @@ Descartadas: Madridiario y Somos Madrid (feeds vacíos).
 | Real Madrid | Mundo Deportivo | https://www.mundodeportivo.com/rss/futbol/real-madrid.xml |
 | Fútbol | AS | https://feeds.as.com/mrss-s/pages/as/site/as.com/section/futbol/portada |
 | Tenis | AS | https://feeds.as.com/mrss-s/pages/as/site/as.com/section/tenis/portada |
-| Tenis | BBC Sport | https://feeds.bbci.co.uk/sport/tennis/rss.xml |
 | MotoGP | Marca | https://www.marca.com/rss/motor/motogp.xml |
 | MotoGP | Motorsport.com | https://www.motorsport.com/rss/motogp/news/ |
 | MotoGP | Crash.net | https://www.crash.net/rss/motogp |
@@ -123,7 +122,7 @@ Descartadas: Madridiario y Somos Madrid (feeds vacíos).
 | Esports | Esports Insider | https://esportsinsider.com/feed |
 | Esports | HLTV | https://www.hltv.org/rss/news |
 
-Resultados y calendario de LaLiga: football-data.org, con clave gratuita (pendiente). Descartadas: sección MotoGP antigua de Marca (`e00-marca…/motogp.xml`, parada en 2025), Marca tenis (parada en noviembre), AS esports (sin feed), Punto de Break (vacío), ATP (403).
+Resultados y calendario de LaLiga: football-data.org, con clave gratuita (pendiente). Descartadas: BBC Sport tenis (el 9 de diciembre colaba promos que no eran deporte), sección MotoGP antigua de Marca (`e00-marca…/motogp.xml`, parada en 2025), Marca tenis (parada en noviembre), AS esports (sin feed), Punto de Break (vacío), ATP (403).
 
 ## Hoy (F4)
 

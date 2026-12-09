@@ -1,0 +1,172 @@
+{
+ "schema_version": "1.0",
+ "tab": "espana",
+ "title": "Noticias de España",
+ "description": "Lo más importante del día en España",
+ "generated": "2026-12-09T18:07:06Z",
+ "checked": "2026-12-09T18:07:06Z",
+ "status": "ok",
+ "sources": [
+  {
+   "id": "elpais",
+   "name": "El País",
+   "home": "https://elpais.com/",
+   "status": "ok",
+   "items": 143,
+   "newest": "2026-12-09T18:03:14Z",
+   "error": null
+  },
+  {
+   "id": "elmundo",
+   "name": "El Mundo",
+   "home": "https://www.elmundo.es/",
+   "status": "ok",
+   "items": 25,
+   "newest": "2026-12-09T17:54:30Z",
+   "error": null
+  },
+  {
+   "id": "abc",
+   "name": "ABC",
+   "home": "https://www.abc.es/",
+   "status": "ok",
+   "items": 25,
+   "newest": "2026-12-09T17:51:33Z",
+   "error": null
+  },
+  {
+   "id": "eldiario",
+   "name": "elDiario.es",
+   "home": "https://www.eldiario.es/",
+   "status": "ok",
+   "items": 113,
+   "newest": "2026-12-09T18:00:43Z",
+   "error": null
+  },
+  {
+   "id": "lavanguardia",
+   "name": "La Vanguardia",
+   "home": "https://www.lavanguardia.com/",
+   "status": "ok",
+   "items": 141,
+   "newest": "2026-12-09T16:31:29Z",
+   "error": null
+  },
+  {
+   "id": "europapress",
+   "name": "Europa Press",
+   "home": "https://www.europapress.es/",
+   "status": "ok",
+   "items": 10,
+   "newest": "2026-12-09T17:29:49Z",
+   "error": null
+  },
+  {
+   "id": "20minutos",
+   "name": "20minutos",
+   "home": "https://www.20minutos.es/",
+   "status": "ok",
+   "items": 198,
+   "newest": "2026-12-09T17:59:49Z",
+   "error": null
+  }
+ ],
+ "highlights": [
+  {
+   "id": "4dbd22397e20",
+   "title": "Sánchez y Feijóo se reunirán el lunes 14 en La Moncloa para \"empezar a trabajar\" en el traspaso de poderes",
+   "url": "https://www.elmundo.es/espana/2026/12/09/6b194af6e85ece10308b457b.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-09T13:50:46Z",
+   "also": [
+    "La Vanguardia",
+    "Europa Press"
+   ]
+  },
+  {
+   "id": "05c2cab958b3",
+   "title": "Urtasun renuncia a recoger su acta de diputado en el Congreso aunque seguirá en la dirección de los Comuns",
+   "url": "https://www.eldiario.es/politica/urtasun-renuncia-recoger-acta-diputado-congreso-seguira-direccion-comuns_1_13725023.html",
+   "source": "elDiario.es",
+   "source_id": "eldiario",
+   "published": "2026-12-09T18:00:43Z",
+   "also": []
+  },
+  {
+   "id": "9febca52e293",
+   "title": "Peramato deja la Fiscalía blindada con afines al condenado García Ortiz",
+   "url": "https://www.abc.es/espana/proximo-fiscal-general-heredara-cupula-blindada-peramato-20261209005732-nt.html",
+   "source": "ABC",
+   "source_id": "abc",
+   "published": "2026-12-09T17:50:16Z",
+   "also": []
+  }
+ ],
+ "items": [
+  {
+   "id": "fb5a392f0fc1",
+   "title": "La fundación de Abascal anticipa que Vox entrará en el Gobierno de coalición con el PP",
+   "url": "https://elpais.com/espana/2026-12-09/la-fundacion-de-abascal-anticipa-que-vox-entrara-en-el-gobierno-de-coalicion-con-el-pp.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-09T18:03:14Z",
+   "also": []
+  },
+  {
+   "id": "d16f184335f9",
+   "title": "La Justicia da la razón a los propietarios de pisos turísticos en Granada y confirma la anulación de las restricciones municipales",
+   "url": "https://www.elmundo.es/andalucia/2026/12/09/6b19896ee85ecef9538b4583.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-09T17:54:30Z",
+   "also": []
+  },
+  {
+   "id": "0a3ac97f55dd",
+   "title": "Eisenkot cierra un pacto con un partido ultraortodoxo para gobernar en Israel",
+   "url": "https://www.abc.es/internacional/eisenkot-cierra-pacto-partido-ultraortodoxo-gobernar-israel-20261209141753-nt.html",
+   "source": "ABC",
+   "source_id": "abc",
+   "published": "2026-12-09T17:48:09Z",
+   "also": []
+  },
+  {
+   "id": "4e2f68898c21",
+   "title": "La Policía sitúa el origen del sello de joyas de Zapatero en una joyería de Líbano",
+   "url": "https://www.europapress.es/nacional/noticia-policia-situa-origen-sello-joyas-zapatero-joyeria-libano-20261209182949.html",
+   "source": "Europa Press",
+   "source_id": "europapress",
+   "published": "2026-12-09T17:29:49Z",
+   "also": []
+  },
+  {
+   "id": "55b0b040dc27",
+   "title": "El PSOE exige a Feijóo que deje de cuestionar el sistema democrático: “No supieron perder las elecciones y no saben ganarlas”",
+   "url": "https://elpais.com/espana/elecciones-generales/2026-12-09/el-psoe-exige-a-feijoo-que-deje-de-cuestionar-el-sistema-democratico-no-supieron-perder-las-elecciones-y-no-saben-ganarlas.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-09T15:58:46Z",
+   "also": []
+  },
+  {
+   "id": "70afc742e4a6",
+   "title": "Armengol prioriza las elecciones de mayo al debate sucesorio y carga contra el PP: “No supieron perder y no saben ganar”",
+   "url": "https://www.eldiario.es/politica/armengol-prioriza-elecciones-mayo-debate-sucesorio-carga-pp-no-supieron-perder-no-ganar_1_13724702.html",
+   "source": "elDiario.es",
+   "source_id": "eldiario",
+   "published": "2026-12-09T14:42:07Z",
+   "also": []
+  },
+  {
+   "id": "75b423aefc9e",
+   "title": "El PP apela a la discreción para \"una buena negociación\" con Vox: \"Estamos poniendo toda la carne en el asador\"",
+   "url": "https://www.europapress.es/nacional/noticia-pp-apela-discrecion-buena-negociacion-vox-estamos-poniendo-toda-carne-asador-20261209145626.html",
+   "source": "Europa Press",
+   "source_id": "europapress",
+   "published": "2026-12-09T13:56:26Z",
+   "also": []
+  }
+ ],
+ "summary": null
+}

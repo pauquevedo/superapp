@@ -1,0 +1,27 @@
+# Pestaña SDKs: plataformas y estándares que afectan a SDKs de anuncios y motores.
+# Fuentes verificadas el 8-9 de diciembre de 2026 (ver docs/FUENTES.md).
+# Para añadir una fuente, copia un bloque de "sources" y cambia id, name, url y home.
+# weight: importancia de 0 a 1. filter: true = solo entran sus titulares con alguna palabra de filter_keywords.
+# Estas fuentes publican poco, así que se mira hasta 30 días atrás.
+
+id: sdks
+title: SDKs
+description: Android, Apple, Google Ads, IAB Tech Lab, Unity y Godot
+
+max_items: 10
+highlights: 3
+max_per_source: 3
+max_age_hours: 72
+fallback_age_hours: 720
+half_life_hours: 48
+
+boost_keywords: [sdk, privacy, skadnetwork, adattributionkit, att, privacy sandbox, gaid, advertising id, openrtb, prebid,
+                 om sdk, ads, admob, ad manager, policy, deadline, deprecat, target api, xcode, ios, android, unity 6]
+
+sources:
+  - {id: android, name: Android Developers Blog, url: "https://android-developers.googleblog.com/feeds/posts/default", home: "https://android-developers.googleblog.com/", weight: 1.0}
+  - {id: apple, name: Apple Developer News, url: "https://developer.apple.com/news/rss/news.rss", home: "https://developer.apple.com/news/", weight: 1.0}
+  - {id: googleads, name: Google Ads & Commerce, url: "https://blog.google/products/ads-commerce/rss/", home: "https://blog.google/products/ads-commerce/", weight: 0.9}
+  - {id: iabtechlab, name: IAB Tech Lab, url: "https://iabtechlab.com/feed/", home: "https://iabtechlab.com/", weight: 0.9}
+  - {id: unity, name: Unity, url: "https://unity.com/blog/rss", home: "https://unity.com/blog", weight: 0.8}
+  - {id: godot, name: Godot, url: "https://godotengine.org/rss.xml", home: "https://godotengine.org/", weight: 0.6}
