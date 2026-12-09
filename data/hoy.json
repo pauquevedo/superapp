@@ -1,0 +1,317 @@
+{
+ "schema_version": "1.0",
+ "tab": "hoy",
+ "layout": "brief",
+ "title": "Hoy",
+ "description": "El tiempo y la Autobahn en Berlín, el cambio del euro y las noticias de Alemania y Berlín-Brandemburgo",
+ "generated": "2026-12-09T18:18:42Z",
+ "checked": "2026-12-09T18:18:42Z",
+ "status": "ok",
+ "sources": [
+  {
+   "id": "brightsky",
+   "name": "Bright Sky (DWD)",
+   "home": "https://brightsky.dev/",
+   "status": "ok",
+   "error": null,
+   "newest": null
+  },
+  {
+   "id": "dwd-alerts",
+   "name": "Avisos del DWD",
+   "home": "https://www.dwd.de/",
+   "status": "ok",
+   "error": null,
+   "newest": null
+  },
+  {
+   "id": "autobahn",
+   "name": "Autobahn GmbH",
+   "home": "https://verkehr.autobahn.de/",
+   "status": "ok",
+   "error": null,
+   "newest": null
+  },
+  {
+   "id": "ecb",
+   "name": "BCE",
+   "home": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+   "status": "ok",
+   "error": null,
+   "newest": null
+  },
+  {
+   "id": "nager",
+   "name": "Nager.Date",
+   "home": "https://date.nager.at/",
+   "status": "ok",
+   "error": null,
+   "newest": null
+  },
+  {
+   "id": "tagesschau",
+   "name": "tagesschau",
+   "home": "https://www.tagesschau.de/",
+   "status": "ok",
+   "items": 72,
+   "newest": "2026-12-09T18:12:19Z",
+   "error": null
+  },
+  {
+   "id": "dw",
+   "name": "DW",
+   "home": "https://www.dw.com/en/",
+   "status": "ok",
+   "items": 21,
+   "newest": "2026-12-09T18:00:00Z",
+   "error": null
+  },
+  {
+   "id": "thelocal",
+   "name": "The Local",
+   "home": "https://www.thelocal.de/",
+   "status": "ok",
+   "items": 20,
+   "newest": "2026-12-09T16:29:22Z",
+   "error": null
+  },
+  {
+   "id": "rbb24",
+   "name": "rbb24",
+   "home": "https://www.rbb24.de/",
+   "status": "ok",
+   "items": 42,
+   "newest": "2026-12-09T18:08:21Z",
+   "error": null
+  },
+  {
+   "id": "rbb24-politik",
+   "name": "rbb24 Politik",
+   "home": "https://www.rbb24.de/politik/",
+   "status": "ok",
+   "items": 131,
+   "newest": "2026-12-09T17:00:10Z",
+   "error": null
+  }
+ ],
+ "weather": {
+  "place": "Berlín",
+  "link": "https://www.dwd.de/DE/wetter/wetterundklima_vorort/berlin_brandenburg/berlin_brandenburg_node.html",
+  "days": [
+   {
+    "date": "2026-12-09",
+    "label": "Hoy",
+    "text": "Lluvia",
+    "tmin": -0.2,
+    "tmax": 6.0,
+    "precip_mm": 9.2,
+    "rain_prob": 80,
+    "gust_max": 29.6
+   },
+   {
+    "date": "2026-12-10",
+    "label": "Mañana",
+    "text": "Lluvia",
+    "tmin": 6.1,
+    "tmax": 7.2,
+    "precip_mm": 13.5,
+    "rain_prob": 80,
+    "gust_max": 37.0
+   }
+  ],
+  "alerts": []
+ },
+ "roads": {
+  "link": "https://verkehr.autobahn.de/",
+  "checked": "2026-12-09T18:18:42Z",
+  "list": [
+   {
+    "road": "A10",
+    "warnings": [
+     {
+      "where": "Ludwigsfelde-Ost - Genshagen",
+      "direction": "Dreieck Potsdam -> Schönefelder Kreuz",
+      "event": "Accidente",
+      "since": "2026-12-09T17:27:05Z"
+     }
+    ],
+    "closures": [],
+    "closures_total": 0
+   },
+   {
+    "road": "A100",
+    "warnings": [
+     {
+      "where": "Detmolder Straße - Tempelhofer Damm",
+      "direction": "Wilmersdorf -> Neukölln",
+      "event": "Tráfico parado",
+      "since": "2026-12-09T05:34:00Z"
+     }
+    ],
+    "closures": [
+     {
+      "where": "Halenseestraße - Funkturm",
+      "direction": "Wilmersdorf -> Wedding"
+     },
+     {
+      "where": "Ringbahnbrücke",
+      "direction": "Betroffene Fahrtrichtung: Wedding/Hamburg"
+     },
+     {
+      "where": "A100 RiFa Hamburg Neubau Ringbahnbrücke und Westendbrücke",
+      "direction": "Avus (aus Richtung Hüttenweg)"
+     },
+     {
+      "where": "A100 RiFa Hamburg Neubau Ringbahnbrücke und Westendbrücke",
+      "direction": "Avus (aus Richtung Hüttenweg) nach A115"
+     }
+    ],
+    "closures_total": 10
+   },
+   {
+    "road": "A111",
+    "warnings": [],
+    "closures": [
+     {
+      "where": "A111 BVG Bauarbeiten U6-Nord",
+      "direction": "AS Kurt-Schumacher-Platz (aus Richtung Eichborndamm) nach A111"
+     }
+    ],
+    "closures_total": 1
+   }
+  ]
+ },
+ "markets": {
+  "fx": {
+   "date": "2026-12-09",
+   "rows": [
+    {
+     "pair": "EUR/USD",
+     "value": 1.088
+    },
+    {
+     "pair": "EUR/GBP",
+     "value": 0.8339
+    },
+    {
+     "pair": "EUR/CHF",
+     "value": 0.9303
+    }
+   ]
+  }
+ },
+ "holiday": {
+  "date": "2026-12-25",
+  "name": "Erster Weihnachtstag",
+  "days": 16
+ },
+ "news": [
+  {
+   "id": "alemania",
+   "title": "Alemania",
+   "items": [
+    {
+     "id": "966bf22dc8f4",
+     "title": "Azerbaijan opposition leader Karimli sentenced to 17 years in prison",
+     "url": "https://www.dw.com/en/azerbaijan-opposition-leader-karimli-sentenced-to-17-years-in-prison/a-80036095?maca=en-rss-en-top-1022-rdf",
+     "source": "DW",
+     "source_id": "dw",
+     "published": "2026-12-09T18:00:00Z",
+     "also": []
+    },
+    {
+     "id": "394f1b12693c",
+     "title": "EU announces economic protection measures",
+     "url": "https://www.dw.com/en/eu-announces-economic-protection-measures/a-80183068?maca=en-rss-en-top-1022-rdf",
+     "source": "DW",
+     "source_id": "dw",
+     "published": "2026-12-09T16:47:00Z",
+     "also": []
+    },
+    {
+     "id": "b131192ddd62",
+     "title": "German government delays long-awaited pension reform",
+     "url": "https://www.thelocal.de/20261209/german-government-delays-long-awaited-pension-reform",
+     "source": "The Local",
+     "source_id": "thelocal",
+     "published": "2026-12-09T16:29:22Z",
+     "also": []
+    },
+    {
+     "id": "2964eb134a63",
+     "title": "Nach Siegmund-Wahl in Sachsen-Anhalt: Tumulte im Bundestag",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/merz-befragung-tumulte-100.html",
+     "source": "tagesschau",
+     "source_id": "tagesschau",
+     "published": "2026-12-09T16:28:29Z",
+     "also": []
+    },
+    {
+     "id": "f78957cd7db7",
+     "title": "Bundeskanzler Merz stellt sich nach Siegmund-Beben dem Bundestag",
+     "url": "https://www.tagesschau.de/video/video-1698400.html",
+     "source": "tagesschau",
+     "source_id": "tagesschau",
+     "published": "2026-12-09T16:17:36Z",
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "berlin",
+   "title": "Berlín y Brandemburgo",
+   "items": [
+    {
+     "id": "dea485d4b127",
+     "title": "BrandenburgTrend - die Analyse: Brandenburger unzufrieden - die AfD nicht",
+     "url": "https://www.rbb24.de/politik/beitrag/2026/12/brandenburgtrend-analyse-unzufriedenheit-neue-koalition-doppelhaushalt.html",
+     "source": "rbb24",
+     "source_id": "rbb24",
+     "published": "2026-12-09T17:00:08Z",
+     "also": [
+      "rbb24 Politik"
+     ]
+    },
+    {
+     "id": "ce3860cf004e",
+     "title": "Senat sieht Russland hinter versuchter Einflussnahme auf Berlin-Wahl",
+     "url": "https://www.rbb24.de/politik/beitrag/2026/12/berlin-senat-russland-einflussnahme-wahl-2026.html",
+     "source": "rbb24",
+     "source_id": "rbb24",
+     "published": "2026-12-09T16:50:24Z",
+     "also": [
+      "rbb24 Politik"
+     ]
+    },
+    {
+     "id": "182be60bf3cc",
+     "title": "Flughafen BER: Brandenburg testet Online-Klageverfahren",
+     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/justiz-testest-online-verfahren-fuer-klagen.html",
+     "source": "rbb24",
+     "source_id": "rbb24",
+     "published": "2026-12-09T16:28:11Z",
+     "also": []
+    },
+    {
+     "id": "0bf27d2f2481",
+     "title": "Video: Berlin: Protest gegen Wahl von Ulrich Siegmund zum Ministerpräsidenten",
+     "url": "https://www.rbb24.de/politik/av/av24/video-protest-afd-wahl-siegmund-berlin.html",
+     "source": "rbb24 Politik",
+     "source_id": "rbb24-politik",
+     "published": "2026-12-09T10:48:37Z",
+     "also": []
+    },
+    {
+     "id": "fee59e79950c",
+     "title": "Zwei Politiker aus Berlin und Brandenburg im neuen Kabinett in Sachsen-Anhalt",
+     "url": "https://www.rbb24.de/politik/beitrag/2026/12/sachsen-anhalt-afd-minister-peter-kurth-bennet-braemer.html",
+     "source": "rbb24 Politik",
+     "source_id": "rbb24-politik",
+     "published": "2026-12-08T16:46:38Z",
+     "also": []
+    }
+   ]
+  }
+ ],
+ "summary": null
+}

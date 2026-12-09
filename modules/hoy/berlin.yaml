@@ -1,0 +1,13 @@
+# Hoy, bloque "Berlín y Brandemburgo" (rbb24: uso no comercial permitido; solo titular y enlace).
+id: hoy-berlin
+title: Berlín y Brandemburgo
+max_items: 5
+highlights: 0
+max_per_source: 3
+max_age_hours: 24
+fallback_age_hours: 72
+half_life_hours: 8
+boost_keywords: [brandenburg, berlin, bvg, s-bahn, regionalbahn, ber, streik, sperrung, glätte, havelland]
+sources:
+  - {id: rbb24, name: rbb24, url: "https://www.rbb24.de/aktuell/index.xml/feed=rss.xml", home: "https://www.rbb24.de/", weight: 1.0}
+  - {id: rbb24-politik, name: rbb24 Politik, url: "https://www.rbb24.de/politik/index.xml/feed=rss.xml", home: "https://www.rbb24.de/politik/", weight: 0.9}

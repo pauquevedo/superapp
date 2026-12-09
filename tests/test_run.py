@@ -94,3 +94,15 @@ def test_cli_builds_one_tab(tmp_path, monkeypatch, capsys):
     assert run_mod.main(["--tab", "adtech", "--root", str(root), "--out", str(tmp_path / "out")]) == 0
     assert (tmp_path / "out" / "adtech.json").exists()
     assert "adtech" in capsys.readouterr().out
+
+
+def test_data_tabs_that_accept_fetch_get_the_runner_download_function(tmp_path):
+    root = make_root(tmp_path, [{"id": "hoy", "name": "Hoy", "icon": "•", "order": 1, "visibility": "public", "kind": "data"}])
+    mod = root / "modules" / "hoy"
+    mod.mkdir(parents=True)
+    (mod / "build.py").write_text(
+        "def build(tab, now, root, fetch=None):\n"
+        "    return {'schema_version': '1.0', 'tab': tab['id'], 'status': 'ok', 'got': fetch('https://x.test').decode()}\n",
+        encoding="utf-8")
+    doc = json.loads(run_tab("hoy", root=root, out_dir=tmp_path / "out", now=NOW, fetch=lambda url: b"from-runner").read_text())
+    assert doc["got"] == "from-runner"

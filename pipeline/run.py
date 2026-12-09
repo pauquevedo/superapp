@@ -4,12 +4,14 @@
     python -m pipeline.run --tab adtech --out out   # what the daily job does
 
 A news tab uses the shared news script with modules/<tab>/sources.yaml. A data tab runs its own
-modules/<tab>/build.py, which must define build(tab, now, root) -> dict. Private tabs are refused.
+modules/<tab>/build.py, which must define build(tab, now, root) -> dict (and may take fetch=, to download through
+the runner's limits). Private tabs are refused.
 """
 from __future__ import annotations
 
 import argparse
 import importlib.util
+import inspect
 import json
 from datetime import datetime, timezone
 from pathlib import Path
@@ -47,7 +49,9 @@ def run_tab(tab_id: str, *, root: Path, out_dir: Path, now: datetime, fetch) -> 
         cfg = load_module_config(root / "modules" / tab_id / "sources.yaml")
         doc = merge_with_previous(build_news_doc(cfg, now, fetch), _previous(root / "data" / f"{tab_id}.json"))
     elif kind == "data":
-        doc = _load_script(root / "modules" / tab_id / "build.py", tab_id).build(tab, now, root)
+        build = _load_script(root / "modules" / tab_id / "build.py", tab_id).build
+        takes_fetch = "fetch" in inspect.signature(build).parameters
+        doc = build(tab, now, root, fetch=fetch) if takes_fetch else build(tab, now, root)
     else:
         raise ValueError(f"'{tab_id}' no genera datos (kind '{kind}')")
     out = Path(out_dir)
@@ -68,7 +72,8 @@ def main(argv: list[str] | None = None) -> int:
                    fetch=default_fetch)
     doc = json.loads(path.read_text(encoding="utf-8"))
     count = len(doc.get("highlights", [])) + len(doc.get("items", []))
-    print(f"{args.tab}: {doc.get('status')} · {count} titulares · {path}")
+    what = "brief" if doc.get("layout") == "brief" else f"{count} titulares"
+    print(f"{args.tab}: {doc.get('status')} · {what} · {path}")
     for src in doc.get("sources", []):
         if src.get("status") != "ok":
             print(f"::warning title={args.tab}/{src['id']}::{src['status']} {src.get('error') or ''}".rstrip())

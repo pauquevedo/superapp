@@ -8,6 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 AGREED_ORDER = ["hoy", "finanzas", "politica", "juegos", "deporte", "cerca", "calendario",
                 "madrid", "espana", "adtech", "gaming-pro", "sdks"]
 F1_NEWS_TABS = ["politica", "juegos", "deporte", "madrid", "espana", "adtech", "gaming-pro", "sdks"]
+DAILY_TABS = ["hoy"] + F1_NEWS_TABS
 
 
 def tab(id, kind="soon", order=1, visibility="public", **extra):
@@ -117,7 +118,7 @@ def test_build_list_has_only_public_tabs_with_published_data(tmp_path):
 
 def test_cli_prints_the_build_list_as_json(capsys):
     assert main(["build-list", "--root", str(ROOT)]) == 0
-    assert json.loads(capsys.readouterr().out) == F1_NEWS_TABS
+    assert json.loads(capsys.readouterr().out) == DAILY_TABS
 
 
 def test_f1_news_tabs_are_live():
@@ -137,3 +138,9 @@ def test_cli_check_fails_on_an_invalid_registry(tmp_path, capsys):
     root = write_root(tmp_path, [tab("a", order=1), tab("a", order=1)])
     assert main(["check", "--root", str(root)]) == 1
     assert "id repetido" in capsys.readouterr().out
+
+
+def test_hoy_is_a_public_data_tab_with_its_build_script():
+    tabs = {t["id"]: t for t in load_tabs(ROOT / "tabs.json")}
+    assert (tabs["hoy"]["kind"], tabs["hoy"]["visibility"]) == ("data", "public")
+    assert (ROOT / "modules" / "hoy" / "build.py").is_file()
