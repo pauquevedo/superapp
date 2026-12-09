@@ -24,7 +24,7 @@ Papel claro, tarjetas blancas con un filete finísimo y mucho aire. El color sol
 | `--card-subtle` | `#F0F0EC` | `#23252A` | Superficies secundarias (métricas del tiempo, insignias neutras) |
 | `--ink` | `#18181B` | `#F4F4F5` | Texto principal |
 | `--ink-2` | `#686870` | `#A1A1AA` | Texto secundario |
-| `--ink-3` | `#9A9AA3` | `#71717A` | Metadatos, horas y estado cuando todo va bien. Nunca para algo imprescindible |
+| `--ink-3` | `#9A9AA3` | `#71717A` | Horas, fuentes de los titulares, pies de tarjeta y estado cuando todo va bien. Nunca para datos ni enlaces (contraste 2,8:1 sobre blanco) |
 | `--rule` | `rgba(24,24,27,.08)` | `rgba(255,255,255,.08)` | Bordes y separadores |
 | `--shadow` | `0 1px 2px rgba(0,0,0,.03), 0 4px 12px rgba(0,0,0,.02)` | `0 1px 2px rgba(0,0,0,.2)` | Sombra de las tarjetas |
 | `--ok` / `--ok-bg` | `#15803D` / 10 % | `#4ADE80` / 12 % | Sube, correcto, en directo |
@@ -42,7 +42,7 @@ Colores con significado propio:
 | Barra de temperaturas | degradado `#60A5FA` → `#FBBF24` (frío → templado) |
 | Foco del teclado | `#2563EB` en claro, `#60A5FA` en oscuro |
 
-**Colores de sección:** siguen en `tabs.json` (`groups`, campos `color` y `color_dark`). Aparecen solo como punto de 6 px en la pastilla de la sección, como tinte al 12 % de la subpestaña activa (16 % en oscuro, con el tono claro), en la fuente de los titulares destacados y en el punto de las listas de noticias de Hoy.
+**Colores de sección:** siguen en `tabs.json` (`groups`, campos `color` y `color_dark`). Aparecen solo como punto de 6 px en la pastilla de la sección, como tinte al 12 % de la subpestaña activa y de la etiqueta "Llega en F3" (16 % en oscuro, con el tono claro), en la fuente de los titulares destacados y en el punto de las listas de noticias de Hoy. El texto sobre su propio tinte lleva un 20 % de tinta (`color-mix(in srgb, var(--sec-text) 80%, var(--ink))`), para pasar de 4,5:1 en todas las secciones.
 
 **Tinte del tiempo** (degradado de arriba a abajo sobre el blanco de la tarjeta; 7–9 % en claro, 12 % en oscuro):
 
@@ -67,7 +67,7 @@ Colores con significado propio:
 - Radios: tarjetas 16 px · emisoras 14 px · métricas y avisos 10 px · logos 10 px · escudos 6 px · pastillas 999 px.
 - Separación entre tarjetas: 14 px.
 - Márgenes: `clamp(0.9rem, 4vw, 2.5rem)`. Ancho máximo 72 rem.
-- Objetivos táctiles de 44 px como mínimo (el botón de actualizar mide 36 px y lleva un halo invisible hasta 44).
+- Objetivos táctiles: botones del reproductor y emisoras, 44 px o más; botón de actualizar, 36 px con un halo invisible hasta 44; pastillas de sección, 36 px; subpestañas, desplegables y enlaces de tarjeta, unos 32 px (el brief pide subpestañas de 2 rem para no robar pantalla). Todo por encima de los 24 px que pide WCAG.
 
 ## Estructura de la pantalla
 
@@ -92,12 +92,12 @@ Si un día llega un número impar de bloques de noticias, el último ocupa todo 
 
 ### El tiempo
 
-- Cabecera: el lugar ("Berlín") y "DWD ↗".
+- Cabecera: el lugar ("Berlín") y "DWD ↗" (los enlaces de tarjeta van en `--ink-2`).
 - Héroe: icono SVG de 56 px (`weatherIcon(text, size)`), máxima a 2,75 rem y "/ mínima" a 1,4 rem en `--ink-2`, y debajo el estado ("Lluvia").
 - Barra de 6 px: el rango de hoy sobre la escala de hoy y mañana juntos.
-- Tres métricas sobre `--card-subtle`: lluvia (mm), probabilidad (%) y **rachas** (km/h, siempre que vengan; el dato es la racha máxima, no el viento medio). En las tarjetas más estrechas, "Probabilidad" se ve como "Prob." (el lector de pantalla sigue oyendo la palabra entera).
-- Mañana, en dos líneas compactas: mini-icono de 24 px, "Mañana" y su estado; a la derecha, mín. ▬ máx. (con la barra en la misma escala; sin barra en las tarjetas muy estrechas) y "mm / %".
-- Avisos del DWD: franja suave en ámbar; en rojo si el DWD los marca como graves o extremos.
+- Tres métricas sobre `--card-subtle`, con la etiqueta en `--ink-2`: lluvia (mm), probabilidad (%) y **rachas** (km/h; el dato es la racha máxima, no el viento medio). Las tres salen siempre, con "–" si falta el dato. En las tarjetas más estrechas, "Probabilidad" se ve como "Prob." (el lector de pantalla sigue oyendo la palabra entera); con la letra del sistema muy grande, la cifra baja de línea antes que salirse.
+- Mañana, en dos líneas compactas: mini-icono de 24 px, "Mañana" y su estado; a la derecha, mín. ▬ máx. (con la barra en la misma escala; sin barra en las tarjetas muy estrechas) y "mm / %" en `--ink-2`.
+- Avisos del DWD: franja suave en ámbar, en rojo si el DWD los marca como graves o extremos, con el final escrito entero ("hasta mañana a las 02:00", "hasta el viernes a las 18:00").
 - Iconos: sol, intervalos, nublado, lluvia, nieve (y aguanieve), tormenta, niebla, granizo y viento. Trazo de 1,75 px a 24 px, algo más fino en proporción a 56 px.
 
 ### Autobahn
@@ -106,21 +106,21 @@ Una fila por carretera: escudo azul de 3,2 rem con el número; sin avisos, punto
 
 ### Bolsa, Euro y Próximo festivo
 
-- **Bolsa:** lista (nombre, cierre e insignia verde o roja con el cambio). En tarjetas anchas, cuatro columnas; en el Fold plegado, rejilla de 2 × 2 para que "EURO STOXX 50" quepa en una línea.
+- **Bolsa:** lista (nombre, cierre e insignia verde o roja con el cambio). En tarjetas anchas (Fold abierto, iPad), cuatro columnas; en pantallas de hasta unos 370 px (el Fold antiguo plegado), rejilla de 2 × 2 para que "EURO STOXX 50" quepa en una línea.
 - **Euro:** par a la izquierda, valor en Newsreader a la derecha, y la fecha de referencia del BCE en el pie.
 - **Próximo festivo:** la cuenta atrás grande ("16 días", "Mañana" u "Hoy"), el nombre, la fecha y "Calendario de Brandemburgo" en el pie.
 
 ### Noticias de Hoy y Fuentes
 
-Dos tarjetas de 5 titulares: hora, titular en Newsreader y fuente. Fuentes: una barra de una línea ("Fuentes: respondieron 11 de 11"), plegada salvo que falle alguna.
+Dos tarjetas de 5 titulares: hora, titular en Newsreader y fuente. Fuentes: una barra de una línea ("Fuentes: respondieron 11 de 11"), plegada salvo que falle alguna. Dentro, cada fuente con su punto; si una falla, el motivo va debajo de su nombre, a todo lo ancho.
 
 ## Pestañas de noticias
 
-Tres destacados: el principal a lo grande (en escritorio, 7 columnas con el titular al pie, como una portada) y dos laterales; debajo, una tarjeta con el resto (hora, titular, fuente) y la barra de fuentes. En el Fold abierto, el principal a todo lo ancho y los laterales en dos columnas; en el móvil, uno debajo de otro.
+Tres destacados: el principal a lo grande (en escritorio, 7 columnas con la fuente y el titular juntos al pie, como una portada) y dos laterales; debajo, una tarjeta con el resto (hora, titular, fuente) y la barra de fuentes. En el Fold abierto, el principal a todo lo ancho y los laterales en dos columnas; en el móvil, uno debajo de otro.
 
 ## Radio
 
-Emisoras agrupadas por país (bandera, nombre y número), en tarjetas blancas con logo de 44 px, nombre en Newsreader y ciudad. La que suena lleva un aro en tinta y "● En directo" en verde; las caídas, el nombre en gris y el motivo en ámbar. Las tarjetas de una fila miden lo mismo.
+Emisoras agrupadas por país (bandera, nombre y número), en tarjetas blancas con logo de 44 px, nombre en Newsreader y ciudad. La que suena lleva un aro en tinta y "En directo" con un punto verde; las caídas, el nombre en gris y el motivo en ámbar. Las tarjetas de una fila miden lo mismo.
 
 ## Componentes
 
