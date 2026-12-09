@@ -68,12 +68,27 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--root", default=".")
     parser.add_argument("--out", default="data")
     args = parser.parse_args(argv)
-    path = run_tab(args.tab, root=Path(args.root), out_dir=Path(args.out), now=datetime.now(timezone.utc),
-                   fetch=default_fetch)
+    try:
+        path = run_tab(args.tab, root=Path(args.root), out_dir=Path(args.out), now=datetime.now(timezone.utc),
+                       fetch=default_fetch)
+    except ValueError as exc:  # a config the owner edited by hand: say what to fix, without a traceback
+        print(f"::error title={args.tab}::{exc}")
+        return 1
     doc = json.loads(path.read_text(encoding="utf-8"))
     count = len(doc.get("highlights", [])) + len(doc.get("items", []))
-    what = "brief" if doc.get("layout") == "brief" else f"{count} titulares"
+    stations = doc.get("stations") or []
+    if stations:
+        what = f"{sum(s.get('status') == 'ok' for s in stations)} de {len(stations)} emisoras suenan por https"
+    elif doc.get("layout") == "brief":
+        what = "brief"
+    else:
+        what = f"{count} titulares"
     print(f"{args.tab}: {doc.get('status')} · {what} · {path}")
+    for st in stations:  # the weekly radio check, one line per station, readable in the job log
+        mark = "OK  " if st.get("status") == "ok" else ("HTTP" if st.get("url") and not st.get("https") else "XX  ")
+        print(f"{mark} {st.get('country')} {st.get('name')} | {st.get('url')} | {st.get('type')} | {st.get('error') or ''}".rstrip(" |"))
+        if st.get("status") != "ok":
+            print(f"::warning title={args.tab}/{st.get('id')}::{st.get('error') or 'caída'}")
     for src in doc.get("sources", []):
         if src.get("status") != "ok":
             print(f"::warning title={args.tab}/{src['id']}::{src['status']} {src.get('error') or ''}".rstrip())

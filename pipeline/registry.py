@@ -7,7 +7,11 @@ Kinds:
   soon      placeholder until its phase arrives
 
     python -m pipeline.registry check       # validate tabs.json
-    python -m pipeline.registry build-list  # JSON list of tabs whose data the daily job builds
+    python -m pipeline.registry build-list  # JSON list of every tab with published data
+    python -m pipeline.registry build-list --for daily  # the same without tabs refreshed weekly (Radio)
+
+A tab may say "refresh": "weekly": the daily job then builds it on Mondays, on "Run workflow", and on any day its
+last check is more than WEEKLY_MAX_AGE old (GitHub sometimes skips a scheduled run).
 """
 from __future__ import annotations
 
@@ -16,11 +20,14 @@ import json
 import re
 import sys
 from collections import Counter
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from .news import load_module_config
 
 KINDS = {"news", "data", "external", "soon"}
+REFRESH = {"daily", "weekly"}
+WEEKLY_MAX_AGE = timedelta(days=6)
 PUBLISHED_KINDS = {"news", "data"}
 REQUIRED = ("id", "name", "icon", "order", "visibility", "kind")
 ID_PATTERN = re.compile(r"^[a-z0-9][a-z0-9-]*$")
@@ -69,13 +76,29 @@ def validate(tabs: list[dict], root: Path) -> list[str]:
                 errors.append(f"{tid}: 'url' tiene que empezar por https://")
             if t.get("embed_url") and not str(t["embed_url"]).startswith("https://"):
                 errors.append(f"{tid}: 'embed_url' tiene que empezar por https://")
+        if t.get("refresh", "daily") not in REFRESH:
+            errors.append(f"{tid}: 'refresh' tiene que ser daily o weekly")
         if kind == "soon" and not t.get("phase"):
             errors.append(f"{tid}: falta 'phase' (en qué fase llega)")
     return errors
 
 
-def build_list(tabs: list[dict]) -> list[str]:
-    return [t["id"] for t in tabs if t.get("kind") in PUBLISHED_KINDS and t.get("visibility") == "public"]
+def _weekly_due(root: Path | None, tab_id: str, now: datetime | None) -> bool:
+    """A weekly tab is due when its data is missing, unreadable or last checked more than WEEKLY_MAX_AGE ago."""
+    if root is None:
+        return False
+    try:
+        doc = json.loads((Path(root) / "data" / f"{tab_id}.json").read_text(encoding="utf-8"))
+        checked = datetime.fromisoformat(str(doc.get("checked") or doc.get("generated")).replace("Z", "+00:00"))
+    except (OSError, ValueError, TypeError, AttributeError):
+        return True
+    return (now or datetime.now(timezone.utc)) - checked > WEEKLY_MAX_AGE
+
+
+def build_list(tabs: list[dict], when: str = "all", root: Path | None = None, now: datetime | None = None) -> list[str]:
+    """Public tabs with data. when="daily" leaves out the weekly tabs, unless their last check is too old."""
+    return [t["id"] for t in tabs if t.get("kind") in PUBLISHED_KINDS and t.get("visibility") == "public"
+            and (when == "all" or t.get("refresh", "daily") == "daily" or _weekly_due(root, t["id"], now))]
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -83,6 +106,8 @@ def main(argv: list[str] | None = None) -> int:
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("command", choices=["check", "build-list"])
     parser.add_argument("--root", default=".")
+    parser.add_argument("--for", dest="when", choices=["all", "daily"], default="all",
+                        help="daily: sin las pestañas semanales")
     args = parser.parse_args(argv)
     root = Path(args.root)
     tabs = load_tabs(root / "tabs.json")
@@ -91,12 +116,13 @@ def main(argv: list[str] | None = None) -> int:
         for e in errors:
             print(f"ERROR {e}")
         if not errors:
-            print(f"tabs.json OK: {len(tabs)} pestañas, {len(build_list(tabs))} con datos diarios")
+            weekly = len(build_list(tabs)) - len(build_list(tabs, "daily"))
+            print(f"tabs.json OK: {len(tabs)} pestañas, {len(build_list(tabs))} con datos ({weekly} {'semanal' if weekly == 1 else 'semanales'})")
         return 1 if errors else 0
     if errors:
         print("\n".join(errors), file=sys.stderr)
         return 1
-    print(json.dumps(build_list(tabs)))
+    print(json.dumps(build_list(tabs, args.when, root=root)))
     return 0
 
 

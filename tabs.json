@@ -2,21 +2,22 @@
  "schema_version": "1.0",
  "tabs": [
   {"id": "hoy", "name": "Hoy", "title": "Hoy", "icon": "🌤", "order": 1, "visibility": "public", "kind": "data"},
-  {"id": "finanzas", "name": "Finanzas", "title": "Finanzas: radar del ciclo de la IA", "icon": "📈", "order": 2, "visibility": "public", "kind": "external",
+  {"id": "radio", "name": "Radio", "title": "Radio", "icon": "📻", "order": 2, "visibility": "public", "kind": "data", "refresh": "weekly"},
+  {"id": "finanzas", "name": "Finanzas", "title": "Finanzas: radar del ciclo de la IA", "icon": "📈", "order": 3, "visibility": "public", "kind": "external",
    "url": "https://github.com/pauquevedo/cfo-app-html5", "status_label": "En construcción",
    "link_label": "Abrir el radar en GitHub", "link_hint": "Es un repositorio privado: solo se abre con tu sesión de GitHub iniciada.",
    "note": "El radar está en su fase 0 y todavía no publica su página. Cuando la publique, se verá aquí dentro."},
-  {"id": "politica", "name": "Política", "title": "Política de España y Alemania", "icon": "🏛", "order": 3, "visibility": "public", "kind": "news"},
-  {"id": "juegos", "name": "Juegos", "title": "Juegos", "icon": "🎮", "order": 4, "visibility": "public", "kind": "news"},
-  {"id": "deporte", "name": "Deporte", "title": "Deporte", "icon": "⚽", "order": 5, "visibility": "public", "kind": "news"},
-  {"id": "cerca", "name": "Cerca de mí", "title": "Cerca de mí", "icon": "📍", "order": 6, "visibility": "private", "kind": "soon", "phase": "F3",
+  {"id": "politica", "name": "Política", "title": "Política de España y Alemania", "icon": "🏛", "order": 4, "visibility": "public", "kind": "news"},
+  {"id": "juegos", "name": "Juegos", "title": "Juegos", "icon": "🎮", "order": 5, "visibility": "public", "kind": "news"},
+  {"id": "deporte", "name": "Deporte", "title": "Deporte", "icon": "⚽", "order": 6, "visibility": "public", "kind": "news"},
+  {"id": "cerca", "name": "Cerca de mí", "title": "Cerca de mí", "icon": "📍", "order": 7, "visibility": "private", "kind": "soon", "phase": "F3",
    "note": "Ocio y cultura en Berlín y Potsdam."},
-  {"id": "calendario", "name": "Calendario", "title": "Calendario", "icon": "📅", "order": 7, "visibility": "private", "kind": "soon", "phase": "F3",
+  {"id": "calendario", "name": "Calendario", "title": "Calendario", "icon": "📅", "order": 8, "visibility": "private", "kind": "soon", "phase": "F3",
    "note": "Entrarás con tu cuenta de Google y el calendario se leerá en vivo en tu navegador. Aquí no se publica nada."},
-  {"id": "madrid", "name": "Madrid", "title": "Noticias de Madrid", "icon": "🐻", "order": 8, "visibility": "public", "kind": "news"},
-  {"id": "espana", "name": "España", "title": "Noticias de España", "icon": "📰", "order": 9, "visibility": "public", "kind": "news"},
-  {"id": "adtech", "name": "AdTech", "title": "AdTech", "icon": "📡", "order": 10, "visibility": "public", "kind": "news"},
-  {"id": "gaming-pro", "name": "Gaming pro", "title": "Gaming profesional", "icon": "🕹", "order": 11, "visibility": "public", "kind": "news"},
-  {"id": "sdks", "name": "SDKs", "title": "SDKs", "icon": "🧩", "order": 12, "visibility": "public", "kind": "news"}
+  {"id": "madrid", "name": "Madrid", "title": "Noticias de Madrid", "icon": "🐻", "order": 9, "visibility": "public", "kind": "news"},
+  {"id": "espana", "name": "España", "title": "Noticias de España", "icon": "📰", "order": 10, "visibility": "public", "kind": "news"},
+  {"id": "adtech", "name": "AdTech", "title": "AdTech", "icon": "📡", "order": 11, "visibility": "public", "kind": "news"},
+  {"id": "gaming-pro", "name": "Gaming pro", "title": "Gaming profesional", "icon": "🕹", "order": 12, "visibility": "public", "kind": "news"},
+  {"id": "sdks", "name": "SDKs", "title": "SDKs", "icon": "🧩", "order": 13, "visibility": "public", "kind": "news"}
  ]
 }

@@ -2,3 +2,4 @@ requests==2.34.2
 feedparser==6.0.14
 PyYAML==6.0.3
 pytest==9.1.1
+Pillow==13.0.0

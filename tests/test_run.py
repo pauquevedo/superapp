@@ -106,3 +106,13 @@ def test_data_tabs_that_accept_fetch_get_the_runner_download_function(tmp_path):
         encoding="utf-8")
     doc = json.loads(run_tab("hoy", root=root, out_dir=tmp_path / "out", now=NOW, fetch=lambda url: b"from-runner").read_text())
     assert doc["got"] == "from-runner"
+
+
+def test_a_broken_tab_config_fails_with_a_plain_message(tmp_path, capsys):
+    root = make_root(tmp_path, [{"id": "radio", "name": "Radio", "icon": "•", "order": 1, "visibility": "public", "kind": "data"}])
+    mod = root / "modules" / "radio"
+    mod.mkdir(parents=True)
+    (mod / "build.py").write_text("def build(tab, now, root):\n    raise ValueError('stations.config.json: falta una coma en la línea 7')\n",
+                                  encoding="utf-8")
+    assert run_mod.main(["--tab", "radio", "--root", str(root), "--out", str(tmp_path / "out")]) == 1
+    assert "::error title=radio::stations.config.json: falta una coma en la línea 7" in capsys.readouterr().out

@@ -17,11 +17,38 @@ def test_page_loads_nothing_from_other_sites():
     assert not re.search(r"url\(\s*['\"]?https?:", h)
 
 
-def test_page_only_fetches_from_its_own_site_and_never_calls_an_ai():
+def csp():
+    return re.search(r'http-equiv="Content-Security-Policy" content="([^"]+)"', html()).group(1)
+
+
+def test_page_only_fetches_its_own_data_and_never_calls_an_ai():
     h = html()
-    assert "connect-src 'self'" in h
+    assert h.count("fetch(") == 1 and "async function getJSON" in h  # tabs.json and data/*.json, from this site
     for needle in ("anthropic", "openai", "generativelanguage", "api_key", "apikey"):
         assert needle not in h.lower()
+
+
+def test_other_sites_are_reached_only_over_https_and_only_for_audio_and_hls_lists():
+    policy = {d.split()[0]: d.split()[1:] for d in csp().split(";") if d.strip()}
+    assert policy["script-src"] == ["'self'", "'unsafe-inline'"]  # no code from other sites
+    assert policy["default-src"] == ["'self'"]
+    assert policy["media-src"] == ["'self'", "https:", "blob:"]   # radio streams; blob: is how hls.js feeds the player
+    assert policy["connect-src"] == ["'self'", "https:"]          # HLS playlists for hls.js
+    assert policy["img-src"] == ["'self'", "data:"]               # station logos travel inside radio.json
+    assert "http:" not in csp()
+
+
+def test_hls_js_is_served_from_this_site_with_its_licence():
+    assert "assets/vendor/hls.light.min.js" in html()
+    assert (ROOT / "assets" / "vendor" / "hls.light.min.js").is_file()
+    assert "Apache License" in (ROOT / "assets" / "vendor" / "hls.js-LICENSE.txt").read_text(encoding="utf-8")
+
+
+def test_the_radio_never_starts_by_itself():
+    h = html()
+    assert "autoplay" not in h
+    start = h[h.index("async function start()"):]
+    assert "playStation(" not in start[:start.index("start();")]
 
 
 def test_feed_text_is_never_turned_into_html():

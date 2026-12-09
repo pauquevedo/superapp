@@ -1,0 +1,33 @@
+{
+  "_nota": "Una emisora por línea. Cómo añadir o quitar una: docs/RADIO.md",
+  "stations": [
+    {"name": "RNE Radio Nacional", "country": "ES", "city": "Madrid", "search": "RNE Radio Nacional", "url": "https://dispatcher.rndfnk.com/crtve/rne1/main/mp3/high"},
+    {"name": "Radio 3", "country": "ES", "city": "Madrid", "search": "RNE Radio 3", "url": "https://dispatcher.rndfnk.com/crtve/rner3/main/mp3/high", "home": "https://www.rtve.es/"},
+    {"name": "Radio Clásica", "country": "ES", "city": "Madrid", "search": "Radio Clásica", "url": "https://dispatcher.rndfnk.com/crtve/rnerc/main/mp3/high"},
+    {"name": "Cadena SER", "country": "ES", "city": "Madrid", "search": "Cadena SER", "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CADENASER.mp3"},
+    {"name": "COPE", "country": "ES", "city": "Madrid", "search": "COPE", "url": "https://net1-cope.flumotion.com/playlist.m3u8", "home": "https://www.cope.es/"},
+    {"name": "Onda Cero", "country": "ES", "city": "Madrid", "search": "Onda Cero", "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/OCAAC.aac", "home": "https://www.ondacero.es/"},
+    {"name": "esRadio", "country": "ES", "city": "Madrid", "search": "esRadio", "url": "https://libertaddigital-radio-live1.flumotion.com/libertaddigital/ld-live1-high.mp3", "home": "https://esradio.libertaddigital.com/"},
+    {"name": "RAC1", "country": "ES", "city": "Barcelona", "search": "RAC1", "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RAC_1.mp3"},
+    {"name": "Catalunya Ràdio", "country": "ES", "city": "Barcelona", "search": "Catalunya Ràdio", "url": "https://shoutcast.ccma.cat/ccma/catalunyaradioHD.mp3", "home": "https://www.3cat.cat/catradio/"},
+    {"name": "Los40", "country": "ES", "city": "Madrid", "search": "LOS40", "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40.mp3"},
+    {"name": "Cadena 100", "country": "ES", "city": "Madrid", "search": "Cadena 100", "url": "https://cadena100-cope.flumotion.com/playlist.m3u8", "home": "https://www.cadena100.es/"},
+    {"name": "Europa FM", "country": "ES", "city": "Madrid", "search": "Europa FM", "url": "https://atres-live.europafm.com/live/europafm/master.m3u8", "home": "https://www.europafm.com/"},
+    {"name": "Rock FM", "country": "ES", "city": "Madrid", "search": "Rock FM", "url": "https://rockfm-cope.flumotion.com/playlist.m3u8"},
+    {"name": "Kiss FM", "country": "ES", "city": "Madrid", "search": "Kiss FM", "url": "https://bbkissfm.kissfmradio.cires21.com/bbkissfm.mp3"},
+    {"name": "Deutschlandfunk", "country": "DE", "city": "Köln", "search": "Deutschlandfunk", "url": "https://st01.sslstream.dlf.de/dlf/01/128/mp3/stream.mp3"},
+    {"name": "Deutschlandfunk Kultur", "country": "DE", "city": "Berlin", "search": "Deutschlandfunk Kultur", "url": "https://st02.sslstream.dlf.de/dlf/02/128/mp3/stream.mp3", "home": "https://www.deutschlandfunkkultur.de/"},
+    {"name": "Deutschlandfunk Nova", "country": "DE", "city": "Köln", "search": "Deutschlandfunk Nova", "url": "https://st03.sslstream.dlf.de/dlf/03/128/mp3/stream.mp3"},
+    {"name": "radioeins", "country": "DE", "city": "Potsdam", "search": "radioeins", "url": "https://dispatcher.rndfnk.com/rbb/radioeins/live/mp3/mid"},
+    {"name": "rbb 88.8", "country": "DE", "city": "Berlin", "search": "RBB 88.8", "url": "https://dispatcher.rndfnk.com/rbb/rbb888/live/mp3/mid"},
+    {"name": "Antenne Brandenburg", "country": "DE", "city": "Potsdam", "search": "Antenne Brandenburg", "url": "https://dispatcher.rndfnk.com/rbb/antennebrandenburg/live/mp3/mid", "home": "https://www.antennebrandenburg.de/"},
+    {"name": "Inforadio", "country": "DE", "city": "Berlin", "search": "Inforadio", "url": "https://dispatcher.rndfnk.com/rbb/inforadio/live/mp3/mid"},
+    {"name": "Fritz", "country": "DE", "city": "Potsdam", "search": "Fritz", "url": "https://dispatcher.rndfnk.com/rbb/fritz/live/mp3/mid", "home": "https://www.fritz.de/"},
+    {"name": "radio3", "country": "DE", "city": "Berlin", "search": "RBB Kultur", "url": "https://dispatcher.rndfnk.com/rbb/rbbkultur/live/mp3/mid", "home": "https://www.radiodrei.de/"},
+    {"name": "1LIVE", "country": "DE", "city": "Köln", "search": "1LIVE", "url": "https://wdr-1live-live.icecastssl.wdr.de/wdr/1live/live/mp3/128/stream.mp3"},
+    {"name": "Bayern 3", "country": "DE", "city": "München", "search": "Bayern 3", "url": "https://dispatcher.rndfnk.com/br/br3/live/mp3/mid"},
+    {"name": "SWR3", "country": "DE", "city": "Baden-Baden", "search": "SWR3", "url": "https://liveradio.swr.de/sw282p3/swr3/play.mp3"},
+    {"name": "NDR 2", "country": "DE", "city": "Hamburg", "search": "NDR 2", "url": "https://icecast.ndr.de/ndr/ndr2/hamburg/mp3/128/stream.mp3", "home": "https://www.ndr.de/ndr2/"},
+    {"name": "Klassik Radio", "country": "DE", "city": "Augsburg", "search": "Klassik Radio", "url": "https://live.streams.klassikradio.de/klassikradio-deutschland/stream/mp3"}
+  ]
+}
