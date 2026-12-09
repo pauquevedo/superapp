@@ -1,0 +1,57 @@
+# Estado de la Superapp
+
+Actualizado el 9 de diciembre de 2026, al cerrar F0.
+
+## Hecho: F0 (rama `f0-shell-adtech`)
+
+| Pieza | Estado |
+|---|---|
+| Shell (`index.html`) | Barra con las 12 pestañas de `tabs.json` en el orden acordado. Estilo editorial: Newsreader para titulares y sans del sistema para el resto. Claro y oscuro. Revisado en 1440 px, Fold desplegado (884 px), móvil (390 px) y pantalla exterior del Fold (344 px) |
+| AdTech, de punta a punta | 9 fuentes (`modules/adtech/sources.yaml`), ranking sin IA, 3 destacados + 7 titulares, estado de cada fuente. Si fallan todas, conserva los titulares anteriores |
+| Finanzas | Enlace al radar (`cfo-app-html5`) con el aviso "En construcción" |
+| Resto de pestañas | Aviso "Llega en F1/F3/F4". Calendario y Cerca de mí, marcadas como privadas |
+| Job diario | `.github/workflows/superapp.yml`: tests, un job por pestaña, commit de `data/*.json` y publicación en Pages, cada día a las 04:37 UTC |
+| Tests | 64 pruebas (pytest): feeds, ranking, pestaña completa, registro, runner y controles de seguridad del HTML |
+
+Cómo elige los destacados sin IA: peso de la fuente × antigüedad (cada 12 h vale la mitad) × palabras clave (CTV, móvil, SDK, DSP…) × cuántas fuentes cuentan la misma historia. Los 3 destacados salen de fuentes distintas y ninguna fuente ocupa más de 3 huecos. Los medios generalistas (Ad Age, Adweek, PPC Land, TV Technology) solo entran con titulares de adtech.
+
+## Pendiente de Pau para ver la web
+
+1. Hacer público el repo: Settings → General → Danger Zone → Change visibility → Make public.
+2. Settings → Pages → Build and deployment → Source: **GitHub Actions**.
+3. Aprobar el PR de F0 (Merge pull request). Al minuto o dos, la web queda en https://pauquevedo.github.io/superapp/.
+
+## Siguiente
+
+| Fase | Qué | Nota |
+|---|---|---|
+| F1 | Política (España y Alemania), Juegos, Gaming pro, SDKs, Madrid, España y Deporte, clonando la plantilla de AdTech | Fuentes ya verificadas en `docs/FUENTES.md` |
+| F2 | Resumen diario de 3 líneas por pestaña con un modelo barato, etiquetado como IA | Antes: coste estimado y tu sí |
+| F3 | Calendario (login de Google en el navegador, sin publicar nada) y Cerca de mí | Necesita crear un ID de cliente OAuth en Google Cloud |
+| F4 | Pestaña Hoy y pulido para el Fold | |
+
+## Decisiones tomadas (8 y 9 de diciembre)
+
+| Tema | Decisión |
+|---|---|
+| Idioma | Español |
+| Alojamiento | GitHub Pages pública, con el repo público |
+| Política | España y Alemania |
+| Juegos / Gaming pro | Juegos = ocio; Gaming pro = industria |
+| Deporte | Real Madrid y LaLiga, esports, tenis y MotoGP |
+| Cerca de mí | Berlín y Potsdam, ocio y cultura |
+| Calendario | Login de Google en el navegador; nada publicado |
+| Estilo | Editorial (boceto aprobado el 9 de diciembre) |
+
+## Decisiones abiertas
+
+1. **Cerca de mí**: con Berlín y Potsdam ya no revela dónde vives. ¿Sigue privada o pasa a pública? Si pasa a pública, puede ser una pestaña de noticias normal en F1.
+2. **Hoy (F4)**: el tiempo de tu ciudad en una web pública dice dónde vives. Opciones: una ciudad genérica (Berlín), la ubicación del navegador (no se publica nada) o aceptarlo.
+3. **Resultados de LaLiga**: football-data.org pide una clave gratuita. Llega con F1.
+4. **Finanzas**: cuando el radar publique su web, se añade `embed_url` en `tabs.json` y se verá dentro de la pestaña.
+5. **Hora del job**: 04:37 UTC (05:37 en Berlín en invierno, 06:37 en verano). ¿Quieres una segunda pasada por la tarde?
+
+## Cómo saber si todo va bien
+
+- En GitHub → Actions → superapp, la ejecución diaria sale en verde.
+- En la web, el punto junto a "Actualizado": verde si todo va bien; ámbar si alguna fuente falló o los datos tienen más de 30 horas; rojo si no hay datos.
