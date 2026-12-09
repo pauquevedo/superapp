@@ -4,8 +4,8 @@
  "layout": "brief",
  "title": "Hoy",
  "description": "El tiempo y la Autobahn en Berlín, el cambio del euro y las noticias de Alemania y Berlín-Brandemburgo",
- "generated": "2026-12-09T18:18:42Z",
- "checked": "2026-12-09T18:18:42Z",
+ "generated": "2026-12-09T20:03:23Z",
+ "checked": "2026-12-09T20:03:23Z",
  "status": "ok",
  "sources": [
   {
@@ -53,8 +53,8 @@
    "name": "tagesschau",
    "home": "https://www.tagesschau.de/",
    "status": "ok",
-   "items": 72,
-   "newest": "2026-12-09T18:12:19Z",
+   "items": 76,
+   "newest": "2026-12-09T19:58:35Z",
    "error": null
   },
   {
@@ -63,7 +63,7 @@
    "home": "https://www.dw.com/en/",
    "status": "ok",
    "items": 21,
-   "newest": "2026-12-09T18:00:00Z",
+   "newest": "2026-12-09T19:54:00Z",
    "error": null
   },
   {
@@ -80,8 +80,8 @@
    "name": "rbb24",
    "home": "https://www.rbb24.de/",
    "status": "ok",
-   "items": 42,
-   "newest": "2026-12-09T18:08:21Z",
+   "items": 43,
+   "newest": "2026-12-09T19:45:12Z",
    "error": null
   },
   {
@@ -90,7 +90,7 @@
    "home": "https://www.rbb24.de/politik/",
    "status": "ok",
    "items": 131,
-   "newest": "2026-12-09T17:00:10Z",
+   "newest": "2026-12-09T20:00:24Z",
    "error": null
   }
  ],
@@ -103,18 +103,18 @@
     "label": "Hoy",
     "text": "Lluvia",
     "tmin": -0.2,
-    "tmax": 6.0,
-    "precip_mm": 9.2,
-    "rain_prob": 80,
-    "gust_max": 29.6
+    "tmax": 7.2,
+    "precip_mm": 8.0,
+    "rain_prob": 79,
+    "gust_max": 33.1
    },
    {
     "date": "2026-12-10",
     "label": "Mañana",
     "text": "Lluvia",
     "tmin": 6.1,
-    "tmax": 7.2,
-    "precip_mm": 13.5,
+    "tmax": 7.1,
+    "precip_mm": 12.9,
     "rain_prob": 80,
     "gust_max": 37.0
    }
@@ -123,16 +123,16 @@
  },
  "roads": {
   "link": "https://verkehr.autobahn.de/",
-  "checked": "2026-12-09T18:18:42Z",
+  "checked": "2026-12-09T20:03:23Z",
   "list": [
    {
     "road": "A10",
     "warnings": [
      {
-      "where": "Ludwigsfelde-Ost - Genshagen",
+      "where": "Potsdam - Michendorf-Süd",
       "direction": "Dreieck Potsdam -> Schönefelder Kreuz",
       "event": "Accidente",
-      "since": "2026-12-09T17:27:05Z"
+      "since": "2026-12-09T18:22:04Z"
      }
     ],
     "closures": [],
@@ -140,22 +140,11 @@
    },
    {
     "road": "A100",
-    "warnings": [
-     {
-      "where": "Detmolder Straße - Tempelhofer Damm",
-      "direction": "Wilmersdorf -> Neukölln",
-      "event": "Tráfico parado",
-      "since": "2026-12-09T05:34:00Z"
-     }
-    ],
+    "warnings": [],
     "closures": [
      {
       "where": "Halenseestraße - Funkturm",
       "direction": "Wilmersdorf -> Wedding"
-     },
-     {
-      "where": "Ringbahnbrücke",
-      "direction": "Betroffene Fahrtrichtung: Wedding/Hamburg"
      },
      {
       "where": "A100 RiFa Hamburg Neubau Ringbahnbrücke und Westendbrücke",
@@ -164,6 +153,10 @@
      {
       "where": "A100 RiFa Hamburg Neubau Ringbahnbrücke und Westendbrücke",
       "direction": "Avus (aus Richtung Hüttenweg) nach A115"
+     },
+     {
+      "where": "A100 Fahrbahninstandsetzung",
+      "direction": "AS Spandauer Damm (aus Richtung Kaiserdamm) nach A100"
      }
     ],
     "closures_total": 10
@@ -211,21 +204,39 @@
    "title": "Alemania",
    "items": [
     {
-     "id": "966bf22dc8f4",
-     "title": "Azerbaijan opposition leader Karimli sentenced to 17 years in prison",
-     "url": "https://www.dw.com/en/azerbaijan-opposition-leader-karimli-sentenced-to-17-years-in-prison/a-80036095?maca=en-rss-en-top-1022-rdf",
+     "id": "1af33821fb6f",
+     "title": "Israel: Eisenkot strikes deal with ultra-Orthodox party",
+     "url": "https://www.dw.com/en/israel-eisenkot-strikes-deal-with-ultra-orthodox-party/a-80184874?maca=en-rss-en-top-1022-rdf",
      "source": "DW",
      "source_id": "dw",
-     "published": "2026-12-09T18:00:00Z",
+     "published": "2026-12-09T19:54:00Z",
      "also": []
     },
     {
-     "id": "394f1b12693c",
-     "title": "EU announces economic protection measures",
-     "url": "https://www.dw.com/en/eu-announces-economic-protection-measures/a-80183068?maca=en-rss-en-top-1022-rdf",
+     "id": "56d692f8fd81",
+     "title": "Bundeskanzler Merz stellt sich nach dem Siegmund-Beben im Bundestag",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1698594.html",
+     "source": "tagesschau",
+     "source_id": "tagesschau",
+     "published": "2026-12-09T19:20:34Z",
+     "also": []
+    },
+    {
+     "id": "537fafb3fa0f",
+     "title": "Nach Siegmund-Wahl in Sachsen-Anhalt: Der geschwächte Kanzler",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/merz-nach-wahl-sachsen-anhalt-100.html",
+     "source": "tagesschau",
+     "source_id": "tagesschau",
+     "published": "2026-12-09T19:00:35Z",
+     "also": []
+    },
+    {
+     "id": "d53d49a16fe8",
+     "title": "Former ICC judge Pillay to collect Nobel Peace Prize in Oslo",
+     "url": "https://www.dw.com/en/former-icc-judge-pillay-to-collect-nobel-peace-prize-in-oslo/a-80184204?maca=en-rss-en-top-1022-rdf",
      "source": "DW",
      "source_id": "dw",
-     "published": "2026-12-09T16:47:00Z",
+     "published": "2026-12-09T18:50:00Z",
      "also": []
     },
     {
@@ -236,24 +247,6 @@
      "source_id": "thelocal",
      "published": "2026-12-09T16:29:22Z",
      "also": []
-    },
-    {
-     "id": "2964eb134a63",
-     "title": "Nach Siegmund-Wahl in Sachsen-Anhalt: Tumulte im Bundestag",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/merz-befragung-tumulte-100.html",
-     "source": "tagesschau",
-     "source_id": "tagesschau",
-     "published": "2026-12-09T16:28:29Z",
-     "also": []
-    },
-    {
-     "id": "f78957cd7db7",
-     "title": "Bundeskanzler Merz stellt sich nach Siegmund-Beben dem Bundestag",
-     "url": "https://www.tagesschau.de/video/video-1698400.html",
-     "source": "tagesschau",
-     "source_id": "tagesschau",
-     "published": "2026-12-09T16:17:36Z",
-     "also": []
     }
    ]
   },
@@ -261,6 +254,35 @@
    "id": "berlin",
    "title": "Berlín y Brandemburgo",
    "items": [
+    {
+     "id": "464ddd61bb80",
+     "title": "Katrin Lange (SPD) wird neue Chefin der Staatskanzlei in Brandenburg",
+     "url": "https://www.rbb24.de/politik/beitrag/2026/12/katrin-lange-dietmar-woidke-brandenburg.html",
+     "source": "rbb24 Politik",
+     "source_id": "rbb24-politik",
+     "published": "2026-12-09T20:00:24Z",
+     "also": []
+    },
+    {
+     "id": "874467a5ccf4",
+     "title": "Berlins Ex-Finanzsenator ist jetzt Minister in Sachsen-Anhalt: Der Wandel des Peter Kurth",
+     "url": "https://www.rbb24.de/politik/beitrag/2026/12/berlin-peter-kurth-ex-finanzsenator-wirtschaftsminister-sachsen-anhalt.html",
+     "source": "rbb24 Politik",
+     "source_id": "rbb24-politik",
+     "published": "2026-12-09T19:31:29Z",
+     "also": []
+    },
+    {
+     "id": "b50afef10f5b",
+     "title": "Woidke: \"Die AfD will Brandenburg zum Atomklo machen\"",
+     "url": "https://www.rbb24.de/politik/beitrag/2026/12/brandenburg-dietmar-woidke-interview-afd-wahl-sachsen-anhalt.html",
+     "source": "rbb24",
+     "source_id": "rbb24",
+     "published": "2026-12-09T18:50:41Z",
+     "also": [
+      "rbb24 Politik"
+     ]
+    },
     {
      "id": "dea485d4b127",
      "title": "BrandenburgTrend - die Analyse: Brandenburger unzufrieden - die AfD nicht",
@@ -282,33 +304,6 @@
      "also": [
       "rbb24 Politik"
      ]
-    },
-    {
-     "id": "182be60bf3cc",
-     "title": "Flughafen BER: Brandenburg testet Online-Klageverfahren",
-     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/justiz-testest-online-verfahren-fuer-klagen.html",
-     "source": "rbb24",
-     "source_id": "rbb24",
-     "published": "2026-12-09T16:28:11Z",
-     "also": []
-    },
-    {
-     "id": "0bf27d2f2481",
-     "title": "Video: Berlin: Protest gegen Wahl von Ulrich Siegmund zum Ministerpräsidenten",
-     "url": "https://www.rbb24.de/politik/av/av24/video-protest-afd-wahl-siegmund-berlin.html",
-     "source": "rbb24 Politik",
-     "source_id": "rbb24-politik",
-     "published": "2026-12-09T10:48:37Z",
-     "also": []
-    },
-    {
-     "id": "fee59e79950c",
-     "title": "Zwei Politiker aus Berlin und Brandenburg im neuen Kabinett in Sachsen-Anhalt",
-     "url": "https://www.rbb24.de/politik/beitrag/2026/12/sachsen-anhalt-afd-minister-peter-kurth-bennet-braemer.html",
-     "source": "rbb24 Politik",
-     "source_id": "rbb24-politik",
-     "published": "2026-12-08T16:46:38Z",
-     "also": []
     }
    ]
   }

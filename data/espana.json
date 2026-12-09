@@ -3,8 +3,8 @@
  "tab": "espana",
  "title": "Noticias de España",
  "description": "Lo más importante del día en España",
- "generated": "2026-12-09T18:07:06Z",
- "checked": "2026-12-09T18:07:06Z",
+ "generated": "2026-12-09T20:03:25Z",
+ "checked": "2026-12-09T20:03:25Z",
  "status": "ok",
  "sources": [
   {
@@ -12,8 +12,8 @@
    "name": "El País",
    "home": "https://elpais.com/",
    "status": "ok",
-   "items": 143,
-   "newest": "2026-12-09T18:03:14Z",
+   "items": 145,
+   "newest": "2026-12-09T19:57:11Z",
    "error": null
   },
   {
@@ -21,8 +21,8 @@
    "name": "El Mundo",
    "home": "https://www.elmundo.es/",
    "status": "ok",
-   "items": 25,
-   "newest": "2026-12-09T17:54:30Z",
+   "items": 24,
+   "newest": "2026-12-09T19:44:40Z",
    "error": null
   },
   {
@@ -31,7 +31,7 @@
    "home": "https://www.abc.es/",
    "status": "ok",
    "items": 25,
-   "newest": "2026-12-09T17:51:33Z",
+   "newest": "2026-12-09T19:48:51Z",
    "error": null
   },
   {
@@ -40,7 +40,7 @@
    "home": "https://www.eldiario.es/",
    "status": "ok",
    "items": 113,
-   "newest": "2026-12-09T18:00:43Z",
+   "newest": "2026-12-09T19:01:10Z",
    "error": null
   },
   {
@@ -48,8 +48,8 @@
    "name": "La Vanguardia",
    "home": "https://www.lavanguardia.com/",
    "status": "ok",
-   "items": 141,
-   "newest": "2026-12-09T16:31:29Z",
+   "items": 144,
+   "newest": "2026-12-09T17:40:59Z",
    "error": null
   },
   {
@@ -58,7 +58,7 @@
    "home": "https://www.europapress.es/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-09T17:29:49Z",
+   "newest": "2026-12-09T18:07:48Z",
    "error": null
   },
   {
@@ -66,8 +66,8 @@
    "name": "20minutos",
    "home": "https://www.20minutos.es/",
    "status": "ok",
-   "items": 198,
-   "newest": "2026-12-09T17:59:49Z",
+   "items": 199,
+   "newest": "2026-12-09T19:53:29Z",
    "error": null
   }
  ],
@@ -85,6 +85,17 @@
    ]
   },
   {
+   "id": "6af7c60a7086",
+   "title": "Ayuso denuncia al delegado del Gobierno en Ceuta por el traslado de cuatro menores a Madrid",
+   "url": "https://elpais.com/espana/madrid/2026-12-09/ayuso-denuncia-al-delegado-del-gobierno-en-ceuta-por-el-traslado-de-tres-menores-a-madrid.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-09T16:42:03Z",
+   "also": [
+    "ABC"
+   ]
+  },
+  {
    "id": "05c2cab958b3",
    "title": "Urtasun renuncia a recoger su acta de diputado en el Congreso aunque seguirá en la dirección de los Comuns",
    "url": "https://www.eldiario.es/politica/urtasun-renuncia-recoger-acta-diputado-congreso-seguira-direccion-comuns_1_13725023.html",
@@ -92,79 +103,70 @@
    "source_id": "eldiario",
    "published": "2026-12-09T18:00:43Z",
    "also": []
-  },
-  {
-   "id": "9febca52e293",
-   "title": "Peramato deja la Fiscalía blindada con afines al condenado García Ortiz",
-   "url": "https://www.abc.es/espana/proximo-fiscal-general-heredara-cupula-blindada-peramato-20261209005732-nt.html",
-   "source": "ABC",
-   "source_id": "abc",
-   "published": "2026-12-09T17:50:16Z",
-   "also": []
   }
  ],
  "items": [
   {
-   "id": "fb5a392f0fc1",
-   "title": "La fundación de Abascal anticipa que Vox entrará en el Gobierno de coalición con el PP",
-   "url": "https://elpais.com/espana/2026-12-09/la-fundacion-de-abascal-anticipa-que-vox-entrara-en-el-gobierno-de-coalicion-con-el-pp.html",
+   "id": "61ba1695828d",
+   "title": "Marco Rubio espera una “recalibración” de las relaciones de EE UU con España tras las elecciones",
+   "url": "https://elpais.com/internacional/2026-12-09/marco-rubio-espera-una-recalibracion-de-las-relaciones-de-ee-uu-con-espana-tras-las-elecciones.html",
    "source": "El País",
    "source_id": "elpais",
-   "published": "2026-12-09T18:03:14Z",
+   "published": "2026-12-09T19:53:47Z",
    "also": []
   },
   {
-   "id": "d16f184335f9",
-   "title": "La Justicia da la razón a los propietarios de pisos turísticos en Granada y confirma la anulación de las restricciones municipales",
-   "url": "https://www.elmundo.es/andalucia/2026/12/09/6b19896ee85ecef9538b4583.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-09T17:54:30Z",
-   "also": []
-  },
-  {
-   "id": "0a3ac97f55dd",
-   "title": "Eisenkot cierra un pacto con un partido ultraortodoxo para gobernar en Israel",
-   "url": "https://www.abc.es/internacional/eisenkot-cierra-pacto-partido-ultraortodoxo-gobernar-israel-20261209141753-nt.html",
+   "id": "11a24f05575e",
+   "title": "La Eurocámara pospone la votación sobre Gibraltar: el Gobierno PP-Vox será quien decida",
+   "url": "https://www.abc.es/espana/parlamento-europeo-pospone-votacion-sobre-tratado-gibraltar-20261209201024-nt.html",
    "source": "ABC",
    "source_id": "abc",
-   "published": "2026-12-09T17:48:09Z",
+   "published": "2026-12-09T19:44:45Z",
    "also": []
   },
   {
-   "id": "4e2f68898c21",
-   "title": "La Policía sitúa el origen del sello de joyas de Zapatero en una joyería de Líbano",
-   "url": "https://www.europapress.es/nacional/noticia-policia-situa-origen-sello-joyas-zapatero-joyeria-libano-20261209182949.html",
-   "source": "Europa Press",
-   "source_id": "europapress",
-   "published": "2026-12-09T17:29:49Z",
+   "id": "01313275f5a8",
+   "title": "La última gran maniobra de Pedro Sánchez en RTVE: un rescate de 1.000 millones que condiciona los planes de PP y Vox",
+   "url": "https://www.elmundo.es/economia/empresas/2026/12/09/6b19231be85eced7398b457e.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-09T19:44:40Z",
    "also": []
   },
   {
-   "id": "55b0b040dc27",
-   "title": "El PSOE exige a Feijóo que deje de cuestionar el sistema democrático: “No supieron perder las elecciones y no saben ganarlas”",
-   "url": "https://elpais.com/espana/elecciones-generales/2026-12-09/el-psoe-exige-a-feijoo-que-deje-de-cuestionar-el-sistema-democratico-no-supieron-perder-las-elecciones-y-no-saben-ganarlas.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-09T15:58:46Z",
+   "id": "30bcd8a58218",
+   "title": "El Gobierno maniobra para borrar un agujero de cerca de mil millones de las cuentas de RTVE",
+   "url": "https://www.abc.es/economia/gobierno-maniobra-borrar-agujero-cerca-1000-millones-20261210204431-nt.html",
+   "source": "ABC",
+   "source_id": "abc",
+   "published": "2026-12-09T19:44:31Z",
    "also": []
   },
   {
-   "id": "70afc742e4a6",
-   "title": "Armengol prioriza las elecciones de mayo al debate sucesorio y carga contra el PP: “No supieron perder y no saben ganar”",
-   "url": "https://www.eldiario.es/politica/armengol-prioriza-elecciones-mayo-debate-sucesorio-carga-pp-no-supieron-perder-no-ganar_1_13724702.html",
+   "id": "e504d38410fd",
+   "title": "Castilla y León insiste en su compromiso antiideológico con el cine y usa las ayudas a los creadores para atacar el recurso del Gobierno",
+   "url": "https://www.eldiario.es/castilla-y-leon/politica/castilla-leon-insiste-compromiso-antiideologico-cine-ayudas-creadores-atacar-recurso-gobierno_1_13725486.html",
    "source": "elDiario.es",
    "source_id": "eldiario",
-   "published": "2026-12-09T14:42:07Z",
+   "published": "2026-12-09T18:37:24Z",
    "also": []
   },
   {
-   "id": "75b423aefc9e",
-   "title": "El PP apela a la discreción para \"una buena negociación\" con Vox: \"Estamos poniendo toda la carne en el asador\"",
-   "url": "https://www.europapress.es/nacional/noticia-pp-apela-discrecion-buena-negociacion-vox-estamos-poniendo-toda-carne-asador-20261209145626.html",
+   "id": "e538682521f2",
+   "title": "Urtasun renuncia a su acta de diputado tras el 29N para \"dejar paso\" a otros en el nuevo ciclo político",
+   "url": "https://www.europapress.es/nacional/noticia-urtasun-no-recogera-acta-diputado-29n-renuncia-escano-dejar-paso-otros-20261209190748.html",
    "source": "Europa Press",
    "source_id": "europapress",
-   "published": "2026-12-09T13:56:26Z",
+   "published": "2026-12-09T18:07:48Z",
+   "also": []
+  },
+  {
+   "id": "ea2d0cb417b6",
+   "title": "El conseller balear de Cultura se desmarca de Feijóo y defiende usar el catalán en el Congreso",
+   "url": "https://www.lavanguardia.com/politica/20261209/11704288/conseller-balear-cultura-desmarca-feijoo-defiende-catalan-congreso.html",
+   "source": "La Vanguardia",
+   "source_id": "lavanguardia",
+   "published": "2026-12-09T17:40:59Z",
    "also": []
   }
  ],

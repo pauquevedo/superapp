@@ -3,8 +3,8 @@
  "tab": "gaming-pro",
  "title": "Gaming profesional",
  "description": "Negocio, móvil, monetización y desarrollo de juegos",
- "generated": "2026-12-09T18:07:12Z",
- "checked": "2026-12-09T18:07:12Z",
+ "generated": "2026-12-09T20:03:26Z",
+ "checked": "2026-12-09T20:03:26Z",
  "status": "ok",
  "sources": [
   {
@@ -40,7 +40,7 @@
    "home": "https://www.gamedeveloper.com/",
    "status": "ok",
    "items": 50,
-   "newest": "2026-12-09T15:29:36Z",
+   "newest": "2026-12-09T18:41:15Z",
    "error": null
   },
   {
@@ -49,7 +49,7 @@
    "home": "https://gamesbeat.com/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-09T15:48:25Z",
+   "newest": "2026-12-09T19:40:45Z",
    "error": null
   },
   {
@@ -76,7 +76,7 @@
    "home": "https://80.lv/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-09T17:55:00Z",
+   "newest": "2026-12-09T19:11:00Z",
    "error": null
   }
  ],
@@ -111,6 +111,42 @@
  ],
  "items": [
   {
+   "id": "a50233ff026b",
+   "title": "Report: Saudi Private Investment Fund seeks to merge Electronic Arts with Savvy Games Group",
+   "url": "https://www.gamedeveloper.com/business/report-saudi-private-investment-fund-seeks-to-merge-electronic-arts-with-savvy-games-group",
+   "source": "Game Developer",
+   "source_id": "gamedeveloper",
+   "published": "2026-12-09T18:41:15Z",
+   "also": []
+  },
+  {
+   "id": "2f68c643d1af",
+   "title": "Epic Games draws creator criticism over monetization restrictions for custom Fortnite characters",
+   "url": "https://gamesbeat.com/epic-games-draws-creator-criticism-over-monetization-restrictions-for-custom-fortnite-characters/",
+   "source": "GamesBeat",
+   "source_id": "gamesbeat",
+   "published": "2026-12-09T16:47:25Z",
+   "also": []
+  },
+  {
+   "id": "42d2c920e5fb",
+   "title": "Unity 6.7 LTS update completes Unity 6 and bridges to Unity 7",
+   "url": "https://gamesbeat.com/unity-6-7-lts-update-completes-unity-6-and-bridges-to-unity-7/",
+   "source": "GamesBeat",
+   "source_id": "gamesbeat",
+   "published": "2026-12-09T16:00:00Z",
+   "also": []
+  },
+  {
+   "id": "d0634332b7ac",
+   "title": "Roblox delays rollout of advertising revenue share policy to March 2027",
+   "url": "https://gamesbeat.com/roblox-delays-rollout-of-advertising-revenue-share-policy-to-march-2027/",
+   "source": "GamesBeat",
+   "source_id": "gamesbeat",
+   "published": "2026-12-09T15:55:48Z",
+   "also": []
+  },
+  {
    "id": "cacc8fce773f",
    "title": "From screen time to play time: How BBC Studios, StoryToys and Nex get families playing together",
    "url": "https://www.pocketgamer.biz/screen-time-to-play-time-bbc-studios-storytoys-nex-family-play/",
@@ -129,48 +165,12 @@
    "also": []
   },
   {
-   "id": "df9e8e98529f",
-   "title": "Game companies can’t stop the flood of dodgy retro handhelds sold through Amazon",
-   "url": "https://mobilegamer.biz/game-companies-cant-stop-the-flood-of-dodgy-retro-handhelds-sold-through-amazon/",
-   "source": "MobileGamer.biz",
-   "source_id": "mobilegamer",
-   "published": "2026-12-09T14:45:15Z",
-   "also": []
-  },
-  {
-   "id": "c0bdb880d0d2",
-   "title": "Watercolor roguelike Talaka coming to Steam and Consoles in January 2027",
-   "url": "https://gamesbeat.com/watercolor-roguelike-talaka-coming-to-steam-and-consoles-in-january-2027/",
-   "source": "GamesBeat",
-   "source_id": "gamesbeat",
-   "published": "2026-12-09T14:31:56Z",
-   "also": []
-  },
-  {
-   "id": "3fcf8f4726f6",
-   "title": "Sony issues deadline for publishers to order discs for new PlayStation games",
-   "url": "https://www.gamesindustry.biz/sony-issues-deadline-for-publishers-to-order-discs-for-new-playstation-games",
-   "source": "GamesIndustry.biz",
-   "source_id": "gamesindustry",
-   "published": "2026-12-09T14:20:20Z",
-   "also": []
-  },
-  {
    "id": "7cad1ff48bae",
    "title": "Voting closes in our 2026 community awards THIS FRIDAY",
    "url": "https://mobilegamer.biz/nominate-your-work-heroes-in-our-2026-community-awards/",
    "source": "MobileGamer.biz",
    "source_id": "mobilegamer",
    "published": "2026-12-09T13:00:00Z",
-   "also": []
-  },
-  {
-   "id": "dcd82679a03a",
-   "title": "\"The market hasn't disappeared; it's become more selective\" – the signs of hope in games recruitment",
-   "url": "https://www.gamesindustry.biz/the-market-hasnt-disappeared-its-become-more-selective-the-signs-of-hope-in-games-recruitment-1",
-   "source": "GamesIndustry.biz",
-   "source_id": "gamesindustry",
-   "published": "2026-12-09T10:57:30Z",
    "also": []
   }
  ],

@@ -3,8 +3,8 @@
  "tab": "juegos",
  "title": "Juegos",
  "description": "Lanzamientos y noticias de Switch 2, PS5, PC y Xbox",
- "generated": "2026-12-09T18:07:11Z",
- "checked": "2026-12-09T18:07:11Z",
+ "generated": "2026-12-09T20:03:27Z",
+ "checked": "2026-12-09T20:03:27Z",
  "status": "ok",
  "sources": [
   {
@@ -13,7 +13,7 @@
    "home": "https://vandal.elespanol.com/",
    "status": "ok",
    "items": 30,
-   "newest": "2026-12-09T17:47:00Z",
+   "newest": "2026-12-09T18:30:00Z",
    "error": null
   },
   {
@@ -22,7 +22,7 @@
    "home": "https://www.3djuegos.com/",
    "status": "ok",
    "items": 27,
-   "newest": "2026-12-09T17:46:54Z",
+   "newest": "2026-12-09T19:16:55Z",
    "error": null
   },
   {
@@ -49,7 +49,7 @@
    "home": "https://www.eurogamer.net/",
    "status": "ok",
    "items": 100,
-   "newest": "2026-12-09T17:45:40Z",
+   "newest": "2026-12-09T19:13:00Z",
    "error": null
   },
   {
@@ -58,7 +58,7 @@
    "home": "https://www.nintendolife.com/",
    "status": "ok",
    "items": 25,
-   "newest": "2026-12-09T18:00:00Z",
+   "newest": "2026-12-09T18:45:00Z",
    "error": null
   },
   {
@@ -67,7 +67,7 @@
    "home": "https://www.pcgamer.com/",
    "status": "ok",
    "items": 50,
-   "newest": "2026-12-09T17:56:40Z",
+   "newest": "2026-12-09T19:39:00Z",
    "error": null
   },
   {
@@ -76,7 +76,7 @@
    "home": "https://www.rockpapershotgun.com/",
    "status": "ok",
    "items": 100,
-   "newest": "2026-12-09T17:30:00Z",
+   "newest": "2026-12-09T19:00:00Z",
    "error": null
   },
   {
@@ -85,7 +85,7 @@
    "home": "https://www.polygon.com/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-09T18:01:05Z",
+   "newest": "2026-12-09T19:28:25Z",
    "error": null
   },
   {
@@ -94,7 +94,7 @@
    "home": "https://blog.playstation.com/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-09T16:30:34Z",
+   "newest": "2026-12-09T20:00:32Z",
    "error": null
   },
   {
@@ -103,7 +103,7 @@
    "home": "https://news.xbox.com/en-us/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-09T18:00:00Z",
+   "newest": "2026-12-09T20:00:00Z",
    "error": null
   }
  ],
@@ -127,32 +127,23 @@
    "also": []
   },
   {
-   "id": "46c5e5a713b2",
-   "title": "Twin Peaks confirma su propio videojuego oficial para Nintendo Switch 2",
-   "url": "https://www.nintenderos.com/nintendo-switch-2/twin-peaks-confirma-su-propio-videojuego-para-nintendo-switch-2/",
-   "source": "Nintenderos",
-   "source_id": "nintenderos",
-   "published": "2026-12-09T17:33:06Z",
+   "id": "2e057672a8f2",
+   "title": "Sharing Any New Layton Puzzle Solution Is Strictly \"Prohibited\", Says Level-5",
+   "url": "https://www.nintendolife.com/news/2026/12/sharing-any-new-layton-puzzle-solution-is-strictly-prohibited-says-level-5",
+   "source": "Nintendo Life",
+   "source_id": "nintendolife",
+   "published": "2026-12-09T18:45:00Z",
    "also": []
   }
  ],
  "items": [
   {
-   "id": "5e5a0998f0dd",
-   "title": "An Official Twin Peaks Game Has Been Announced For Switch 2",
-   "url": "https://www.nintendolife.com/news/2026/12/an-official-twin-peaks-game-has-been-announced-for-switch-2",
-   "source": "Nintendo Life",
-   "source_id": "nintendolife",
-   "published": "2026-12-09T18:00:00Z",
-   "also": []
-  },
-  {
-   "id": "239079954a67",
-   "title": "EA SPORTS Week Returns to XBOX",
-   "url": "https://news.xbox.com/en-us/2026/12/09/ea-sports-week/",
-   "source": "Xbox Wire",
-   "source_id": "xboxwire",
-   "published": "2026-12-09T18:00:00Z",
+   "id": "948a36d80717",
+   "title": "Marathon Officially Resurges on Steam as Fans Rave About New Update",
+   "url": "https://www.polygon.com/marathon-50k-players-symbiosis-update/",
+   "source": "Polygon",
+   "source_id": "polygon",
+   "published": "2026-12-09T19:23:35Z",
    "also": []
   },
   {
@@ -162,6 +153,15 @@
    "source": "Eurogamer",
    "source_id": "eurogamer",
    "published": "2026-12-09T17:45:40Z",
+   "also": []
+  },
+  {
+   "id": "46c5e5a713b2",
+   "title": "Twin Peaks confirma su propio videojuego oficial para Nintendo Switch 2",
+   "url": "https://www.nintenderos.com/nintendo-switch-2/twin-peaks-confirma-su-propio-videojuego-para-nintendo-switch-2/",
+   "source": "Nintenderos",
+   "source_id": "nintenderos",
+   "published": "2026-12-09T17:33:06Z",
    "also": []
   },
   {

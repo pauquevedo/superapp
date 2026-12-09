@@ -3,8 +3,8 @@
  "tab": "adtech",
  "title": "AdTech",
  "description": "Programática, móvil, CTV y medición",
- "generated": "2026-12-09T16:32:24Z",
- "checked": "2026-12-09T16:32:24Z",
+ "generated": "2026-12-09T20:03:25Z",
+ "checked": "2026-12-09T20:03:25Z",
  "status": "ok",
  "sources": [
   {
@@ -31,7 +31,7 @@
    "home": "https://digiday.com/",
    "status": "ok",
    "items": 15,
-   "newest": "2026-12-09T05:01:00Z",
+   "newest": "2026-12-09T18:24:55Z",
    "error": null
   },
   {
@@ -58,7 +58,7 @@
    "home": "https://ppc.land/",
    "status": "ok",
    "items": 100,
-   "newest": "2026-12-09T15:53:02Z",
+   "newest": "2026-12-09T20:01:50Z",
    "error": null
   },
   {
@@ -67,7 +67,7 @@
    "home": "https://adage.com/",
    "status": "ok",
    "items": 100,
-   "newest": "2026-12-09T16:00:00Z",
+   "newest": "2026-12-09T19:00:00Z",
    "error": null
   },
   {
@@ -76,7 +76,7 @@
    "home": "https://www.adweek.com/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-09T09:16:57Z",
+   "newest": "2026-12-09T13:25:35Z",
    "error": null
   },
   {
@@ -85,11 +85,20 @@
    "home": "https://www.tvtechnology.com/",
    "status": "ok",
    "items": 50,
-   "newest": "2026-12-09T13:31:50Z",
+   "newest": "2026-12-09T19:51:09Z",
    "error": null
   }
  ],
  "highlights": [
+  {
+   "id": "1fe0c4f8a4e7",
+   "title": "What agencies should look for when buying AVOD streaming",
+   "url": "https://digiday.com/sponsored/what-agencies-should-look-for-when-buying-avod-streaming/",
+   "source": "Digiday",
+   "source_id": "digiday",
+   "published": "2026-12-09T18:24:55Z",
+   "also": []
+  },
   {
    "id": "e2bc207587e1",
    "title": "How Monique Priestley Won An Unlikely Vermont State Senate Race As A Privacy Lawmaker",
@@ -106,15 +115,6 @@
    "source": "VideoWeek",
    "source_id": "videoweek",
    "published": "2026-12-09T16:12:38Z",
-   "also": []
-  },
-  {
-   "id": "dffdba256a03",
-   "title": "Programmatic Trends and Predictions for 2027",
-   "url": "https://www.exchangewire.com/blog/2026/12/09/programmatic-trends-and-predictions-for-2027/",
-   "source": "ExchangeWire",
-   "source_id": "exchangewire",
-   "published": "2026-12-09T09:35:23Z",
    "also": []
   }
  ],
@@ -147,6 +147,15 @@
    "also": []
   },
   {
+   "id": "dffdba256a03",
+   "title": "Programmatic Trends and Predictions for 2027",
+   "url": "https://www.exchangewire.com/blog/2026/12/09/programmatic-trends-and-predictions-for-2027/",
+   "source": "ExchangeWire",
+   "source_id": "exchangewire",
+   "published": "2026-12-09T09:35:23Z",
+   "also": []
+  },
+  {
    "id": "66043893e3c7",
    "title": "Broadsign, Lassoo, & QMS NZ Deliver First Guaranteed OOH Ad Campaign Booked Directly from a DSP in ANZ",
    "url": "https://www.exchangewire.com/blog/2026/12/09/broadsign-lassoo-qms-nz-deliver-first-guaranteed-ooh-ad-campaign-booked-directly-from-a-dsp-in-anz/",
@@ -171,15 +180,6 @@
    "source": "AdExchanger",
    "source_id": "adexchanger",
    "published": "2026-12-09T05:35:42Z",
-   "also": []
-  },
-  {
-   "id": "169a5fd4419b",
-   "title": "Future of TV Briefing: CTV ads need to stop being graded like Google & Meta",
-   "url": "https://digiday.com/future-of-tv/future-of-tv-briefing-ctv-ads-need-to-stop-being-graded-like-google-meta/",
-   "source": "Digiday",
-   "source_id": "digiday",
-   "published": "2026-12-09T05:01:00Z",
    "also": []
   }
  ],

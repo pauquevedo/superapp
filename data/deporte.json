@@ -3,8 +3,8 @@
  "tab": "deporte",
  "title": "Deporte",
  "description": "Real Madrid y LaLiga, tenis, MotoGP y esports",
- "generated": "2026-12-09T18:07:27Z",
- "checked": "2026-12-09T18:07:27Z",
+ "generated": "2026-12-09T20:03:28Z",
+ "checked": "2026-12-09T20:03:28Z",
  "status": "ok",
  "sources": [
   {
@@ -13,7 +13,7 @@
    "home": "https://www.marca.com/futbol/real-madrid.html",
    "status": "ok",
    "items": 49,
-   "newest": "2026-12-09T17:36:33Z",
+   "newest": "2026-12-09T19:35:45Z",
    "error": null
   },
   {
@@ -22,7 +22,7 @@
    "home": "https://www.mundodeportivo.com/futbol/real-madrid",
    "status": "ok",
    "items": 100,
-   "newest": "2026-12-09T16:36:20Z",
+   "newest": "2026-12-09T19:57:55Z",
    "error": null
   },
   {
@@ -30,8 +30,8 @@
    "name": "AS",
    "home": "https://as.com/futbol/",
    "status": "ok",
-   "items": 49,
-   "newest": "2026-12-09T18:06:10Z",
+   "items": 50,
+   "newest": "2026-12-09T20:01:41Z",
    "error": null
   },
   {
@@ -40,7 +40,7 @@
    "home": "https://as.com/tenis/",
    "status": "ok",
    "items": 29,
-   "newest": "2026-12-09T12:22:55Z",
+   "newest": "2026-12-09T19:59:21Z",
    "error": null
   },
   {
@@ -49,7 +49,7 @@
    "home": "https://www.marca.com/motor/motogp.html",
    "status": "ok",
    "items": 54,
-   "newest": "2026-12-09T13:10:31Z",
+   "newest": "2026-12-09T18:12:54Z",
    "error": null
   },
   {
@@ -94,27 +94,65 @@
    "home": "https://www.hltv.org/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-09T18:00:00Z",
+   "newest": "2026-12-09T18:55:00Z",
    "error": null
   }
  ],
  "highlights": [
+  {
+   "id": "2e50680a9339",
+   "title": "El uno a uno del Real Madrid ante el Arsenal: comentarios y valoraciones",
+   "url": "https://www.marca.com/futbol/real-madrid/2026/12/09/real-madrid-arsenal-comentarios-valoraciones.html",
+   "source": "Marca",
+   "source_id": "marca-rm",
+   "published": "2026-12-09T19:35:45Z",
+   "also": []
+  },
+  {
+   "id": "aebd754297f8",
+   "title": "Polémica, análisis y reacciones del Arsenal - Real Madrid de Champions League",
+   "url": "https://as.com/futbol/champions/polemica-analisis-y-reacciones-del-arsenal-real-madrid-de-champions-league-f202612-d/",
+   "source": "AS",
+   "source_id": "as-futbol",
+   "published": "2026-12-09T20:01:12Z",
+   "also": []
+  },
+  {
+   "id": "435b2ede3023",
+   "title": "Mourinho deja a Vinicius en el banquillo ante el Arsenal",
+   "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261209/1004261126/mourinho-deja-vinicius-banquillo-arsenal.html",
+   "source": "Mundo Deportivo",
+   "source_id": "md-rm",
+   "published": "2026-12-09T18:53:57Z",
+   "also": []
+  }
+ ],
+ "items": [
   {
    "id": "4ad2bc4bc17a",
    "title": "Arsenal - Real Madrid hoy, en directo: partido de Champions League | Última hora en el Emirates, en vivo",
    "url": "https://as.com/futbol/champions/arsenal-real-madrid-hoy-en-directo-partido-de-champions-league-ultima-hora-en-el-emirates-en-vivo-f202612-d/",
    "source": "AS",
    "source_id": "as-futbol",
-   "published": "2026-12-09T18:04:01Z",
+   "published": "2026-12-09T20:00:54Z",
    "also": []
   },
   {
-   "id": "d03a044a7dc5",
-   "title": "Duro ataque del Athletic al Real Madrid: \"La grandeza no se mide por los títulos\"",
-   "url": "https://www.marca.com/futbol/athletic/2026/12/09/duro-ataque-athletic-real-madrid-grandeza-mide-titulos.html",
-   "source": "Marca",
-   "source_id": "marca-rm",
-   "published": "2026-12-09T15:37:15Z",
+   "id": "3c897f1a4a7d",
+   "title": "Landaluce - Schwaerzler en directo: NextGen ATP Finals en vivo hoy",
+   "url": "https://as.com/tenis/landaluce-schwaerzler-en-directo-nextgen-atp-finals-en-vivo-hoy-f202612-d/",
+   "source": "AS Tenis",
+   "source_id": "as-tenis",
+   "published": "2026-12-09T19:59:21Z",
+   "also": []
+  },
+  {
+   "id": "16fa1da35210",
+   "title": "\"Valentino Rossi es un hombre que sufre, ya no veo al caníbal que exaltaba multitudes como un loco\"",
+   "url": "https://www.marca.com/motor/motogp/2026/12/09/valentino-rossi-hombre-sufre-veo-canibal-exaltaba-multitudes-loco.html",
+   "source": "Marca MotoGP",
+   "source_id": "marca-motogp",
+   "published": "2026-12-09T18:12:54Z",
    "also": []
   },
   {
@@ -124,26 +162,6 @@
    "source": "Mundo Deportivo",
    "source_id": "md-rm",
    "published": "2026-12-09T16:36:20Z",
-   "also": []
-  }
- ],
- "items": [
-  {
-   "id": "becf01b7f841",
-   "title": "La calculadora de la Champions: se definen el top8 y los primeros cruces",
-   "url": "https://www.marca.com/futbol/champions-league/2026/12/09/calculadora-champions-definen-top8-primeros-cruces.html",
-   "source": "Marca",
-   "source_id": "marca-rm",
-   "published": "2026-12-09T17:36:33Z",
-   "also": []
-  },
-  {
-   "id": "3cbb6b9cacb7",
-   "title": "Víctor García Verdura, en el posible penalti de Rudiger: \"Hay una mano, pero cae llovida\"",
-   "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261209/1004261045/victor-garcia-verdura-posible-penalti-rudiger-hay-mano-cae-llovida.html",
-   "source": "Mundo Deportivo",
-   "source_id": "md-rm",
-   "published": "2026-12-09T15:56:46Z",
    "also": []
   },
   {
@@ -156,12 +174,12 @@
    "also": []
   },
   {
-   "id": "ac4bbe06c4e0",
-   "title": "El Athletic responde al Real Madrid por sus quejas arbitrales",
-   "url": "https://as.com/futbol/el-athletic-responde-al-real-madrid-por-sus-quejas-arbitrales-f202612-n/",
-   "source": "AS",
-   "source_id": "as-futbol",
-   "published": "2026-12-09T15:44:41Z",
+   "id": "d03a044a7dc5",
+   "title": "Duro ataque del Athletic al Real Madrid: \"La grandeza no se mide por los títulos\"",
+   "url": "https://www.marca.com/futbol/athletic/2026/12/09/duro-ataque-athletic-real-madrid-grandeza-mide-titulos.html",
+   "source": "Marca",
+   "source_id": "marca-rm",
+   "published": "2026-12-09T15:37:15Z",
    "also": []
   },
   {
@@ -171,24 +189,6 @@
    "source": "Marca MotoGP",
    "source_id": "marca-motogp",
    "published": "2026-12-09T13:10:31Z",
-   "also": []
-  },
-  {
-   "id": "a5245a92d729",
-   "title": "Diez españoles en la lista del primer Grand Slam del año",
-   "url": "https://as.com/tenis/open_australia/diez-espanoles-en-la-lista-del-primer-grand-slam-del-ano-f202612-n/",
-   "source": "AS Tenis",
-   "source_id": "as-tenis",
-   "published": "2026-12-09T12:22:55Z",
-   "also": []
-  },
-  {
-   "id": "057e75ab62cc",
-   "title": "Bulega: \"¿Favorito yo? El favorito es Bezzecchi\"",
-   "url": "https://www.marca.com/motor/motogp/2026/12/09/bulega-favorito-favorito-bezzecchi.html",
-   "source": "Marca MotoGP",
-   "source_id": "marca-motogp",
-   "published": "2026-12-09T05:22:33Z",
    "also": []
   }
  ],
