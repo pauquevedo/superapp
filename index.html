@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https:; media-src 'self' https: blob:; connect-src 'self' https:; frame-src https:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self' https: blob:; connect-src 'self' https:; frame-src https:; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="robots" content="noindex, nofollow">
 <meta name="color-scheme" content="light dark">
@@ -191,6 +191,7 @@ main:focus { outline: none; }
 .player[data-mode="mini"] .pbtn--main { width: 2.75rem; height: 2.75rem; }
 .player[data-mode="mini"] .pbtn--close { display: inline-grid; grid-area: close; }
 body.has-player { padding-bottom: var(--player-h, 0px); }
+html { scroll-padding-bottom: var(--player-h, 0px); }
 
 /* other panels */
 .panel-copy { max-width: 40rem; }
@@ -449,7 +450,7 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
     } catch (err) {
       if (current !== tab.id) return false;
       if (cached) paintDoc(tab, cached, { offline: true });
-      else paintMessage(tab, "Todavía no hay titulares para esta pestaña, o no se han podido leer. Comprueba la conexión y pulsa Actualizar.");
+      else paintMessage(tab, `Todavía no hay ${tab.id === RADIO_TAB ? "emisoras" : "titulares"} para esta pestaña, o no se han podido leer. Comprueba la conexión y pulsa Actualizar.`);
       return false;
     }
   }
@@ -646,8 +647,13 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
   const NEXT_ICON = ["M16 5h2v14h-2z", "M4 5v14l11-7z"];
   const VOLUME_ICON = ["M11 5 6 9H3v6h3l5 4z", "M15.5 8.5a5 5 0 0 1 0 7", "M18.5 5.5a9 9 0 0 1 0 13"];
   const CLOSE_ICON = ["M6 6l12 12", "M18 6 6 18"];
+  const STALL_MS = 15000;              // stuck in "Cargando…" this long after a hiccup: reconnect
+  const MAX_RETRIES = 3;               // reconnections after a station that was playing drops
+  const RETRY_RESET_MS = 60000;        // playing this long again counts as a fresh start
+  const LOGO_DATA = /^data:image\/(?:webp|png);base64,[A-Za-z0-9+/]+=*$/;
+  const CARD_NOTES = { geo: "Bloqueada fuera de su país", http: "Sin https: no suena aquí", down: "No disponible ahora" };
   const radio = { list: [], station: null, state: "idle", active: false, audio: null, hls: null, seq: 0, timer: 0,
-    pausedAt: 0, volume: 1 };
+    stallTimer: 0, retryTimer: 0, retries: 0, wasLive: false, liveSince: 0, announcedSeq: -1, pausedAt: 0, volume: 1 };
   let player = null;
   let hlsLoading = null;
 
@@ -662,11 +668,12 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
     if (words[0] && words[0].length <= 4) return words[0].toUpperCase();
     return words.slice(0, 2).map((w) => w[0]).join("").toUpperCase();
   }
+  const safeLogo = (value) => (typeof value === "string" && LOGO_DATA.test(value) ? value : null);
   function logoNode(station) {
     const box = el("span", { class: "logo", "aria-hidden": "true" });
     const fallback = () => { box.className = "logo logo--text"; box.replaceChildren(initials(station && station.name)); };
-    const src = station && safeHref(station.logo);
-    if (src && src.startsWith("https://")) {
+    const src = station && safeLogo(station.logo);
+    if (src) {
       box.append(el("img", { src, alt: "", loading: "lazy", decoding: "async", referrerpolicy: "no-referrer", onerror: fallback }));
     } else {
       fallback();
@@ -705,18 +712,19 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
   function onPlayerInfo() {
     if (current !== RADIO_TAB) { select(RADIO_TAB); return; }
     const card = radio.station && panel.querySelector(`.station[data-id="${CSS.escape(radio.station.id)}"]`);
-    if (card) { card.scrollIntoView({ block: "nearest" }); card.focus(); }
+    if (card) { card.scrollIntoView({ block: "center" }); card.focus({ preventScroll: true }); }
   }
 
   function syncPlayer() {
     if (!player) return;
     const onRadio = current === RADIO_TAB;
     player.root.dataset.mode = onRadio ? "full" : "mini";
-    player.info.setAttribute("aria-label", onRadio ? "Ir a la emisora que suena" : `Abrir la radio: ${radio.station ? radio.station.name : ""}`);
+    const what = `${radio.station ? radio.station.name : "Radio"}: ${STATE_TEXT[radio.state] || ""}`;
+    player.info.setAttribute("aria-label", onRadio ? `${what}. Ir a la emisora en la lista` : `${what}. Abrir la radio`);
     const show = onRadio || radio.active;
     player.root.hidden = !show;
     document.body.classList.toggle("has-player", show);
-    if (show) document.body.style.setProperty("--player-h", `${player.root.offsetHeight}px`);
+    document.documentElement.style.setProperty("--player-h", show ? `${player.root.offsetHeight}px` : "0px");
   }
 
   function paintPlayer() {
@@ -745,8 +753,11 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
     if ("mediaSession" in navigator) {
       try { navigator.mediaSession.playbackState = state === "live" || state === "loading" ? "playing" : radio.active ? "paused" : "none"; } catch { /* old browser */ }
     }
-    if (state !== before && radio.station && (state === "live" || state === "error")) {
-      announce.textContent = state === "live" ? `En directo: ${radio.station.name}` : `${radio.station.name}: no disponible`;
+    if (state !== before && radio.station && state === "live" && radio.announcedSeq !== radio.seq) {
+      radio.announcedSeq = radio.seq;
+      announce.textContent = `En directo: ${radio.station.name}`;
+    } else if (state !== before && radio.station && state === "error") {
+      announce.textContent = `${radio.station.name}: no disponible`;
     }
   }
 
@@ -769,10 +780,10 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
   function setMediaSession(st) {
     if (!("mediaSession" in navigator) || typeof MediaMetadata !== "function") return;
     try {
-      const logo = safeHref(st.logo);
+      const logo = safeLogo(st.logo);
       navigator.mediaSession.metadata = new MediaMetadata({
         title: st.name, artist: [st.city, COUNTRY_NAMES[st.country] || st.country].filter(Boolean).join(", "), album: "Superapp: Radio",
-        artwork: logo && logo.startsWith("https://") ? [{ src: logo }] : [] });
+        artwork: logo ? [{ src: logo, sizes: "128x128", type: logo.slice(5, logo.indexOf(";")) }] : [] });
     } catch { /* metadata is a nice-to-have */ }
   }
   function mediaHandlers() {
@@ -799,6 +810,8 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
 
   function teardown() {
     clearTimeout(radio.timer);
+    clearTimeout(radio.stallTimer);
+    clearTimeout(radio.retryTimer);
     if (radio.hls) { try { radio.hls.destroy(); } catch { /* already gone */ } radio.hls = null; }
     const audio = radio.audio;
     radio.audio = null;
@@ -815,25 +828,60 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
     audio.preload = "none";
     audio.volume = radio.volume;
     const mine = () => seq === radio.seq && audio === radio.audio;
-    audio.addEventListener("playing", () => { if (mine()) { clearTimeout(radio.timer); setState("live"); } });
-    audio.addEventListener("waiting", () => { if (mine() && !audio.paused) setState("loading"); });
+    audio.addEventListener("playing", () => {
+      if (!mine()) return;
+      clearTimeout(radio.timer);
+      clearTimeout(radio.stallTimer);
+      if (!radio.wasLive || radio.state !== "live") radio.liveSince = Date.now();
+      radio.wasLive = true;
+      setState("live");
+    });
+    const hiccup = () => {
+      if (!mine() || audio.paused) return;
+      setState("loading");
+      clearTimeout(radio.stallTimer);
+      radio.stallTimer = setTimeout(() => { if (mine() && radio.state === "loading") dropped(); }, STALL_MS);
+    };
+    audio.addEventListener("waiting", hiccup);
+    audio.addEventListener("stalled", hiccup);
     audio.addEventListener("pause", () => {
       if (mine() && (radio.state === "live" || radio.state === "loading")) { radio.pausedAt = Date.now(); setState("paused"); }
     });
-    audio.addEventListener("error", () => { if (mine()) failRadio(); });
-    audio.addEventListener("ended", () => { if (mine()) failRadio(); });
+    audio.addEventListener("error", () => { if (mine()) dropped(); });
+    audio.addEventListener("ended", () => { if (mine()) dropped(); });
     return audio;
   }
 
   function failRadio() {
+    radio.seq += 1;
     teardown();
     setState("error");
   }
+  // A station that was playing and drops (network change, server hiccup) is reconnected a few times
+  // before giving up. One that never started fails straight away.
+  function dropped() {
+    const st = radio.station;
+    if (!st || !radio.wasLive) { failRadio(); return; }
+    if (Date.now() - radio.liveSince > RETRY_RESET_MS) radio.retries = 0;
+    if (radio.retries >= MAX_RETRIES) { failRadio(); return; }
+    radio.retries += 1;
+    const seq = ++radio.seq;
+    teardown();
+    setState("loading");
+    radio.retryTimer = setTimeout(() => { if (seq === radio.seq) playStation(st, { retry: true }); }, 1500 * radio.retries);
+  }
+  function startAudio(audio, seq) {
+    audio.play().catch((err) => {
+      if (err && err.name === "AbortError") return;  // a pause or a station change got there first
+      if (seq === radio.seq && audio === radio.audio) dropped();
+    });
+  }
 
-  function playStation(st) {
+  function playStation(st, { retry = false } = {}) {
     if (!st) return;
     const seq = ++radio.seq;
     teardown();
+    if (!retry) { radio.retries = 0; radio.wasLive = false; }
     radio.station = st;
     radio.active = true;
     store.set("radio:last", st.id);
@@ -843,34 +891,46 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
     setState("loading");
     const audio = newAudio(seq);
     radio.audio = audio;
-    radio.timer = setTimeout(() => { if (seq === radio.seq && radio.state === "loading") failRadio(); }, LOAD_TIMEOUT_MS);
-    const fail = () => { if (seq === radio.seq) failRadio(); };
+    radio.timer = setTimeout(() => { if (seq === radio.seq && radio.state === "loading") dropped(); }, LOAD_TIMEOUT_MS);
+    const fail = () => { if (seq === radio.seq) dropped(); };
     if (st.type === "hls" && !audio.canPlayType("application/vnd.apple.mpegurl")) {
+      if (st.cors === false) { failRadio(); return; }  // its server does not let hls.js read it: only Safari/Android can
       loadHls().then(() => {
         if (seq !== radio.seq) return;
-        if (!window.Hls || !window.Hls.isSupported()) { fail(); return; }
-        const hls = new window.Hls({ enableWorker: false });
+        if (!window.Hls || !window.Hls.isSupported()) { failRadio(); return; }
+        const hls = new window.Hls({ enableWorker: false, enableID3MetadataCues: false, enableEmsgMetadataCues: false });
         radio.hls = hls;
         hls.on(window.Hls.Events.ERROR, (_event, data) => { if (data && data.fatal) fail(); });
-        hls.on(window.Hls.Events.MANIFEST_PARSED, () => { if (seq === radio.seq) audio.play().catch(fail); });
+        hls.on(window.Hls.Events.MANIFEST_PARSED, () => { if (seq === radio.seq) startAudio(audio, seq); });
         hls.loadSource(url);
         hls.attachMedia(audio);
-      }, fail);
+      }, () => { if (seq === radio.seq) failRadio(); });
       return;
     }
     audio.src = url;  // mp3, aac, ogg, or HLS where the browser plays it itself (Safari, Android)
-    audio.play().catch(fail);
+    startAudio(audio, seq);
   }
 
   function pauseRadio() {
-    if (radio.audio && (radio.state === "live" || radio.state === "loading")) radio.audio.pause();
+    if (radio.state === "loading") {  // not playing yet: cancel the connection instead of breaking it
+      radio.seq += 1;
+      teardown();
+      radio.pausedAt = 0;
+      setState("paused");
+      return;
+    }
+    if (radio.audio && radio.state === "live") radio.audio.pause();
   }
   function resumeRadio() {
     const st = radio.station || radio.list.find(playable);
     if (!st) return;
     const audio = radio.audio;
+    const seq = radio.seq;
     if (radio.state === "paused" && audio && Date.now() - radio.pausedAt < RECONNECT_AFTER_MS) {
-      audio.play().catch(() => playStation(st));
+      audio.play().catch((err) => {
+        if (err && err.name === "AbortError") return;
+        if (seq === radio.seq && audio === radio.audio) playStation(st);
+      });
     } else {
       playStation(st);
     }
@@ -889,8 +949,9 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
     const list = radio.list;
     if (!list.length) return;
     const start = radio.station ? list.findIndex((s) => s.id === radio.station.id) : -1;
+    const base = start >= 0 ? start : (direction > 0 ? -1 : list.length);
     for (let i = 1; i <= list.length; i += 1) {
-      const next = list[(start + direction * i + list.length * 2) % list.length];
+      const next = list[(((base + direction * i) % list.length) + list.length) % list.length];
       if (playable(next)) { playStation(next); return; }
     }
   }
@@ -910,8 +971,8 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
     const ok = list.filter(playable).length;
     const checked = doc.checked || doc.generated;
     const ageDays = (Date.now() - new Date(checked)) / 86400000;
-    let level = ok === list.length ? "ok" : ok ? "warn" : "bad";
-    let text = `Emisoras comprobadas ${whenLong(checked)}: suenan ${ok} de ${list.length}.`;
+    let level = !list.length ? "bad" : ok === list.length ? "ok" : ok ? "warn" : "bad";
+    let text = list.length ? `Emisoras comprobadas ${whenLong(checked)}: suenan ${ok} de ${list.length}.` : "No hay emisoras en la lista.";
     if (ageDays > RADIO_FRESH_DAYS) { level = level === "bad" ? "bad" : "warn"; text += " La comprobación semanal no ha vuelto a pasar desde entonces."; }
     if (offline) { level = level === "bad" ? "bad" : "warn"; text += " Sin conexión: es la lista guardada en este dispositivo."; }
     const label = { ok: "Estado correcto", warn: "Aviso", bad: "Error" }[level];
@@ -921,7 +982,7 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
 
   function stationCard(st) {
     const down = !playable(st);
-    const note = st.url && !st.https ? "Sin https: no suena aquí" : "No disponible ahora";
+    const note = CARD_NOTES[st.reason] || (st.url && !st.https ? CARD_NOTES.http : CARD_NOTES.down);
     return el("li", {}, el("button", { type: "button", class: `station${down ? " is-down" : ""}`, "data-id": st.id, onclick: () => tapStation(st.id) },
       logoNode(st),
       el("span", {}, el("span", { class: "station__name", text: st.name }),

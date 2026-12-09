@@ -11,7 +11,7 @@
     {"name": "RAC1", "country": "ES", "city": "Barcelona", "search": "RAC1", "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RAC_1.mp3"},
     {"name": "Catalunya Ràdio", "country": "ES", "city": "Barcelona", "search": "Catalunya Ràdio", "url": "https://shoutcast.ccma.cat/ccma/catalunyaradioHD.mp3", "home": "https://www.3cat.cat/catradio/"},
     {"name": "Los40", "country": "ES", "city": "Madrid", "search": "LOS40", "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40.mp3"},
-    {"name": "Cadena 100", "country": "ES", "city": "Madrid", "search": "Cadena 100", "url": "https://cadena100-cope.flumotion.com/playlist.m3u8"},
+    {"name": "Cadena 100", "country": "ES", "city": "Madrid", "search": "Cadena 100", "url": "https://cadena100-cope.flumotion.com/playlist.m3u8", "home": "https://www.cadena100.es/"},
     {"name": "Europa FM", "country": "ES", "city": "Madrid", "search": "Europa FM", "url": "https://atres-live.europafm.com/live/europafm/master.m3u8", "home": "https://www.europafm.com/"},
     {"name": "Rock FM", "country": "ES", "city": "Madrid", "search": "Rock FM", "url": "https://rockfm-cope.flumotion.com/playlist.m3u8"},
     {"name": "Kiss FM", "country": "ES", "city": "Madrid", "search": "Kiss FM", "url": "https://bbkissfm.kissfmradio.cires21.com/bbkissfm.mp3"},

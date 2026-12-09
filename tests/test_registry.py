@@ -168,3 +168,23 @@ def test_hoy_is_a_public_data_tab_with_its_build_script():
     tabs = {t["id"]: t for t in load_tabs(ROOT / "tabs.json")}
     assert (tabs["hoy"]["kind"], tabs["hoy"]["visibility"]) == ("data", "public")
     assert (ROOT / "modules" / "hoy" / "build.py").is_file()
+
+
+def _radio_root(tmp_path, checked=None):
+    tmp_path.mkdir(parents=True, exist_ok=True)
+    root = write_root(tmp_path, [tab("radio", kind="news", refresh="weekly")], modules=["radio"])
+    if checked:
+        (root / "data").mkdir(exist_ok=True)
+        (root / "data" / "radio.json").write_text(json.dumps({"checked": checked}), encoding="utf-8")
+    return root
+
+
+def test_a_weekly_tab_joins_the_daily_run_when_its_last_check_is_over_six_days_old(tmp_path):
+    from datetime import datetime, timezone
+    now = datetime(2026, 12, 17, 4, 37, tzinfo=timezone.utc)
+    stale = _radio_root(tmp_path / "a", checked="2026-12-10T04:37:00Z")
+    fresh = _radio_root(tmp_path / "b", checked="2026-12-15T04:37:00Z")
+    missing = _radio_root(tmp_path / "c")
+    assert build_list(load_tabs(stale / "tabs.json"), when="daily", root=stale, now=now) == ["radio"]
+    assert build_list(load_tabs(fresh / "tabs.json"), when="daily", root=fresh, now=now) == []
+    assert build_list(load_tabs(missing / "tabs.json"), when="daily", root=missing, now=now) == ["radio"]

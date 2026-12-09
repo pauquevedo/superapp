@@ -11,6 +11,8 @@ and a bad week never breaks the web. The browser only reads data/radio.json and 
 """
 from __future__ import annotations
 
+import base64
+import io
 import json
 import re
 import sys
@@ -23,6 +25,7 @@ from pathlib import Path
 from urllib.parse import quote, urljoin, urlsplit
 
 import requests
+from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[2]
 if str(ROOT) not in sys.path:
@@ -44,7 +47,10 @@ READ_BYTES = 16384      # enough to recognise the audio; the stream itself never
 READ_SECONDS = 8
 TIMEOUT = 10            # per connection / per read
 ATTEMPTS = 3            # some CDNs fail now and then (TLS handshakes on a bad node): try again before giving up
-LOGO_BYTES = 65536
+LOGO_MAX_BYTES = 300_000   # a logo bigger than this is not a logo
+LOGO_SIZE = 128            # logos are stored inside radio.json at this size (the card shows ~46 px)
+LOGO_SHARP = 64            # an icon at least this big is good enough; smaller ones are a last resort
+LOGO_MAX_PIXELS = 4_000_000
 WORKERS = 8
 NOT_HTTPS = "solo emite sin https: no suena en la web"
 
@@ -112,12 +118,18 @@ def norm(text: str) -> str:
 
 
 def _url_key(url: str) -> str:
-    parts = urlsplit(url or "")
-    return f"{parts.hostname or ''}{parts.path.rstrip('/')}".lower()
+    try:
+        parts = urlsplit(url or "")
+        return f"{parts.hostname or ''}{parts.path.rstrip('/')}".lower()
+    except ValueError:  # a malformed address from Radio Browser
+        return ""
 
 
 def _host(url: str) -> str:
-    return (urlsplit(url or "").hostname or "").lower()
+    try:
+        return (urlsplit(url or "").hostname or "").lower()
+    except ValueError:
+        return ""
 
 
 def rank(results: list[dict], search: str, fixed_url: str | None) -> list[dict]:
@@ -128,9 +140,9 @@ def rank(results: list[dict], search: str, fixed_url: str | None) -> list[dict]:
     def score(r: dict):
         url, name = r.get("url_resolved") or "", norm(r.get("name"))
         points = 0
-        if fixed_key and _url_key(url) == fixed_key:
+        if fixed_key and _url_key(url) and _url_key(url) == fixed_key:
             points += 100
-        elif fixed_host and _host(url) == fixed_host:
+        elif fixed_host and _host(url) and _host(url) == fixed_host:
             points += 20
         if name == query:
             points += 50
@@ -147,23 +159,26 @@ def rank(results: list[dict], search: str, fixed_url: str | None) -> list[dict]:
 
 
 def radio_browser(fetch):
-    """search(name, country) over the Radio Browser mirrors; a mirror that fails is skipped from then on."""
-    state, lock = {"next": 0}, threading.Lock()
+    """search(name, country) over the Radio Browser mirrors: every call tries them all, starting from the last good one."""
+    state, lock = {"good": 0}, threading.Lock()
 
     def search(name: str, country: str) -> list[dict]:
         last = None
-        for i in range(state["next"], len(RB_SERVERS)):
+        start = state["good"]
+        for step in range(len(RB_SERVERS)):
+            i = (start + step) % len(RB_SERVERS)
             url = (f"{RB_SERVERS[i]}/json/stations/search?name={quote(name)}&countrycode={country}"
                    "&hidebroken=true&order=votes&reverse=true&limit=20")
             try:
                 data = json.loads(fetch(url))
                 if not isinstance(data, list):
                     raise ValueError("respuesta inesperada")
-                return data
             except Exception as exc:  # noqa: BLE001 - any failure means: try the next mirror
                 last = exc
-                with lock:
-                    state["next"] = max(state["next"], i + 1)
+                continue
+            with lock:
+                state["good"] = i
+            return data
         raise RuntimeError(f"Radio Browser no responde ({type(last).__name__ if last else 'sin servidores'})")
 
     return search
@@ -215,12 +230,18 @@ def _fail(url: str, error: str, *, https: bool | None = None, kind: str | None =
     return {"ok": False, "type": kind, "https": url.startswith("https://") if https is None else https, "error": error}
 
 
+def _cors(resp) -> bool:
+    return resp.headers.get("access-control-allow-origin", "").strip() in ("*", ORIGIN)
+
+
 def _check_hls(url: str, resp, head: bytes, get) -> dict:
-    secure = _all_https(url, resp)
+    """A master playlist is followed to its first variant, which must list audio segments. Also records CORS:
+    browsers that need hls.js (Firefox) can only play an HLS stream whose server lets other sites read it."""
+    secure, cors = _all_https(url, resp), _cors(resp)
     text = head.decode("utf-8", "replace")
-    if "#EXT-X-STREAM-INF" in text:
-        lines = [line.strip() for line in text.splitlines()]
-        first = next(i for i, line in enumerate(lines) if line.startswith("#EXT-X-STREAM-INF"))
+    lines = [line.strip() for line in text.splitlines()]
+    first = next((i for i, line in enumerate(lines) if line.startswith("#EXT-X-STREAM-INF")), None)
+    if first is not None:
         variant = next((line for line in lines[first + 1:] if line and not line.startswith("#")), None)
         if not variant:
             return _fail(url, "lista HLS sin variantes", https=secure, kind="hls")
@@ -231,12 +252,17 @@ def _check_hls(url: str, resp, head: bytes, get) -> dict:
             return _fail(url, "la lista HLS no se puede abrir", https=secure, kind="hls")
         try:
             secure = secure and _all_https(media_url, media)
+            cors = cors and _cors(media)
             text = _read(media, READ_BYTES).decode("utf-8", "replace") if media.status_code == 200 else ""
+        except requests.exceptions.RequestException:
+            return _fail(url, "la lista HLS se corta al leerla", https=secure, kind="hls")
         finally:
             media.close()
+    elif "#EXT-X-STREAM-INF" in text:
+        return _fail(url, "lista HLS sin variantes", https=secure, kind="hls")
     if "#EXTINF" not in text:
         return _fail(url, "lista HLS sin audio", https=secure, kind="hls")
-    return {"ok": True, "type": "hls", "https": secure, "error": None}
+    return {"ok": True, "type": "hls", "https": secure, "error": None, "cors": cors}
 
 
 def check_stream(url: str, get=requests.get, sleep=time.sleep) -> dict:
@@ -257,6 +283,12 @@ def check_stream(url: str, get=requests.get, sleep=time.sleep) -> dict:
                     error = _http_error(resp.status_code)
                 else:
                     return _inspect(url, resp, get)
+            except requests.exceptions.Timeout:
+                error = "no responde a tiempo"
+            except requests.exceptions.RequestException:
+                error = "la conexión se corta al leer el audio"
+            except Exception as exc:  # noqa: BLE001 - whatever a broken server sends, it is a failed check
+                error = f"respuesta rara ({type(exc).__name__})"
             finally:
                 resp.close()
         if attempt < ATTEMPTS - 1:
@@ -284,20 +316,49 @@ def _inspect(url: str, resp, get) -> dict:
 
 # --- logos ---
 
-def check_logo(url: str, get=requests.get) -> bool:
+def download_logo(url: str, get=requests.get) -> bytes | None:
+    """The bytes of an https image of at most LOGO_MAX_BYTES, or None."""
     if not url or not url.startswith("https://"):
-        return False
+        return None
     try:
         resp = get(url, headers={"User-Agent": USER_AGENT}, stream=True, timeout=TIMEOUT, allow_redirects=True)
     except requests.exceptions.RequestException:
-        return False
+        return None
     try:
-        ctype = resp.headers.get("content-type", "").lower()
-        image = ctype.startswith("image/") or (ctype.startswith("application/octet-stream")
-                                               and urlsplit(url).path.lower().endswith((".ico", ".png", ".jpg", ".svg")))
-        return resp.status_code == 200 and image and _all_https(url, resp) and bool(_read(resp, LOGO_BYTES, 5))
+        if resp.status_code != 200 or not _all_https(url, resp):
+            return None
+        data = _read(resp, LOGO_MAX_BYTES + 1, 8)
+        return data if data and len(data) <= LOGO_MAX_BYTES else None
+    except Exception:  # noqa: BLE001 - a logo that cannot be read is just no logo
+        return None
     finally:
         resp.close()
+
+
+_RASTER = (b"\x89PNG", b"\xff\xd8\xff", b"GIF8", b"\x00\x00\x01\x00")  # PNG, JPEG, GIF, ICO (and WebP, below)
+
+
+def make_logo(data: bytes) -> tuple[str, int] | None:
+    """(data URI, original size in px) for a real raster image, re-encoded as a small WebP (PNG if WebP is
+    missing). SVG and anything else are refused: only pixels end up in radio.json."""
+    if not data or not (data.startswith(_RASTER) or (data[:4] == b"RIFF" and data[8:12] == b"WEBP")):
+        return None
+    try:
+        with Image.open(io.BytesIO(data)) as img:
+            if img.width * img.height > LOGO_MAX_PIXELS:
+                return None
+            size = min(img.size)
+            img = img.convert("RGBA")
+            img.thumbnail((LOGO_SIZE, LOGO_SIZE))
+            buf, mime = io.BytesIO(), "image/webp"
+            try:
+                img.save(buf, "WEBP", quality=85, method=6)
+            except (OSError, KeyError, ValueError):
+                buf, mime = io.BytesIO(), "image/png"
+                img.save(buf, "PNG", optimize=True)
+    except Exception:  # noqa: BLE001 - not an image Pillow can read
+        return None
+    return f"data:{mime};base64,{base64.b64encode(buf.getvalue()).decode('ascii')}", size
 
 
 class _Icons(HTMLParser):
@@ -335,35 +396,41 @@ def icon_links(html_text: str, base: str) -> list[str]:
     return out
 
 
-def _pick_logo(cfg: dict, best: dict | None, prev: dict, fetch, logo_check) -> str | None:
-    """First logo that answers as an https image: the list's logo, the icons of the list's official website,
-    Radio Browser's favicon, last week's logo, and the icons of the website Radio Browser knows."""
-    tried = set()
+def _pick_logo(cfg: dict, best: dict | None, prev: dict, fetch, logo_get) -> tuple[str | None, str | None]:
+    """(data URI, where it came from). Candidates in order: the list's logo, the icons of the list's official
+    website, Radio Browser's favicon, the icons of the website Radio Browser knows, last week's source. The first
+    one at least LOGO_SHARP px wins; if all are small, the largest; if none can be downloaded, last week's logo."""
+    tried, found = set(), []
 
-    def ok(url):
-        if not url or url in tried:
+    def consider(url) -> bool:
+        if not url or url in tried or not str(url).startswith("https://"):
             return False
         tried.add(url)
-        return logo_check(url)
+        made = make_logo(logo_get(url) or b"")
+        if made:
+            found.append((made[1], made[0], url))
+        return bool(made and made[1] >= LOGO_SHARP)
 
-    def from_homepage(homepage):
+    def homepage_icons(homepage):
         if not homepage:
-            return None
+            return []
         try:
             page = fetch(homepage).decode("utf-8", "replace")
-        except Exception:  # noqa: BLE001 - no homepage, no icon
-            return None
-        return next((u for u in icon_links(page, homepage)[:3] if ok(u)), None)
+        except Exception:  # noqa: BLE001 - no homepage, no icons
+            return []
+        return icon_links(page, homepage)[:3]
 
-    if ok(cfg.get("logo")):
-        return cfg["logo"]
-    found = from_homepage(cfg.get("home"))
+    sources = (lambda: [cfg.get("logo")], lambda: homepage_icons(cfg.get("home")), lambda: [(best or {}).get("favicon")],
+               lambda: homepage_icons((best or {}).get("homepage")), lambda: [prev.get("logo_from")])
+    for candidates in sources:
+        for url in candidates():
+            if consider(url):
+                return found[-1][1], found[-1][2]
     if found:
-        return found
-    for url in ((best or {}).get("favicon"), prev.get("logo")):
-        if ok(url):
-            return url
-    return from_homepage((best or {}).get("homepage") or prev.get("homepage"))
+        _, uri, url = max(found, key=lambda f: f[0])
+        return uri, url
+    old = str(prev.get("logo") or "")
+    return (old, prev.get("logo_from")) if old.startswith("data:image/") else (None, None)
 
 
 # --- the whole tab ---
@@ -376,7 +443,7 @@ def _previous(path: Path) -> dict:
         return {}
 
 
-def _station(cfg: dict, now, search, check, logo_check, fetch, previous: dict, rb_errors: list) -> dict:
+def _station(cfg: dict, now, search, check, logo_get, fetch, previous: dict, rb_errors: list) -> dict:
     prev = previous.get(cfg["id"], {})
     try:
         results = search(cfg["search"], cfg["country"])
@@ -390,13 +457,15 @@ def _station(cfg: dict, now, search, check, logo_check, fetch, previous: dict, r
         candidates = [(cfg["url"], "fija")]
     else:
         candidates = [(r["url_resolved"], "radio-browser") for r in ranked][:MAX_CANDIDATES]
-        if not candidates and prev.get("url"):
-            candidates = [(prev["url"], "anterior")]
+        if prev.get("url") and prev["url"] not in [c[0] for c in candidates]:
+            candidates.append((prev["url"], "anterior"))  # last week's stream, checked again
     candidates.sort(key=lambda c: not c[0].startswith("https://"))  # https first, order kept otherwise
 
     chosen = http_only = first_fail = None
+    check_cache = {}
     for url, source in candidates:
         result = check(url)
+        check_cache[url] = result
         if result["ok"] and result["https"]:
             chosen = (url, source, result)
             break
@@ -420,29 +489,55 @@ def _station(cfg: dict, now, search, check, logo_check, fetch, previous: dict, r
             url, source = first_fail[0], first_fail[1]
         else:
             url, source = None, "radio-browser"
-        result = first_fail[2] if first_fail else {"type": None, "https": bool(url and url.startswith("https://"))}
+        # report what happened to the stream we keep (or to the first one tried, if we keep an untried one)
+        result = check_cache.get(url) or (first_fail[2] if first_fail else {"type": None, "https": bool(url and url.startswith("https://"))})
         status = "caida"
         error = result.get("error") if first_fail else ("Radio Browser no la encuentra" if not rb_errors else "Radio Browser no responde")
 
     kind = result.get("type")
     if status == "caida" and not kind and url and url == prev.get("url"):
         kind = prev.get("type")
+    https = bool(url and url.startswith("https://") and result.get("https", True))
+    if status == "ok":
+        reason = None
+    elif url and not https:
+        reason = "http"
+    elif str(error or "").startswith("HTTP 451"):
+        reason = "geo"
+    else:
+        reason = "down"
     homepage = cfg.get("home") or (best or {}).get("homepage") or prev.get("homepage") or None
+    logo, logo_from = _pick_logo(cfg, best, prev, fetch, logo_get)
     return {"id": cfg["id"], "name": cfg["name"], "country": cfg["country"], "city": cfg["city"],
-            "url": url, "type": kind, "https": bool(url and url.startswith("https://") and result.get("https", True)),
-            "status": status, "checked": iso_z(now), "error": error,
-            "logo": _pick_logo(cfg, best, prev, fetch, logo_check), "homepage": homepage,
+            "url": url, "type": kind, "https": https, "cors": result.get("cors") if kind == "hls" else None,
+            "status": status, "reason": reason, "checked": iso_z(now), "error": error,
+            "logo": logo, "logo_from": logo_from, "homepage": homepage,
             "stationuuid": (best or {}).get("stationuuid") or prev.get("stationuuid"), "source": source}
 
 
-def build(tab: dict, now, root: Path, fetch=fetch_bytes, check=check_stream, logo_check=check_logo) -> dict:
+def _safe_station(cfg: dict, now, search, check, logo_get, fetch, previous: dict, rb_errors: list) -> dict:
+    """A bug or a strange answer while checking one station must never stop the others: keep it as down."""
+    try:
+        return _station(cfg, now, search, check, logo_get, fetch, previous, rb_errors)
+    except Exception as exc:  # noqa: BLE001
+        prev = previous.get(cfg["id"], {})
+        url = cfg["url"] or prev.get("url")
+        return {"id": cfg["id"], "name": cfg["name"], "country": cfg["country"], "city": cfg["city"],
+                "url": url, "type": prev.get("type"), "https": bool(url and url.startswith("https://")),
+                "cors": prev.get("cors"), "status": "caida", "reason": "down", "checked": iso_z(now),
+                "error": f"error interno al comprobarla ({type(exc).__name__})", "logo": prev.get("logo"),
+                "logo_from": prev.get("logo_from"), "homepage": cfg.get("home") or prev.get("homepage"),
+                "stationuuid": prev.get("stationuuid"), "source": "fija" if cfg["url"] else "anterior"}
+
+
+def build(tab: dict, now, root: Path, fetch=fetch_bytes, check=check_stream, logo_get=download_logo) -> dict:
     root = Path(root)
     stations = load_config(root / "modules" / "radio" / CONFIG_NAME)
     previous = _previous(root / "data" / "radio.json")
     search, rb_errors = radio_browser(fetch), []
 
     with ThreadPoolExecutor(max_workers=min(WORKERS, len(stations))) as pool:
-        out = list(pool.map(lambda cfg: _station(cfg, now, search, check, logo_check, fetch, previous, rb_errors), stations))
+        out = list(pool.map(lambda cfg: _safe_station(cfg, now, search, check, logo_get, fetch, previous, rb_errors), stations))
 
     countries = []
     for code in dict.fromkeys(s["country"] for s in out):

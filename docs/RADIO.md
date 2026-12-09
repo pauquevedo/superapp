@@ -4,7 +4,9 @@ La pestaña 📻 Radio reproduce emisoras de España y Alemania en directo. La l
 
 **`modules/radio/stations.config.json`**: una emisora por línea.
 
-Cada lunes a las 04:37 UTC (05:37 en Berlín en invierno), un job comprueba que cada emisora suena por https y actualiza `data/radio.json`, que es lo que lee la web. También se puede lanzar a mano (ver abajo). Sin IA, sin claves y sin coste.
+Una vez por semana (los lunes a las 04:37 UTC, o el primer día en que la última comprobación tenga más de 6 días), un job comprueba que cada emisora suena por https y actualiza `data/radio.json`, que es lo que lee la web. También se puede lanzar a mano (ver abajo). Sin IA, sin claves y sin coste.
+
+Los logos se copian, en pequeño, dentro de `data/radio.json`. Así la web no llama a las webs de las emisoras: solo se conecta al audio cuando pulsas una.
 
 ## Qué lleva cada línea
 
@@ -63,11 +65,10 @@ Lo más sencillo es poner solo los cuatro obligatorios: el job busca el stream y
 
 | Dónde | Causa más probable | Qué hacer |
 |---|---|---|
-| Paso **"tests"** | El archivo no es JSON válido: casi siempre una coma de más o de menos | Abre el paso: dice la línea. Corrige la coma y vuelve a guardar |
-| Paso **"tests"** | Una `url`, `home` o `logo` que no empieza por `https://` | Pon la dirección https o quita ese campo |
-| Paso **"pestaña radio"** | Radio Browser no responde ese día | No hace falta nada: la web sigue con la lista anterior. Vuelve a lanzarlo más tarde |
+| Paso **"pestaña radio"** | El archivo no es JSON válido: casi siempre una coma de más o de menos | Arriba del todo sale el aviso con la línea. Corrige la coma y vuelve a guardar |
+| Paso **"pestaña radio"** | Una `url`, `home` o `logo` que no empieza por `https://`, o falta un campo | El aviso dice qué emisora y qué falta |
 
-Mientras haya una cruz roja, la web no cambia: sigue con la última lista buena.
+Un error en la lista solo afecta a la Radio: la web sigue con la última lista buena y las demás pestañas se actualizan igual. Si Radio Browser no responde un día, no pasa nada: se usan las URLs fijas y lo de la semana anterior.
 
 ## Qué ves en la web
 
@@ -76,8 +77,9 @@ Mientras haya una cruz roja, la web no cambia: sigue con la última lista buena.
 | ● En directo | Está sonando |
 | Cargando… | Conectando con la emisora |
 | En pausa | Pausada. Al seguir, si han pasado más de 30 s, vuelve al directo |
-| No disponible ahora | El último lunes no sonó. Puedes tocarla igual, por si ha vuelto |
-| No disponible, prueba otra | Lo que intentabas escuchar no ha arrancado en 15 s |
+| No disponible ahora | En la última comprobación no sonó. Puedes tocarla igual, por si ha vuelto |
+| Bloqueada fuera de su país | La emisora solo emite para su país (respuesta "HTTP 451") |
+| No disponible, prueba otra | No ha arrancado en 15 s, o se ha cortado y no ha vuelto tras 3 intentos |
 | Sin https: no suena aquí | La emisora solo emite sin cifrar, y una web https no puede reproducirla |
 
 La app recuerda la última emisora y el volumen, pero nunca empieza a sonar sola.
@@ -85,6 +87,7 @@ La app recuerda la última emisora y el volumen, pero nunca empieza a sonar sola
 ## Lo que hay que saber
 
 - **Título de la canción:** no sale. Los servidores de estas emisoras no dejan que un navegador lea el título del stream, así que solo se ve el nombre de la emisora.
-- **Europa FM y Kiss FM:** sus streams oficiales solo funcionan desde España. Desde los servidores de GitHub salen como "No disponible ahora". Desde Alemania puede que tampoco suenen.
+- **Europa FM:** su stream oficial solo funciona desde España (responde "HTTP 451"). Desde los servidores de GitHub sale como "No disponible ahora", y desde Alemania probablemente tampoco suene.
+- **Si se corta** (cambio de red, fallo del servidor), la radio vuelve a conectar sola hasta 3 veces antes de avisar.
 - **Emisoras con HLS** (COPE, Cadena 100, Rock FM): en Chrome de PC y en Firefox se usan con hls.js, que va dentro del repo (`assets/vendor/`, licencia Apache 2.0). En Safari y en Android, el navegador las reproduce solo.
 - **Podcasts:** previstos para una fase 2, todavía sin construir (ver `docs/ESTADO.md`).

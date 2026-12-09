@@ -135,7 +135,7 @@ Resultados y calendario de LaLiga: football-data.org, con clave gratuita (pendie
 | Flumotion | COPE, Cadena 100, Rock FM (HLS), esRadio (mp3) |
 | Otros oficiales | Catalunya Ràdio (CCMA), Klassik Radio, Kiss FM (cires21), Europa FM (Atresmedia, HLS) |
 
-Catálogo y logos: Radio Browser (de1, nl1, at1), sin clave. Bloqueadas fuera de España: Europa FM (HTTP 451 y 403) y Kiss FM (corta la conexión). Descartadas: copias no oficiales de Radio Browser (mirrors), los mp3 de COPE, Cadena 100 y Rock FM (rechazan a veces la conexión segura) y la ruta `rbb/radio3` (404; radio3 sigue en la de rbbKultur).
+Catálogo y logos: Radio Browser (de1, nl1, at1), sin clave. Bloqueada fuera de España: Europa FM (HTTP 451 y 403). Kiss FM cortaba la conexión desde la sesión de Claude, pero desde GitHub suena. Descartadas: copias no oficiales de Radio Browser (mirrors), los mp3 de COPE, Cadena 100 y Rock FM (rechazan a veces la conexión segura) y la ruta `rbb/radio3` (404; radio3 sigue en la de rbbKultur).
 
 ## Hoy (en uso, `modules/hoy/`)
 

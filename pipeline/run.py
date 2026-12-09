@@ -68,8 +68,12 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--root", default=".")
     parser.add_argument("--out", default="data")
     args = parser.parse_args(argv)
-    path = run_tab(args.tab, root=Path(args.root), out_dir=Path(args.out), now=datetime.now(timezone.utc),
-                   fetch=default_fetch)
+    try:
+        path = run_tab(args.tab, root=Path(args.root), out_dir=Path(args.out), now=datetime.now(timezone.utc),
+                       fetch=default_fetch)
+    except ValueError as exc:  # a config the owner edited by hand: say what to fix, without a traceback
+        print(f"::error title={args.tab}::{exc}")
+        return 1
     doc = json.loads(path.read_text(encoding="utf-8"))
     count = len(doc.get("highlights", [])) + len(doc.get("items", []))
     stations = doc.get("stations") or []

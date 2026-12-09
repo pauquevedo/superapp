@@ -10,7 +10,8 @@ Kinds:
     python -m pipeline.registry build-list  # JSON list of every tab with published data
     python -m pipeline.registry build-list --for daily  # the same without tabs refreshed weekly (Radio)
 
-A tab may say "refresh": "weekly": the daily job then builds it only on Mondays and on "Run workflow".
+A tab may say "refresh": "weekly": the daily job then builds it on Mondays, on "Run workflow", and on any day its
+last check is more than WEEKLY_MAX_AGE old (GitHub sometimes skips a scheduled run).
 """
 from __future__ import annotations
 
@@ -19,12 +20,14 @@ import json
 import re
 import sys
 from collections import Counter
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from .news import load_module_config
 
 KINDS = {"news", "data", "external", "soon"}
 REFRESH = {"daily", "weekly"}
+WEEKLY_MAX_AGE = timedelta(days=6)
 PUBLISHED_KINDS = {"news", "data"}
 REQUIRED = ("id", "name", "icon", "order", "visibility", "kind")
 ID_PATTERN = re.compile(r"^[a-z0-9][a-z0-9-]*$")
@@ -80,10 +83,22 @@ def validate(tabs: list[dict], root: Path) -> list[str]:
     return errors
 
 
-def build_list(tabs: list[dict], when: str = "all") -> list[str]:
-    """Public tabs with data. when="daily" leaves out the tabs refreshed weekly."""
+def _weekly_due(root: Path | None, tab_id: str, now: datetime | None) -> bool:
+    """A weekly tab is due when its data is missing, unreadable or last checked more than WEEKLY_MAX_AGE ago."""
+    if root is None:
+        return False
+    try:
+        doc = json.loads((Path(root) / "data" / f"{tab_id}.json").read_text(encoding="utf-8"))
+        checked = datetime.fromisoformat(str(doc.get("checked") or doc.get("generated")).replace("Z", "+00:00"))
+    except (OSError, ValueError, TypeError, AttributeError):
+        return True
+    return (now or datetime.now(timezone.utc)) - checked > WEEKLY_MAX_AGE
+
+
+def build_list(tabs: list[dict], when: str = "all", root: Path | None = None, now: datetime | None = None) -> list[str]:
+    """Public tabs with data. when="daily" leaves out the weekly tabs, unless their last check is too old."""
     return [t["id"] for t in tabs if t.get("kind") in PUBLISHED_KINDS and t.get("visibility") == "public"
-            and (when == "all" or t.get("refresh", "daily") == "daily")]
+            and (when == "all" or t.get("refresh", "daily") == "daily" or _weekly_due(root, t["id"], now))]
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -107,7 +122,7 @@ def main(argv: list[str] | None = None) -> int:
     if errors:
         print("\n".join(errors), file=sys.stderr)
         return 1
-    print(json.dumps(build_list(tabs, args.when)))
+    print(json.dumps(build_list(tabs, args.when, root=root)))
     return 0
 
 

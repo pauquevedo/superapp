@@ -2,7 +2,8 @@
 #
 # - Cada día a las 04:37 UTC (05:37 en Berlín en invierno, 06:37 en verano) y con "Run workflow":
 #   tests -> un job por pestaña con datos -> commit de data/*.json -> publicar en Pages.
-#   Las pestañas con "refresh": "weekly" en tabs.json (Radio) solo se generan los lunes y con "Run workflow".
+#   Las pestañas con "refresh": "weekly" en tabs.json (Radio) se generan los lunes, con "Run workflow"
+#   y cualquier día en que su última comprobación tenga más de 6 días.
 # - En cada pull request: tests y una prueba real de cada pestaña, sin guardar nada.
 # - En cada push a main (por ejemplo, al aprobar un PR): tests y publicar en Pages.
 #
@@ -45,8 +46,8 @@ jobs:
         name: Pestañas que tocan hoy
         env:
           EVENT: ${{ github.event_name }}
-        # La pasada diaria deja fuera las pestañas semanales (Radio) salvo los lunes.
-        # "Run workflow" y los PR generan todas.
+        # La pasada diaria deja fuera las pestañas semanales (Radio) salvo los lunes o si su última
+        # comprobación tiene más de 6 días. "Run workflow" y los PR generan todas.
         run: |
           WHEN=all
           if [ "$EVENT" = "schedule" ] && [ "$(date -u +%u)" != "1" ]; then WHEN=daily; fi

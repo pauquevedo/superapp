@@ -28,13 +28,13 @@ def test_page_only_fetches_its_own_data_and_never_calls_an_ai():
         assert needle not in h.lower()
 
 
-def test_other_sites_are_reached_only_over_https_and_only_for_audio_logos_and_hls_lists():
+def test_other_sites_are_reached_only_over_https_and_only_for_audio_and_hls_lists():
     policy = {d.split()[0]: d.split()[1:] for d in csp().split(";") if d.strip()}
     assert policy["script-src"] == ["'self'", "'unsafe-inline'"]  # no code from other sites
     assert policy["default-src"] == ["'self'"]
     assert policy["media-src"] == ["'self'", "https:", "blob:"]   # radio streams; blob: is how hls.js feeds the player
     assert policy["connect-src"] == ["'self'", "https:"]          # HLS playlists for hls.js
-    assert policy["img-src"] == ["'self'", "data:", "https:"]     # station logos
+    assert policy["img-src"] == ["'self'", "data:"]               # station logos travel inside radio.json
     assert "http:" not in csp()
 
 

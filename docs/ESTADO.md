@@ -11,13 +11,14 @@ Pestaña 📻 Radio justo después de Hoy, pública. Cómo se usa y cómo se cam
 | Pieza | Estado |
 |---|---|
 | Lista | `modules/radio/stations.config.json`: 28 emisoras (14 de España y 14 de Alemania), una por línea, todas con su URL oficial https y 11 con su web oficial para el logo |
-| Job | `modules/radio/build.py`: busca en Radio Browser (de1, con nl1 y at1 de respaldo), usa la URL fija, comprueba que cada stream suena por https (hasta 3 intentos) y escribe `data/radio.json`. Las caídas se marcan, nunca se borran. Corre los lunes y con "Run workflow" (`"refresh": "weekly"` en `tabs.json`) |
-| Reproductor | Rejilla con logo, nombre y ciudad; barra abajo con anterior, play/pausa, siguiente y volumen; mini-barra en las demás pestañas (el audio sigue sonando); controles en la pantalla de bloqueo (Media Session); recuerda la última emisora y el volumen y nunca arranca sola |
+| Job | `modules/radio/build.py`: busca en Radio Browser (de1, nl1 y at1), usa la URL fija, comprueba que cada stream suena por https (hasta 3 intentos) y escribe `data/radio.json` con los logos dentro (WebP de 128 px; nunca SVG). Las caídas se marcan con su motivo (país, sin https, caída) y nunca se borran; un fallo en una emisora no para las demás. Corre los lunes, con "Run workflow" y si la última comprobación tiene más de 6 días (`"refresh": "weekly"` en `tabs.json`) |
+| Reproductor | Rejilla con logo, nombre y ciudad; barra abajo con anterior, play/pausa, siguiente y volumen; mini-barra en las demás pestañas (el audio sigue sonando); controles en la pantalla de bloqueo (Media Session); recuerda la última emisora y el volumen y nunca arranca sola. Si se corta, reconecta solo hasta 3 veces |
 | HLS | hls.js 1.7.5 (versión light, Apache 2.0) en `assets/vendor/`, solo se carga si el navegador no reproduce HLS por sí mismo |
-| Seguridad | La página puede pedir a otras webs solo por https, y solo audio, logos y listas HLS. El código y los datos siguen saliendo de la propia web |
-| Pruebas | 139 tests en verde. En Chrome, 33 comprobaciones con audio real: suena, sigue al cambiar de pestaña, mini-barra, pausa, siguiente, parar, HLS con y sin hls.js, recuerda emisora y volumen, sin errores; capturas a 344, 390, 884 y 1440 px, en claro y oscuro |
+| Seguridad | La página solo pide a otras webs el audio y, con hls.js, sus listas HLS, siempre por https. Código, datos y logos salen de la propia web |
+| Pruebas | 154 tests en verde. En Chrome, 33 comprobaciones con audio real (suena, sigue al cambiar de pestaña, mini-barra, pausa, siguiente, parar, HLS con y sin hls.js, recuerda emisora y volumen) y 13 más de la revisión (pausa mientras carga, reconexión tras un corte simulado, lista vacía, sin peticiones externas); capturas a 344, 390, 884 y 1440 px, en claro y oscuro |
+| Revisión QA independiente | 14 observaciones, todas atendidas. La importante: las pruebas exigían 28 emisoras, así que añadir una habría parado todas las pestañas; ahora un error en la lista solo afecta a la Radio. La única que queda abierta es la decisión 8 |
 
-Comprobación del 9 de diciembre: suenan 26 de 28 (España 12 de 14, Alemania 14 de 14). Europa FM (HTTP 451) y Kiss FM (corta la conexión) solo emiten para España.
+Comprobación del 9 de diciembre desde GitHub (donde corre el job semanal): suenan 27 de 28 (España 13 de 14, Alemania 14 de 14). Europa FM solo emite para España (HTTP 451). Desde la sesión de Claude, además, Kiss FM cortaba la conexión; desde GitHub suena.
 
 ## Hecho: pestaña Hoy (rama `f4-hoy`)
 
@@ -99,8 +100,9 @@ Cómo elige los destacados sin IA: peso de la fuente × antigüedad (cada 12 h v
 3. **Resultados de LaLiga**: football-data.org pide una clave gratuita. Deporte ya tiene noticias; la tabla y los partidos esperan a esa clave.
 4. **Finanzas**: cuando el radar publique su web, se añade `embed_url` en `tabs.json` y se verá dentro de la pestaña.
 5. **Hora del job**: 04:37 UTC (05:37 en Berlín en invierno, 06:37 en verano). ¿Quieres una segunda pasada por la tarde?
-6. **Europa FM y Kiss FM**: sus streams oficiales están bloqueados fuera de España. Hay copias no oficiales en Radio Browser; no se usan. ¿Las cambiamos por otras emisoras (por ejemplo Cadena Dial o Melodía FM) o se quedan por si suenan desde Alemania?
+6. **Europa FM**: su stream oficial está bloqueado fuera de España. Hay copias no oficiales en Radio Browser; no se usan. ¿La cambiamos por otra emisora (por ejemplo Cadena Dial o Melodía FM) o se queda por si suena desde Alemania?
 7. **Logos de RTVE**: RNE, Radio 3 y Radio Clásica usan el favicon de rtve.es, que se ve algo borroso. RTVE no publica un icono mejor; se podría poner uno a mano con `logo`.
+8. **Seguridad antes del Calendario (F3)**: para hls.js la página puede pedir datos a cualquier web https (`connect-src https:`). Hoy no guarda nada privado, así que es aceptable; antes de meter el login de Google conviene cerrarlo (por ejemplo, quitar hls.js si solo hace falta en Firefox).
 
 ## A tener en cuenta (de la revisión QA del 9 de diciembre)
 
