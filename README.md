@@ -20,7 +20,7 @@ En el navegador: index.html lee tabs.json y data/<pestaña>.json. Nunca llama a 
 - **Actualizar** solo vuelve a leer los JSON ya publicados. No gasta nada.
 - Cada titular lleva titular, fuente, hora y enlace. Nunca el texto del artículo. Máximo 10 por pestaña, 3 destacados arriba.
 - Si una fuente falla, la pestaña sale con las demás y lo avisa. Si fallan todas, se quedan los titulares anteriores marcados como antiguos.
-- La app guarda en el dispositivo lo último que leyó, así que abre al instante y también sin conexión.
+- La app guarda en el dispositivo lo último que leyó: lo enseña al instante mientras carga lo nuevo, y si los datos no se pueden leer (red mala, GitHub caído) se queda con eso y lo avisa. Abrir la app sin ninguna conexión necesitará un service worker (previsto en F4).
 
 ## Qué hay en el repo
 

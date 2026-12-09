@@ -28,7 +28,7 @@ Cómo elige los destacados sin IA: peso de la fuente × antigüedad (cada 12 h v
 | F1 | Política (España y Alemania), Juegos, Gaming pro, SDKs, Madrid, España y Deporte, clonando la plantilla de AdTech | Fuentes ya verificadas en `docs/FUENTES.md` |
 | F2 | Resumen diario de 3 líneas por pestaña con un modelo barato, etiquetado como IA | Antes: coste estimado y tu sí |
 | F3 | Calendario (login de Google en el navegador, sin publicar nada) y Cerca de mí | Necesita crear un ID de cliente OAuth en Google Cloud |
-| F4 | Pestaña Hoy y pulido para el Fold | |
+| F4 | Pestaña Hoy y pulido para el Fold | Incluye un service worker para abrir la app sin ninguna conexión y poder añadirla a la pantalla de inicio. Hoy, si los datos no cargan, enseña lo último guardado y lo avisa |
 
 ## Decisiones tomadas (8 y 9 de diciembre)
 
