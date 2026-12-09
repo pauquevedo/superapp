@@ -1,0 +1,178 @@
+{
+ "schema_version": "1.0",
+ "tab": "gaming-pro",
+ "title": "Gaming profesional",
+ "description": "Negocio, móvil, monetización y desarrollo de juegos",
+ "generated": "2026-12-09T18:07:12Z",
+ "checked": "2026-12-09T18:07:12Z",
+ "status": "ok",
+ "sources": [
+  {
+   "id": "gamesindustry",
+   "name": "GamesIndustry.biz",
+   "home": "https://www.gamesindustry.biz/",
+   "status": "ok",
+   "items": 100,
+   "newest": "2026-12-09T14:20:20Z",
+   "error": null
+  },
+  {
+   "id": "pocketgamer",
+   "name": "PocketGamer.biz",
+   "home": "https://www.pocketgamer.biz/",
+   "status": "ok",
+   "items": 50,
+   "newest": "2026-12-09T15:50:00Z",
+   "error": null
+  },
+  {
+   "id": "mobilegamer",
+   "name": "MobileGamer.biz",
+   "home": "https://mobilegamer.biz/",
+   "status": "ok",
+   "items": 10,
+   "newest": "2026-12-09T14:45:15Z",
+   "error": null
+  },
+  {
+   "id": "gamedeveloper",
+   "name": "Game Developer",
+   "home": "https://www.gamedeveloper.com/",
+   "status": "ok",
+   "items": 50,
+   "newest": "2026-12-09T15:29:36Z",
+   "error": null
+  },
+  {
+   "id": "gamesbeat",
+   "name": "GamesBeat",
+   "home": "https://gamesbeat.com/",
+   "status": "ok",
+   "items": 10,
+   "newest": "2026-12-09T15:48:25Z",
+   "error": null
+  },
+  {
+   "id": "naavik",
+   "name": "Naavik",
+   "home": "https://naavik.co/",
+   "status": "ok",
+   "items": 10,
+   "newest": "2026-12-08T13:14:49Z",
+   "error": null
+  },
+  {
+   "id": "deconstructor",
+   "name": "Deconstructor of Fun",
+   "home": "https://www.deconstructoroffun.com/",
+   "status": "ok",
+   "items": 100,
+   "newest": "2026-12-09T15:17:29Z",
+   "error": null
+  },
+  {
+   "id": "80lv",
+   "name": "80 Level",
+   "home": "https://80.lv/",
+   "status": "ok",
+   "items": 10,
+   "newest": "2026-12-09T17:55:00Z",
+   "error": null
+  }
+ ],
+ "highlights": [
+  {
+   "id": "6336659e6df5",
+   "title": "Dressmaker Is a Glass of Water in Hell",
+   "url": "https://www.deconstructoroffun.com/blog/dressmaker-is-a-glass-of-water-in-hell",
+   "source": "Deconstructor of Fun",
+   "source_id": "deconstructor",
+   "published": "2026-12-09T15:17:29Z",
+   "also": []
+  },
+  {
+   "id": "c35760092097",
+   "title": "December 2026's Collabs Corner: Drake in Fortnite, Zynga's conservation, Angry Birds prepares for movie, and more",
+   "url": "https://www.pocketgamer.biz/december-2026-collabs-corner/",
+   "source": "PocketGamer.biz",
+   "source_id": "pocketgamer",
+   "published": "2026-12-09T14:55:00Z",
+   "also": []
+  },
+  {
+   "id": "81c7f22b776f",
+   "title": "Data digest: Drake’s Fortnite gig, Hoyoverse and hybridcasual stats, Meta’s ad window, more",
+   "url": "https://mobilegamer.biz/data-digest-drakes-fortnite-gig-hoyoverse-and-hybridcasual-stats-metas-ad-window-more/",
+   "source": "MobileGamer.biz",
+   "source_id": "mobilegamer",
+   "published": "2026-12-09T10:51:59Z",
+   "also": []
+  }
+ ],
+ "items": [
+  {
+   "id": "cacc8fce773f",
+   "title": "From screen time to play time: How BBC Studios, StoryToys and Nex get families playing together",
+   "url": "https://www.pocketgamer.biz/screen-time-to-play-time-bbc-studios-storytoys-nex-family-play/",
+   "source": "PocketGamer.biz",
+   "source_id": "pocketgamer",
+   "published": "2026-12-09T15:50:00Z",
+   "also": []
+  },
+  {
+   "id": "1544641533c2",
+   "title": "Report: Saudi Arabia’s PIF may announce deal to merge EA and Savvy Games Group in coming weeks",
+   "url": "https://www.pocketgamer.biz/report-saudi-arabias-pif-may-announce-deal-to-merge-ea-and-savvy-games-group-in-coming-weeks/",
+   "source": "PocketGamer.biz",
+   "source_id": "pocketgamer",
+   "published": "2026-12-09T15:49:00Z",
+   "also": []
+  },
+  {
+   "id": "df9e8e98529f",
+   "title": "Game companies can’t stop the flood of dodgy retro handhelds sold through Amazon",
+   "url": "https://mobilegamer.biz/game-companies-cant-stop-the-flood-of-dodgy-retro-handhelds-sold-through-amazon/",
+   "source": "MobileGamer.biz",
+   "source_id": "mobilegamer",
+   "published": "2026-12-09T14:45:15Z",
+   "also": []
+  },
+  {
+   "id": "c0bdb880d0d2",
+   "title": "Watercolor roguelike Talaka coming to Steam and Consoles in January 2027",
+   "url": "https://gamesbeat.com/watercolor-roguelike-talaka-coming-to-steam-and-consoles-in-january-2027/",
+   "source": "GamesBeat",
+   "source_id": "gamesbeat",
+   "published": "2026-12-09T14:31:56Z",
+   "also": []
+  },
+  {
+   "id": "3fcf8f4726f6",
+   "title": "Sony issues deadline for publishers to order discs for new PlayStation games",
+   "url": "https://www.gamesindustry.biz/sony-issues-deadline-for-publishers-to-order-discs-for-new-playstation-games",
+   "source": "GamesIndustry.biz",
+   "source_id": "gamesindustry",
+   "published": "2026-12-09T14:20:20Z",
+   "also": []
+  },
+  {
+   "id": "7cad1ff48bae",
+   "title": "Voting closes in our 2026 community awards THIS FRIDAY",
+   "url": "https://mobilegamer.biz/nominate-your-work-heroes-in-our-2026-community-awards/",
+   "source": "MobileGamer.biz",
+   "source_id": "mobilegamer",
+   "published": "2026-12-09T13:00:00Z",
+   "also": []
+  },
+  {
+   "id": "dcd82679a03a",
+   "title": "\"The market hasn't disappeared; it's become more selective\" – the signs of hope in games recruitment",
+   "url": "https://www.gamesindustry.biz/the-market-hasnt-disappeared-its-become-more-selective-the-signs-of-hope-in-games-recruitment-1",
+   "source": "GamesIndustry.biz",
+   "source_id": "gamesindustry",
+   "published": "2026-12-09T10:57:30Z",
+   "also": []
+  }
+ ],
+ "summary": null
+}

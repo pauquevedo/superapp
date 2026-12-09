@@ -1,0 +1,33 @@
+# Pestaña Deporte: Real Madrid y LaLiga, tenis, MotoGP y esports.
+# Fuentes verificadas el 8-9 de diciembre de 2026 (ver docs/FUENTES.md).
+# Para añadir una fuente, copia un bloque de "sources" y cambia id, name, url y home.
+# weight: importancia de 0 a 1. filter: true = solo entran sus titulares con alguna palabra de filter_keywords.
+
+id: deporte
+title: Deporte
+description: Real Madrid y LaLiga, tenis, MotoGP y esports
+
+max_items: 10
+highlights: 3
+max_per_source: 2      # 11 fuentes de 4 deportes: así salen todos
+max_age_hours: 36
+fallback_age_hours: 168
+half_life_hours: 12
+
+boost_keywords: [real madrid, madrid, bernabéu, mbappé, vinícius, laliga, champions, alcaraz, tenis, motogp, márquez,
+                 gran premio, esports]
+
+# Para AS fútbol (todo el fútbol): solo Real Madrid, LaLiga y Champions.
+filter_keywords: [real madrid, madrid, bernabéu, laliga, la liga, liga ea sports, champions, selección]
+
+sources:
+  - {id: marca-rm, name: Marca, url: "https://e00-marca.uecdn.es/rss/futbol/real-madrid.xml", home: "https://www.marca.com/futbol/real-madrid.html", weight: 1.0}
+  - {id: md-rm, name: Mundo Deportivo, url: "https://www.mundodeportivo.com/rss/futbol/real-madrid.xml", home: "https://www.mundodeportivo.com/futbol/real-madrid", weight: 0.8}
+  - {id: as-futbol, name: AS, url: "https://feeds.as.com/mrss-s/pages/as/site/as.com/section/futbol/portada", home: "https://as.com/futbol/", weight: 0.9, filter: true}
+  - {id: as-tenis, name: AS Tenis, url: "https://feeds.as.com/mrss-s/pages/as/site/as.com/section/tenis/portada", home: "https://as.com/tenis/", weight: 0.9}
+  - {id: marca-motogp, name: Marca MotoGP, url: "https://www.marca.com/rss/motor/motogp.xml", home: "https://www.marca.com/motor/motogp.html", weight: 0.9}
+  - {id: motorsport, name: Motorsport.com, url: "https://www.motorsport.com/rss/motogp/news/", home: "https://www.motorsport.com/motogp/", weight: 0.8}
+  - {id: crash, name: Crash.net, url: "https://www.crash.net/rss/motogp", home: "https://www.crash.net/motogp", weight: 0.6}
+  - {id: marca-esports, name: Marca Esports, url: "https://www.marca.com/rss/esports.xml", home: "https://www.marca.com/esports.html", weight: 0.8}
+  - {id: esportsinsider, name: Esports Insider, url: "https://esportsinsider.com/feed", home: "https://esportsinsider.com/", weight: 0.7}
+  - {id: hltv, name: HLTV, url: "https://www.hltv.org/rss/news", home: "https://www.hltv.org/", weight: 0.5}

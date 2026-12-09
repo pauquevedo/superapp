@@ -1,0 +1,169 @@
+{
+ "schema_version": "1.0",
+ "tab": "madrid",
+ "title": "Noticias de Madrid",
+ "description": "Ciudad y Comunidad de Madrid",
+ "generated": "2026-12-09T18:07:07Z",
+ "checked": "2026-12-09T18:07:07Z",
+ "status": "ok",
+ "sources": [
+  {
+   "id": "telemadrid",
+   "name": "Telemadrid",
+   "home": "https://www.telemadrid.es/",
+   "status": "ok",
+   "items": 28,
+   "newest": "2026-12-09T17:47:54Z",
+   "error": null
+  },
+  {
+   "id": "elpais",
+   "name": "El País Madrid",
+   "home": "https://elpais.com/espana/madrid/",
+   "status": "ok",
+   "items": 33,
+   "newest": "2026-12-09T16:42:03Z",
+   "error": null
+  },
+  {
+   "id": "elmundo",
+   "name": "El Mundo Madrid",
+   "home": "https://www.elmundo.es/madrid.html",
+   "status": "ok",
+   "items": 47,
+   "newest": "2026-12-09T16:01:55Z",
+   "error": null
+  },
+  {
+   "id": "abc",
+   "name": "ABC Madrid",
+   "home": "https://www.abc.es/espana/madrid/",
+   "status": "ok",
+   "items": 25,
+   "newest": "2026-12-09T17:49:16Z",
+   "error": null
+  },
+  {
+   "id": "eldiario",
+   "name": "elDiario.es Madrid",
+   "home": "https://www.eldiario.es/madrid/",
+   "status": "ok",
+   "items": 64,
+   "newest": "2026-12-09T18:00:26Z",
+   "error": null
+  },
+  {
+   "id": "europapress",
+   "name": "Europa Press Madrid",
+   "home": "https://www.europapress.es/madrid/",
+   "status": "ok",
+   "items": 10,
+   "newest": "2026-12-09T17:08:29Z",
+   "error": null
+  },
+  {
+   "id": "20minutos",
+   "name": "20minutos Madrid",
+   "home": "https://www.20minutos.es/madrid/",
+   "status": "ok",
+   "items": 48,
+   "newest": "2026-12-09T17:32:29Z",
+   "error": null
+  }
+ ],
+ "highlights": [
+  {
+   "id": "26d395585cd4",
+   "title": "El Ayuntamiento de Madrid propone instalar una cruz de casi 700.000 euros frente al Bernabéu en recuerdo a la visita del Papa",
+   "url": "https://elpais.com/espana/madrid/2026-12-09/el-ayuntamiento-de-madrid-propone-instalar-una-cruz-de-casi-700000-euros-frente-al-bernabeu-en-recuerdo-a-la-visita-del-papa.html",
+   "source": "El País Madrid",
+   "source_id": "elpais",
+   "published": "2026-12-09T16:31:53Z",
+   "also": []
+  },
+  {
+   "id": "3a4eabce46a9",
+   "title": "El Ejecutivo de Ayuso denuncia los «excesos» del Gobierno en funciones: «Sigue el reparto de menas»",
+   "url": "https://www.abc.es/espana/madrid/ejecutivo-ayuso-denuncia-excesos-gobierno-funciones-sigue-20261209115754-nt.html",
+   "source": "ABC Madrid",
+   "source_id": "abc",
+   "published": "2026-12-09T17:24:56Z",
+   "also": []
+  },
+  {
+   "id": "33cea119ecf9",
+   "title": "Almeida quiere instalar una cruz católica gigante en La Castellana, en la que gastará más de 700.000 euros de dinero público",
+   "url": "https://www.eldiario.es/madrid/somos/almeida-quiere-instalar-cruz-catolica-gigante-castellana-gastara-700-000-euros-dinero-publico_1_13724309.html",
+   "source": "elDiario.es Madrid",
+   "source_id": "eldiario",
+   "published": "2026-12-09T16:17:56Z",
+   "also": []
+  }
+ ],
+ "items": [
+  {
+   "id": "be13eed0f876",
+   "title": "Aumenta un 20% el número de personas sin hogar en Madrid: tener ingresos ya no libra a la mayoría de dormir al raso",
+   "url": "https://www.eldiario.es/madrid/somos/aumenta-20-numero-personas-hogar-madrid-ingresos-no-libra-mayoria-dormir-raso_1_13724880.html",
+   "source": "elDiario.es Madrid",
+   "source_id": "eldiario",
+   "published": "2026-12-09T18:00:26Z",
+   "also": []
+  },
+  {
+   "id": "d578cca37e95",
+   "title": "La Comunidad concede ayudas de hasta 10.000 euros para retirar arizónicas y prevenir incendios",
+   "url": "https://www.telemadrid.es/noticias/madrid/comunidad-concede-ayudas-10-000_1_2865695.html",
+   "source": "Telemadrid",
+   "source_id": "telemadrid",
+   "published": "2026-12-09T17:47:54Z",
+   "also": []
+  },
+  {
+   "id": "376a6db591f5",
+   "title": "Valdecarros tendrá suelo cedido por la Comunidad equivalente a 420 campos de fútbol para construir 5.000 pisos sociales",
+   "url": "https://www.20minutos.es/madrid/valdecarros-contara-con-suelo-cedido-por-comunidad-equivalente-420-campos-futbol-para-construir-5-000-pisos-sociales_7071242_0.html",
+   "source": "20minutos Madrid",
+   "source_id": "20minutos",
+   "published": "2026-12-09T17:27:32Z",
+   "also": []
+  },
+  {
+   "id": "f33725ca2c06",
+   "title": "Los madrileños beben y fuman menos que la media española y son los que menos cannabis consumen",
+   "url": "https://www.telemadrid.es/noticias/sociedad/madrilenos-beben-fuman-media-espanola_1_2865599.html",
+   "source": "Telemadrid",
+   "source_id": "telemadrid",
+   "published": "2026-12-09T17:24:18Z",
+   "also": []
+  },
+  {
+   "id": "6af7c60a7086",
+   "title": "Ayuso denuncia al delegado del Gobierno en Ceuta por el traslado de cuatro menores a Madrid",
+   "url": "https://elpais.com/espana/madrid/2026-12-09/ayuso-denuncia-al-delegado-del-gobierno-en-ceuta-por-el-traslado-de-tres-menores-a-madrid.html",
+   "source": "El País Madrid",
+   "source_id": "elpais",
+   "published": "2026-12-09T16:42:03Z",
+   "also": []
+  },
+  {
+   "id": "5261afb603f3",
+   "title": "Ayuso denuncia al delegado del Gobierno en Ceuta por los traslados de menores: cuatro ya han llegado a la región",
+   "url": "https://www.abc.es/espana/madrid/madrid-denuncia-delegado-gobierno-ceuta-delito-prevaricacion-20261209111647-nt.html",
+   "source": "ABC Madrid",
+   "source_id": "abc",
+   "published": "2026-12-09T15:58:43Z",
+   "also": []
+  },
+  {
+   "id": "2bee7171ea34",
+   "title": "Ayuso se descarta como ministra y aúpa a sus consejeros como aspirantes: \"A lo que toque. Todo por la Patria\"",
+   "url": "https://www.elmundo.es/madrid/2026/12/09/6b194c0be85ece00098b4590.html",
+   "source": "El Mundo Madrid",
+   "source_id": "elmundo",
+   "published": "2026-12-09T12:42:30Z",
+   "also": []
+  }
+ ],
+ "summary": null
+}

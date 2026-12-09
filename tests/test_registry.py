@@ -7,6 +7,7 @@ from pipeline.registry import build_list, load_tabs, main, validate
 ROOT = Path(__file__).resolve().parents[1]
 AGREED_ORDER = ["hoy", "finanzas", "politica", "juegos", "deporte", "cerca", "calendario",
                 "madrid", "espana", "adtech", "gaming-pro", "sdks"]
+F1_NEWS_TABS = ["politica", "juegos", "deporte", "madrid", "espana", "adtech", "gaming-pro", "sdks"]
 
 
 def tab(id, kind="soon", order=1, visibility="public", **extra):
@@ -116,7 +117,20 @@ def test_build_list_has_only_public_tabs_with_published_data(tmp_path):
 
 def test_cli_prints_the_build_list_as_json(capsys):
     assert main(["build-list", "--root", str(ROOT)]) == 0
-    assert json.loads(capsys.readouterr().out) == ["adtech"]
+    assert json.loads(capsys.readouterr().out) == F1_NEWS_TABS
+
+
+def test_f1_news_tabs_are_live():
+    tabs = {t["id"]: t for t in load_tabs(ROOT / "tabs.json")}
+    for tid in F1_NEWS_TABS:
+        assert tabs[tid]["kind"] == "news", tid
+        assert tabs[tid]["visibility"] == "public", tid
+
+
+def test_every_daily_tab_ships_with_data_so_the_site_is_never_empty_after_a_merge():
+    # A push to main publishes but does not fetch feeds, so data/<id>.json has to be in the repo already.
+    missing = [tid for tid in build_list(load_tabs(ROOT / "tabs.json")) if not (ROOT / "data" / f"{tid}.json").is_file()]
+    assert missing == []
 
 
 def test_cli_check_fails_on_an_invalid_registry(tmp_path, capsys):

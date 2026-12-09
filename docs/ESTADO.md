@@ -1,6 +1,22 @@
 # Estado de la Superapp
 
-Actualizado el 9 de diciembre de 2026, al cerrar F0.
+Actualizado el 9 de diciembre de 2026, al cerrar F1.
+
+Web en vivo: https://pauquevedo.github.io/superapp/ (F0 publicado el 9 de diciembre).
+
+## Hecho: F1 (rama `f1-noticias`)
+
+| Pestaña | Fuentes | Notas |
+|---|---|---|
+| Política | 10 (5 España, 5 Alemania) | Máximo 2 por fuente para que salgan los dos países |
+| España | 7 portadas | Máximo 2 por fuente |
+| Madrid | 7 secciones locales | Máximo 2 por fuente |
+| Deporte | 10 (Real Madrid/LaLiga, tenis, MotoGP, esports) | AS fútbol solo entra con Real Madrid, LaLiga o Champions. BBC tenis descartada: colaba promos que no eran deporte |
+| Juegos | 11 (español e inglés) | Ocio: lanzamientos, análisis, Switch 2, PS5, PC, Xbox |
+| Gaming pro | 8 | Industria: móvil, UA, monetización, negocio |
+| SDKs | 6 | Publican poco: mira hasta 30 días atrás |
+
+Cada pestaña sale con su `data/<id>.json` ya generado, para que la web no quede vacía al aprobar el PR (lo comprueba un test). Desde ahí, el job diario las actualiza. 76 tests en verde y revisión en Chrome a 390, 884 y 1440 px de las 8 pestañas de noticias.
 
 ## Hecho: F0 (rama `f0-shell-adtech`)
 
@@ -15,17 +31,17 @@ Actualizado el 9 de diciembre de 2026, al cerrar F0.
 
 Cómo elige los destacados sin IA: peso de la fuente × antigüedad (cada 12 h vale la mitad) × palabras clave (CTV, móvil, SDK, DSP…) × cuántas fuentes cuentan la misma historia. Los 3 destacados salen de fuentes distintas y ninguna fuente ocupa más de 3 huecos. Los medios generalistas (Ad Age, Adweek, PPC Land, TV Technology) solo entran con titulares de adtech.
 
-## Pendiente de Pau para ver la web
+## Pendiente de Pau
 
-1. Hacer público el repo: Settings → General → Danger Zone → Change visibility → Make public.
-2. Settings → Pages → Build and deployment → Source: **GitHub Actions**.
-3. Aprobar el PR de F0 (Merge pull request). Al minuto o dos, la web queda en https://pauquevedo.github.io/superapp/.
+1. Aprobar el PR de F1 (Merge pull request → Confirm merge). Al minuto o dos, la web se actualiza sola.
+2. Repo público y Pages con Source = GitHub Actions: hecho el 9 de diciembre.
 
 ## Siguiente
 
 | Fase | Qué | Nota |
 |---|---|---|
-| F1 | Política (España y Alemania), Juegos, Gaming pro, SDKs, Madrid, España y Deporte, clonando la plantilla de AdTech | Fuentes ya verificadas en `docs/FUENTES.md` |
+| Mejoras AdTech | Más peso a Smadex, competidores (Moloco, AppLovin, Unity, Liftoff, Mintegral) y CTV | Pendiente de que Pau la use unos días |
+| SDKs | Versiones publicadas de los SDKs de anuncios (releases de GitHub) | Por verificar desde Actions |
 | F2 | Resumen diario de 3 líneas por pestaña con un modelo barato, etiquetado como IA | Antes: coste estimado y tu sí |
 | F3 | Calendario (login de Google en el navegador, sin publicar nada) y Cerca de mí | Necesita crear un ID de cliente OAuth en Google Cloud |
 | F4 | Pestaña Hoy y pulido para el Fold | Incluye un service worker para abrir la app sin ninguna conexión y poder añadirla a la pantalla de inicio. Hoy, si los datos no cargan, enseña lo último guardado y lo avisa |
@@ -47,7 +63,7 @@ Cómo elige los destacados sin IA: peso de la fuente × antigüedad (cada 12 h v
 
 1. **Cerca de mí**: con Berlín y Potsdam ya no revela dónde vives. ¿Sigue privada o pasa a pública? Si pasa a pública, puede ser una pestaña de noticias normal en F1.
 2. **Hoy (F4)**: el tiempo de tu ciudad en una web pública dice dónde vives. Opciones: una ciudad genérica (Berlín), la ubicación del navegador (no se publica nada) o aceptarlo.
-3. **Resultados de LaLiga**: football-data.org pide una clave gratuita. Llega con F1.
+3. **Resultados de LaLiga**: football-data.org pide una clave gratuita. Deporte ya tiene noticias; la tabla y los partidos esperan a esa clave.
 4. **Finanzas**: cuando el radar publique su web, se añade `embed_url` en `tabs.json` y se verá dentro de la pestaña.
 5. **Hora del job**: 04:37 UTC (05:37 en Berlín en invierno, 06:37 en verano). ¿Quieres una segunda pasada por la tarde?
 

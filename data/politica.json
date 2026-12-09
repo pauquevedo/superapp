@@ -1,0 +1,196 @@
+{
+ "schema_version": "1.0",
+ "tab": "politica",
+ "title": "Política de España y Alemania",
+ "description": "Gobierno, parlamentos y partidos en España y Alemania",
+ "generated": "2026-12-09T18:07:05Z",
+ "checked": "2026-12-09T18:07:05Z",
+ "status": "ok",
+ "sources": [
+  {
+   "id": "elpais",
+   "name": "El País",
+   "home": "https://elpais.com/espana/",
+   "status": "ok",
+   "items": 19,
+   "newest": "2026-12-09T12:31:47Z",
+   "error": null
+  },
+  {
+   "id": "elmundo",
+   "name": "El Mundo",
+   "home": "https://www.elmundo.es/espana.html",
+   "status": "ok",
+   "items": 53,
+   "newest": "2026-12-09T17:40:58Z",
+   "error": null
+  },
+  {
+   "id": "abc",
+   "name": "ABC",
+   "home": "https://www.abc.es/espana/",
+   "status": "ok",
+   "items": 25,
+   "newest": "2026-12-09T17:54:13Z",
+   "error": null
+  },
+  {
+   "id": "eldiario",
+   "name": "elDiario.es",
+   "home": "https://www.eldiario.es/politica/",
+   "status": "ok",
+   "items": 20,
+   "newest": "2026-12-09T18:00:43Z",
+   "error": null
+  },
+  {
+   "id": "elconfidencial",
+   "name": "El Confidencial",
+   "home": "https://www.elconfidencial.com/espana/",
+   "status": "ok",
+   "items": 15,
+   "newest": "2026-12-09T15:18:00Z",
+   "error": null
+  },
+  {
+   "id": "tagesschau",
+   "name": "tagesschau",
+   "home": "https://www.tagesschau.de/inland/",
+   "status": "ok",
+   "items": 49,
+   "newest": "2026-12-09T16:28:29Z",
+   "error": null
+  },
+  {
+   "id": "spiegel",
+   "name": "Spiegel",
+   "home": "https://www.spiegel.de/politik/",
+   "status": "ok",
+   "items": 20,
+   "newest": "2026-12-09T17:48:00Z",
+   "error": null
+  },
+  {
+   "id": "faz",
+   "name": "FAZ",
+   "home": "https://www.faz.net/aktuell/politik/",
+   "status": "ok",
+   "items": 44,
+   "newest": "2026-12-09T17:40:08Z",
+   "error": null
+  },
+  {
+   "id": "zeit",
+   "name": "Zeit",
+   "home": "https://www.zeit.de/politik/",
+   "status": "ok",
+   "items": 15,
+   "newest": "2026-12-09T17:07:06Z",
+   "error": null
+  },
+  {
+   "id": "dw",
+   "name": "DW",
+   "home": "https://www.dw.com/en/germany/s-1432",
+   "status": "ok",
+   "items": 9,
+   "newest": "2026-12-09T16:42:00Z",
+   "error": null
+  }
+ ],
+ "highlights": [
+  {
+   "id": "2964eb134a63",
+   "title": "Nach Siegmund-Wahl in Sachsen-Anhalt: Tumulte im Bundestag",
+   "url": "https://www.tagesschau.de/inland/innenpolitik/merz-befragung-tumulte-100.html",
+   "source": "tagesschau",
+   "source_id": "tagesschau",
+   "published": "2026-12-09T16:28:29Z",
+   "also": []
+  },
+  {
+   "id": "05c2cab958b3",
+   "title": "Urtasun renuncia a recoger su acta de diputado en el Congreso aunque seguirá en la dirección de los Comuns",
+   "url": "https://www.eldiario.es/politica/urtasun-renuncia-recoger-acta-diputado-congreso-seguira-direccion-comuns_1_13725023.html",
+   "source": "elDiario.es",
+   "source_id": "eldiario",
+   "published": "2026-12-09T18:00:43Z",
+   "also": []
+  },
+  {
+   "id": "9febca52e293",
+   "title": "El próximo fiscal general heredará una cúpula blindada por Peramato durante cinco años",
+   "url": "https://www.abc.es/espana/proximo-fiscal-general-heredara-cupula-blindada-peramato-20261209005732-nt.html",
+   "source": "ABC",
+   "source_id": "abc",
+   "published": "2026-12-09T17:50:16Z",
+   "also": []
+  }
+ ],
+ "items": [
+  {
+   "id": "85a569349196",
+   "title": "Sachsen-Anhalt: Angela Merkel schließt CDU-Stimmen für Ulrich Siegmund nicht aus",
+   "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-angela-merkel-schliesst-cdu-stimmen-fuer-ulrich-siegmund-nicht-aus-a-8f6301ae-0456-4ade-9c37-ebe0456355c8",
+   "source": "Spiegel",
+   "source_id": "spiegel",
+   "published": "2026-12-09T17:48:00Z",
+   "also": []
+  },
+  {
+   "id": "824616ab2b91",
+   "title": "Vox recurre el voto CERA en todas las provincias tras el aumento «desproporcionado» a favor del PSOE",
+   "url": "https://www.abc.es/espana/vox-recurre-actas-voto-cera-provincias-junta-20261209115647-nt.html",
+   "source": "ABC",
+   "source_id": "abc",
+   "published": "2026-12-09T17:47:18Z",
+   "also": []
+  },
+  {
+   "id": "79b23fbef323",
+   "title": "Friedrich Merz: Warum der Kanzler nach der Siegmund-Wahl auf stur schaltet",
+   "url": "https://www.spiegel.de/politik/friedrich-merz-warum-der-kanzler-nach-der-siegmund-wahl-auf-stur-schaltet-a-06ac7e99-b15e-487d-b031-3c2d3dbd43c0",
+   "source": "Spiegel",
+   "source_id": "spiegel",
+   "published": "2026-12-09T17:38:00Z",
+   "also": []
+  },
+  {
+   "id": "bbe84a6f9e3c",
+   "title": "Deutschland Liveblog: Linnemann kündigt Zustimmung zur Widerspruchslösung bei Organspende an",
+   "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-linnemann-kuendigt-zustimmung-zur-widerspruchsloesung-bei-organspende-an-faz-110093143.html",
+   "source": "FAZ",
+   "source_id": "faz",
+   "published": "2026-12-09T17:30:49Z",
+   "also": []
+  },
+  {
+   "id": "9d9d1020751c",
+   "title": "La Fundación Disenso, financiada por Vox, pide que el partido de Abascal entre en el Gobierno",
+   "url": "https://www.eldiario.es/politica/fundacion-disenso-financiada-vox-pide-partido-abascal-gobierno_1_13724848.html",
+   "source": "elDiario.es",
+   "source_id": "eldiario",
+   "published": "2026-12-09T15:48:14Z",
+   "also": []
+  },
+  {
+   "id": "4306557e53f9",
+   "title": "Óscar López insiste en que el relevo de Sánchez debe ser \"cuanto antes\" y Armengol le replica: \"Pido que las posiciones que tomemos mayoritariamente sean las que defendamos\"",
+   "url": "https://www.elmundo.es/espana/2026/12/09/6b194cf1fc6c83926e8b4595.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-09T14:21:47Z",
+   "also": []
+  },
+  {
+   "id": "4dbd22397e20",
+   "title": "Sánchez y Feijóo se reunirán el lunes 14 en La Moncloa para \"empezar a trabajar\" en el traspaso de poderes",
+   "url": "https://www.elmundo.es/espana/2026/12/09/6b194af6e85ece10308b457b.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-09T13:50:46Z",
+   "also": []
+  }
+ ],
+ "summary": null
+}

@@ -1,0 +1,29 @@
+# Pestaña Gaming pro: la industria (negocio, móvil, UA, monetización, desarrollo). Para jugar, la pestaña Juegos.
+# Fuentes verificadas el 8-9 de diciembre de 2026 (ver docs/FUENTES.md).
+# Para añadir una fuente, copia un bloque de "sources" y cambia id, name, url y home.
+# weight: importancia de 0 a 1. filter: true = solo entran sus titulares con alguna palabra de filter_keywords.
+
+id: gaming-pro
+title: Gaming profesional
+description: Negocio, móvil, monetización y desarrollo de juegos
+
+max_items: 10
+highlights: 3
+max_per_source: 3
+max_age_hours: 36
+fallback_age_hours: 168
+half_life_hours: 12
+
+boost_keywords: [mobile, móvil, hypercasual, hybridcasual, casual, user acquisition, ua, monetization, monetisation, ads,
+                 ad revenue, iap, applovin, unity, levelplay, ironsource, moloco, liftoff, mintegral, steam, switch 2,
+                 publisher, layoffs, acquisition, funding, revenue]
+
+sources:
+  - {id: gamesindustry, name: GamesIndustry.biz, url: "https://www.gamesindustry.biz/feed", home: "https://www.gamesindustry.biz/", weight: 1.0}
+  - {id: pocketgamer, name: PocketGamer.biz, url: "https://www.pocketgamer.biz/rss/", home: "https://www.pocketgamer.biz/", weight: 1.0}
+  - {id: mobilegamer, name: MobileGamer.biz, url: "https://mobilegamer.biz/feed/", home: "https://mobilegamer.biz/", weight: 1.0}
+  - {id: gamedeveloper, name: Game Developer, url: "https://www.gamedeveloper.com/rss.xml", home: "https://www.gamedeveloper.com/", weight: 0.9}
+  - {id: gamesbeat, name: GamesBeat, url: "https://gamesbeat.com/feed/", home: "https://gamesbeat.com/", weight: 0.8}
+  - {id: naavik, name: Naavik, url: "https://naavik.co/feed/", home: "https://naavik.co/", weight: 0.9}
+  - {id: deconstructor, name: Deconstructor of Fun, url: "https://www.deconstructoroffun.com/blog?format=rss", home: "https://www.deconstructoroffun.com/", weight: 0.9}
+  - {id: 80lv, name: 80 Level, url: "https://80.lv/feed/", home: "https://80.lv/", weight: 0.5}

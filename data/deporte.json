@@ -1,0 +1,196 @@
+{
+ "schema_version": "1.0",
+ "tab": "deporte",
+ "title": "Deporte",
+ "description": "Real Madrid y LaLiga, tenis, MotoGP y esports",
+ "generated": "2026-12-09T18:07:27Z",
+ "checked": "2026-12-09T18:07:27Z",
+ "status": "ok",
+ "sources": [
+  {
+   "id": "marca-rm",
+   "name": "Marca",
+   "home": "https://www.marca.com/futbol/real-madrid.html",
+   "status": "ok",
+   "items": 49,
+   "newest": "2026-12-09T17:36:33Z",
+   "error": null
+  },
+  {
+   "id": "md-rm",
+   "name": "Mundo Deportivo",
+   "home": "https://www.mundodeportivo.com/futbol/real-madrid",
+   "status": "ok",
+   "items": 100,
+   "newest": "2026-12-09T16:36:20Z",
+   "error": null
+  },
+  {
+   "id": "as-futbol",
+   "name": "AS",
+   "home": "https://as.com/futbol/",
+   "status": "ok",
+   "items": 49,
+   "newest": "2026-12-09T18:06:10Z",
+   "error": null
+  },
+  {
+   "id": "as-tenis",
+   "name": "AS Tenis",
+   "home": "https://as.com/tenis/",
+   "status": "ok",
+   "items": 29,
+   "newest": "2026-12-09T12:22:55Z",
+   "error": null
+  },
+  {
+   "id": "marca-motogp",
+   "name": "Marca MotoGP",
+   "home": "https://www.marca.com/motor/motogp.html",
+   "status": "ok",
+   "items": 54,
+   "newest": "2026-12-09T13:10:31Z",
+   "error": null
+  },
+  {
+   "id": "motorsport",
+   "name": "Motorsport.com",
+   "home": "https://www.motorsport.com/motogp/",
+   "status": "ok",
+   "items": 50,
+   "newest": "2026-12-09T15:50:38Z",
+   "error": null
+  },
+  {
+   "id": "crash",
+   "name": "Crash.net",
+   "home": "https://www.crash.net/motogp",
+   "status": "ok",
+   "items": 50,
+   "newest": "2026-12-09T16:14:06Z",
+   "error": null
+  },
+  {
+   "id": "marca-esports",
+   "name": "Marca Esports",
+   "home": "https://www.marca.com/esports.html",
+   "status": "ok",
+   "items": 50,
+   "newest": "2026-12-08T13:20:01Z",
+   "error": null
+  },
+  {
+   "id": "esportsinsider",
+   "name": "Esports Insider",
+   "home": "https://esportsinsider.com/",
+   "status": "ok",
+   "items": 10,
+   "newest": "2026-12-09T07:12:07Z",
+   "error": null
+  },
+  {
+   "id": "hltv",
+   "name": "HLTV",
+   "home": "https://www.hltv.org/",
+   "status": "ok",
+   "items": 10,
+   "newest": "2026-12-09T18:00:00Z",
+   "error": null
+  }
+ ],
+ "highlights": [
+  {
+   "id": "4ad2bc4bc17a",
+   "title": "Arsenal - Real Madrid hoy, en directo: partido de Champions League | Última hora en el Emirates, en vivo",
+   "url": "https://as.com/futbol/champions/arsenal-real-madrid-hoy-en-directo-partido-de-champions-league-ultima-hora-en-el-emirates-en-vivo-f202612-d/",
+   "source": "AS",
+   "source_id": "as-futbol",
+   "published": "2026-12-09T18:04:01Z",
+   "also": []
+  },
+  {
+   "id": "d03a044a7dc5",
+   "title": "Duro ataque del Athletic al Real Madrid: \"La grandeza no se mide por los títulos\"",
+   "url": "https://www.marca.com/futbol/athletic/2026/12/09/duro-ataque-athletic-real-madrid-grandeza-mide-titulos.html",
+   "source": "Marca",
+   "source_id": "marca-rm",
+   "published": "2026-12-09T15:37:15Z",
+   "also": []
+  },
+  {
+   "id": "ce54c7c9b5d7",
+   "title": "Yáñez hace historia en la Youth League",
+   "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261209/1004261070/yanez-historia-youth-league.html",
+   "source": "Mundo Deportivo",
+   "source_id": "md-rm",
+   "published": "2026-12-09T16:36:20Z",
+   "also": []
+  }
+ ],
+ "items": [
+  {
+   "id": "becf01b7f841",
+   "title": "La calculadora de la Champions: se definen el top8 y los primeros cruces",
+   "url": "https://www.marca.com/futbol/champions-league/2026/12/09/calculadora-champions-definen-top8-primeros-cruces.html",
+   "source": "Marca",
+   "source_id": "marca-rm",
+   "published": "2026-12-09T17:36:33Z",
+   "also": []
+  },
+  {
+   "id": "3cbb6b9cacb7",
+   "title": "Víctor García Verdura, en el posible penalti de Rudiger: \"Hay una mano, pero cae llovida\"",
+   "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261209/1004261045/victor-garcia-verdura-posible-penalti-rudiger-hay-mano-cae-llovida.html",
+   "source": "Mundo Deportivo",
+   "source_id": "md-rm",
+   "published": "2026-12-09T15:56:46Z",
+   "also": []
+  },
+  {
+   "id": "a8e34923ae5c",
+   "title": "Guenther Steiner reveals Tech3 still needs a new title sponsor to replace Red Bull",
+   "url": "https://www.motorsport.com/motogp/news/guenther-steiner-reveals-tech3-still-searching-for-new-title-sponsor-to-replace-red-bull/10881696/",
+   "source": "Motorsport.com",
+   "source_id": "motorsport",
+   "published": "2026-12-09T15:50:38Z",
+   "also": []
+  },
+  {
+   "id": "ac4bbe06c4e0",
+   "title": "El Athletic responde al Real Madrid por sus quejas arbitrales",
+   "url": "https://as.com/futbol/el-athletic-responde-al-real-madrid-por-sus-quejas-arbitrales-f202612-n/",
+   "source": "AS",
+   "source_id": "as-futbol",
+   "published": "2026-12-09T15:44:41Z",
+   "also": []
+  },
+  {
+   "id": "0bae1d0a0afd",
+   "title": "Agostini desiste de la cena de la paz entre Rossi y Marc Márquez y no se corta con Valentino",
+   "url": "https://www.marca.com/motor/motogp/2026/12/09/agostini-desiste-cena-paz-rossi-marc-marquez-corta-valentino.html",
+   "source": "Marca MotoGP",
+   "source_id": "marca-motogp",
+   "published": "2026-12-09T13:10:31Z",
+   "also": []
+  },
+  {
+   "id": "a5245a92d729",
+   "title": "Diez españoles en la lista del primer Grand Slam del año",
+   "url": "https://as.com/tenis/open_australia/diez-espanoles-en-la-lista-del-primer-grand-slam-del-ano-f202612-n/",
+   "source": "AS Tenis",
+   "source_id": "as-tenis",
+   "published": "2026-12-09T12:22:55Z",
+   "also": []
+  },
+  {
+   "id": "057e75ab62cc",
+   "title": "Bulega: \"¿Favorito yo? El favorito es Bezzecchi\"",
+   "url": "https://www.marca.com/motor/motogp/2026/12/09/bulega-favorito-favorito-bezzecchi.html",
+   "source": "Marca MotoGP",
+   "source_id": "marca-motogp",
+   "published": "2026-12-09T05:22:33Z",
+   "also": []
+  }
+ ],
+ "summary": null
+}

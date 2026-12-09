@@ -1,0 +1,160 @@
+{
+ "schema_version": "1.0",
+ "tab": "sdks",
+ "title": "SDKs",
+ "description": "Android, Apple, Google Ads, IAB Tech Lab, Unity y Godot",
+ "generated": "2026-12-09T18:07:15Z",
+ "checked": "2026-12-09T18:07:15Z",
+ "status": "ok",
+ "sources": [
+  {
+   "id": "android",
+   "name": "Android Developers Blog",
+   "home": "https://android-developers.googleblog.com/",
+   "status": "ok",
+   "items": 20,
+   "newest": "2026-12-09T00:00:00Z",
+   "error": null
+  },
+  {
+   "id": "apple",
+   "name": "Apple Developer News",
+   "home": "https://developer.apple.com/news/",
+   "status": "ok",
+   "items": 147,
+   "newest": "2026-12-08T17:00:55Z",
+   "error": null
+  },
+  {
+   "id": "googleads",
+   "name": "Google Ads & Commerce",
+   "home": "https://blog.google/products/ads-commerce/",
+   "status": "ok",
+   "items": 20,
+   "newest": "2026-12-08T17:00:00Z",
+   "error": null
+  },
+  {
+   "id": "iabtechlab",
+   "name": "IAB Tech Lab",
+   "home": "https://iabtechlab.com/",
+   "status": "ok",
+   "items": 10,
+   "newest": "2026-12-02T18:24:45Z",
+   "error": null
+  },
+  {
+   "id": "unity",
+   "name": "Unity",
+   "home": "https://unity.com/blog",
+   "status": "ok",
+   "items": 50,
+   "newest": "2026-12-09T00:00:00Z",
+   "error": null
+  },
+  {
+   "id": "godot",
+   "name": "Godot",
+   "home": "https://godotengine.org/",
+   "status": "ok",
+   "items": 15,
+   "newest": "2026-12-08T12:00:00Z",
+   "error": null
+  }
+ ],
+ "highlights": [
+  {
+   "id": "97baa3df57c9",
+   "title": "Opinionated Build Guidance for Large Projects",
+   "url": "https://developer.android.com/blog/posts/opinionated-build-guidance-for-large-projects",
+   "source": "Android Developers Blog",
+   "source_id": "android",
+   "published": "2026-12-09T00:00:00Z",
+   "also": []
+  },
+  {
+   "id": "8b8b8aeea2c7",
+   "title": "Unity 6.7 LTS: The best Unity to date, and a bridge to Unity 7",
+   "url": "https://unity.com/blog/unity-6.7-lts-is-now-available",
+   "source": "Unity",
+   "source_id": "unity",
+   "published": "2026-12-09T00:00:00Z",
+   "also": []
+  },
+  {
+   "id": "28ef97eb43ae",
+   "title": "Hello Developer: December 2026",
+   "url": "https://developer.apple.com/news/?id=z7a901rb",
+   "source": "Apple Developer News",
+   "source_id": "apple",
+   "published": "2026-12-08T17:00:55Z",
+   "also": []
+  }
+ ],
+ "items": [
+  {
+   "id": "eae650c5b508",
+   "title": "Migrate your Views UI to Jetpack Compose with Android Studio",
+   "url": "https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose",
+   "source": "Android Developers Blog",
+   "source_id": "android",
+   "published": "2026-12-09T00:00:00Z",
+   "also": []
+  },
+  {
+   "id": "1d9f958848f8",
+   "title": "Reaching the goal: When is your game ready to publish?",
+   "url": "https://unity.com/blog/when-is-your-video-game-ready-to-publish",
+   "source": "Unity",
+   "source_id": "unity",
+   "published": "2026-12-09T00:00:00Z",
+   "also": []
+  },
+  {
+   "id": "2539737451c2",
+   "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+   "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+   "source": "Google Ads & Commerce",
+   "source_id": "googleads",
+   "published": "2026-12-08T17:00:00Z",
+   "also": []
+  },
+  {
+   "id": "7cf2bcaf2bc0",
+   "title": "Release candidate: Godot 4.8 RC 3",
+   "url": "https://godotengine.org/article/release-candidate-godot-4-8-rc-3/",
+   "source": "Godot",
+   "source_id": "godot",
+   "published": "2026-12-08T12:00:00Z",
+   "also": []
+  },
+  {
+   "id": "26e087495f96",
+   "title": "Fast, trusted calibrated on-device decisions with the new ML Kit Decisions API",
+   "url": "https://developer.android.com/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api",
+   "source": "Android Developers Blog",
+   "source_id": "android",
+   "published": "2026-12-08T00:00:00Z",
+   "also": []
+  },
+  {
+   "id": "39fa4bbcf4d3",
+   "title": "Egor missed his wife, so he built her a Viking game with Unity Spark",
+   "url": "https://unity.com/blog/egor-viking-game-unity-spark",
+   "source": "Unity",
+   "source_id": "unity",
+   "published": "2026-12-08T00:00:00Z",
+   "also": []
+  },
+  {
+   "id": "275df1d0887e",
+   "title": "App Store Award winners announced",
+   "url": "https://developer.apple.com/news/?id=asa-winners-2026",
+   "source": "Apple Developer News",
+   "source_id": "apple",
+   "published": "2026-12-03T14:00:05Z",
+   "also": []
+  }
+ ],
+ "summary": null
+}
