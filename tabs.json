@@ -1,21 +1,29 @@
 {
  "schema_version": "1.0",
+ "groups": [
+  {"id": "hoy", "name": "Hoy", "color": "#2F6FA8", "color_dark": "#5E97CC"},
+  {"id": "radio", "name": "Radio", "color": "#3A3732", "color_dark": "#8C857A"},
+  {"id": "finanzas", "name": "Finanzas", "color": "#9A6B0C", "color_dark": "#E0B04A"},
+  {"id": "noticias", "name": "Noticias", "color": "#2E7D5B", "color_dark": "#5FB08B"},
+  {"id": "trabajo", "name": "Trabajo", "color": "#B9531F", "color_dark": "#EE8B57"},
+  {"id": "personal", "name": "Personal", "color": "#A8322D", "color_dark": "#D86660"}
+ ],
  "tabs": [
-  {"id": "hoy", "name": "Hoy", "title": "Hoy", "icon": "🌤", "order": 1, "visibility": "public", "kind": "data"},
-  {"id": "radio", "name": "Radio", "title": "Radio", "icon": "📻", "order": 2, "visibility": "public", "kind": "data", "refresh": "weekly"},
-  {"id": "finanzas", "name": "Finanzas", "title": "Finanzas: radar del ciclo de la IA", "icon": "📈", "order": 3, "visibility": "public", "kind": "external", "url": "https://pauquevedo.github.io/cfo-app-html5/", "embed_url": "https://pauquevedo.github.io/cfo-app-html5/"},
-  {"id": "politica-es", "name": "Política ES", "title": "Política de España", "icon": "🏛", "order": 4, "visibility": "public", "kind": "news"},
-  {"id": "politica-de", "name": "Política DE", "title": "Política de Alemania", "icon": "🏛", "order": 5, "visibility": "public", "kind": "news"},
-  {"id": "juegos", "name": "Juegos", "title": "Juegos", "icon": "🎮", "order": 6, "visibility": "public", "kind": "news"},
-  {"id": "deporte", "name": "Deporte", "title": "Deporte", "icon": "⚽", "order": 7, "visibility": "public", "kind": "news"},
-  {"id": "cerca", "name": "Cerca de mí", "title": "Cerca de mí", "icon": "📍", "order": 8, "visibility": "private", "kind": "soon", "phase": "F3",
+  {"id": "hoy", "group": "hoy", "name": "Hoy", "title": "Hoy", "icon": "🌤", "order": 1, "visibility": "public", "kind": "data"},
+  {"id": "radio", "group": "radio", "name": "Radio", "title": "Radio", "icon": "📻", "order": 2, "visibility": "public", "kind": "data", "refresh": "weekly"},
+  {"id": "finanzas", "group": "finanzas", "name": "Finanzas", "title": "Finanzas: radar del ciclo de la IA", "icon": "📈", "order": 3, "visibility": "public", "kind": "external", "url": "https://pauquevedo.github.io/cfo-app-html5/", "embed_url": "https://pauquevedo.github.io/cfo-app-html5/"},
+  {"id": "politica-es", "group": "noticias", "name": "Política ES", "title": "Política de España", "icon": "🏛", "order": 4, "visibility": "public", "kind": "news"},
+  {"id": "politica-de", "group": "noticias", "name": "Política DE", "title": "Política de Alemania", "icon": "🏛", "order": 5, "visibility": "public", "kind": "news"},
+  {"id": "juegos", "group": "noticias", "name": "Juegos", "title": "Juegos", "icon": "🎮", "order": 6, "visibility": "public", "kind": "news"},
+  {"id": "deporte", "group": "noticias", "name": "Deporte", "title": "Deporte", "icon": "⚽", "order": 7, "visibility": "public", "kind": "news"},
+  {"id": "cerca", "group": "personal", "name": "Cerca de mí", "title": "Cerca de mí", "icon": "📍", "order": 8, "visibility": "private", "kind": "soon", "phase": "F3",
    "note": "Ocio y cultura en Berlín y Potsdam."},
-  {"id": "calendario", "name": "Calendario", "title": "Calendario", "icon": "📅", "order": 9, "visibility": "private", "kind": "soon", "phase": "F3",
+  {"id": "calendario", "group": "personal", "name": "Calendario", "title": "Calendario", "icon": "📅", "order": 9, "visibility": "private", "kind": "soon", "phase": "F3",
    "note": "Entrarás con tu cuenta de Google y el calendario se leerá en vivo en tu navegador. Aquí no se publica nada."},
-  {"id": "madrid", "name": "Madrid", "title": "Noticias de Madrid", "icon": "🐻", "order": 10, "visibility": "public", "kind": "news"},
-  {"id": "espana", "name": "España", "title": "Noticias de España", "icon": "📰", "order": 11, "visibility": "public", "kind": "news"},
-  {"id": "adtech", "name": "AdTech", "title": "AdTech", "icon": "📡", "order": 12, "visibility": "public", "kind": "news"},
-  {"id": "gaming-pro", "name": "Gaming pro", "title": "Gaming profesional", "icon": "🕹", "order": 13, "visibility": "public", "kind": "news"},
-  {"id": "sdks", "name": "SDKs", "title": "SDKs", "icon": "🧩", "order": 14, "visibility": "public", "kind": "news"}
+  {"id": "madrid", "group": "noticias", "name": "Madrid", "title": "Noticias de Madrid", "icon": "🐻", "order": 10, "visibility": "public", "kind": "news"},
+  {"id": "espana", "group": "noticias", "name": "España", "title": "Noticias de España", "icon": "📰", "order": 11, "visibility": "public", "kind": "news"},
+  {"id": "adtech", "group": "trabajo", "name": "AdTech", "title": "AdTech", "icon": "📡", "order": 12, "visibility": "public", "kind": "news"},
+  {"id": "gaming-pro", "group": "trabajo", "name": "Gaming pro", "title": "Gaming profesional", "icon": "🕹", "order": 13, "visibility": "public", "kind": "news"},
+  {"id": "sdks", "group": "trabajo", "name": "SDKs", "title": "SDKs", "icon": "🧩", "order": 14, "visibility": "public", "kind": "news"}
  ]
 }

@@ -1,3 +1,4 @@
+from pathlib import Path
 import json
 
 from pipeline.site import build_site
@@ -37,3 +38,11 @@ def test_site_never_contains_pipeline_code_or_module_settings(tmp_path):
     out = build_site(make_root(tmp_path), tmp_path / "_site")
     assert not (out / "modules").exists()
     assert not (out / "pipeline").exists()
+
+
+def test_the_site_ships_the_manifest_and_the_service_worker(tmp_path):
+    from pipeline.site import build_site
+    root = Path(__file__).resolve().parents[1]
+    out = build_site(root, tmp_path / "_site")
+    assert (out / "manifest.webmanifest").is_file() and (out / "sw.js").is_file()
+    assert (out / "assets" / "icons" / "icon-192.png").is_file()

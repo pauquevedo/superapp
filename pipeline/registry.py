@@ -38,9 +38,25 @@ def load_tabs(path: Path) -> list[dict]:
     return sorted(raw["tabs"], key=lambda t: t.get("order", 0) if isinstance(t.get("order"), int) else 0)
 
 
+def load_groups(path: Path) -> list[dict]:
+    """The sections shown as the top row (Hoy, Radio, Finanzas, Noticias, Trabajo, Personal), in order."""
+    raw = json.loads(Path(path).read_text(encoding="utf-8"))
+    return [g for g in raw.get("groups") or [] if isinstance(g, dict)]
+
+
 def validate(tabs: list[dict], root: Path) -> list[str]:
     root = Path(root)
     errors: list[str] = []
+    try:
+        groups = load_groups(root / "tabs.json")
+    except (OSError, ValueError):
+        groups = []
+    group_ids = [g.get("id") for g in groups]
+    for g in groups:
+        if not g.get("id") or not g.get("name"):
+            errors.append(f"sección sin id o nombre: {g}")
+        if not re.fullmatch(r"#[0-9A-Fa-f]{6}", str(g.get("color", ""))):
+            errors.append(f"sección {g.get('id')}: 'color' tiene que ser como #2F6FA8")
     for value, count in Counter(t.get("id") for t in tabs).items():
         if count > 1:
             errors.append(f"id repetido: {value}")
@@ -76,6 +92,8 @@ def validate(tabs: list[dict], root: Path) -> list[str]:
                 errors.append(f"{tid}: 'url' tiene que empezar por https://")
             if t.get("embed_url") and not str(t["embed_url"]).startswith("https://"):
                 errors.append(f"{tid}: 'embed_url' tiene que empezar por https://")
+        if groups and t.get("group") not in group_ids:
+            errors.append(f"{tid}: 'group' tiene que ser una de las secciones ({', '.join(map(str, group_ids))})")
         if t.get("refresh", "daily") not in REFRESH:
             errors.append(f"{tid}: 'refresh' tiene que ser daily o weekly")
         if kind == "soon" and not t.get("phase"):

@@ -202,6 +202,6 @@ def build(tab: dict, now: datetime, root: Path, fetch=fetch_bytes) -> dict:
     status = "ok" if len(ok) == len(sources) else ("partial" if has_content else "error")
     stamp = iso_z(now)
     return {"schema_version": SCHEMA_VERSION, "tab": tab.get("id", "hoy"), "layout": "brief",
-            "title": tab.get("title") or "Hoy", "description": "El tiempo y la Autobahn en Berlín, el cambio del euro y las noticias de Alemania y Berlín-Brandemburgo",
+            "title": tab.get("title") or "Hoy", "description": "Berlín: el tiempo, la Autobahn, el euro y las noticias",
             "generated": stamp, "checked": stamp, "status": status, "sources": sources,
             "weather": weather, "roads": roads, "markets": markets, "holiday": holiday, "news": news, "summary": None}

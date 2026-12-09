@@ -21,6 +21,9 @@ def build_site(root: Path, out: Path) -> Path:
     (out / "data").mkdir(parents=True)
     shutil.copy2(root / "index.html", out / "index.html")
     shutil.copy2(root / "tabs.json", out / "tabs.json")
+    for name in ("manifest.webmanifest", "sw.js"):  # install as an app on the phone, open without a connection
+        if (root / name).is_file():
+            shutil.copy2(root / name, out / name)
     if (root / "assets").is_dir():
         shutil.copytree(root / "assets", out / "assets")
     for tab_id in build_list(load_tabs(root / "tabs.json")):
