@@ -1,0 +1,81 @@
+# Pestaña AdTech: de dónde salen los titulares y cómo se eligen.
+# Para añadir una fuente, copia un bloque de "sources" y cambia id, name, url y home.
+# weight: importancia de la fuente, de 0 a 1. filter: true = solo entran sus titulares que
+# mencionan alguna palabra de filter_keywords (para medios que publican mucho de otros temas).
+# Fuentes verificadas el 8 de diciembre de 2026 (ver docs/FUENTES.md).
+
+id: adtech
+title: AdTech
+description: Programática, móvil, CTV y medición
+
+max_items: 10          # máximo de titulares en la pestaña (regla del proyecto: 10)
+highlights: 3          # destacados arriba
+max_per_source: 3      # ninguna fuente ocupa más de 3 huecos
+max_age_hours: 36      # primero se buscan titulares de las últimas 36 horas...
+fallback_age_hours: 168  # ...y si no llegan a 10, de la última semana
+half_life_hours: 12    # cada 12 horas un titular pesa la mitad
+
+boost_keywords: [ctv, connected tv, mobile, in-app, sdk, dsp, ssp, programmatic, programática, applovin, moloco, unity,
+                 liftoff, the trade desk, magnite, pubmatic, smadex, retail media, measurement, attribution, identity,
+                 privacy sandbox, streaming]
+
+# Solo términos propios de adtech: "google" o "app" a secas dejaban pasar noticias que no lo son.
+filter_keywords: [programmatic, programática, ad tech, adtech, ad-tech, advertising technology, martech, dsp, dsps, ssp,
+                  ssps, ctv, connected tv, streaming ads, avod, fast channels, ad-supported, in-app, mobile advertising,
+                  mobile ads, app install, user acquisition, sdk, header bidding, prebid, cookie, cookies, cookieless,
+                  privacy, identity, identifiers, measurement, attribution, retail media, commerce media, clean room,
+                  the trade desk, magnite, pubmatic, applovin, unity ads, moloco, liftoff, criteo, google ads,
+                  ad manager, amazon ads, youtube ads, netflix ads, meta ads, tiktok ads, ad network, ad networks,
+                  ad server, targeting, addressable, upfront, upfronts, ott, ad spend, ad revenue, ad sales, agentic,
+                  ad fraud, brand safety, supply path, curation, antitrust]
+
+sources:
+  - id: adexchanger
+    name: AdExchanger
+    url: https://www.adexchanger.com/feed/
+    home: https://www.adexchanger.com/
+    weight: 1.0
+  - id: exchangewire
+    name: ExchangeWire
+    url: https://www.exchangewire.com/feed/
+    home: https://www.exchangewire.com/
+    weight: 1.0
+  - id: digiday
+    name: Digiday
+    url: https://digiday.com/feed/
+    home: https://digiday.com/
+    weight: 0.9
+  - id: videoweek
+    name: VideoWeek
+    url: https://videoweek.com/feed/
+    home: https://videoweek.com/
+    weight: 0.9
+  - id: tvrev
+    name: TVREV
+    url: https://www.tvrev.com/news?format=rss
+    home: https://www.tvrev.com/
+    weight: 0.8
+  - id: ppcland
+    name: PPC Land
+    url: https://ppc.land/rss/
+    home: https://ppc.land/
+    weight: 0.7
+    filter: true
+  - id: adage
+    name: Ad Age
+    url: https://adage.com/arc/outboundfeeds/rss/
+    home: https://adage.com/
+    weight: 0.6
+    filter: true
+  - id: adweek
+    name: Adweek
+    url: https://www.adweek.com/feed/
+    home: https://www.adweek.com/
+    weight: 0.6
+    filter: true
+  - id: tvtechnology
+    name: TV Technology
+    url: https://www.tvtechnology.com/rss.xml
+    home: https://www.tvtechnology.com/
+    weight: 0.5
+    filter: true

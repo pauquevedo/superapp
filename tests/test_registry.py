@@ -1,0 +1,125 @@
+import json
+from pathlib import Path
+
+from pipeline.news import load_module_config
+from pipeline.registry import build_list, load_tabs, main, validate
+
+ROOT = Path(__file__).resolve().parents[1]
+AGREED_ORDER = ["hoy", "finanzas", "politica", "juegos", "deporte", "cerca", "calendario",
+                "madrid", "espana", "adtech", "gaming-pro", "sdks"]
+
+
+def tab(id, kind="soon", order=1, visibility="public", **extra):
+    base = {"id": id, "name": id.title(), "icon": "•", "order": order, "visibility": visibility, "kind": kind}
+    if kind == "soon":
+        base["phase"] = "F1"
+    base.update(extra)
+    return base
+
+
+def write_root(tmp_path, tabs, modules=()):
+    (tmp_path / "tabs.json").write_text(json.dumps({"schema_version": "1.0", "tabs": tabs}), encoding="utf-8")
+    for mod in modules:
+        d = tmp_path / "modules" / mod
+        d.mkdir(parents=True)
+        (d / "sources.yaml").write_text(f"id: {mod}\ntitle: X\nsources:\n  - id: s\n    name: S\n    url: https://s.test/f\n",
+                                        encoding="utf-8")
+    return tmp_path
+
+
+def errors_for(tmp_path, tabs, modules=()):
+    root = write_root(tmp_path, tabs, modules)
+    return validate(load_tabs(root / "tabs.json"), root)
+
+
+# --- the real registry in this repo ---
+
+def test_repo_registry_is_valid():
+    assert validate(load_tabs(ROOT / "tabs.json"), ROOT) == []
+
+
+def test_repo_registry_has_the_twelve_agreed_tabs_in_order():
+    assert [t["id"] for t in load_tabs(ROOT / "tabs.json")] == AGREED_ORDER
+
+
+def test_calendar_and_nearby_are_private():
+    tabs = {t["id"]: t for t in load_tabs(ROOT / "tabs.json")}
+    assert tabs["calendario"]["visibility"] == tabs["cerca"]["visibility"] == "private"
+
+
+def test_finance_tab_points_at_the_radar():
+    tabs = {t["id"]: t for t in load_tabs(ROOT / "tabs.json")}
+    assert tabs["finanzas"]["kind"] == "external"
+    assert "cfo-app-html5" in tabs["finanzas"]["url"]
+
+
+def test_every_module_config_in_the_repo_loads():
+    paths = sorted((ROOT / "modules").glob("*/sources.yaml"))
+    assert paths
+    for path in paths:
+        cfg = load_module_config(path)
+        assert cfg.id == path.parent.name
+        assert cfg.sources
+
+
+# --- rules ---
+
+def test_tabs_are_returned_sorted_by_order(tmp_path):
+    root = write_root(tmp_path, [tab("b", order=2), tab("a", order=1)])
+    assert [t["id"] for t in load_tabs(root / "tabs.json")] == ["a", "b"]
+
+
+def test_a_private_tab_can_never_publish_data(tmp_path):
+    errs = errors_for(tmp_path, [tab("calendario", kind="news", visibility="private")], modules=["calendario"])
+    assert any("privada" in e for e in errs)
+
+
+def test_a_news_tab_needs_its_sources_file(tmp_path):
+    errs = errors_for(tmp_path, [tab("adtech", kind="news")])
+    assert any("modules/adtech/sources.yaml" in e for e in errs)
+
+
+def test_a_data_tab_needs_its_own_script(tmp_path):
+    errs = errors_for(tmp_path, [tab("hoy", kind="data")])
+    assert any("modules/hoy/build.py" in e for e in errs)
+
+
+def test_repeated_ids_and_orders_are_errors(tmp_path):
+    errs = errors_for(tmp_path, [tab("a", order=1), tab("a", order=1)])
+    assert any("id repetido" in e for e in errs)
+    assert any("order repetido" in e for e in errs)
+
+
+def test_external_tab_needs_an_https_link(tmp_path):
+    errs = errors_for(tmp_path, [tab("finanzas", kind="external", url="http://x.test")])
+    assert any("https" in e for e in errs)
+
+
+def test_unknown_kind_and_missing_fields_are_errors(tmp_path):
+    errs = errors_for(tmp_path, [{"id": "x", "order": 1, "kind": "magic", "visibility": "public"}])
+    assert any("kind" in e for e in errs)
+    assert any("name" in e for e in errs)
+    assert any("icon" in e for e in errs)
+
+
+def test_soon_tab_says_which_phase(tmp_path):
+    t = tab("politica")
+    del t["phase"]
+    assert any("phase" in e for e in errors_for(tmp_path, [t]))
+
+
+def test_build_list_has_only_public_tabs_with_published_data(tmp_path):
+    root = write_root(tmp_path, [tab("adtech", kind="news", order=3), tab("politica", order=1),
+                                 tab("finanzas", kind="external", order=2, url="https://x.test")], modules=["adtech"])
+    assert build_list(load_tabs(root / "tabs.json")) == ["adtech"]
+
+
+def test_cli_prints_the_build_list_as_json(capsys):
+    assert main(["build-list", "--root", str(ROOT)]) == 0
+    assert json.loads(capsys.readouterr().out) == ["adtech"]
+
+
+def test_cli_check_fails_on_an_invalid_registry(tmp_path, capsys):
+    root = write_root(tmp_path, [tab("a", order=1), tab("a", order=1)])
+    assert main(["check", "--root", str(root)]) == 1
+    assert "id repetido" in capsys.readouterr().out

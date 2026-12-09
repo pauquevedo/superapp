@@ -1,0 +1,151 @@
+# Fuentes verificadas
+
+Probadas el 8 y el 9 de diciembre de 2026 desde la sesión de Claude: cada feed respondió, traía titulares de esos días y cada titular tenía su enlace.
+Solo se muestra titular, fuente, hora y enlace, nunca el texto. Los términos de cada medio no se han leído uno a uno.
+
+## AdTech (en uso, `modules/adtech/sources.yaml`)
+
+| Fuente | Feed | Peso | Filtro |
+|---|---|---|---|
+| AdExchanger | https://www.adexchanger.com/feed/ | 1.0 | no |
+| ExchangeWire | https://www.exchangewire.com/feed/ | 1.0 | no |
+| Digiday | https://digiday.com/feed/ | 0.9 | no |
+| VideoWeek | https://videoweek.com/feed/ | 0.9 | no |
+| TVREV | https://www.tvrev.com/news?format=rss | 0.8 | no |
+| PPC Land | https://ppc.land/rss/ | 0.7 | sí |
+| Ad Age | https://adage.com/arc/outboundfeeds/rss/ | 0.6 | sí |
+| Adweek | https://www.adweek.com/feed/ | 0.6 | sí |
+| TV Technology | https://www.tvtechnology.com/rss.xml | 0.5 | sí |
+
+Descartadas: MobileDevMemo (feed vacío), Business of Apps (HTTP 403), AdMonsters (sin publicar desde abril de 2026), StreamTV Insider (desde octubre), MediaPost (403), The Drum (404), Mobile Marketing Magazine (desde octubre).
+
+## Gaming profesional (F1)
+
+| Fuente | Feed |
+|---|---|
+| GamesIndustry.biz | https://www.gamesindustry.biz/feed |
+| Game Developer | https://www.gamedeveloper.com/rss.xml |
+| PocketGamer.biz | https://www.pocketgamer.biz/rss/ |
+| MobileGamer.biz | https://mobilegamer.biz/feed/ |
+| GamesBeat | https://gamesbeat.com/feed/ |
+| Naavik | https://naavik.co/feed/ |
+| Deconstructor of Fun | https://www.deconstructoroffun.com/blog?format=rss |
+| 80 Level | https://80.lv/feed/ |
+
+## Juegos (F1)
+
+| Fuente | Feed |
+|---|---|
+| Vandal | https://vandal.elespanol.com/xml.cgi |
+| 3DJuegos | https://www.3djuegos.com/feedburner.xml |
+| Eurogamer.es | https://www.eurogamer.es/feed |
+| Nintenderos | https://www.nintenderos.com/feed/ |
+| Eurogamer | https://www.eurogamer.net/feed |
+| Nintendo Life | https://www.nintendolife.com/feeds/latest |
+| PC Gamer | https://www.pcgamer.com/rss/ |
+| Rock Paper Shotgun | https://www.rockpapershotgun.com/feed |
+| Polygon | https://www.polygon.com/rss/index.xml |
+| PlayStation Blog | https://blog.playstation.com/feed/ |
+| Xbox Wire | https://news.xbox.com/en-us/feed/ |
+
+Descartadas: IGN (403), Steam News (sin publicar desde el 26 de noviembre).
+
+## SDKs (F1)
+
+| Fuente | Feed |
+|---|---|
+| Android Developers Blog | https://android-developers.googleblog.com/feeds/posts/default |
+| Apple Developer News | https://developer.apple.com/news/rss/news.rss |
+| Google Ads & Commerce blog | https://blog.google/products/ads-commerce/rss/ |
+| IAB Tech Lab | https://iabtechlab.com/feed/ |
+| Unity blog | https://unity.com/blog/rss |
+| Godot | https://godotengine.org/rss.xml |
+
+Por verificar desde GitHub Actions (desde la sesión de Claude dan 403): versiones publicadas de `googleads/googleads-mobile-unity`, `googleads/googleads-mobile-flutter`, `AppLovin/AppLovin-MAX-Unity-Plugin`, `prebid/prebid-mobile-android` y `prebid/prebid-mobile-ios` (`https://github.com/<repo>/releases.atom`).
+Descartadas: Google Ads Developer Blog (se ha mudado), blog de Flutter en Medium (sin publicar desde julio), Apple Developer releases (503).
+
+## Política (F1): España y Alemania
+
+| Fuente | Feed |
+|---|---|
+| El País, España | https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/espana/portada |
+| El Mundo, España | https://e00-elmundo.uecdn.es/elmundo/rss/espana.xml |
+| ABC, España | https://www.abc.es/rss/2.0/espana/ |
+| elDiario.es, Política | https://www.eldiario.es/rss/politica/ |
+| El Confidencial, España | https://rss.elconfidencial.com/espana/ |
+| tagesschau, Inland | https://www.tagesschau.de/inland/index~rss2.xml |
+| Spiegel, Politik | https://www.spiegel.de/politik/index.rss |
+| FAZ, Politik | https://www.faz.net/rss/aktuell/politik/ |
+| Zeit, Politik | https://newsfeed.zeit.de/politik/index |
+| DW, Germany (inglés) | https://rss.dw.com/rdf/rss-en-ger |
+
+Mezcla de líneas editoriales a propósito. Descartada: RTVE (feed congelado en 2022).
+
+## Noticias de España (F1)
+
+| Fuente | Feed |
+|---|---|
+| El País | https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada |
+| El Mundo | https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml |
+| ABC | https://www.abc.es/rss/2.0/portada/ |
+| elDiario.es | https://www.eldiario.es/rss/ |
+| 20minutos | https://www.20minutos.es/rss/ |
+| La Vanguardia | https://www.lavanguardia.com/rss/home.xml |
+| Europa Press | https://www.europapress.es/rss/rss.aspx?ch=00066 |
+
+## Noticias de Madrid (F1)
+
+| Fuente | Feed |
+|---|---|
+| Telemadrid | https://www.telemadrid.es/rss/ |
+| El País, Madrid | https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/espana/subsection/madrid |
+| El Mundo, Madrid | https://e00-elmundo.uecdn.es/elmundo/rss/madrid.xml |
+| ABC, Madrid | https://www.abc.es/rss/2.0/espana/madrid/ |
+| 20minutos, Madrid | https://www.20minutos.es/rss/madrid/ |
+| Europa Press, Madrid | https://www.europapress.es/rss/rss.aspx?ch=00136 |
+| elDiario.es, Madrid | https://www.eldiario.es/rss/madrid/ |
+
+Descartadas: Madridiario y Somos Madrid (feeds vacíos).
+
+## Deporte (F1): Real Madrid y LaLiga, tenis, MotoGP y esports
+
+| Tema | Fuente | Feed |
+|---|---|---|
+| Real Madrid | Marca | https://e00-marca.uecdn.es/rss/futbol/real-madrid.xml |
+| Real Madrid | Mundo Deportivo | https://www.mundodeportivo.com/rss/futbol/real-madrid.xml |
+| Fútbol | AS | https://feeds.as.com/mrss-s/pages/as/site/as.com/section/futbol/portada |
+| Tenis | AS | https://feeds.as.com/mrss-s/pages/as/site/as.com/section/tenis/portada |
+| Tenis | BBC Sport | https://feeds.bbci.co.uk/sport/tennis/rss.xml |
+| MotoGP | Marca | https://www.marca.com/rss/motor/motogp.xml |
+| MotoGP | Motorsport.com | https://www.motorsport.com/rss/motogp/news/ |
+| MotoGP | Crash.net | https://www.crash.net/rss/motogp |
+| Esports | Marca | https://www.marca.com/rss/esports.xml |
+| Esports | Esports Insider | https://esportsinsider.com/feed |
+| Esports | HLTV | https://www.hltv.org/rss/news |
+
+Resultados y calendario de LaLiga: football-data.org, con clave gratuita (pendiente). Descartadas: sección MotoGP antigua de Marca (`e00-marca…/motogp.xml`, parada en 2025), Marca tenis (parada en noviembre), AS esports (sin feed), Punto de Break (vacío), ATP (403).
+
+## Hoy (F4)
+
+| Qué | Fuente |
+|---|---|
+| Alemania | tagesschau: https://www.tagesschau.de/index~rss2.xml · DW: https://rss.dw.com/rdf/rss-en-top · The Local: https://feeds.thelocal.com/rss/de |
+| Berlín y Brandemburgo | rbb24: https://www.rbb24.de/aktuell/index.xml/feed=rss.xml y https://www.rbb24.de/politik/index.xml/feed=rss.xml |
+| Tiempo y avisos | Bright Sky, datos abiertos del DWD: https://api.brightsky.dev (sin clave) |
+| Autobahn | API de Autobahn GmbH: https://verkehr.autobahn.de/o/autobahn/ (sin clave) |
+| Cambio de divisas | BCE: https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml · Frankfurter: https://api.frankfurter.dev |
+| Festivos | Nager.Date: https://date.nager.at |
+
+Por verificar desde GitHub Actions: Open-Meteo y Stooq (desde la sesión de Claude cortan la conexión).
+
+## Cerca de mí (F3): Berlín y Potsdam, ocio y cultura
+
+| Fuente | Feed |
+|---|---|
+| rbb24 Kultur | https://www.rbb24.de/kultur/index.xml/feed=rss.xml |
+| Tagesspiegel Kultur | https://www.tagesspiegel.de/contentexport/feed/kultur |
+| Tagesspiegel Berlin | https://www.tagesspiegel.de/contentexport/feed/berlin |
+| MAZ Potsdam | https://www.maz-online.de/arc/outboundfeeds/rss/category/lokales/potsdam/ |
+| Berliner Zeitung | https://www.berliner-zeitung.de/feed.xml |
+
+Floja para agenda de planes: berlin.de (410), visitBerlin (404), tip Berlin (403), Exberliner (vacío), potsdam.de (404) y Ticketmaster (pide clave) no sirven. Se reforzará en F3.

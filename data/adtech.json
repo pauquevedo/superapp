@@ -1,0 +1,187 @@
+{
+ "schema_version": "1.0",
+ "tab": "adtech",
+ "title": "AdTech",
+ "description": "Programática, móvil, CTV y medición",
+ "generated": "2026-12-09T16:32:24Z",
+ "checked": "2026-12-09T16:32:24Z",
+ "status": "ok",
+ "sources": [
+  {
+   "id": "adexchanger",
+   "name": "AdExchanger",
+   "home": "https://www.adexchanger.com/",
+   "status": "ok",
+   "items": 10,
+   "newest": "2026-12-09T15:45:18Z",
+   "error": null
+  },
+  {
+   "id": "exchangewire",
+   "name": "ExchangeWire",
+   "home": "https://www.exchangewire.com/",
+   "status": "ok",
+   "items": 10,
+   "newest": "2026-12-09T11:00:00Z",
+   "error": null
+  },
+  {
+   "id": "digiday",
+   "name": "Digiday",
+   "home": "https://digiday.com/",
+   "status": "ok",
+   "items": 15,
+   "newest": "2026-12-09T05:01:00Z",
+   "error": null
+  },
+  {
+   "id": "videoweek",
+   "name": "VideoWeek",
+   "home": "https://videoweek.com/",
+   "status": "ok",
+   "items": 12,
+   "newest": "2026-12-09T16:12:38Z",
+   "error": null
+  },
+  {
+   "id": "tvrev",
+   "name": "TVREV",
+   "home": "https://www.tvrev.com/",
+   "status": "ok",
+   "items": 20,
+   "newest": "2026-12-08T16:00:39Z",
+   "error": null
+  },
+  {
+   "id": "ppcland",
+   "name": "PPC Land",
+   "home": "https://ppc.land/",
+   "status": "ok",
+   "items": 100,
+   "newest": "2026-12-09T15:53:02Z",
+   "error": null
+  },
+  {
+   "id": "adage",
+   "name": "Ad Age",
+   "home": "https://adage.com/",
+   "status": "ok",
+   "items": 100,
+   "newest": "2026-12-09T16:00:00Z",
+   "error": null
+  },
+  {
+   "id": "adweek",
+   "name": "Adweek",
+   "home": "https://www.adweek.com/",
+   "status": "ok",
+   "items": 10,
+   "newest": "2026-12-09T09:16:57Z",
+   "error": null
+  },
+  {
+   "id": "tvtechnology",
+   "name": "TV Technology",
+   "home": "https://www.tvtechnology.com/",
+   "status": "ok",
+   "items": 50,
+   "newest": "2026-12-09T13:31:50Z",
+   "error": null
+  }
+ ],
+ "highlights": [
+  {
+   "id": "e2bc207587e1",
+   "title": "How Monique Priestley Won An Unlikely Vermont State Senate Race As A Privacy Lawmaker",
+   "url": "https://www.adexchanger.com/privacy/how-monique-priestley-won-an-unlikely-vermont-state-senate-race-as-a-privacy-lawmaker/",
+   "source": "AdExchanger",
+   "source_id": "adexchanger",
+   "published": "2026-12-09T15:45:18Z",
+   "also": []
+  },
+  {
+   "id": "a9821bbaa9d0",
+   "title": "How AI is Helping Balance Media and Marketing KPIs",
+   "url": "https://videoweek.com/2026/12/09/how-ai-is-helping-balance-media-and-marketing-kpis/",
+   "source": "VideoWeek",
+   "source_id": "videoweek",
+   "published": "2026-12-09T16:12:38Z",
+   "also": []
+  },
+  {
+   "id": "dffdba256a03",
+   "title": "Programmatic Trends and Predictions for 2027",
+   "url": "https://www.exchangewire.com/blog/2026/12/09/programmatic-trends-and-predictions-for-2027/",
+   "source": "ExchangeWire",
+   "source_id": "exchangewire",
+   "published": "2026-12-09T09:35:23Z",
+   "also": []
+  }
+ ],
+ "items": [
+  {
+   "id": "24c1429da194",
+   "title": "Magnite wins Zee 5 ad mediation deal, six months after JioHotstar",
+   "url": "https://ppc.land/magnite-wins-zee-5-ad-mediation-deal-six-months-after-jiohotstar/",
+   "source": "PPC Land",
+   "source_id": "ppcland",
+   "published": "2026-12-09T13:52:28Z",
+   "also": []
+  },
+  {
+   "id": "8899d6d3060d",
+   "title": "Is Your Measurement Model Undervaluing Commerce Media?",
+   "url": "https://www.adexchanger.com/content-studio/is-your-measurement-model-undervaluing-commerce-media/",
+   "source": "AdExchanger",
+   "source_id": "adexchanger",
+   "published": "2026-12-09T13:00:40Z",
+   "also": []
+  },
+  {
+   "id": "51aa4857712e",
+   "title": "Vevo to Shut Down Operations Next Year",
+   "url": "https://videoweek.com/2026/12/09/vevo-to-shut-down-operations-next-year/",
+   "source": "VideoWeek",
+   "source_id": "videoweek",
+   "published": "2026-12-09T11:45:16Z",
+   "also": []
+  },
+  {
+   "id": "66043893e3c7",
+   "title": "Broadsign, Lassoo, & QMS NZ Deliver First Guaranteed OOH Ad Campaign Booked Directly from a DSP in ANZ",
+   "url": "https://www.exchangewire.com/blog/2026/12/09/broadsign-lassoo-qms-nz-deliver-first-guaranteed-ooh-ad-campaign-booked-directly-from-a-dsp-in-anz/",
+   "source": "ExchangeWire",
+   "source_id": "exchangewire",
+   "published": "2026-12-09T09:24:55Z",
+   "also": []
+  },
+  {
+   "id": "36134317d777",
+   "title": "Why More Demand Doesn’t Always Mean Better Publisher Revenue",
+   "url": "https://www.exchangewire.com/blog/2026/12/09/why-more-demand-doesnt-always-mean-better-publisher-revenue/",
+   "source": "ExchangeWire",
+   "source_id": "exchangewire",
+   "published": "2026-12-09T09:12:14Z",
+   "also": []
+  },
+  {
+   "id": "af4e87e0e9e9",
+   "title": "To Get The Most Out Of Agentic Shopping, Content Must Be Part Of Your Media Budget",
+   "url": "https://www.adexchanger.com/data-driven-thinking/to-get-the-most-out-of-agentic-shopping-content-must-be-part-of-your-media-budget/",
+   "source": "AdExchanger",
+   "source_id": "adexchanger",
+   "published": "2026-12-09T05:35:42Z",
+   "also": []
+  },
+  {
+   "id": "169a5fd4419b",
+   "title": "Future of TV Briefing: CTV ads need to stop being graded like Google & Meta",
+   "url": "https://digiday.com/future-of-tv/future-of-tv-briefing-ctv-ads-need-to-stop-being-graded-like-google-meta/",
+   "source": "Digiday",
+   "source_id": "digiday",
+   "published": "2026-12-09T05:01:00Z",
+   "also": []
+  }
+ ],
+ "summary": null
+}

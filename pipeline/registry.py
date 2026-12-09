@@ -1,0 +1,104 @@
+"""tabs.json: the list of tabs (order, icon, name, public or private, kind) and its rules.
+
+Kinds:
+  news      public; built from modules/<id>/sources.yaml by the shared news script
+  data      public; built by the tab's own script, modules/<id>/build.py
+  external  a link (or later an embedded page) to another app, e.g. the radar for Finanzas
+  soon      placeholder until its phase arrives
+
+    python -m pipeline.registry check       # validate tabs.json
+    python -m pipeline.registry build-list  # JSON list of tabs whose data the daily job builds
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sys
+from collections import Counter
+from pathlib import Path
+
+from .news import load_module_config
+
+KINDS = {"news", "data", "external", "soon"}
+PUBLISHED_KINDS = {"news", "data"}
+REQUIRED = ("id", "name", "icon", "order", "visibility", "kind")
+ID_PATTERN = re.compile(r"^[a-z0-9][a-z0-9-]*$")
+
+
+def load_tabs(path: Path) -> list[dict]:
+    raw = json.loads(Path(path).read_text(encoding="utf-8"))
+    return sorted(raw["tabs"], key=lambda t: t.get("order", 0) if isinstance(t.get("order"), int) else 0)
+
+
+def validate(tabs: list[dict], root: Path) -> list[str]:
+    root = Path(root)
+    errors: list[str] = []
+    for value, count in Counter(t.get("id") for t in tabs).items():
+        if count > 1:
+            errors.append(f"id repetido: {value}")
+    for value, count in Counter(t.get("order") for t in tabs).items():
+        if count > 1:
+            errors.append(f"order repetido: {value}")
+    for t in tabs:
+        tid, kind = t.get("id", "?"), t.get("kind")
+        errors += [f"{tid}: falta '{f}'" for f in REQUIRED if t.get(f) in (None, "")]
+        if t.get("id") and not ID_PATTERN.match(str(t["id"])):
+            errors.append(f"{tid}: el id solo puede llevar minúsculas, números y guiones")
+        if "order" in t and not isinstance(t["order"], int):
+            errors.append(f"{tid}: 'order' tiene que ser un número entero")
+        if t.get("visibility") not in ("public", "private"):
+            errors.append(f"{tid}: 'visibility' tiene que ser public o private")
+        if kind not in KINDS:
+            errors.append(f"{tid}: kind desconocido '{kind}' (válidos: {', '.join(sorted(KINDS))})")
+        if kind in PUBLISHED_KINDS and t.get("visibility") == "private":
+            errors.append(f"{tid}: una pestaña privada no puede publicar datos (kind '{kind}')")
+        if kind == "news":
+            path = root / "modules" / tid / "sources.yaml"
+            if not path.is_file():
+                errors.append(f"{tid}: falta modules/{tid}/sources.yaml")
+            else:
+                try:
+                    load_module_config(path)
+                except (ValueError, KeyError, TypeError) as exc:
+                    errors.append(f"{tid}: {exc}")
+        if kind == "data" and not (root / "modules" / tid / "build.py").is_file():
+            errors.append(f"{tid}: falta modules/{tid}/build.py")
+        if kind == "external":
+            if not str(t.get("url", "")).startswith("https://"):
+                errors.append(f"{tid}: 'url' tiene que empezar por https://")
+            if t.get("embed_url") and not str(t["embed_url"]).startswith("https://"):
+                errors.append(f"{tid}: 'embed_url' tiene que empezar por https://")
+        if kind == "soon" and not t.get("phase"):
+            errors.append(f"{tid}: falta 'phase' (en qué fase llega)")
+    return errors
+
+
+def build_list(tabs: list[dict]) -> list[str]:
+    return [t["id"] for t in tabs if t.get("kind") in PUBLISHED_KINDS and t.get("visibility") == "public"]
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(prog="python -m pipeline.registry", description=__doc__,
+                                     formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("command", choices=["check", "build-list"])
+    parser.add_argument("--root", default=".")
+    args = parser.parse_args(argv)
+    root = Path(args.root)
+    tabs = load_tabs(root / "tabs.json")
+    errors = validate(tabs, root)
+    if args.command == "check":
+        for e in errors:
+            print(f"ERROR {e}")
+        if not errors:
+            print(f"tabs.json OK: {len(tabs)} pestañas, {len(build_list(tabs))} con datos diarios")
+        return 1 if errors else 0
+    if errors:
+        print("\n".join(errors), file=sys.stderr)
+        return 1
+    print(json.dumps(build_list(tabs)))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
