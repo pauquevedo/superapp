@@ -1,6 +1,29 @@
 # Estado de la Superapp
 
-Actualizado el 9 de diciembre de 2026: bolsa en Hoy, Cadena Dial en vez de Europa FM y logos de RTVE nítidos.
+Actualizado el 9 de diciembre de 2026 (noche): diseño nuevo, Calma Nórdica.
+
+## Hecho: diseño Calma Nórdica (rama `diseno-calma-nordica`, PR #8)
+
+Publicado el 9 de diciembre por la noche: Pau pidió a Claude que fusionara el PR #8 porque estaba con la tablet, sin sesión en GitHub.
+
+Rehecho el aspecto de toda la app con el brief "Calma Nórdica" (Things 3 × iA Writer × Apple Weather). Sistema completo en `docs/DISENO.md`.
+
+| Pieza | Qué cambia |
+|---|---|
+| Base | Colores nuevos en claro y oscuro (alabastro, tarjetas blancas, filetes del 8 %). El color solo informa |
+| Cabecera y navegación | Una línea; navegación fija y translúcida; pastillas ligeras que no "saltan" al activarse; subpestañas más bajas con el tinte de la sección; línea de estado discreta |
+| Hoy | Rejilla bento de 12 columnas (2 en el Fold abierto, 1 en el móvil) |
+| El tiempo | Iconos SVG propios (sol, intervalos, nubes, lluvia, nieve, tormenta, niebla, granizo, viento), tinte según el cielo, barra de temperaturas de hoy y mañana, lluvia/probabilidad/rachas y avisos del DWD en franja ámbar (roja si son graves) |
+| Autobahn | Escudos azules, punto verde/ámbar/rojo y obras plegadas en un desplegable |
+| Bolsa, Euro, Festivo, Noticias, Fuentes | En el mismo estilo (diseño de Claude: el brief llegó cortado). Fuentes, plegada salvo que falle alguna |
+| Noticias y Radio | Mismas tarjetas; destacado principal como portada en escritorio; emisoras de igual alto; reproductor flotante translúcido |
+| Sin tocar | Formato de los JSON, Finanzas (iframe y enlace), caché, modo sin conexión, radio (HLS, pantalla de bloqueo, reconexiones), CSP y DOM seguro |
+
+Decisiones tomadas por el camino: el dato de viento se rotula "Rachas" porque es la racha máxima (`gust_max`), no el viento medio; en las tarjetas más estrechas "Probabilidad" se ve como "Prob."; la fila de "Mañana" va en dos líneas para que no se corte ninguna descripción.
+
+Pruebas: los tests del repo en verde; capturas de Hoy, una pestaña de noticias, Radio, Finanzas y Calendario a 344, 390, 820, 884 y 1440 px, en claro y oscuro, sin desbordes ni errores; estados simulados (sol, nieve, tormenta, niebla, avisos, accidentes, fuentes caídas, sin datos); radio sonando con la barra completa y la mini-barra; teclado, foco visible, lector de pantalla y movimiento reducido.
+
+Revisión QA independiente: sin bloqueos. Encontró 2 regresiones (en el móvil, la barra de secciones arrancaba desplazada y difuminaba "Hoy"; con errores largos, la lista de fuentes aplastaba los nombres) y 5 detalles (contraste de enlaces, etiquetas y subpestaña activa; fin de los avisos sin el día; festivo con `days: null`; cifras con la letra del sistema muy grande; textos de `DISENO.md`). Todo arreglado y vuelto a probar. Sin verificar: Safari y Samsung Internet (solo había Chrome), los dispositivos reales, emisoras reales y el modo sin ninguna conexión del service worker.
 
 ## Hecho: mejoras de Hoy y Radio (rama `mejoras-radio-hoy`)
 
@@ -8,7 +31,7 @@ Actualizado el 9 de diciembre de 2026: bolsa en Hoy, Cadena Dial en vez de Europ
 - **Radio**: Europa FM (bloqueada fuera de España) sustituida por **Cadena Dial**. Suenan 28 de 28 desde GitHub.
 - **Logos de RTVE** (RNE, Radio 3, Radio Clásica) nítidos: ahora salen de `modules/radio/logos/`, copiados de Wikimedia Commons (dominio público). En la lista de emisoras, `"logo"` puede ser una URL https o un archivo de esa carpeta.
 
-## Hecho: diseño Modular e instalable (rama `layout-modular`)
+## Hecho: diseño Modular e instalable (rama `layout-modular`; el aspecto lo sustituye Calma Nórdica)
 
 - **6 secciones arriba** con color propio: Hoy, Radio, Finanzas, Noticias, Trabajo, Personal. Las pestañas de cada sección salen debajo (Noticias: Política ES, Política DE, Juegos, Deporte, Madrid, España; Trabajo: AdTech, Gaming pro, SDKs; Personal: Calendario, Cerca de mí). Cada sección recuerda la última pestaña abierta.
 - **Hoy en paneles de color**: tiempo (azul), Autobahn (naranja), euro (oro), próximo festivo (verde).
@@ -82,9 +105,10 @@ Cómo elige los destacados sin IA: peso de la fuente × antigüedad (cada 12 h v
 
 ## Pendiente de Pau
 
-1. Aprobar el PR de la Radio (Merge pull request → Confirm merge). Al minuto o dos, la web se actualiza sola.
-2. La primera vez, lanzar el job a mano: Actions → superapp → Run workflow (pasos en `docs/RADIO.md`).
-3. Probar en el Fold: que suena, que sigue al cambiar de pestaña y que salen los controles en la pantalla de bloqueo.
+1. Mirar el diseño Calma Nórdica en el iPad (Safari: no se pudo probar en la sesión), en el Fold plegado y abierto y en el Mac, en claro y en oscuro.
+2. Aprobar el PR de la Radio (Merge pull request → Confirm merge). Al minuto o dos, la web se actualiza sola.
+3. La primera vez, lanzar el job a mano: Actions → superapp → Run workflow (pasos en `docs/RADIO.md`).
+4. Probar en el Fold: que suena, que sigue al cambiar de pestaña y que salen los controles en la pantalla de bloqueo.
 
 ## Siguiente
 
@@ -108,7 +132,7 @@ Cómo elige los destacados sin IA: peso de la fuente × antigüedad (cada 12 h v
 | Deporte | Real Madrid y LaLiga, esports, tenis y MotoGP |
 | Cerca de mí | Berlín y Potsdam, ocio y cultura |
 | Calendario | Login de Google en el navegador; nada publicado |
-| Estilo | Editorial (boceto aprobado el 9 de diciembre) |
+| Estilo | Calma Nórdica (9 de diciembre, noche). Antes: Editorial y luego Modular |
 | Tiempo en Hoy | Berlín (la web es pública) |
 | Autobahn en Hoy | A10, A100 y A111 |
 | Radio | Boceto aprobado el 9 de diciembre. URLs oficiales antes que copias. hls.js alojado en el repo, no en un CDN |
@@ -122,6 +146,7 @@ Cómo elige los destacados sin IA: peso de la fuente × antigüedad (cada 12 h v
 6. ~~**Europa FM**~~ (resuelto: cambiada por Cadena Dial): su stream oficial está bloqueado fuera de España. Hay copias no oficiales en Radio Browser; no se usan. ¿La cambiamos por otra emisora (por ejemplo Cadena Dial o Melodía FM) o se queda por si suena desde Alemania?
 7. **Logos de RTVE**: RNE, Radio 3 y Radio Clásica usan el favicon de rtve.es, que se ve algo borroso. RTVE no publica un icono mejor; se podría poner uno a mano con `logo`.
 8. **Seguridad antes del Calendario (F3)**: para hls.js la página puede pedir datos a cualquier web https (`connect-src https:`). Hoy no guarda nada privado, así que es aceptable; antes de meter el login de Google conviene cerrarlo (por ejemplo, quitar hls.js si solo hace falta en Firefox).
+9. **Gris terciario** (`--ink-3`, `#9A9AA3`, el del brief): sobre blanco da un contraste de 2,8:1, por debajo de lo recomendado para letra pequeña. Solo se usa en horas, fuentes de los titulares y pies de tarjeta (datos y enlaces van en `--ink-2`), y la línea de estado se oscurece si hay un aviso. Si en el Fold cuesta leerlo, se puede oscurecer un punto.
 
 ## A tener en cuenta (de la revisión QA del 9 de diciembre)
 

@@ -1,86 +1,146 @@
-# Diseño de la Superapp: Modular
+# Diseño de la Superapp: Calma Nórdica
 
-Elegido por Pau el 9 de diciembre de 2026 (dirección C). Este documento manda sobre el aspecto de todas las pestañas, también las que vengan.
+Elegido por Pau el 9 de diciembre de 2026 (referencias: Things 3, iA Writer y Apple Weather). Sustituye al diseño Modular, el de paneles de colores. Este documento manda sobre el aspecto de todas las pestañas, también las que vengan.
 
 ## La idea en una línea
 
-Una estantería modular mid-century: paneles de color con datos grandes, papel cálido para leer, formas redondeadas y cada sección con su color. Se sabe dónde estás sin leer nada.
+Papel claro, tarjetas blancas con un filete finísimo y mucho aire. El color solo aparece cuando dice algo: el tiempo que hace, si la bolsa sube o baja, el estado de una carretera o en qué sección estás.
 
 ## Principios
 
-1. **Datos en paneles de color, lectura sobre papel.** Las cifras (tiempo, tráfico, euro, festivo) van en paneles de color sólido con números grandes en serif. Los titulares van sobre tarjetas de papel claro, en serif.
-2. **Un color por sección, siempre el mismo.** El color dice dónde estás: la pastilla activa de la subpestaña, la etiqueta de las tarjetas y el borde de la emisora que suena.
-3. **Poco texto de interfaz.** Etiquetas cortas, en minúscula inicial, nunca en mayúsculas.
-4. **Una sola pieza oscura:** el reproductor de radio, una pastilla flotante abajo.
-5. **Sin efectos.** Sin degradados ni sombras difusas. La profundidad la dan el color y el papel. Animación solo al pulsar (respuesta de 120 ms) y nada si el sistema pide menos movimiento.
+1. **El color informa, no decora.** Solo llevan color el tinte del tiempo, las insignias de la bolsa, los escudos de la Autobahn, los puntos de estado y los pequeños acentos de cada sección.
+2. **La interfaz se calla y los datos hablan.** La cabecera y la navegación van en gris y translúcidas. Las cifras y los titulares van en tinta.
+3. **Una sola pieza memorable:** la tarjeta del tiempo, con su icono, su tinte según el cielo y la barra de temperaturas. Todo lo demás es sobrio.
+4. **Cifras en columna.** Todos los números usan `tabular-nums` y el signo menos de verdad (−).
+5. **Tranquila cuando todo va bien.** La línea de estado es gris claro; si algo falla, se oscurece y lo dice.
+6. **Movimiento mínimo.** Solo al pulsar (120 ms) o al abrir un desplegable. Nada si el sistema pide menos movimiento.
 
 ## Color
 
 | Token | Claro | Oscuro | Uso |
 |---|---|---|---|
-| `--bg` | `#EFEBE3` | `#171614` | Fondo, papel crudo |
-| `--card` | `#FFFDF8` | `#23211E` | Tarjetas de lectura |
-| `--ink` | `#22201C` | `#EDE8DF` | Texto y piezas oscuras |
-| `--ink-2` | `#6E675C` | `#A89F92` | Texto secundario |
-| `--rule` | `#DDD5C7` | `#36322D` | Filetes y bordes |
-| `--chip` | `#E4DDD0` | `#2C2925` | Pastillas en reposo |
+| `--bg` | `#F6F6F4` | `#111214` | Fondo (alabastro cálido) |
+| `--card` | `#FFFFFF` | `#1A1B1E` | Tarjetas |
+| `--card-subtle` | `#F0F0EC` | `#23252A` | Superficies secundarias (métricas del tiempo, insignias neutras) |
+| `--ink` | `#18181B` | `#F4F4F5` | Texto principal |
+| `--ink-2` | `#686870` | `#A1A1AA` | Texto secundario |
+| `--ink-3` | `#9A9AA3` | `#71717A` | Horas, fuentes de los titulares, pies de tarjeta y estado cuando todo va bien. Nunca para datos ni enlaces (contraste 2,8:1 sobre blanco) |
+| `--rule` | `rgba(24,24,27,.08)` | `rgba(255,255,255,.08)` | Bordes y separadores |
+| `--shadow` | `0 1px 2px rgba(0,0,0,.03), 0 4px 12px rgba(0,0,0,.02)` | `0 1px 2px rgba(0,0,0,.2)` | Sombra de las tarjetas |
+| `--ok` / `--ok-bg` | `#15803D` / 10 % | `#4ADE80` / 12 % | Sube, correcto, en directo |
+| `--warn` / `--warn-bg` | `#B45309` / 10 % | `#FBBF24` / 12 % | Aviso |
+| `--bad` / `--bad-bg` | `#B91C1C` / 10 % | `#F87171` / 12 % | Baja, error, aviso grave |
 
-Colores de sección (en oscuro, un punto más claros):
+Colores con significado propio:
 
-| Sección | Color | Claro | Oscuro |
-|---|---|---|---|
-| Hoy | azul | `#2F6FA8` | `#5E97CC` |
-| Radio | grafito | `#3A3732` | `#8C857A` |
-| Finanzas | oro | `#9A6B0C` | `#E0B04A` |
-| Noticias | verde | `#2E7D5B` | `#5FB08B` |
-| Trabajo | naranja | `#B9531F` | `#EE8B57` |
-| Personal | rubí | `#A8322D` | `#D86660` |
+| Para | Color |
+|---|---|
+| Escudo de la Autobahn | `#1D4ED8` con texto blanco y filete blanco interior, como las señales |
+| Sol y rayos (iconos) | `#F59E0B` |
+| Gotas de lluvia (iconos) | `#3B82F6` |
+| Nieve y granizo (iconos) | `#38BDF8` |
+| Barra de temperaturas | degradado `#60A5FA` → `#FBBF24` (frío → templado) |
+| Foco del teclado | `#2563EB` en claro, `#60A5FA` en oscuro |
 
-Los paneles de datos de Hoy usan colores por tipo de dato: tiempo azul, Autobahn naranja, euro oro, festivo verde. El texto sobre los paneles siempre es blanco; los paneles usan siempre el color de la columna "Claro", también en modo oscuro, porque así el contraste es ≥ 4,5:1 en todos (azul 5,3 · naranja 4,9 · oro 4,7 · verde 5,0 · rubí 6,7). La columna "Oscuro" es para texto y bordes de color sobre fondo oscuro.
+**Colores de sección:** siguen en `tabs.json` (`groups`, campos `color` y `color_dark`). Aparecen solo como punto de 6 px en la pastilla de la sección, como tinte al 12 % de la subpestaña activa y de la etiqueta "Llega en F3" (16 % en oscuro, con el tono claro), en la fuente de los titulares destacados y en el punto de las listas de noticias de Hoy. El texto sobre su propio tinte lleva un 20 % de tinta (`color-mix(in srgb, var(--sec-text) 80%, var(--ink))`), para pasar de 4,5:1 en todas las secciones.
+
+**Tinte del tiempo** (degradado de arriba a abajo sobre el blanco de la tarjeta; 7–9 % en claro, 12 % en oscuro):
+
+| Clase | Cuándo (texto del DWD, sin acentos) | Tono |
+|---|---|---|
+| `wx--rain` | lluvia, chubascos, llovizna | azul pizarra |
+| `wx--sun` | despejado, soleado, intervalos de sol | ámbar cálido |
+| `wx--snow` | nieve, aguanieve | azul hielo |
+| `wx--storm` | tormentas, granizo | índigo grisáceo |
+| `wx--cloud` | nublado, niebla, viento y cualquier otro | gris neutro |
 
 ## Tipografía
 
-- **Newsreader** (alojada en el repo): marca, titulares, números grandes. Peso 500–650.
-- **Sans del sistema**: interfaz, etiquetas y metadatos.
-- Cifras siempre con `tabular-nums`.
-- Escala: marca 1,6 rem · título de sección 1,9 rem · número de panel 2,8 rem · titular destacado 1,55 rem · titular 1,12 rem · texto 1 rem · etiqueta 0,8 rem.
+- **Newsreader** (alojada en el repo, sin fuentes nuevas): la marca, los títulos de sección, los titulares y las cifras grandes (temperatura, cuenta atrás del festivo, índices y cambios del euro).
+- **Sans del sistema**: interfaz, etiquetas, horas y metadatos.
+- Escala: metadatos 0,78 rem · secundario 0,875 rem · título de tarjeta 0,94 rem (seminegrita) · titular de lista 1,06 rem · titular lateral 1,2 rem · valores 1,2–1,6 rem · mínima del tiempo 1,4 rem · marca 1,5 rem · título de sección 1,5–2 rem · titular destacado 1,5–2,25 rem · máxima del tiempo y cuenta atrás 2,75 rem.
+- Nada en mayúsculas. Etiquetas cortas, en minúscula inicial.
 
 ## Forma y espacio
 
-- Radios: paneles y tarjetas 16 px · pastillas 999 px · logos 10 px.
-- Rejilla de paneles: 2 columnas en el Fold plegado, 4 en el Fold abierto y en escritorio; separación 10 px.
+- Tarjeta: fondo `--card`, borde `1px solid var(--rule)`, radio 16 px, `--shadow`, relleno 1,25 rem.
+- Radios: tarjetas 16 px · emisoras 14 px · métricas y avisos 10 px · logos 10 px · escudos 6 px · pastillas 999 px.
+- Separación entre tarjetas: 14 px.
 - Márgenes: `clamp(0.9rem, 4vw, 2.5rem)`. Ancho máximo 72 rem.
-- Objetivos táctiles de 44 px como mínimo.
+- Objetivos táctiles: botones del reproductor y emisoras, 44 px o más; botón de actualizar, 36 px con un halo invisible hasta 44; pastillas de sección, 36 px; subpestañas, desplegables y enlaces de tarjeta, unos 32 px (el brief pide subpestañas de 2 rem para no robar pantalla). Todo por encima de los 24 px que pide WCAG.
 
 ## Estructura de la pantalla
 
-1. **Cabecera de una línea:** "superapp" en Newsreader, fecha corta y botón redondo de actualizar.
-2. **Secciones:** fila de pastillas (Hoy, Radio, Finanzas, Noticias, Trabajo, Personal). La activa va en tinta.
-3. **Subpestañas:** solo en secciones con más de una pestaña. Pastillas más pequeñas; la activa, en el color de la sección. Cada sección recuerda la última que abriste.
-4. **Contenido.**
-5. **Reproductor:** pastilla oscura flotante, con margen y esquinas redondas, en todas las pestañas mientras suena. En Radio se amplía con anterior, siguiente y volumen.
+1. **Cabecera de una línea:** "superapp" en Newsreader 600 a 1,5 rem; a la derecha, la fecha en `--ink-2` y un botón redondo de actualizar (fondo tarjeta, filete, icono en tinta).
+2. **Navegación fija arriba**, translúcida (`backdrop-filter: blur(14px)`) y con un filete abajo:
+   - **Secciones:** pastillas ligeras. En reposo, texto `--ink-2` y punto de 6 px con el color de la sección. La activa, fondo tarjeta, filete, sombra suave y texto en seminegrita. Las etiquetas reservan su ancho en negrita, así la fila no "salta".
+   - **Subpestañas** (solo si la sección tiene más de una): 2 rem de alto; la activa, con el tinte de la sección y el texto en su color.
+3. **Cabecera de sección:** título en Newsreader y descripción en `--ink-2`; en el móvil, más compacta.
+4. **Línea de estado:** 0,78 rem, punto de 6 px. Si todo va bien, solo "Actualizado hoy a las 06:41." en `--ink-3`. Si algo falla, añade qué ha pasado y pasa a `--ink-2`.
+5. **Contenido.**
+6. **Reproductor:** tarjeta translúcida flotante abajo, en todas las pestañas mientras suena. En Radio, con anterior, siguiente y volumen; fuera de Radio, mini-pastilla con parar.
 
-Las secciones y las subpestañas se quedan fijas arriba al hacer scroll. La cabecera no.
+## Hoy: la rejilla bento
+
+| Ancho | Columnas | Reparto |
+|---|---|---|
+| ≥ 900 px (escritorio) | 12 | El tiempo 5 + Autobahn 7 · Bolsa 6 + Euro 3 + Festivo 3 · Alemania 6 + Berlín y Brandemburgo 6 · Fuentes 12 |
+| 640–899 px (Fold abierto, iPad) | 2 | El tiempo + Autobahn · Bolsa (las dos) · Euro + Festivo · las dos de noticias · Fuentes (las dos) |
+| < 640 px (móvil, Fold plegado) | 1 | En el mismo orden |
+
+Si un día llega un número impar de bloques de noticias, el último ocupa todo el ancho. Las tarjetas de una fila se igualan en alto y su pie (fuente y fecha) queda abajo, alineado con el de sus vecinas.
+
+### El tiempo
+
+- Cabecera: el lugar ("Berlín") y "DWD ↗" (los enlaces de tarjeta van en `--ink-2`).
+- Héroe: icono SVG de 56 px (`weatherIcon(text, size)`), máxima a 2,75 rem y "/ mínima" a 1,4 rem en `--ink-2`, y debajo el estado ("Lluvia").
+- Barra de 6 px: el rango de hoy sobre la escala de hoy y mañana juntos.
+- Tres métricas sobre `--card-subtle`, con la etiqueta en `--ink-2`: lluvia (mm), probabilidad (%) y **rachas** (km/h; el dato es la racha máxima, no el viento medio). Las tres salen siempre, con "–" si falta el dato. En las tarjetas más estrechas, "Probabilidad" se ve como "Prob." (el lector de pantalla sigue oyendo la palabra entera); con la letra del sistema muy grande, la cifra baja de línea antes que salirse.
+- Mañana, en dos líneas compactas: mini-icono de 24 px, "Mañana" y su estado; a la derecha, mín. ▬ máx. (con la barra en la misma escala; sin barra en las tarjetas muy estrechas) y "mm / %" en `--ink-2`.
+- Avisos del DWD: franja suave en ámbar, en rojo si el DWD los marca como graves o extremos, con el final escrito entero ("hasta mañana a las 02:00", "hasta el viernes a las 18:00").
+- Iconos: sol, intervalos, nublado, lluvia, nieve (y aguanieve), tormenta, niebla, granizo y viento. Trazo de 1,75 px a 24 px, algo más fino en proporción a 56 px.
+
+### Autobahn
+
+Una fila por carretera: escudo azul de 3,2 rem con el número; sin avisos, punto verde y "Sin incidencias"; con avisos, punto ámbar (o rojo si es accidente, tráfico parado, peligro, corte o conductor kamikaze), el evento en negrita, el lugar y la dirección. Las obras van plegadas en "11 cierres por obras" y, si hay más de las que trae el JSON, termina con "Y 7 más en la web de la Autobahn". Pie: "Situación de hoy a las 06:41".
+
+### Bolsa, Euro y Próximo festivo
+
+- **Bolsa:** lista (nombre, cierre e insignia verde o roja con el cambio). En tarjetas anchas (Fold abierto, iPad), cuatro columnas; en pantallas de hasta unos 370 px (el Fold antiguo plegado), rejilla de 2 × 2 para que "EURO STOXX 50" quepa en una línea.
+- **Euro:** par a la izquierda, valor en Newsreader a la derecha, y la fecha de referencia del BCE en el pie.
+- **Próximo festivo:** la cuenta atrás grande ("16 días", "Mañana" u "Hoy"), el nombre, la fecha y "Calendario de Brandemburgo" en el pie.
+
+### Noticias de Hoy y Fuentes
+
+Dos tarjetas de 5 titulares: hora, titular en Newsreader y fuente. Fuentes: una barra de una línea ("Fuentes: respondieron 11 de 11"), plegada salvo que falle alguna. Dentro, cada fuente con su punto; si una falla, el motivo va debajo de su nombre, a todo lo ancho.
+
+## Pestañas de noticias
+
+Tres destacados: el principal a lo grande (en escritorio, 7 columnas con la fuente y el titular juntos al pie, como una portada) y dos laterales; debajo, una tarjeta con el resto (hora, titular, fuente) y la barra de fuentes. En el Fold abierto, el principal a todo lo ancho y los laterales en dos columnas; en el móvil, uno debajo de otro.
+
+## Radio
+
+Emisoras agrupadas por país (bandera, nombre y número), en tarjetas blancas con logo de 44 px, nombre en Newsreader y ciudad. La que suena lleva un aro en tinta y "En directo" con un punto verde; las caídas, el nombre en gris y el motivo en ámbar. Las tarjetas de una fila miden lo mismo.
 
 ## Componentes
 
 | Componente | Cómo es |
 |---|---|
-| Panel de dato | Bloque de color, etiqueta pequeña arriba, número grande en Newsreader, una línea de contexto |
-| Tarjeta de titular | Papel, etiqueta de fuente en el color de la sección, titular en serif, hora |
-| Destacado | Tarjeta que ocupa todo el ancho, titular a 1,55 rem |
-| Lista de titulares | Tarjeta de papel con filas separadas por filetes |
-| Emisora | Tarjeta de papel con logo de 46 px; la que suena, con borde de 2 px en grafito y "● En directo" |
-| Estado | Punto de color y una frase: verde correcto, ámbar aviso, rojo error |
-| Aviso vacío o de error | Frase que dice qué pasa y un botón para actualizar |
+| Tarjeta | Blanca, filete, radio 16 px, sombra mínima, título de 0,94 rem en seminegrita y enlace "Fuente ↗" en `--ink-3` |
+| Insignia de cambio | Pastilla con fondo `--ok-bg` o `--bad-bg` y texto en su color; neutra en `--card-subtle` |
+| Escudo | Azul Autobahn, texto blanco, filete blanco interior |
+| Punto de estado | 6–8 px: verde correcto, ámbar aviso, rojo error |
+| Desplegable | Chevron que gira 90° al abrir; resumen en `--ink-2` |
+| Aviso | Franja de `--warn-bg` con borde fino y texto `--warn` |
+| Vacío o error | Frase que dice qué pasa y, si sirve, un botón para actualizar |
 
 ## Estados que hay que diseñar siempre
 
-Cargando · sin datos · sin conexión (datos guardados) · fuente caída · pestaña privada · llega en una fase futura.
+Cargando · sin datos (cada tarjeta de Hoy dice "Sin datos de … en esta actualización") · sin conexión (datos guardados) · fuente caída · pestaña privada · llega en una fase futura.
 
 ## Pantallas probadas antes de entregar
 
-344 px (pantalla exterior del Fold antiguo), 390 px (Fold plegado y móvil), 884 px (Fold abierto) y 1440 px (escritorio), en claro y en oscuro.
+344 px (pantalla exterior del Fold antiguo), 390 px (Fold plegado y móvil), 820 px (iPad), 884 px (Fold abierto) y 1440 px (escritorio), en claro y en oscuro.
 
 ## Para añadir una pestaña
 

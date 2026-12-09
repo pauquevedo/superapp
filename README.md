@@ -28,7 +28,7 @@ En el navegador: index.html lee tabs.json y data/<pestaña>.json. Nunca llama a 
 | `index.html` | La app entera: HTML, CSS y JS en un solo archivo |
 | `tabs.json` | Registro de pestañas: orden, icono, nombre, pública o privada, tipo y sección (`groups` define las 6 secciones y su color) |
 | `manifest.webmanifest`, `sw.js`, `assets/icons/` | Lo que hace la app instalable y que abra sin conexión |
-| `docs/DISENO.md` | El brief del diseño Modular: colores, letra, componentes |
+| `docs/DISENO.md` | El sistema de diseño Calma Nórdica: colores, letra, rejilla y componentes |
 | `modules/<pestaña>/sources.yaml` | Fuentes y reglas de una pestaña de noticias |
 | `modules/<pestaña>/build.py` | Script propio de una pestaña con datos especiales (Hoy, Radio, resultados de Deporte…) |
 | `modules/radio/stations.config.json` | Las emisoras de la Radio, una por línea (cómo cambiarlas: `docs/RADIO.md`) |

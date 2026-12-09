@@ -7,8 +7,8 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="robots" content="noindex, nofollow">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#EFEBE3" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#171614" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F6F6F4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111214" media="(prefers-color-scheme: dark)">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="assets/icons/icon-180.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -25,212 +25,389 @@
   src: url("assets/fonts/newsreader-latin-ext-opsz-normal.woff2") format("woff2");
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
+/* Calma Nórdica: light paper, white cards, hairlines. Colour only when it says something. */
 :root {
-  --bg: #EFEBE3; --card: #FFFDF8; --ink: #22201C; --ink-2: #6E675C; --rule: #DDD5C7; --chip: #E4DDD0;
-  --ok: #2E7D5B; --warn: #A35F00; --bad: #A8322D; --accent: #2F6FA8; --live: #74C283;
-  --sec: #2F6FA8; --sec-text: #2F6FA8;
-  --t-blue: #2F6FA8; --t-orange: #B9531F; --t-gold: #9A6B0C; --t-green: #2E7D5B;
+  --bg: #F6F6F4; --card: #FFFFFF; --card-subtle: #F0F0EC;
+  --ink: #18181B; --ink-2: #686870; --ink-3: #9A9AA3;
+  --rule: rgba(24, 24, 27, 0.08);
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.03), 0 4px 12px rgba(0, 0, 0, 0.02);
+  --ok: #15803D; --ok-bg: rgba(21, 128, 61, 0.10);
+  --warn: #B45309; --warn-bg: rgba(180, 83, 9, 0.10);
+  --bad: #B91C1C; --bad-bg: rgba(185, 28, 28, 0.10);
+  --focus: #2563EB;
+  --sec: #2F6FA8; --sec-text: #2F6FA8;           /* the colour of the open section, set from tabs.json */
+  --shield: #1D4ED8;                              /* German Autobahn sign blue */
+  --glass: rgba(246, 246, 244, 0.78);             /* sticky nav */
+  --glass-card: rgba(255, 255, 255, 0.84);        /* floating player */
+  --float: 0 1px 2px rgba(0, 0, 0, 0.04), 0 10px 30px rgba(0, 0, 0, 0.08);
   --serif: "Newsreader", "Iowan Old Style", Georgia, "Times New Roman", serif;
   --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --measure: 72rem; --gutter: clamp(.9rem, 4vw, 2.5rem); --r: 16px;
+  --measure: 72rem; --gutter: clamp(.9rem, 4vw, 2.5rem); --r: 16px; --gap: 14px;
 }
 @media (prefers-color-scheme: dark) {
-  :root { --bg: #171614; --card: #23211E; --ink: #EDE8DF; --ink-2: #A89F92; --rule: #36322D; --chip: #2C2925;
-          --ok: #5FB08B; --warn: #E3A54F; --bad: #D86660; --accent: #5E97CC; --live: #2F6B3B; }
+  :root {
+    --bg: #111214; --card: #1A1B1E; --card-subtle: #23252A;
+    --ink: #F4F4F5; --ink-2: #A1A1AA; --ink-3: #71717A;
+    --rule: rgba(255, 255, 255, 0.08);
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+    --ok: #4ADE80; --ok-bg: rgba(74, 222, 128, 0.12);
+    --warn: #FBBF24; --warn-bg: rgba(251, 191, 36, 0.12);
+    --bad: #F87171; --bad-bg: rgba(248, 113, 113, 0.12);
+    --focus: #60A5FA;
+    --glass: rgba(17, 18, 20, 0.78);
+    --glass-card: rgba(26, 27, 30, 0.86);
+    --float: 0 1px 2px rgba(0, 0, 0, 0.3), 0 12px 32px rgba(0, 0, 0, 0.45);
+  }
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-padding-bottom: var(--player-h, 0px); scroll-padding-top: 7rem; }
-body { margin: 0; background: var(--bg); color: var(--ink); font: 400 1rem/1.5 var(--sans); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 1rem/1.5 var(--sans); -webkit-font-smoothing: antialiased; }
 a { color: inherit; text-decoration: none; }
 a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .18em; }
-:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 6px; }
 button { font: inherit; color: inherit; }
 button:active { transform: scale(.97); }
-@media (prefers-reduced-motion: no-preference) { button { transition: transform 120ms ease, background-color 120ms ease; } }
+@media (prefers-reduced-motion: no-preference) {
+  button { transition: transform 120ms ease, background-color 120ms ease, color 120ms ease, border-color 120ms ease; }
+  .chev { transition: transform 160ms ease; }
+}
 .wrap { max-width: var(--measure); margin: 0 auto; padding: 0 var(--gutter); }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 .dot { flex: none; width: .5rem; height: .5rem; border-radius: 50%; background: var(--ok); }
 .dot--warn { background: var(--warn); }
 .dot--bad { background: var(--bad); }
+.chev { flex: none; width: 1rem; height: 1rem; color: var(--ink-3); }
+details[open] > summary .chev { transform: rotate(90deg); }
+summary { list-style: none; }
+summary::-webkit-details-marker { display: none; }
 
-/* header: one line */
-.masthead { display: flex; align-items: center; gap: .8rem; padding-top: calc(env(safe-area-inset-top) + .8rem); padding-bottom: .35rem; }
-.brand { margin: 0; font-family: var(--serif); font-weight: 650; font-size: 1.7rem; line-height: 1; letter-spacing: -.015em; }
+/* header: one quiet line */
+.masthead { display: flex; align-items: center; gap: .75rem; padding-top: calc(env(safe-area-inset-top) + .85rem); padding-bottom: .65rem; }
+.brand { margin: 0; font-family: var(--serif); font-weight: 600; font-size: 1.5rem; line-height: 1; letter-spacing: -.01em; }
 .dateline { margin: 0 0 0 auto; color: var(--ink-2); font-size: .875rem; white-space: nowrap; }
 .dateline::first-letter { text-transform: uppercase; }
-.refresh { flex: none; display: inline-grid; place-items: center; width: 2.6rem; height: 2.6rem; border: 0; border-radius: 50%; background: var(--ink); color: var(--bg); cursor: pointer; }
-.refresh svg { width: 1.1rem; height: 1.1rem; }
+.refresh { position: relative; flex: none; display: inline-grid; place-items: center; width: 2.25rem; height: 2.25rem; padding: 0;
+  border: 1px solid var(--rule); border-radius: 50%; background: var(--card); color: var(--ink); box-shadow: var(--shadow); cursor: pointer; }
+.refresh::before { content: ""; position: absolute; inset: -.3rem; border-radius: 50%; }  /* 44 px to the finger */
+.refresh:hover { border-color: color-mix(in srgb, var(--ink) 22%, transparent); }
+.refresh svg { width: 1rem; height: 1rem; }
 .refresh.is-busy svg { animation: spin 1s linear infinite; }
 @keyframes spin { to { transform: rotate(360deg); } }
 @media (prefers-reduced-motion: reduce) { .refresh.is-busy svg { animation: none; } }
 
-/* sections and their tabs, stuck to the top */
-.nav { position: sticky; top: 0; z-index: 5; background: var(--bg); padding: .45rem 0 .55rem; }
-.groups, .subtabs { display: flex; gap: .4rem; overflow-x: auto; scrollbar-width: none; scroll-snap-type: x proximity; }
+/* sections and their tabs: frosted, stuck to the top */
+.nav { position: sticky; top: 0; z-index: 5; padding: .3rem 0; background: var(--glass);
+  -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); border-bottom: 1px solid var(--rule); }
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) { .nav { background: var(--bg); } }
+.groups, .subtabs { display: flex; gap: .2rem; overflow-x: auto; scrollbar-width: none; scroll-snap-type: x proximity;
+  padding: 4px; margin: 0 -4px; scroll-padding-inline: 4px; }  /* room for focus ring and shadow; snaps to 0, not to 4 px */
 .groups::-webkit-scrollbar, .subtabs::-webkit-scrollbar { display: none; }
-.group { flex: none; display: inline-flex; align-items: center; gap: .45rem; min-height: 2.5rem; padding: 0 1rem; border: 0; border-radius: 999px;
-  background: var(--chip); color: var(--ink); font-size: .9375rem; cursor: pointer; scroll-snap-align: start; }
-.group::before { content: ""; width: .55rem; height: .55rem; border-radius: 50%; background: var(--gc, var(--ink-2)); }
-.group[aria-current="true"] { background: var(--ink); color: var(--bg); font-weight: 600; }
-.group[aria-current="true"]::before { background: var(--gc-d, var(--gc)); }  /* a dark dot would vanish on the dark pill */
-@media (prefers-color-scheme: dark) { .group::before { background: var(--gc-d, var(--gc, var(--ink-2))); } .group[aria-current="true"]::before { background: var(--gc, var(--ink-2)); } }
-.subtabs { margin-top: .5rem; }
+.group { flex: none; display: inline-flex; align-items: center; gap: .5rem; min-height: 2.25rem; padding: 0 .85rem;
+  border: 1px solid transparent; border-radius: 999px; background: transparent; color: var(--ink-2); font-size: .9375rem; cursor: pointer; scroll-snap-align: start; }
+.group::before { content: ""; flex: none; width: 6px; height: 6px; border-radius: 50%; background: var(--gc, var(--ink-3)); }
+@media (prefers-color-scheme: dark) { .group::before { background: var(--gc-d, var(--gc, var(--ink-3))); } }
+.group:hover { color: var(--ink); }
+.group[aria-current="true"] { background: var(--card); border-color: var(--rule); box-shadow: var(--shadow); color: var(--ink); font-weight: 600; }
+/* labels keep the width of their bold version, so the row does not jump when one becomes active */
+.label { display: inline-flex; flex-direction: column; }
+.label::after { content: attr(data-text); content: attr(data-text) / ""; height: 0; overflow: hidden; visibility: hidden; font-weight: 600; pointer-events: none; user-select: none; }
+.subtabs { margin-top: -2px; }
 .subtabs[hidden] { display: none; }
-.tab { flex: none; display: inline-flex; align-items: center; gap: .35rem; min-height: 2.25rem; padding: 0 .9rem; border: 1px solid var(--rule);
-  border-radius: 999px; background: transparent; color: var(--ink-2); font-size: .875rem; white-space: nowrap; cursor: pointer; scroll-snap-align: start; }
-.tab:hover { color: var(--ink); border-color: var(--ink-2); }
-.tab[aria-selected="true"] { background: var(--sec); border-color: var(--sec); color: #fff; font-weight: 600; }
+.tab { flex: none; display: inline-flex; align-items: center; gap: .35rem; min-height: 2rem; padding: 0 .75rem; border: 0; border-radius: 999px;
+  background: transparent; color: var(--ink-2); font-size: .875rem; white-space: nowrap; cursor: pointer; scroll-snap-align: start; }
+.tab:hover { color: var(--ink); }
+.tab[aria-selected="true"] { background: color-mix(in srgb, var(--sec) 12%, transparent); color: color-mix(in srgb, var(--sec-text) 80%, var(--ink)); font-weight: 600; }
+@media (prefers-color-scheme: dark) { .tab[aria-selected="true"] { background: color-mix(in srgb, var(--sec-text) 16%, transparent); } }
 .tab__lock { width: .85em; height: .85em; }
-.groups.fade-right { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 2.5rem), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 2.5rem), transparent); }
-.groups.fade-left { -webkit-mask-image: linear-gradient(to left, #000 calc(100% - 2.5rem), transparent); mask-image: linear-gradient(to left, #000 calc(100% - 2.5rem), transparent); }
-.groups.fade-left.fade-right { -webkit-mask-image: linear-gradient(to right, transparent, #000 2.5rem, #000 calc(100% - 2.5rem), transparent); mask-image: linear-gradient(to right, transparent, #000 2.5rem, #000 calc(100% - 2.5rem), transparent); }
-.subtabs.fade-right { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 2.5rem), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 2.5rem), transparent); }
-.subtabs.fade-left { -webkit-mask-image: linear-gradient(to left, #000 calc(100% - 2.5rem), transparent); mask-image: linear-gradient(to left, #000 calc(100% - 2.5rem), transparent); }
-.subtabs.fade-left.fade-right { -webkit-mask-image: linear-gradient(to right, transparent, #000 2.5rem, #000 calc(100% - 2.5rem), transparent); mask-image: linear-gradient(to right, transparent, #000 2.5rem, #000 calc(100% - 2.5rem), transparent); }
+.groups.fade-right, .subtabs.fade-right { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 2.5rem), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 2.5rem), transparent); }
+.groups.fade-left, .subtabs.fade-left { -webkit-mask-image: linear-gradient(to left, #000 calc(100% - 2.5rem), transparent); mask-image: linear-gradient(to left, #000 calc(100% - 2.5rem), transparent); }
+.groups.fade-left.fade-right, .subtabs.fade-left.fade-right { -webkit-mask-image: linear-gradient(to right, transparent, #000 2.5rem, #000 calc(100% - 2.5rem), transparent); mask-image: linear-gradient(to right, transparent, #000 2.5rem, #000 calc(100% - 2.5rem), transparent); }
 
 /* section head and status */
-main { min-height: 60vh; padding-bottom: 2.5rem; }
+main { min-height: 60vh; padding-bottom: 2.75rem; }
 main:focus { outline: none; }
-.section-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem 1rem; margin: 1rem 0 .3rem; }
-.section-head h2 { margin: 0; font-family: var(--serif); font-weight: 600; font-size: clamp(1.65rem, 3.4vw, 2.2rem); line-height: 1.1; letter-spacing: -.01em; }
+.section-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .1rem .9rem; margin: 1.4rem 0 .3rem; }
+.section-head h2 { margin: 0; font-family: var(--serif); font-weight: 600; font-size: clamp(1.5rem, 1.2rem + 1.1vw, 2rem); line-height: 1.15; letter-spacing: -.012em; }
 .section-head p { margin: 0; color: var(--ink-2); font-size: .9375rem; }
-.status { display: flex; align-items: flex-start; gap: .5rem; margin: 0 0 1rem; color: var(--ink-2); font-size: .8125rem; }
-.status .dot { margin-top: .4em; }
+.status { display: flex; align-items: flex-start; gap: .45rem; margin: 0 0 1.1rem; color: var(--ink-3); font-size: .78rem; line-height: 1.45; }
+.status .dot { width: .375rem; height: .375rem; margin-top: calc((1.45em - .375rem) / 2); }
+.status--warn, .status--bad { color: var(--ink-2); }   /* quiet when all is well, readable when it is not */
+@media (max-width: 639px) {
+  .section-head { margin-top: .95rem; }
+  .section-head p { font-size: .875rem; }
+  .status { margin-bottom: .8rem; }
+}
+.section-head, .status, .story__title, .story__also, .headline, .headline__src, .note, .hint, .sources li > *, .road__body, .holiday__name { overflow-wrap: anywhere; }
 
-/* cards: reading on paper */
-.card, .story, .wire, .sources, .briefnews .block, .panel-copy { background: var(--card); border-radius: var(--r); }
-.front { display: grid; gap: 10px; }
-.story { padding: 1rem 1.15rem 1.1rem; }
-.story__meta { margin: 0 0 .4rem; font-size: .8125rem; color: var(--ink-2); }
-.story__src { color: var(--sec-text); font-weight: 650; margin-right: .5rem; }
-.story__title { margin: 0; font-family: var(--serif); font-weight: 500; text-wrap: balance; }
-.story__title, .story__also, .wire__title, .wire__src, .section-head, .status, .note, .hint, .sources li > *, .roads, .road__ev, .road__dir { overflow-wrap: anywhere; }
-.story__also { margin: .5rem 0 0; font-size: .8125rem; color: var(--ink-2); }
-.story--lead .story__title { font-size: clamp(1.55rem, 4vw, 2.4rem); line-height: 1.1; letter-spacing: -.01em; }
-.story--side .story__title { font-size: 1.2rem; line-height: 1.25; }
-.front__side { display: grid; gap: 10px; align-content: start; }
-@media (min-width: 760px) { .front { grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); } .story--lead { padding: 1.4rem 1.5rem; } }
-.below { display: grid; gap: 10px; margin-top: 10px; }
-@media (min-width: 1000px) { .below { grid-template-columns: minmax(0, 1fr) 17rem; } }
-.wire { list-style: none; margin: 0; padding: .2rem 1.15rem; }
-.wire li { display: grid; grid-template-columns: 4.2rem minmax(0, 1fr); gap: .9rem; padding: .85rem 0; border-bottom: 1px solid var(--rule); }
-.wire li:last-child { border-bottom: 0; }
-.wire time { padding-top: .2rem; color: var(--ink-2); font-size: .8125rem; font-variant-numeric: tabular-nums; }
-.wire__title { display: block; font-family: var(--serif); font-size: 1.12rem; line-height: 1.3; font-weight: 500; }
-.wire__src { display: block; margin-top: .2rem; color: var(--ink-2); font-size: .8125rem; }
-@media (max-width: 459px) { .wire li { grid-template-columns: 3.4rem minmax(0, 1fr); gap: .7rem; } }
-.story__title a:visited, .wire__title:visited { color: var(--ink-2); }
-.sources { align-self: start; padding: 0 1.15rem .6rem; font-size: .8125rem; color: var(--ink-2); }
-.sources summary { cursor: pointer; padding: .85rem 0 .6rem; color: var(--ink); font-size: .875rem; font-weight: 600; }
-.sources ul { list-style: none; margin: 0; padding: 0; }
-.sources li { display: grid; grid-template-columns: .5rem minmax(0, 1fr) minmax(0, max-content); align-items: baseline; gap: .55rem; padding: .35rem 0; border-top: 1px solid var(--rule); }
-.sources li > span:last-child { text-align: right; max-width: 11rem; }
+/* the card: white, a hairline, a breath of shadow */
+.card { min-width: 0; background: var(--card); border: 1px solid var(--rule); border-radius: var(--r); box-shadow: var(--shadow); padding: 1.25rem; }
+.card__head { display: flex; align-items: baseline; justify-content: space-between; gap: .75rem; margin: 0 0 .95rem; }
+.card__title { margin: 0; display: inline-flex; align-items: center; gap: .5rem; min-width: 0; font-size: .9375rem; font-weight: 600; line-height: 1.3; }
+.card__link, .card__aside { flex: none; color: var(--ink-2); font-size: .8125rem; white-space: nowrap; }
+.card__link { margin: -.4rem -.3rem; padding: .4rem .3rem; border-radius: 6px; }
+.card__link:hover { color: var(--ink); text-decoration: none; }
+.card__foot { margin: 0; padding-top: .95rem; color: var(--ink-3); font-size: .78rem; }
+.card__empty { margin: 0; color: var(--ink-2); font-size: .9375rem; }
+.sec-dot { flex: none; width: 6px; height: 6px; border-radius: 50%; background: var(--sec-text); }
+
+/* Hoy: a twelve-column bento */
+.bento { display: grid; gap: var(--gap); grid-template-columns: minmax(0, 1fr); }
+.bento > section.card { display: flex; flex-direction: column; }
+.bento > section.card > .card__foot { margin-top: auto; }
+@media (min-width: 640px) {
+  .bento { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .bento > .card--stocks, .bento > .card--full { grid-column: 1 / -1; }
+}
+@media (min-width: 900px) {
+  .bento { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .bento > * { grid-column: span 6; }
+  .bento > .card--wx { grid-column: span 5; }
+  .bento > .card--roads { grid-column: span 7; }
+  .bento > .card--stocks { grid-column: span 6; }
+  .bento > .card--fx, .bento > .card--holiday { grid-column: span 3; }
+  .bento > .card--full { grid-column: 1 / -1; }
+}
+
+/* El tiempo: the one card with atmosphere */
+.card--wx { container-type: inline-size; --tint: #9AA3AE; --tint-amt: 7%;
+  background: linear-gradient(170deg, color-mix(in srgb, var(--tint) var(--tint-amt), var(--card)) 0%, var(--card) 78%); }
+.wx--rain { --tint: #4F6F94; }
+.wx--sun { --tint: #F2A93B; --tint-amt: 9%; }
+.wx--snow { --tint: #7FC4EA; --tint-amt: 9%; }
+.wx--storm { --tint: #5B55A8; }
+.wx--cloud { --tint: #9AA3AE; }
+@media (prefers-color-scheme: dark) { .card--wx { --tint-amt: 12%; } }
+.wxi { flex: none; color: var(--ink-2); overflow: visible; }
+.wxi__cloud { fill: var(--card); }
+.wx__hero { display: flex; align-items: center; gap: 1rem; }
+.wx__now { min-width: 0; }
+.wx__temps { margin: 0; display: flex; align-items: baseline; gap: .55rem; font-family: var(--serif); font-variant-numeric: tabular-nums; line-height: 1; }
+.wx__max { font-size: 2.75rem; font-weight: 500; letter-spacing: -.02em; }
+.wx__min { font-size: 1.4rem; color: var(--ink-2); }
+.wx__min::before { content: "/ "; content: "/ " / ""; color: var(--ink-3); }
+.wx__text { margin: .35rem 0 0; color: var(--ink-2); font-size: .9375rem; line-height: 1.3; }
+.range { position: relative; height: 6px; border-radius: 3px; background: color-mix(in srgb, var(--ink) 7%, transparent); }
+.range__fill { position: absolute; inset: 0; border-radius: 3px; background: linear-gradient(90deg, #60A5FA, #FBBF24);
+  clip-path: inset(0 calc(100% - var(--to)) 0 var(--from) round 3px); }
+.card--wx > .range { margin-top: 1.15rem; }
+.wx__metrics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 1rem 0 0; padding: .6rem 0; border-radius: 10px; background: var(--card-subtle); }
+.wx__metrics div { display: flex; flex-direction: column; gap: .05rem; min-width: 0; padding: 0 .7rem; }
+.wx__metrics div + div { border-left: 1px solid var(--rule); }
+.wx__metrics dt { color: var(--ink-2); font-size: .72rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.wx__metrics dd { margin: 0; font-size: .9375rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+.dt-short { display: none; }
+@container (max-width: 310px) {
+  .wx__metrics div { padding: 0 .55rem; }
+  .dt-short { display: inline; }
+  .has-short .dt-long { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+}
+.wx__next { display: grid; grid-template-columns: 24px minmax(0, 1fr) auto; grid-template-areas: "icon day temps" "icon text rain";
+  align-items: baseline; column-gap: .75rem; row-gap: .05rem; margin-top: 1rem; padding-top: .9rem; border-top: 1px solid var(--rule); font-size: .875rem; }
+.wx__next > .wxi { grid-area: icon; align-self: center; }
+.wx__next p { margin: 0; min-width: 0; }
+.wx__next-day { grid-area: day; font-weight: 600; }
+.wx__next-text { grid-area: text; color: var(--ink-2); }
+.wx__next-temps { grid-area: temps; justify-self: end; display: flex; align-items: center; gap: .45rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.wx__next-temps .range { width: 4.25rem; }
+.wx__sep { display: none; color: var(--ink-3); }
+.wx__next-rain { grid-area: rain; justify-self: end; color: var(--ink-2); font-size: .8125rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+@container (max-width: 310px) {
+  .wx__next-temps .range { display: none; }
+  .wx__sep { display: inline; }
+}
+.alert { display: flex; align-items: flex-start; gap: .55rem; margin: .9rem 0 0; padding: .6rem .75rem; border: 1px solid color-mix(in srgb, var(--warn) 30%, transparent);
+  border-radius: 10px; background: var(--warn-bg); color: var(--warn); font-size: .8125rem; line-height: 1.4; }
+.alert svg { flex: none; width: 1rem; height: 1rem; margin-top: .05rem; }
+.alert--bad { border-color: color-mix(in srgb, var(--bad) 30%, transparent); background: var(--bad-bg); color: var(--bad); }
+
+/* Autobahn: blue shields, one row per road */
+.roads { list-style: none; margin: 0; padding: 0; }
+.road { display: grid; grid-template-columns: 3.2rem minmax(0, 1fr); gap: .9rem; align-items: start; padding: .75rem 0; border-top: 1px solid var(--rule); }
+.road:first-child { border-top: 0; padding-top: 0; }
+.shield { display: inline-grid; place-items: center; width: 3.2rem; height: 1.65rem; border-radius: 6px; background: var(--shield); color: #fff;
+  font-size: .8125rem; font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: .01em;
+  box-shadow: inset 0 0 0 2px var(--shield), inset 0 0 0 3px rgba(255, 255, 255, .8); }
+.road__body { min-width: 0; padding-top: .1rem; }
+.road__state, .road__warn { margin: 0; display: flex; align-items: baseline; gap: .55rem; font-size: .9375rem; line-height: 1.4; }
+.road__state { color: var(--ink-2); }
+.road__state .dot, .road__warn .dot { transform: translateY(-.1rem); }
+.road__warn + .road__warn { margin-top: .5rem; }
+.road__warn strong { font-weight: 650; }
+.road__dir { display: block; color: var(--ink-2); font-size: .8125rem; }
+.road__closures { margin-top: .3rem; }
+.road__closures summary { display: inline-flex; align-items: center; gap: .3rem; min-height: 2rem; margin-left: -.2rem; padding: 0 .4rem 0 .2rem; border-radius: 8px;
+  color: var(--ink-2); font-size: .8125rem; cursor: pointer; }
+.road__closures summary:hover { color: var(--ink); }
+.road__closures ul { list-style: none; margin: .2rem 0 0; padding: 0; }
+.road__closures li { padding: .45rem 0; border-top: 1px solid var(--rule); font-size: .8125rem; line-height: 1.4; }
+.closure__dir { display: block; color: var(--ink-3); }
+.closure__more { color: var(--ink-2); }
+.closure__more a { text-decoration: underline; text-underline-offset: .18em; text-decoration-color: var(--rule); }
+
+/* Bolsa: list on narrow cards, four columns on wide ones */
+.card--stocks { container-type: inline-size; }
+.quotes { margin: 0; }
+.quote { display: grid; grid-template-columns: minmax(0, 1fr) auto 5.1rem; align-items: center; gap: .75rem; padding: .6rem 0; border-top: 1px solid var(--rule); }
+.quote:first-child { border-top: 0; padding-top: 0; }
+.quote:last-child { padding-bottom: 0; }
+.quote dt { font-size: .9375rem; font-weight: 500; }
+.quote dd { margin: 0; }
+.quote__value { font-family: var(--serif); font-size: 1.2rem; font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+.chg { justify-self: end; display: inline-flex; justify-content: center; min-width: 5.1rem; padding: .2rem .5rem; border-radius: 999px;
+  font-size: .8125rem; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.chg--up { background: var(--ok-bg); color: var(--ok); }
+.chg--down { background: var(--bad-bg); color: var(--bad); }
+.chg--flat { background: var(--card-subtle); color: var(--ink-2); }
+@container (max-width: 300px) {   /* the folded Fold: a 2 x 2 grid, so long names keep one line */
+  .quotes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .quote, .quote:first-child, .quote:last-child { grid-template-columns: minmax(0, 1fr); justify-items: start; align-content: start; gap: .25rem;
+    padding: .8rem 0 0 .9rem; border-top: 1px solid var(--rule); border-left: 1px solid var(--rule); }
+  .quote:nth-child(odd) { padding-left: 0; border-left: 0; }
+  .quote:nth-child(-n+2) { padding-top: 0; padding-bottom: .8rem; border-top: 0; }
+  .quote dt { color: var(--ink-2); font-size: .8125rem; white-space: nowrap; }
+  .quote__value { font-size: 1.3rem; text-align: left; }
+  .chg { justify-self: start; min-width: 0; }
+}
+@container (min-width: 600px) {
+  .quotes { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .quote, .quote:first-child, .quote:last-child { grid-template-columns: minmax(0, 1fr); justify-items: start; align-content: start; gap: .3rem;
+    padding: 0 1rem; border-top: 0; border-left: 1px solid var(--rule); }
+  .quote:first-child { padding-left: 0; border-left: 0; }
+  .quote dt { color: var(--ink-2); font-size: .875rem; }
+  .quote__value { font-size: 1.6rem; text-align: left; }
+  .chg { justify-self: start; }
+}
+
+/* Euro */
+.fx { margin: 0; }
+.fx div { display: flex; justify-content: space-between; align-items: baseline; gap: .75rem; padding: .5rem 0; border-top: 1px solid var(--rule); }
+.fx div:first-child { border-top: 0; padding-top: 0; }
+.fx dt { color: var(--ink-2); font-size: .875rem; white-space: nowrap; }
+.fx dd { margin: 0; font-family: var(--serif); font-size: 1.25rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+/* Próximo festivo */
+.holiday__count { margin: 0; display: flex; align-items: baseline; gap: .45rem; line-height: 1; }
+.holiday__num { font-family: var(--serif); font-size: 2.75rem; font-weight: 500; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.holiday__unit { color: var(--ink-2); font-size: .9375rem; }
+.holiday__name { margin: .8rem 0 0; font-family: var(--serif); font-size: 1.12rem; line-height: 1.3; }
+.holiday__date { margin: .15rem 0 0; color: var(--ink-2); font-size: .875rem; }
+.holiday__date::first-letter { text-transform: uppercase; }
+
+/* headlines: time, title, source */
+.headlines { list-style: none; margin: 0; padding: 0; }
+.headlines li { display: grid; grid-template-columns: 3.3rem minmax(0, 1fr); gap: .8rem; padding: .75rem 0; border-top: 1px solid var(--rule); }
+.headlines li:first-child { border-top: 0; padding-top: 0; }
+.headlines li:last-child { padding-bottom: 0; }
+.headlines time { padding-top: .25rem; color: var(--ink-3); font-size: .78rem; line-height: 1.3; font-variant-numeric: tabular-nums; }
+.headline { display: block; font-family: var(--serif); font-size: 1.06rem; line-height: 1.32; font-weight: 500; text-wrap: pretty; }
+.headline:visited, .story__title a:visited { color: var(--ink-2); }
+.headline__src { display: block; margin-top: .2rem; color: var(--ink-3); font-size: .78rem; }
+
+/* sources: one discreet line, open only when something failed */
+.sources.card { padding: 0; }
+.sources summary { display: flex; align-items: center; gap: .6rem; min-height: 2.9rem; padding: 0 1rem 0 1.25rem; border-radius: var(--r);
+  color: var(--ink-2); font-size: .8125rem; cursor: pointer; }
+.sources summary:hover { color: var(--ink); }
+.sources summary .dot { width: .375rem; height: .375rem; }
+.sources summary .chev { margin-left: auto; }
+.sources ul { list-style: none; margin: 0; padding: .3rem 1.25rem 1rem; border-top: 1px solid var(--rule);
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15.5rem), 1fr)); column-gap: 2rem; }
+.sources li { display: grid; grid-template-columns: .375rem minmax(0, 1fr) auto; align-items: baseline; gap: .55rem; padding: .5rem 0;
+  border-bottom: 1px solid var(--rule); color: var(--ink-3); font-size: .8125rem; }
+.sources li .dot { width: .375rem; height: .375rem; transform: translateY(-.08rem); }
+.sources li > span:last-child { text-align: right; }
+.sources li.is-down { grid-template-columns: .375rem minmax(0, 1fr); row-gap: .1rem; }
+.sources li.is-down > span:last-child { grid-column: 2; text-align: left; color: var(--ink-2); }
 .sources a { color: var(--ink); }
 
-/* Hoy: data on coloured panels, reading on paper */
-.brief { display: grid; gap: 10px; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-areas: "wx money" "stocks stocks" "roads roads" "holiday holiday"; }
-@media (min-width: 760px) { .brief { grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-areas: "wx roads roads money" "wx roads roads holiday" "stocks stocks stocks stocks"; } }
-.tile { min-width: 0; display: flex; flex-direction: column; border-radius: var(--r); padding: 1rem 1.05rem 1.05rem; color: #fff; }
-.tile > :last-child:not(:first-child) { margin-top: auto; }
-.tile--wx { grid-area: wx; background: var(--t-blue); }
-.tile--roads { grid-area: roads; background: var(--t-orange); }
-.tile--money { grid-area: money; background: var(--t-gold); }
-.tile--holiday { grid-area: holiday; background: var(--t-green); }
-.tile--stocks { grid-area: stocks; background: #2B2925; }
-@media (prefers-color-scheme: dark) { .tile--stocks { background: #2F2C28; box-shadow: inset 0 0 0 1px #45413A; } }
-.stocks { margin: .2rem 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .7rem 1rem; }
-@media (min-width: 760px) { .stocks { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-.stocks div { display: flex; flex-direction: column; min-width: 0; }
-.stocks dt { color: rgba(255, 255, 255, .8); font-size: .8125rem; white-space: nowrap; }
-.stocks dd { margin: 0; font-family: var(--serif); font-size: clamp(1.15rem, 4.8vw, 1.5rem); font-variant-numeric: tabular-nums; white-space: nowrap; }
-.stocks .chg { font-family: inherit; font-size: .8125rem; font-weight: 600; }
-.chg--up { color: #8FDDB0; } .chg--down { color: #F5A898; } .chg--flat { color: rgba(255, 255, 255, .8); }
-.tile h3, .block h3 { margin: 0 0 .5rem; font-size: .8125rem; font-weight: 600; }
-.tile h3 { color: rgba(255, 255, 255, .86); }
-.tile a { color: #fff; text-decoration: underline; text-decoration-color: rgba(255, 255, 255, .55); text-underline-offset: .2em; }
-.tile .fine, .wx__meta, .wx__next { margin: .4rem 0 0; color: rgba(255, 255, 255, .88); font-size: .8125rem; }
-.wx__next b { color: #fff; font-weight: 600; }
-.tile--wx .wx__next { padding-top: .7rem; border-top: 1px solid rgba(255, 255, 255, .28); }
-.tile--roads > .fine:last-child, .tile--money > .fine:last-child, .tile--stocks > .fine:last-child { padding-top: .6rem; }
-.wx__temp { display: block; font-family: var(--serif); font-weight: 500; font-size: clamp(2.3rem, 7vw, 3rem); line-height: 1; font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
-.wx__text { display: block; margin-top: .25rem; font-family: var(--serif); font-size: 1.2rem; }
-.alert { margin: .6rem 0 0; padding: .45rem .6rem; border-radius: 10px; background: rgba(0, 0, 0, .18); font-size: .875rem; }
-.roads { list-style: none; margin: 0; padding: 0; }
-.roads > li { display: grid; grid-template-columns: 3.3rem minmax(0, 1fr); gap: .7rem; padding: .5rem 0; border-top: 1px solid rgba(255, 255, 255, .25); }
-.roads > li:first-child { border-top: 0; padding-top: 0; }
-.road { font-weight: 700; font-variant-numeric: tabular-nums; }
-.road__ev { display: block; font-family: var(--serif); font-size: 1.05rem; line-height: 1.3; }
-.road__ev strong { font-weight: 650; }
-.road__ok { opacity: .85; }
-.road__dir, .road__works { display: block; color: rgba(255, 255, 255, .82); font-size: .8125rem; }
-.money { margin: 0; display: grid; gap: .1rem; }
-.money div { display: flex; justify-content: space-between; align-items: baseline; gap: .6rem; }
-.money dt { order: -1; color: rgba(255, 255, 255, .85); font-size: .8125rem; }
-.money dd { margin: 0; font-family: var(--serif); font-size: clamp(1.05rem, 4.6vw, 1.45rem); font-variant-numeric: tabular-nums; white-space: nowrap; }
-.tile--money { min-width: 0; }
-.money dt { white-space: nowrap; }
-.money div { flex-wrap: wrap; column-gap: .4rem; }
-.holiday { margin: 0; font-family: var(--serif); font-size: 1.3rem; line-height: 1.3; }
-.briefnews { display: grid; gap: 10px; margin-top: 10px; }
-@media (min-width: 760px) { .briefnews { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
-.briefnews .block { padding: 1rem 1.15rem .2rem; }
-.briefnews .block h3 { color: var(--sec-text); }
-.briefnews .wire { padding: 0; background: none; }
+/* news tabs: three highlights, then the rest */
+.front { display: grid; gap: var(--gap); }
+.story { display: flex; flex-direction: column; }
+.story__meta { margin: 0 0 .55rem; display: flex; flex-wrap: wrap; align-items: baseline; gap: .1rem .65rem; font-size: .8125rem; }
+.story__src { color: var(--sec-text); font-weight: 600; }
+.story__meta time { color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.story__title { margin: 0; font-family: var(--serif); font-weight: 500; text-wrap: balance; }
+.story--lead { padding: 1.5rem; }
+.story--lead .story__title { font-size: clamp(1.5rem, 1.15rem + 1.5vw, 2.25rem); line-height: 1.12; letter-spacing: -.012em; }
+.story--side .story__title { font-size: 1.2rem; line-height: 1.26; }
+.story__also { margin: auto 0 0; padding-top: .7rem; color: var(--ink-3); font-size: .8125rem; }
+.front__side { display: grid; gap: var(--gap); }
+@media (min-width: 640px) {
+  .front { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .story--lead, .front__side > :only-child { grid-column: 1 / -1; }
+  .front__side { display: contents; }
+}
+@media (min-width: 900px) {
+  .front { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .story--lead { grid-column: span 7; }
+  .story--lead:only-child { grid-column: 1 / -1; }
+  .front__side { display: grid; grid-column: span 5; grid-auto-rows: 1fr; gap: var(--gap); }
+  .story--lead { padding: 1.75rem; }
+  /* the lead headline sits at the foot of its card, like a cover */
+  .story--lead:not(:only-child) .story__meta { margin-top: auto; padding-top: 1.5rem; }
+  .story--lead:not(:only-child) .story__also { margin-top: 0; }
+}
+.below { display: grid; gap: var(--gap); margin-top: var(--gap); }
+.wire.card { padding: 1.1rem 1.25rem; }
+.wire .headlines li { grid-template-columns: 4.1rem minmax(0, 1fr); }
+@media (max-width: 459px) { .wire .headlines li { grid-template-columns: 3.3rem minmax(0, 1fr); gap: .7rem; } }
 
 /* Radio */
-.country { margin-top: 1.3rem; }
-.country__head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin: 0 0 .7rem; }
-.country__head h3 { display: inline-flex; align-items: center; gap: .6rem; margin: 0; font-family: var(--serif); font-weight: 600; font-size: 1.35rem; }
-.country__head span { color: var(--ink-2); font-size: .8125rem; }
-.flag { flex: none; display: inline-flex; flex-direction: column; width: 1.4rem; height: .95rem; border-radius: 3px; overflow: hidden; }
+.country { margin-top: 1.5rem; }
+.country:first-of-type { margin-top: .3rem; }
+.country__head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin: 0 0 .75rem; }
+.country__head h3 { display: inline-flex; align-items: center; gap: .55rem; margin: 0; font-family: var(--serif); font-weight: 600; font-size: 1.25rem; }
+.country__head span { color: var(--ink-3); font-size: .8125rem; }
+.flag { flex: none; display: inline-flex; flex-direction: column; width: 1.35rem; height: .92rem; border-radius: 3px; overflow: hidden; box-shadow: 0 0 0 1px var(--rule); }
 .flag i { flex: 1; }
 .flag--es i:nth-child(odd) { background: #AA151B; }
 .flag--es i:nth-child(2) { flex: 2; background: #F1BF00; }
 .flag--de i:nth-child(1) { background: #000; }
 .flag--de i:nth-child(2) { background: #DD0000; }
 .flag--de i:nth-child(3) { background: #FFCE00; }
-.stations { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15.5rem), 1fr)); }
-.station { width: 100%; min-height: 4.6rem; display: grid; grid-template-columns: 2.9rem minmax(0, 1fr); align-items: center; gap: .85rem;
-  padding: .75rem .9rem; border: 2px solid transparent; border-radius: var(--r); background: var(--card); color: var(--ink); text-align: left; cursor: pointer; }
-.station:hover { border-color: var(--rule); }
-.station[aria-current="true"] { border-color: var(--sec-text); }
-.station__name { display: block; font-family: var(--serif); font-weight: 500; font-size: 1.12rem; line-height: 1.2; overflow-wrap: anywhere; }
-.station__city { display: block; margin-top: .15rem; color: var(--ink-2); font-size: .8125rem; }
-.station.is-down .station__name { color: var(--ink-2); }
+.stations { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); }
+.stations > li { display: flex; }   /* every card in a row as tall as the tallest */
+.station { width: 100%; min-height: 4.4rem; display: grid; grid-template-columns: 2.75rem minmax(0, 1fr); align-items: center; gap: .8rem;
+  padding: .7rem .85rem; border: 1px solid var(--rule); border-radius: 14px; background: var(--card); box-shadow: var(--shadow); color: var(--ink); text-align: left; cursor: pointer; }
+.station:hover { border-color: color-mix(in srgb, var(--ink) 22%, transparent); }
+.station[aria-current="true"] { border-color: var(--ink); box-shadow: 0 0 0 1px var(--ink), var(--shadow); }
+.station__name { display: block; font-family: var(--serif); font-weight: 500; font-size: 1.08rem; line-height: 1.2; overflow-wrap: anywhere; }
+.station__city { display: block; margin-top: .15rem; color: var(--ink-3); font-size: .8rem; }
+.station.is-down .station__name { color: var(--ink-3); }
 .station.is-down .station__city { color: var(--warn); }
-.station__city.is-state { display: flex; align-items: center; gap: .4rem; color: var(--ink); }
-.station__city .dot { background: var(--ok); }
-.logo { flex: none; width: 2.9rem; height: 2.9rem; display: grid; place-items: center; overflow: hidden; border-radius: 10px; background: #fff; }
+.station__city.is-state { display: flex; align-items: center; gap: .4rem; color: var(--ink-2); }
+.station__city .dot { width: .4rem; height: .4rem; background: var(--ok); }
+.logo { flex: none; width: 2.75rem; height: 2.75rem; display: grid; place-items: center; overflow: hidden; border-radius: 10px; background: #fff; box-shadow: 0 0 0 1px var(--rule); }
 .logo img { width: 100%; height: 100%; object-fit: contain; }
-.logo--text { background: var(--chip); color: var(--ink-2); font-size: .8rem; font-weight: 650; }
+.logo--text { background: var(--card-subtle); color: var(--ink-2); font-size: .78rem; font-weight: 650; }
 
-/* the player: one dark pill, floating */
-.player { position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; padding: 0 0 calc(env(safe-area-inset-bottom) + .6rem); pointer-events: none; }
+/* the player: a frosted card floating over the page */
+.player { position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; padding: 0 0 calc(env(safe-area-inset-bottom) + .75rem); pointer-events: none; }
 .player[hidden] { display: none; }
 .player__in { pointer-events: auto; width: calc(100% - 2 * var(--gutter)); max-width: calc(var(--measure) - 2 * var(--gutter)); margin: 0 auto;
-  display: grid; align-items: center; gap: .5rem 1rem; padding: .7rem .9rem .7rem 1rem; border-radius: 22px; background: var(--ink); color: var(--bg);
+  display: grid; align-items: center; gap: .5rem 1rem; padding: .65rem .8rem .65rem .9rem; border: 1px solid var(--rule); border-radius: 20px;
+  background: var(--glass-card); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); box-shadow: var(--float); color: var(--ink);
   grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "info info" "ctrls vol"; }
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) { .player__in { background: var(--card); } }
 @media (min-width: 760px) { .player__in { grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); grid-template-areas: "info ctrls vol"; } }
-.player :focus-visible { outline-color: var(--bg); }
-.player__info { grid-area: info; display: flex; align-items: center; gap: .8rem; min-width: 0; padding: 0; border: 0; background: none; color: inherit; text-align: left; cursor: pointer; }
+.player__info { grid-area: info; display: flex; align-items: center; gap: .8rem; min-width: 0; padding: 0; border: 0; border-radius: 12px; background: none; color: inherit; text-align: left; cursor: pointer; }
 .player__info .logo { width: 2.6rem; height: 2.6rem; }
-.player__info .logo--text { background: color-mix(in srgb, var(--bg) 22%, var(--ink)); color: var(--bg); }
 .player__text { min-width: 0; }
 .player__name { display: block; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.player__state { display: flex; align-items: center; gap: .4rem; font-size: .8125rem; color: color-mix(in srgb, var(--bg) 78%, var(--ink)); }
-.live-dot { flex: none; width: .5rem; height: .5rem; border-radius: 50%; background: var(--live); }
+.player__state { display: flex; align-items: center; gap: .4rem; font-size: .8125rem; color: var(--ink-2); }
+.live-dot { flex: none; width: .45rem; height: .45rem; border-radius: 50%; background: var(--ok); }
 .live-dot[hidden] { display: none; }
 .player__ctrls { grid-area: ctrls; display: flex; align-items: center; gap: .3rem; }
 .pbtn { display: inline-grid; place-items: center; width: 2.75rem; height: 2.75rem; padding: 0; border: 0; border-radius: 50%; background: transparent; color: inherit; cursor: pointer; }
-.pbtn svg { width: 1.3rem; height: 1.3rem; }
-.pbtn:hover { background: color-mix(in srgb, var(--bg) 14%, var(--ink)); }
-.pbtn--main, .pbtn--main:hover { width: 3.25rem; height: 3.25rem; background: var(--bg); color: var(--ink); }
-.pbtn--main svg { width: 1.45rem; height: 1.45rem; }
-.player__vol { grid-area: vol; justify-self: end; display: flex; align-items: center; gap: .55rem; }
+.pbtn svg { width: 1.25rem; height: 1.25rem; }
+.pbtn:hover { background: var(--card-subtle); }
+.pbtn--main, .pbtn--main:hover { width: 3.1rem; height: 3.1rem; background: var(--ink); color: var(--card); }
+.pbtn--main svg { width: 1.35rem; height: 1.35rem; }
+.player__vol { grid-area: vol; justify-self: end; display: flex; align-items: center; gap: .55rem; color: var(--ink-2); }
 .player__vol svg { width: 1.2rem; height: 1.2rem; flex: none; }
-.player__vol input { width: min(9rem, 34vw); accent-color: var(--bg); }
-.pbtn--close { display: none; }
-.player[data-mode="mini"] .player__in { grid-template-columns: minmax(0, 1fr) auto auto; grid-template-areas: "info ctrls close"; padding: .45rem .5rem .45rem .55rem; border-radius: 999px; }
+.player__vol input { width: min(9rem, 34vw); accent-color: var(--ink); }
+.pbtn--close { display: none; color: var(--ink-2); }
+.player[data-mode="mini"] .player__in { grid-template-columns: minmax(0, 1fr) auto auto; grid-template-areas: "info ctrls close"; padding: .4rem .45rem .4rem .5rem; border-radius: 999px; }
 .player[data-mode="mini"] .player__info .logo { width: 2.3rem; height: 2.3rem; border-radius: 50%; }
 .player[data-mode="mini"] .pbtn--step, .player[data-mode="mini"] .player__vol { display: none; }
 .player[data-mode="mini"] .pbtn--main { width: 2.6rem; height: 2.6rem; }
@@ -238,20 +415,21 @@ main:focus { outline: none; }
 body.has-player { padding-bottom: var(--player-h, 0px); }
 
 /* other panels */
-.panel-copy { max-width: 42rem; padding: 1.3rem 1.4rem; }
+.panel-copy.card { max-width: 42rem; padding: 1.5rem; }
 .panel-copy .note { margin: 0 0 1rem; font-family: var(--serif); font-size: 1.2rem; line-height: 1.5; }
-.badge { display: inline-block; margin-bottom: .9rem; padding: .2rem .7rem; border-radius: 999px; background: var(--sec); color: #fff; font-size: .8125rem; }
+.badge { display: inline-block; margin-bottom: .9rem; padding: .2rem .7rem; border-radius: 999px; background: color-mix(in srgb, var(--sec) 12%, transparent);
+  color: color-mix(in srgb, var(--sec-text) 80%, var(--ink)); font-size: .8125rem; font-weight: 600; }
 .private { display: flex; gap: .5rem; align-items: center; margin: 0; color: var(--ink-2); font-size: .875rem; }
 .private svg { width: 1rem; height: 1rem; flex: none; }
-.button { display: inline-block; padding: .7rem 1.15rem; border: 0; border-radius: 999px; background: var(--ink); color: var(--bg); font-weight: 600; font-size: .9375rem; cursor: pointer; }
-.button:hover { text-decoration: none; opacity: .9; }
+.button { display: inline-block; padding: .65rem 1.15rem; border: 0; border-radius: 999px; background: var(--ink); color: var(--card); font-weight: 600; font-size: .9375rem; cursor: pointer; }
+.button:hover { text-decoration: none; opacity: .88; }
 .hint { margin: .6rem 0 0; color: var(--ink-2); font-size: .8125rem; }
 .hint a { text-decoration: underline; text-underline-offset: .18em; }
 .embed { display: block; width: 100%; height: calc(100dvh - 4.5rem - var(--player-h, 0px)); min-height: 26rem; margin-top: .5rem; border: 0; border-radius: var(--r); background: var(--card); }
-.message { max-width: 40rem; padding: 1.3rem 1.4rem; border-radius: var(--r); background: var(--card); color: var(--ink-2); }
-.message p { margin: 0 0 .8rem; }
+.message.card { max-width: 40rem; color: var(--ink-2); }
+.message p { margin: 0 0 .9rem; }
 
-.colophon { color: var(--ink-2); font-size: .8125rem; padding: 1rem 0 calc(env(safe-area-inset-bottom) + 2rem); }
+.colophon { color: var(--ink-3); font-size: .78rem; padding: 1.25rem 0 calc(env(safe-area-inset-bottom) + 2rem); border-top: 1px solid var(--rule); }
 .colophon p { margin: 0 0 .35rem; max-width: 46rem; }
 .colophon a { text-decoration: underline; text-underline-offset: .18em; }
 </style>
@@ -325,6 +503,7 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
     return svg;
   }
   const lockIcon = () => icon(["M6 11h12v9H6z", "M8.5 11V8a3.5 3.5 0 0 1 7 0v3"]);
+  const chevron = () => withClass(icon(["M9 6l6 6-6 6"]), "chev");
   function withClass(node, cls) { node.setAttribute("class", cls); return node; }
   const safeHref = (url) => (typeof url === "string" && /^https?:\/\//i.test(url) ? url : null);
   function outLink(url, text, cls) {
@@ -360,6 +539,16 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
     if (n === 1) return `ayer a las ${timeFmt.format(d)}`;
     if (n < 7) return `el ${weekdayLongFmt.format(d)} a las ${timeFmt.format(d)}`;
     return `el ${dayLongFmt.format(d)}`;
+  }
+  // "hasta las 14:00", "hasta mañana a las 02:00", "hasta el viernes a las 18:00": for warnings that end later
+  function untilWhen(iso) {
+    const d = new Date(iso);
+    if (!iso || isNaN(d)) return "";
+    const ahead = -daysAgo(d);
+    if (ahead <= 0) return `hasta las ${timeFmt.format(d)}`;
+    if (ahead === 1) return `hasta mañana a las ${timeFmt.format(d)}`;
+    if (ahead < 7) return `hasta el ${weekdayLongFmt.format(d)} a las ${timeFmt.format(d)}`;
+    return `hasta el ${dayLongFmt.format(d)}`;
   }
   // "de hoy a las 06:41", "de ayer a las 06:41", "del lunes a las 06:41", "del 2 de diciembre"
   function fromWhen(iso) {
@@ -405,7 +594,7 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
     groupbar.replaceChildren(...groups.filter((g) => tabsOf(g.id).length).map((g) => el("button", {
       type: "button", class: "group", id: `group-${g.id}`, "data-group": g.id, "aria-current": "false",
       style: HEX.test(g.color || "") ? `--gc: ${g.color}; --gc-d: ${HEX.test(g.color_dark || "") ? g.color_dark : g.color}` : null, onclick: () => openGroup(g.id),
-    }, g.name)));
+    }, el("span", { class: "label", "data-text": g.name, text: g.name }))));
   }
   function buildSubtabs(gid) {
     if (builtGroup === gid) return;
@@ -415,7 +604,7 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
     tablist.replaceChildren(...list.map((t) => el("button", {
       type: "button", role: "tab", class: "tab", id: `tab-${t.id}`, "aria-controls": "panel",
       "aria-selected": "false", tabindex: "-1", "data-id": t.id, onclick: () => select(t.id),
-    }, el("span", { text: t.name }), t.visibility === "private" ? withClass(lockIcon(), "tab__lock") : null)));
+    }, el("span", { class: "label", "data-text": t.name, text: t.name }), t.visibility === "private" ? withClass(lockIcon(), "tab__lock") : null)));
   }
   function openGroup(gid) {
     const list = tabsOf(gid);
@@ -521,7 +710,9 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
     const checked = doc.checked || doc.generated;
     const ageHours = (Date.now() - new Date(checked)) / 3600000;
     let level = "ok";
-    let text = `Actualizado ${whenLong(doc.generated)}. Respondieron ${ok} de ${sources.length} fuentes.`;
+    // one short line when all is well; the source count only when some did not answer
+    let text = `Actualizado ${whenLong(doc.generated)}.`;
+    if (sources.length && ok < sources.length) text += ` Respondieron ${ok} de ${sources.length} fuentes.`;
     if (doc.status === "partial") level = "warn";
     if (doc.status === "stale") {
       level = "warn";
@@ -532,13 +723,17 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
     if (ageHours > FRESH_HOURS) { level = level === "bad" ? "bad" : "warn"; text += " El job diario no ha vuelto a pasar desde entonces."; }
     if (offline) { level = level === "bad" ? "bad" : "warn"; text += " Sin conexión: son los datos guardados en este dispositivo."; }
     if (String(doc.schema_version || SCHEMA_MAJOR).split(".")[0] !== SCHEMA_MAJOR) text += " Hay una versión nueva de los datos: recarga la página.";
+    return statusLine(level, text);
+  }
+  function statusLine(level, text) {
     const label = { ok: "Estado correcto", warn: "Aviso", bad: "Error" }[level];
-    return el("p", { class: "status" }, el("span", { class: `dot dot--${level}`, "aria-hidden": "true" }), el("span", { class: "sr-only", text: `${label}: ` }), el("span", { text }));
+    return el("p", { class: `status status--${level}` }, el("span", { class: `dot dot--${level}`, "aria-hidden": "true" }),
+      el("span", { class: "sr-only", text: `${label}: ` }), el("span", { text }));
   }
 
   function story(item, size) {
     const also = Array.isArray(item.also) && item.also.length ? el("p", { class: "story__also", text: `También en ${listJoin(item.also)}` }) : null;
-    return el("article", { class: `story story--${size}` },
+    return el("article", { class: `card story story--${size}` },
       el("p", { class: "story__meta" }, el("span", { class: "story__src", text: item.source || "" }),
         el("time", { datetime: item.published || "", text: whenShort(item.published) })),
       el(size === "lead" ? "h3" : "h4", { class: "story__title" }, outLink(item.url, item.title || "(sin título)")),
@@ -552,33 +747,43 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
     const level = (s) => (s.status === "ok" ? "ok" : s.status === "empty" ? "warn" : "bad");
     const state = (s) => s.status === "ok" ? (s.newest ? `último: ${whenShort(s.newest)}` : "")
       : s.status === "empty" ? "sin titulares" : `sin respuesta${s.error ? ` (${s.error})` : ""}`;
-    const box = el("details", { class: "sources" },
-      el("summary", { text: `Fuentes: respondieron ${ok} de ${sources.length}` }),
-      el("ul", {}, sources.map((s) => el("li", {},
+    const all = ok === sources.length ? "ok" : ok ? "warn" : "bad";
+    // one discreet line; it opens by itself only when a source did not answer
+    const box = el("details", { class: "card card--full sources" },
+      el("summary", {}, el("span", { class: `dot dot--${all}`, "aria-hidden": "true" }),
+        el("span", { text: `Fuentes: respondieron ${ok} de ${sources.length}` }), chevron()),
+      el("ul", {}, sources.map((s) => el("li", { class: s.status === "ok" ? null : "is-down" },
         el("span", { class: `dot dot--${level(s)}`, "aria-hidden": "true" }),
         outLink(s.home, s.name || s.id),
         el("span", { text: state(s) })))));
-    if (window.matchMedia("(min-width: 1000px)").matches || ok < sources.length) box.open = true;
+    if (ok < sources.length) box.open = true;
     return box;
   }
 
+  // time, title and source: the same list in Hoy and in the news tabs
+  function headlineList(items, withAlso) {
+    return el("ul", { class: "headlines" }, items.map((i) => el("li", {},
+      el("time", { datetime: i.published || "", text: whenShort(i.published) }),
+      el("div", {}, outLink(i.url, i.title || "(sin título)", "headline"),
+        el("span", { class: "headline__src", text: withAlso && Array.isArray(i.also) && i.also.length
+          ? `${i.source || ""}, también en ${listJoin(i.also)}` : i.source || "" })))));
+  }
+
   function paintNews(tab, doc, { offline }) {
-    const highlights = Array.isArray(doc.highlights) ? doc.highlights : [];
-    const items = Array.isArray(doc.items) ? doc.items : [];
+    const highlights = Array.isArray(doc.highlights) ? doc.highlights.filter(Boolean) : [];
+    const items = Array.isArray(doc.items) ? doc.items.filter(Boolean) : [];
     const [lead, ...side] = highlights;
     const nodes = [sectionHead(tab.title || doc.title || tab.name, doc.description), statusOf(doc, offline)];
     if (!lead && !items.length) {
-      nodes.push(el("p", { class: "message", text: "No hay titulares recientes en esta pestaña." }));
-    } else {
+      nodes.push(el("p", { class: "card message", text: "No hay titulares recientes en esta pestaña." }));
+    } else if (lead) {
       nodes.push(el("section", { class: "front", "aria-label": "Destacados" },
-        lead ? story(lead, "lead") : null,
+        story(lead, "lead"),
         side.length ? el("div", { class: "front__side" }, side.map((i) => story(i, "side"))) : null));
     }
-    const wire = items.length ? el("ul", { class: "wire", "aria-label": "Más titulares" }, items.map((i) => el("li", {},
-      el("time", { datetime: i.published || "", text: whenShort(i.published) }),
-      el("div", {}, outLink(i.url, i.title || "(sin título)", "wire__title"),
-        el("span", { class: "wire__src", text: Array.isArray(i.also) && i.also.length ? `${i.source}, también en ${listJoin(i.also)}` : i.source || "" }))))) : el("div");
-    nodes.push(el("div", { class: "below" }, wire, sourcesBox(doc)));
+    nodes.push(el("div", { class: "below" },
+      items.length ? el("section", { class: "card wire", "aria-label": "Más titulares" }, headlineList(items, true)) : null,
+      sourcesBox(doc)));
     panel.replaceChildren(...nodes);
   }
 
@@ -587,93 +792,243 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
     return doc && doc.layout === "brief" ? paintBrief(tab, doc, opts) : paintNews(tab, doc, opts);
   }
 
-  // --- Hoy ---
-  const num = (value, digits) => (typeof value === "number" && isFinite(value)
-    ? new Intl.NumberFormat("es-ES", { minimumFractionDigits: digits, maximumFractionDigits: digits }).format(value) : "–");
-  const deg = (value) => (typeof value === "number" && isFinite(value) ? `${Math.round(value) === 0 ? 0 : Math.round(value)}°` : "–");
+  // --- Hoy: a bento of white cards ---
+  const MINUS = "−";
+  const isNum = (value) => typeof value === "number" && isFinite(value);
+  const numFormats = new Map();
+  function num(value, digits, always) {
+    if (!isNum(value)) return "–";
+    const key = `${digits}:${always ? 1 : 0}`;
+    if (!numFormats.has(key)) {
+      let fmt;
+      try { fmt = new Intl.NumberFormat("es-ES", { minimumFractionDigits: digits, maximumFractionDigits: digits, useGrouping: always ? "always" : "auto" }); }
+      catch { fmt = new Intl.NumberFormat("es-ES", { minimumFractionDigits: digits, maximumFractionDigits: digits }); }
+      numFormats.set(key, fmt);
+    }
+    return numFormats.get(key).format(value).replace("-", MINUS);
+  }
+  const deg = (value) => (isNum(value) ? `${Math.round(value) === 0 ? 0 : Math.round(value)}°`.replace("-", MINUS) : "–");
   const arrow = (text) => String(text || "").replace(/\s*->\s*/g, " → ");
   function dayFrom(isoDate) { const [y, m, d] = String(isoDate).split("-").map(Number); return new Date(y, (m || 1) - 1, d || 1); }
 
-  function blockHead(text, link) {
-    return el("h3", {}, link ? outLink(link, text) : text);
+  // the card header: title on the left, a quiet link (or note) on the right
+  function cardHead(title, link, linkText, aside) {
+    const href = safeHref(link);
+    return el("header", { class: "card__head" }, el("h3", { class: "card__title" }, title),
+      href ? el("a", { href, target: "_blank", rel: "noopener noreferrer", class: "card__link" }, linkText, el("span", { "aria-hidden": "true", text: " ↗" }))
+        : aside ? el("span", { class: "card__aside", text: aside }) : null);
   }
+  function emptyCard(cls, label, title, text) {
+    return el("section", { class: `card ${cls}`, "aria-label": label }, cardHead(title), el("p", { class: "card__empty", text }));
+  }
+
+  // --- the sky, from the DWD text ("Lluvia", "Intervalos de sol", "Nieve"…) ---
+  const SVG_NS = "http://www.w3.org/2000/svg";
+  const SUN = "#F59E0B", RAIN = "#3B82F6", ICE = "#38BDF8";
+  const CLOUD_PATH = "M7 18h10.5a3.5 3.5 0 0 0 .3-6.99A5.5 5.5 0 0 0 7.2 10.6 3.75 3.75 0 0 0 7 18z";
+  const plain = (text) => String(text || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+  function skyOf(text) {
+    const t = plain(text);
+    if (/torment/.test(t)) return { kind: "storm", tint: "storm" };
+    if (/graniz/.test(t)) return { kind: "hail", tint: "storm" };
+    if (/nieve|nevad/.test(t)) return { kind: "snow", tint: "snow" };          // also "aguanieve"
+    if (/lluv|chubasc|llovizn/.test(t)) return { kind: "rain", tint: "rain" };
+    if (/niebla|neblina|bruma/.test(t)) return { kind: "fog", tint: "cloud" };
+    if (/interval|parcial|nubes y claros|poco nubos/.test(t)) return { kind: "partly", tint: /\bsol\b/.test(t) ? "sun" : "cloud" };
+    if (/despejad|soleado|\bsol\b/.test(t)) return { kind: "sun", tint: "sun" };
+    if (/viento/.test(t)) return { kind: "wind", tint: "cloud" };
+    return { kind: "cloud", tint: "cloud" };                                       // "Nublado", "Seco", anything new
+  }
+  function svgNode(tag, attrs) {
+    const node = document.createElementNS(SVG_NS, tag);
+    for (const [key, value] of Object.entries(attrs)) node.setAttribute(key, String(value));
+    return node;
+  }
+  // Line icons on a 24-unit grid: 1.75 px at 24 px, a touch finer (relative to size) at 56 px.
+  function weatherIcon(text, size) {
+    const { kind } = skyOf(text);
+    const svg = svgNode("svg", { viewBox: "0 0 24 24", width: size, height: size, fill: "none", stroke: "currentColor",
+      "stroke-width": (1.75 * Math.sqrt(24 / size)).toFixed(2), "stroke-linecap": "round", "stroke-linejoin": "round",
+      "aria-hidden": "true", focusable: "false", class: `wxi wxi--${kind}` });
+    const draw = (tag, attrs) => svg.append(svgNode(tag, attrs));
+    const line = (d, stroke) => draw("path", stroke ? { d, stroke } : { d });
+    const cloud = (dx, dy) => draw("path", { d: CLOUD_PATH, class: "wxi__cloud", transform: `translate(${dx} ${dy})` });
+    const sun = (cx, cy, r, r1, r2, angles) => {
+      draw("circle", { cx, cy, r, stroke: SUN, fill: SUN, "fill-opacity": "0.16" });
+      for (const a of angles) {
+        const t = (a * Math.PI) / 180;
+        const at = (k) => `${(cx + k * Math.cos(t)).toFixed(2)} ${(cy + k * Math.sin(t)).toFixed(2)}`;
+        line(`M${at(r1)}L${at(r2)}`, SUN);
+      }
+    };
+    const fall = (points, node) => points.forEach(([x, y]) => node(x, y));
+    if (kind === "sun") {
+      sun(12, 12, 4.2, 7, 9.4, [0, 45, 90, 135, 180, 225, 270, 315]);
+    } else if (kind === "partly") {
+      sun(8.5, 8.5, 3.1, 5, 6.8, [135, 180, 225, 270, 315]);
+      cloud(2.5, 2.5);
+    } else if (kind === "fog") {
+      ["M4 8h12", "M7 12h13", "M4 16h14", "M8 20h9"].forEach((d) => line(d));
+    } else if (kind === "wind") {
+      ["M3 9.5h11a2.5 2.5 0 1 0-2.5-2.5", "M3 13.5h15a2.5 2.5 0 1 1-2.5 2.5", "M3 17.5h7"].forEach((d) => line(d));
+    } else if (kind === "cloud") {
+      cloud(-0.3, 0.4);
+    } else {
+      cloud(-0.3, -3);
+      const drops = [[8.5, 18.4], [12.5, 20.4], [16.5, 18.4]];
+      if (kind === "rain") fall([[8.8, 17.4], [12.8, 18.6], [16.8, 17.4]], (x, y) => line(`M${x} ${y}l-1 2.6`, RAIN));
+      if (kind === "snow") fall(drops, (cx, cy) => draw("circle", { cx, cy, r: 1.15, fill: ICE, stroke: "none" }));
+      if (kind === "hail") fall(drops, (cx, cy) => draw("circle", { cx, cy, r: 1.05, stroke: ICE }));
+      if (kind === "storm") line("M12.8 15.6l-2.4 3.7h3.2l-2.3 3.7", SUN);
+    }
+    return svg;
+  }
+  // A thin bar: this day's low to high, on the scale of today and tomorrow together.
+  function rangeBar(day, lo, hi, cls) {
+    if (!day || !isNum(day.tmin) || !isNum(day.tmax) || !isNum(lo) || !isNum(hi)) return null;
+    const span = hi - lo > 0.5 ? hi - lo : 1;
+    let from = ((Math.min(day.tmin, day.tmax) - lo) / span) * 100;
+    let to = ((Math.max(day.tmin, day.tmax) - lo) / span) * 100;
+    if (to - from < 6) { const mid = (from + to) / 2; from = Math.min(Math.max(0, mid - 3), 94); to = from + 6; }  // never vanishes
+    return el("span", { class: cls, "aria-hidden": "true" },
+      el("span", { class: "range__fill", style: `--from: ${from.toFixed(1)}%; --to: ${to.toFixed(1)}%` }));
+  }
+  const mm = (value) => (isNum(value) ? (value === 0 ? "0 mm" : `${num(value, 1)} mm`) : "–");
+  const pct = (value) => (isNum(value) ? `${Math.round(value)} %` : "–");
+  const kmh = (value) => (isNum(value) ? `${Math.round(value)} km/h` : "–");
+  const ALERT_ICON = ["M10.3 4.7a2 2 0 0 1 3.4 0l7.3 12.6a2 2 0 0 1-1.7 3H4.7a2 2 0 0 1-1.7-3z", "M12 9.5v4", "M12 16.9v.1"];
+
   function weatherBlock(w) {
-    if (!w || !Array.isArray(w.days) || !w.days.length) return el("section", { class: "block tile tile--wx" }, blockHead("El tiempo"), el("p", { class: "fine", text: "Sin previsión en esta actualización." }));
-    const [today, tomorrow] = w.days;
-    const rain = (d) => [d.precip_mm > 0 ? `${num(d.precip_mm, 1)} mm` : "sin lluvia", d.rain_prob != null ? `prob. ${d.rain_prob} %` : null,
-      d.gust_max != null && d.gust_max >= 40 ? `rachas de ${Math.round(d.gust_max)} km/h` : null].filter(Boolean).join(" · ");
-    return el("section", { class: "block tile tile--wx", "aria-label": `El tiempo en ${w.place}` },
-      blockHead(`El tiempo en ${w.place}`, w.link),
-      el("div", { class: "wx" }, el("span", { class: "wx__temp", text: `${deg(today.tmin)} / ${deg(today.tmax)}` }),
-        el("span", { class: "wx__text", text: today.label === "Hoy" ? today.text : `${today.label}: ${today.text}` })),
-      el("p", { class: "wx__meta", text: rain(today) }),
-      tomorrow ? el("p", { class: "wx__next" }, el("b", { text: "Mañana " }), `${deg(tomorrow.tmin)} / ${deg(tomorrow.tmax)}, ${tomorrow.text.toLowerCase()} · ${rain(tomorrow)}`) : null,
-      (Array.isArray(w.alerts) ? w.alerts : []).map((a) => el("p", { class: "alert", text: `${a.headline}${a.expires ? ` (hasta ${whenShort(a.expires)})` : ""}` })));
+    const days = w && Array.isArray(w.days) ? w.days.filter(Boolean) : [];
+    if (!days.length) return emptyCard("card--wx wx--cloud", "El tiempo", "El tiempo", "Sin previsión en esta actualización.");
+    const [today, tomorrow] = days;
+    const temps = days.slice(0, 2).flatMap((d) => [d.tmin, d.tmax]).filter(isNum);
+    const lo = temps.length ? Math.min(...temps) : NaN;
+    const hi = temps.length ? Math.max(...temps) : NaN;
+    const place = w.place || "Berlín";
+    // on the narrowest cards a long label gives way to its short form (the long one stays for screen readers)
+    const metric = (label, value, short) => el("div", {},
+      el("dt", { class: short ? "has-short" : null }, el("span", { class: "dt-long", text: label }), short ? el("span", { class: "dt-short", "aria-hidden": "true", text: short }) : null),
+      el("dd", { text: value }));
+    const alerts = (Array.isArray(w.alerts) ? w.alerts : []).filter(Boolean).map((a) => el("p", {
+      class: `alert${/severe|extreme/i.test(String(a.severity || "")) ? " alert--bad" : ""}` }, icon(ALERT_ICON),
+      el("span", { text: `${a.headline || "Aviso del DWD"}${untilWhen(a.expires) ? ` (${untilWhen(a.expires)})` : ""}` })));
+    return el("section", { class: `card card--wx wx--${skyOf(today.text).tint}`, "aria-label": `El tiempo en ${place}` },
+      cardHead(place, w.link, "DWD"),
+      el("div", { class: "wx__hero" }, weatherIcon(today.text, 56),
+        el("div", { class: "wx__now" },
+          el("p", { class: "wx__temps" },
+            el("span", { class: "sr-only", text: "Máxima " }), el("span", { class: "wx__max", text: deg(today.tmax) }),
+            el("span", { class: "sr-only", text: ", mínima " }), el("span", { class: "wx__min", text: deg(today.tmin) })),
+          el("p", { class: "wx__text", text: !today.label || today.label === "Hoy" ? today.text || "" : `${today.label}: ${today.text || ""}` }))),
+      rangeBar(today, lo, hi, "range"),
+      el("dl", { class: "wx__metrics" }, metric("Lluvia", mm(today.precip_mm)), metric("Probabilidad", pct(today.rain_prob), "Prob."),metric("Rachas", kmh(today.gust_max))),
+      tomorrow ? el("div", { class: "wx__next" }, weatherIcon(tomorrow.text, 24),
+        el("p", { class: "wx__next-day", text: tomorrow.label || "Mañana" }),
+        el("p", { class: "wx__next-text", text: tomorrow.text || "" }),
+        el("p", { class: "wx__next-temps" },
+          el("span", { class: "sr-only", text: "Mínima " }), el("span", { text: deg(tomorrow.tmin) }),
+          rangeBar(tomorrow, lo, hi, "range"), el("span", { class: "wx__sep", "aria-hidden": "true", text: "/" }),
+          el("span", { class: "sr-only", text: ", máxima " }), el("span", { text: deg(tomorrow.tmax) })),
+        el("p", { class: "wx__next-rain" },
+          el("span", { class: "sr-only", text: "Lluvia: " }), mm(tomorrow.precip_mm),
+          el("span", { "aria-hidden": "true", text: " / " }), el("span", { class: "sr-only", text: ", probabilidad " }), pct(tomorrow.rain_prob))) : null,
+      alerts);
   }
+
+  // Autobahn: what goes on now first; roadworks folded away.
+  const SEVERE = /accidente|parado|peligro|cortada|corte total|kamikaze/i;
   function roadsBlock(r, generated) {
-    const list = r && Array.isArray(r.list) ? r.list : [];
+    const list = r && Array.isArray(r.list) ? r.list.filter(Boolean) : [];
+    const live = (r && safeHref(r.link)) || "https://verkehr.autobahn.de/";
     const items = list.map((road) => {
-      const warnings = Array.isArray(road.warnings) ? road.warnings : [];
-      const closures = road.closures_total || 0;
-      const body = warnings.length ? warnings.map((w) => el("span", { class: "road__ev" },
-        w.event ? el("strong", { text: `${w.event} ` }) : null, w.where || "",
-        el("span", { class: "road__dir", text: arrow(w.direction) })))
-        : [el("span", { class: "road__ev road__ok", text: "Sin incidencias" })];
-      if (closures) body.push(el("span", { class: "road__works", text: closures === 1 ? "1 cierre por obras" : `${closures} cierres por obras` }));
-      return el("li", {}, el("span", { class: "road", text: road.road }), el("div", {}, body));
+      const warnings = Array.isArray(road.warnings) ? road.warnings.filter(Boolean) : [];
+      const closures = Array.isArray(road.closures) ? road.closures.filter(Boolean) : [];
+      const total = Math.max(Number(road.closures_total) || 0, closures.length);
+      const state = warnings.length
+        ? warnings.map((w) => el("p", { class: "road__warn" },
+          el("span", { class: `dot dot--${SEVERE.test(String(w.event || "")) ? "bad" : "warn"}`, "aria-hidden": "true" }),
+          el("span", {}, w.event ? el("strong", { text: `${w.event} ` }) : null, w.where || "",
+            w.direction ? el("span", { class: "road__dir", text: arrow(w.direction) }) : null)))
+        : [el("p", { class: "road__state" }, el("span", { class: "dot", "aria-hidden": "true" }), "Sin incidencias")];
+      const more = total - closures.length;
+      const works = total ? el("details", { class: "road__closures" },
+        el("summary", {}, chevron(), total === 1 ? "1 cierre por obras" : `${total} cierres por obras`),
+        el("ul", {}, closures.map((c) => el("li", {}, el("span", { text: c.where || "" }),
+          c.direction ? el("span", { class: "closure__dir", text: arrow(c.direction) }) : null)),
+          more > 0 ? el("li", { class: "closure__more" }, more === 1 ? "Y 1 más en " : `Y ${more} más en `, outLink(live, "la web de la Autobahn")) : null)) : null;
+      return el("li", { class: "road" }, el("span", { class: "shield", text: road.road || "" }), el("div", { class: "road__body" }, state, works));
     });
-    return el("section", { class: "block tile tile--roads", "aria-label": "Autobahn" },
-      blockHead("Autobahn", r && r.link),
-      items.length ? el("ul", { class: "roads" }, items) : el("p", { class: "fine", text: "Sin datos de la Autobahn en esta actualización." }),
-      el("p", { class: "fine" }, `Situación ${whenLong((r && r.checked) || generated)}. `, outLink((r && r.link) || "https://verkehr.autobahn.de/", "Ver en directo")));
+    return el("section", { class: "card card--roads", "aria-label": "Autobahn" },
+      cardHead("Autobahn", live, "En directo"),
+      items.length ? el("ul", { class: "roads" }, items) : el("p", { class: "card__empty", text: "Sin datos de la Autobahn en esta actualización." }),
+      el("p", { class: "card__foot", text: `Situación ${fromWhen((r && r.checked) || generated)}` }));
   }
-  function moneyBlock(m) {
-    const fx = m && m.fx;
-    if (!fx || !Array.isArray(fx.rows) || !fx.rows.length) return el("section", { class: "block tile tile--money" }, blockHead("Cambio del euro"), el("p", { class: "fine", text: "Sin datos del BCE en esta actualización." }));
-    return el("section", { class: "block tile tile--money", "aria-label": "Cambio del euro" },
-      blockHead("Euro (BCE)", "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"),
-      el("dl", { class: "money" }, fx.rows.map((row) => el("div", {}, el("dd", { text: num(row.value, 4) }), el("dt", { text: row.pair })))),
-      el("p", { class: "fine", text: `Referencia del ${dayLongFmt.format(dayFrom(fx.date))}` }));
-  }
+
   function stocksBlock(m) {
     const ix = m && m.indices;
-    if (!ix || !Array.isArray(ix.rows) || !ix.rows.length) return el("section", { class: "block tile tile--stocks" }, blockHead("Bolsa"), el("p", { class: "fine", text: "Sin datos de bolsa en esta actualización." }));
-    const pct = new Intl.NumberFormat("es-ES", { minimumFractionDigits: 2, maximumFractionDigits: 2, signDisplay: "exceptZero" });
-    const last = ix.rows.map((r) => r.date).filter(Boolean).sort().pop();
-    return el("section", { class: "block tile tile--stocks", "aria-label": "Bolsa" },
-      blockHead("Bolsa", ix.link),
-      el("dl", { class: "stocks" }, ix.rows.map((r) => {
-        const c = Number(r.change_pct), dir = c > 0 ? "up" : c < 0 ? "down" : "flat";
-        return el("div", {}, el("dt", { text: r.name }), el("dd", { text: num(r.value, 2) }),
-          el("dd", { class: `chg chg--${dir}`, text: `${dir === "up" ? "▲" : dir === "down" ? "▼" : "="} ${pct.format(c)} %` }));
+    const rows = ix && Array.isArray(ix.rows) ? ix.rows.filter(Boolean) : [];
+    if (!rows.length) return emptyCard("card--stocks", "Bolsa", "Bolsa", "Sin datos de bolsa en esta actualización.");
+    const change = new Intl.NumberFormat("es-ES", { minimumFractionDigits: 2, maximumFractionDigits: 2, signDisplay: "exceptZero" });
+    const last = rows.map((r) => r.date).filter(Boolean).sort().pop();
+    return el("section", { class: "card card--stocks", "aria-label": "Bolsa" },
+      cardHead("Bolsa", ix.link, "Yahoo Finance"),
+      el("dl", { class: "quotes" }, rows.map((r) => {
+        const c = isNum(r.change_pct) ? r.change_pct : NaN;
+        const dir = c > 0 ? "up" : c < 0 ? "down" : "flat";
+        return el("div", { class: "quote" }, el("dt", { text: r.name || "" }), el("dd", { class: "quote__value", text: num(r.value, 2, true) }),
+          el("dd", { class: `chg chg--${dir}`, text: isNum(c) ? `${change.format(c).replace("-", MINUS)} %` : "–" }));
       })),
-      el("p", { class: "fine", text: last ? `Cierre del ${dayLongFmt.format(dayFrom(last))}, respecto al día anterior. Datos de Yahoo Finance.` : "Datos de Yahoo Finance." }));
+      el("p", { class: "card__foot", text: last ? `Cierre del ${dayLongFmt.format(dayFrom(last))}, respecto al día anterior` : "Datos de Yahoo Finance" }));
   }
+
+  function moneyBlock(m) {
+    const fx = m && m.fx;
+    const rows = fx && Array.isArray(fx.rows) ? fx.rows.filter(Boolean) : [];
+    if (!rows.length) return emptyCard("card--fx", "Cambio del euro", "Euro", "Sin datos del BCE en esta actualización.");
+    return el("section", { class: "card card--fx", "aria-label": "Cambio del euro" },
+      cardHead("Euro", "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html", "BCE"),
+      el("dl", { class: "fx" }, rows.map((row) => el("div", {}, el("dt", { text: row.pair || "" }), el("dd", { text: num(row.value, 4) })))),
+      fx.date ? el("p", { class: "card__foot", text: `Referencia del ${dayLongFmt.format(dayFrom(fx.date))}` }) : null);
+  }
+
   function holidayBlock(h) {
-    if (!h) return null;
-    const when = h.days === 0 ? "hoy" : h.days === 1 ? "mañana" : `en ${h.days} días`;
-    return el("section", { class: "block tile tile--holiday", "aria-label": "Próximo festivo" }, blockHead("Próximo festivo en Brandemburgo"),
-      el("p", { class: "holiday", text: `${h.name}, ${weekdayLongFmt.format(dayFrom(h.date))} ${dayLongFmt.format(dayFrom(h.date))} (${when})` }));
+    if (!h || !h.date) return emptyCard("card--holiday", "Próximo festivo", "Próximo festivo", "Sin datos de festivos en esta actualización.");
+    const days = typeof h.days === "number" ? h.days : NaN;
+    const date = dayFrom(h.date);
+    const count = !Number.isInteger(days) || days < 0 ? null
+      : days === 0 ? el("span", { class: "holiday__num", text: "Hoy" })
+      : days === 1 ? el("span", { class: "holiday__num", text: "Mañana" })
+      : [el("span", { class: "sr-only", text: "Dentro de " }), el("span", { class: "holiday__num", text: String(days) }), el("span", { class: "holiday__unit", text: "días" })];
+    return el("section", { class: "card card--holiday", "aria-label": "Próximo festivo en Brandemburgo" },
+      cardHead("Próximo festivo"),
+      count ? el("p", { class: "holiday__count" }, count) : null,
+      el("p", { class: "holiday__name", text: h.name || "" }),
+      el("p", { class: "holiday__date", text: `${weekdayLongFmt.format(date)}, ${dayLongFmt.format(date)}` }),
+      el("p", { class: "card__foot", text: "Calendario de Brandemburgo" }));
   }
-  function newsBlock(b) {
-    const items = Array.isArray(b.items) ? b.items : [];
-    return el("section", { class: "block", "aria-label": b.title }, blockHead(b.title),
-      items.length ? el("ul", { class: "wire" }, items.map((i) => el("li", {},
-        el("time", { datetime: i.published || "", text: whenShort(i.published) }),
-        el("div", {}, outLink(i.url, i.title || "(sin título)", "wire__title"), el("span", { class: "wire__src", text: i.source || "" })))))
-        : el("p", { class: "fine", text: "Sin titulares recientes." }));
+
+  function newsBlock(b, full) {
+    const items = Array.isArray(b.items) ? b.items.filter(Boolean) : [];
+    return el("section", { class: `card card--news${full ? " card--full" : ""}`, "aria-label": b.title || "Noticias" },
+      cardHead([el("span", { class: "sec-dot", "aria-hidden": "true" }), b.title || "Noticias"]),
+      items.length ? headlineList(items, false) : el("p", { class: "card__empty", text: "Sin titulares recientes." }));
   }
+
   function paintBrief(tab, doc, { offline }) {
+    const news = (Array.isArray(doc.news) ? doc.news : []).filter(Boolean);
     panel.replaceChildren(
       sectionHead(tab.title || doc.title || tab.name, doc.description),
       statusOf(doc, offline),
-      el("div", { class: "brief" }, weatherBlock(doc.weather), roadsBlock(doc.roads, doc.generated), moneyBlock(doc.markets), stocksBlock(doc.markets), holidayBlock(doc.holiday)),
-      el("div", { class: "briefnews" }, (Array.isArray(doc.news) ? doc.news : []).map(newsBlock)),
-      el("div", { class: "below" }, el("div"), sourcesBox(doc)));
+      el("div", { class: "bento" },
+        weatherBlock(doc.weather), roadsBlock(doc.roads, doc.generated),
+        stocksBlock(doc.markets), moneyBlock(doc.markets), holidayBlock(doc.holiday),
+        news.map((b, i) => newsBlock(b, news.length % 2 === 1 && i === news.length - 1)),
+        sourcesBox(doc)));
   }
 
   function paintMessage(tab, text) {
-    panel.replaceChildren(sectionHead(tab.title || tab.name), el("div", { class: "message" }, el("p", { text }),
+    panel.replaceChildren(sectionHead(tab.title || tab.name), el("div", { class: "card message" }, el("p", { text }),
       el("button", { type: "button", class: "button", onclick: () => refresh() }, "Actualizar")));
   }
 
@@ -692,7 +1047,7 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
         el("p", { class: "hint" }, `${tab.title || tab.name}. `, outLink(tab.url || embed, "Abrir en una pestaña nueva")));
       return;
     }
-    panel.replaceChildren(sectionHead(tab.title || tab.name), el("div", { class: "panel-copy" },
+    panel.replaceChildren(sectionHead(tab.title || tab.name), el("div", { class: "card panel-copy" },
       tab.status_label ? el("span", { class: "badge", text: tab.status_label }) : null,
       tab.note ? el("p", { class: "note", text: tab.note }) : null,
       safeHref(tab.url) ? outLink(tab.url, tab.link_label || "Abrir", "button") : null,
@@ -701,7 +1056,7 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
   }
 
   function renderSoon(tab) {
-    panel.replaceChildren(sectionHead(tab.title || tab.name), el("div", { class: "panel-copy" },
+    panel.replaceChildren(sectionHead(tab.title || tab.name), el("div", { class: "card panel-copy" },
       el("span", { class: "badge", text: tab.phase ? `Llega en ${tab.phase}` : "Próximamente" }),
       tab.note ? el("p", { class: "note", text: tab.note }) : null,
       privateNote(tab)));
@@ -1049,9 +1404,7 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
     let text = list.length ? `Emisoras comprobadas ${whenLong(checked)}: suenan ${ok} de ${list.length}.` : "No hay emisoras en la lista.";
     if (ageDays > RADIO_FRESH_DAYS) { level = level === "bad" ? "bad" : "warn"; text += " La comprobación semanal no ha vuelto a pasar desde entonces."; }
     if (offline) { level = level === "bad" ? "bad" : "warn"; text += " Sin conexión: es la lista guardada en este dispositivo."; }
-    const label = { ok: "Estado correcto", warn: "Aviso", bad: "Error" }[level];
-    return el("p", { class: "status" }, el("span", { class: `dot dot--${level}`, "aria-hidden": "true" }),
-      el("span", { class: "sr-only", text: `${label}: ` }), el("span", { text }));
+    return statusLine(level, text);
   }
 
   function stationCard(st) {
@@ -1074,7 +1427,7 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
     }
     const codes = [...new Set(list.map((s) => s.country))];
     const nodes = [sectionHead(tab.title || doc.title || "Radio", doc.description), radioStatus(doc, offline, list)];
-    if (!list.length) nodes.push(el("p", { class: "message", text: "Todavía no hay emisoras. Pulsa Actualizar en un momento." }));
+    if (!list.length) nodes.push(el("p", { class: "card message", text: "Todavía no hay emisoras. Pulsa Actualizar en un momento." }));
     for (const code of codes) {
       const group = list.filter((s) => s.country === code);
       const name = COUNTRY_NAMES[code] || code;
@@ -1159,7 +1512,7 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
     try {
       applyRegistry(await loadTabs(false));
     } catch {
-      panel.replaceChildren(el("div", { class: "message" },
+      panel.replaceChildren(el("div", { class: "card message" },
         el("p", { text: "No se ha podido cargar la lista de pestañas. Comprueba la conexión y pulsa Actualizar." })));
       return;
     }
