@@ -2,7 +2,9 @@
 
 Actualizado el 9 de diciembre de 2026 (noche): diseño nuevo, Calma Nórdica.
 
-## Hecho: diseño Calma Nórdica (rama `diseno-calma-nordica`)
+## Hecho: diseño Calma Nórdica (rama `diseno-calma-nordica`, PR #8)
+
+Publicado el 9 de diciembre por la noche: Pau pidió a Claude que fusionara el PR #8 porque estaba con la tablet, sin sesión en GitHub.
 
 Rehecho el aspecto de toda la app con el brief "Calma Nórdica" (Things 3 × iA Writer × Apple Weather). Sistema completo en `docs/DISENO.md`.
 
@@ -103,7 +105,7 @@ Cómo elige los destacados sin IA: peso de la fuente × antigüedad (cada 12 h v
 
 ## Pendiente de Pau
 
-1. Aprobar el PR del diseño Calma Nórdica (Merge pull request → Confirm merge) y mirarlo en el Fold, plegado y abierto, y en el Mac, en claro y en oscuro.
+1. Mirar el diseño Calma Nórdica en el iPad (Safari: no se pudo probar en la sesión), en el Fold plegado y abierto y en el Mac, en claro y en oscuro.
 2. Aprobar el PR de la Radio (Merge pull request → Confirm merge). Al minuto o dos, la web se actualiza sola.
 3. La primera vez, lanzar el job a mano: Actions → superapp → Run workflow (pasos en `docs/RADIO.md`).
 4. Probar en el Fold: que suena, que sigue al cambiar de pestaña y que salen los controles en la pantalla de bloqueo.
