@@ -128,21 +128,30 @@ main:focus { outline: none; }
 .sources a { color: var(--ink); }
 
 /* Hoy: data on coloured panels, reading on paper */
-.brief { display: grid; gap: 10px; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-areas: "wx money" "roads roads" "holiday holiday"; }
-@media (min-width: 760px) { .brief { grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-areas: "wx roads roads money" "wx roads roads holiday"; } }
+.brief { display: grid; gap: 10px; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-areas: "wx money" "stocks stocks" "roads roads" "holiday holiday"; }
+@media (min-width: 760px) { .brief { grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-areas: "wx roads roads money" "wx roads roads holiday" "stocks stocks stocks stocks"; } }
 .tile { min-width: 0; display: flex; flex-direction: column; border-radius: var(--r); padding: 1rem 1.05rem 1.05rem; color: #fff; }
 .tile > :last-child:not(:first-child) { margin-top: auto; }
 .tile--wx { grid-area: wx; background: var(--t-blue); }
 .tile--roads { grid-area: roads; background: var(--t-orange); }
 .tile--money { grid-area: money; background: var(--t-gold); }
 .tile--holiday { grid-area: holiday; background: var(--t-green); }
+.tile--stocks { grid-area: stocks; background: #2B2925; }
+@media (prefers-color-scheme: dark) { .tile--stocks { background: #2F2C28; box-shadow: inset 0 0 0 1px #45413A; } }
+.stocks { margin: .2rem 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .7rem 1rem; }
+@media (min-width: 760px) { .stocks { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.stocks div { display: flex; flex-direction: column; min-width: 0; }
+.stocks dt { color: rgba(255, 255, 255, .8); font-size: .8125rem; white-space: nowrap; }
+.stocks dd { margin: 0; font-family: var(--serif); font-size: clamp(1.15rem, 4.8vw, 1.5rem); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.stocks .chg { font-family: inherit; font-size: .8125rem; font-weight: 600; }
+.chg--up { color: #8FDDB0; } .chg--down { color: #F5A898; } .chg--flat { color: rgba(255, 255, 255, .8); }
 .tile h3, .block h3 { margin: 0 0 .5rem; font-size: .8125rem; font-weight: 600; }
 .tile h3 { color: rgba(255, 255, 255, .86); }
 .tile a { color: #fff; text-decoration: underline; text-decoration-color: rgba(255, 255, 255, .55); text-underline-offset: .2em; }
 .tile .fine, .wx__meta, .wx__next { margin: .4rem 0 0; color: rgba(255, 255, 255, .88); font-size: .8125rem; }
 .wx__next b { color: #fff; font-weight: 600; }
 .tile--wx .wx__next { padding-top: .7rem; border-top: 1px solid rgba(255, 255, 255, .28); }
-.tile--roads > .fine:last-child, .tile--money > .fine:last-child { padding-top: .6rem; }
+.tile--roads > .fine:last-child, .tile--money > .fine:last-child, .tile--stocks > .fine:last-child { padding-top: .6rem; }
 .wx__temp { display: block; font-family: var(--serif); font-weight: 500; font-size: clamp(2.3rem, 7vw, 3rem); line-height: 1; font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
 .wx__text { display: block; margin-top: .25rem; font-family: var(--serif); font-size: 1.2rem; }
 .alert { margin: .6rem 0 0; padding: .45rem .6rem; border-radius: 10px; background: rgba(0, 0, 0, .18); font-size: .875rem; }
@@ -626,6 +635,20 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
       el("dl", { class: "money" }, fx.rows.map((row) => el("div", {}, el("dd", { text: num(row.value, 4) }), el("dt", { text: row.pair })))),
       el("p", { class: "fine", text: `Referencia del ${dayLongFmt.format(dayFrom(fx.date))}` }));
   }
+  function stocksBlock(m) {
+    const ix = m && m.indices;
+    if (!ix || !Array.isArray(ix.rows) || !ix.rows.length) return el("section", { class: "block tile tile--stocks" }, blockHead("Bolsa"), el("p", { class: "fine", text: "Sin datos de bolsa en esta actualización." }));
+    const pct = new Intl.NumberFormat("es-ES", { minimumFractionDigits: 2, maximumFractionDigits: 2, signDisplay: "exceptZero" });
+    const last = ix.rows.map((r) => r.date).filter(Boolean).sort().pop();
+    return el("section", { class: "block tile tile--stocks", "aria-label": "Bolsa" },
+      blockHead("Bolsa", ix.link),
+      el("dl", { class: "stocks" }, ix.rows.map((r) => {
+        const c = Number(r.change_pct), dir = c > 0 ? "up" : c < 0 ? "down" : "flat";
+        return el("div", {}, el("dt", { text: r.name }), el("dd", { text: num(r.value, 2) }),
+          el("dd", { class: `chg chg--${dir}`, text: `${dir === "up" ? "▲" : dir === "down" ? "▼" : "="} ${pct.format(c)} %` }));
+      })),
+      el("p", { class: "fine", text: last ? `Cierre del ${dayLongFmt.format(dayFrom(last))}, respecto al día anterior. Datos de Yahoo Finance.` : "Datos de Yahoo Finance." }));
+  }
   function holidayBlock(h) {
     if (!h) return null;
     const when = h.days === 0 ? "hoy" : h.days === 1 ? "mañana" : `en ${h.days} días`;
@@ -644,7 +667,7 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
     panel.replaceChildren(
       sectionHead(tab.title || doc.title || tab.name, doc.description),
       statusOf(doc, offline),
-      el("div", { class: "brief" }, weatherBlock(doc.weather), roadsBlock(doc.roads, doc.generated), moneyBlock(doc.markets), holidayBlock(doc.holiday)),
+      el("div", { class: "brief" }, weatherBlock(doc.weather), roadsBlock(doc.roads, doc.generated), moneyBlock(doc.markets), stocksBlock(doc.markets), holidayBlock(doc.holiday)),
       el("div", { class: "briefnews" }, (Array.isArray(doc.news) ? doc.news : []).map(newsBlock)),
       el("div", { class: "below" }, el("div"), sourcesBox(doc)));
   }

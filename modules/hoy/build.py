@@ -28,11 +28,13 @@ PLACE = {"name": "Berlín", "lat": 52.52, "lon": 13.405}  # city centre: public,
 ROADS = ("A10", "A100", "A111")  # chosen by Pau on 9 Dec 2026
 REGION = "DE-BB"  # Brandenburg, for holidays
 FX = ("USD", "GBP", "CHF")
+INDICES = (("%5EGDAXI", "DAX"), ("%5EIBEX", "IBEX 35"), ("%5ESTOXX50E", "EURO STOXX 50"), ("%5EGSPC", "S&P 500"))
 MAX_ROAD_ITEMS = 4
 
 LINKS = {
     "weather": "https://www.dwd.de/DE/wetter/wetterundklima_vorort/berlin_brandenburg/berlin_brandenburg_node.html",
     "roads": "https://verkehr.autobahn.de/",
+    "indices": "https://finance.yahoo.com/markets/world-indices/",
     "fx": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
 }
 
@@ -137,6 +139,23 @@ def parse_ecb(content: bytes) -> dict:
     return {"date": day.get("time"), "rows": rows}
 
 
+def parse_index(payload: dict, name: str) -> dict:
+    """Last daily close and its change against the close before, from Yahoo Finance's chart data."""
+    result = (payload.get("chart") or {}).get("result") or []
+    if not result:
+        raise ValueError(f"Yahoo no trae datos de {name}")
+    res = result[0]
+    stamps = res.get("timestamp") or []
+    closes = ((res.get("indicators") or {}).get("quote") or [{}])[0].get("close") or []
+    days = [(t, c) for t, c in zip(stamps, closes) if isinstance(c, (int, float))]
+    if len(days) < 2:
+        raise ValueError(f"Yahoo no trae dos cierres de {name}")
+    (_, before), (when, last) = days[-2], days[-1]
+    tz = ZoneInfo(res.get("meta", {}).get("exchangeTimezoneName") or "Europe/Berlin")
+    return {"name": name, "value": round(last, 2), "change_pct": round((last / before - 1) * 100, 2),
+            "date": datetime.fromtimestamp(when, tz).date().isoformat()}
+
+
 # --- holidays (Nager.Date) ---
 
 def next_holiday(holidays: list[dict], today: date, region: str = REGION) -> dict | None:
@@ -184,7 +203,10 @@ def build(tab: dict, now: datetime, root: Path, fetch=fetch_bytes) -> dict:
     roads = {"link": LINKS["roads"], "checked": iso_z(now), "list": road_list} if road_list else None
 
     fx = attempt("ecb", "BCE", LINKS["fx"], lambda: parse_ecb(fetch("https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml")))
-    markets = {"fx": fx} if fx else None  # stock indices: pending a free source (Stooq stopped serving CSV in Dec 2026)
+    rows = attempt("yahoo", "Yahoo Finance", LINKS["indices"], lambda: [parse_index(get_json(
+        f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?range=5d&interval=1d"), name) for sym, name in INDICES])
+    indices = {"link": LINKS["indices"], "rows": rows} if rows else None
+    markets = {"fx": fx, "indices": indices} if fx or indices else None
 
     holiday = attempt("nager", "Nager.Date", "https://date.nager.at/", lambda: next_holiday(
         get_json(f"https://date.nager.at/api/v3/PublicHolidays/{today.year}/DE")
@@ -202,6 +224,6 @@ def build(tab: dict, now: datetime, root: Path, fetch=fetch_bytes) -> dict:
     status = "ok" if len(ok) == len(sources) else ("partial" if has_content else "error")
     stamp = iso_z(now)
     return {"schema_version": SCHEMA_VERSION, "tab": tab.get("id", "hoy"), "layout": "brief",
-            "title": tab.get("title") or "Hoy", "description": "Berlín: el tiempo, la Autobahn, el euro y las noticias",
+            "title": tab.get("title") or "Hoy", "description": "Berlín: el tiempo, la Autobahn, la bolsa y las noticias",
             "generated": stamp, "checked": stamp, "status": status, "sources": sources,
             "weather": weather, "roads": roads, "markets": markets, "holiday": holiday, "news": news, "summary": None}

@@ -1,6 +1,12 @@
 # Estado de la Superapp
 
-Actualizado el 9 de diciembre de 2026: diseño nuevo (Modular) y app instalable.
+Actualizado el 9 de diciembre de 2026: bolsa en Hoy, Cadena Dial en vez de Europa FM y logos de RTVE nítidos.
+
+## Hecho: mejoras de Hoy y Radio (rama `mejoras-radio-hoy`)
+
+- **Hoy → Bolsa**: DAX, IBEX 35, EURO STOXX 50 y S&P 500, con el cierre y el cambio respecto al día anterior. Fuente: Yahoo Finance (gratis, sin clave). Es una fuente no oficial: si un día falla, el panel dice "Sin datos de bolsa" y el resto de Hoy sigue igual.
+- **Radio**: Europa FM (bloqueada fuera de España) sustituida por **Cadena Dial**. Suenan 28 de 28 desde GitHub.
+- **Logos de RTVE** (RNE, Radio 3, Radio Clásica) nítidos: ahora salen de `modules/radio/logos/`, copiados de Wikimedia Commons (dominio público). En la lista de emisoras, `"logo"` puede ser una URL https o un archivo de esa carpeta.
 
 ## Hecho: diseño Modular e instalable (rama `layout-modular`)
 
@@ -113,7 +119,7 @@ Cómo elige los destacados sin IA: peso de la fuente × antigüedad (cada 12 h v
 2. **Índices de bolsa en Hoy** (DAX, IBEX, S&P 500): Stooq dejó de servirlos gratis (404 el 9 de diciembre). Opciones: una clave gratuita (Twelve Data o Alpha Vantage, en GitHub Secrets) o dejarlos solo en Finanzas.
 3. **Resultados de LaLiga**: football-data.org pide una clave gratuita. Deporte ya tiene noticias; la tabla y los partidos esperan a esa clave.
 5. **Hora del job**: 04:37 UTC (05:37 en Berlín en invierno, 06:37 en verano). ¿Quieres una segunda pasada por la tarde?
-6. **Europa FM**: su stream oficial está bloqueado fuera de España. Hay copias no oficiales en Radio Browser; no se usan. ¿La cambiamos por otra emisora (por ejemplo Cadena Dial o Melodía FM) o se queda por si suena desde Alemania?
+6. ~~**Europa FM**~~ (resuelto: cambiada por Cadena Dial): su stream oficial está bloqueado fuera de España. Hay copias no oficiales en Radio Browser; no se usan. ¿La cambiamos por otra emisora (por ejemplo Cadena Dial o Melodía FM) o se queda por si suena desde Alemania?
 7. **Logos de RTVE**: RNE, Radio 3 y Radio Clásica usan el favicon de rtve.es, que se ve algo borroso. RTVE no publica un icono mejor; se podría poner uno a mano con `logo`.
 8. **Seguridad antes del Calendario (F3)**: para hls.js la página puede pedir datos a cualquier web https (`connect-src https:`). Hoy no guarda nada privado, así que es aceptable; antes de meter el login de Google conviene cerrarlo (por ejemplo, quitar hls.js si solo hace falta en Firefox).
 

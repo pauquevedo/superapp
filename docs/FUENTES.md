@@ -133,7 +133,7 @@ Resultados y calendario de LaLiga: football-data.org, con clave gratuita (pendie
 | ARD (rndfnk.com, sslstream.dlf.de, icecast de WDR, SWR y NDR) | RNE, Radio 3, Radio Clásica (RTVE distribuye por la misma red), Deutschlandfunk, DLF Kultur, DLF Nova, radioeins, rbb 88.8, Antenne Brandenburg, Inforadio, Fritz, radio3, 1LIVE, Bayern 3, SWR3, NDR 2 |
 | Triton (streamtheworld) | Cadena SER, Los40 (PRISA), RAC1, Onda Cero (Atresmedia, AAC) |
 | Flumotion | COPE, Cadena 100, Rock FM (HLS), esRadio (mp3) |
-| Otros oficiales | Catalunya Ràdio (CCMA), Klassik Radio, Kiss FM (cires21), Europa FM (Atresmedia, HLS) |
+| Otros oficiales | Catalunya Ràdio (CCMA), Klassik Radio, Kiss FM (cires21), Cadena Dial (Prisa) |
 
 Catálogo y logos: Radio Browser (de1, nl1, at1), sin clave. Bloqueada fuera de España: Europa FM (HTTP 451 y 403). Kiss FM cortaba la conexión desde la sesión de Claude, pero desde GitHub suena. Descartadas: copias no oficiales de Radio Browser (mirrors), los mp3 de COPE, Cadena 100 y Rock FM (rechazan a veces la conexión segura) y la ruta `rbb/radio3` (404; radio3 sigue en la de rbbKultur).
 
@@ -162,3 +162,7 @@ Descartada: Stooq para índices de bolsa (el 9 de diciembre la descarga da 404 o
 | Berliner Zeitung | https://www.berliner-zeitung.de/feed.xml |
 
 Floja para agenda de planes: berlin.de (410), visitBerlin (404), tip Berlin (403), Exberliner (vacío), potsdam.de (404) y Ticketmaster (pide clave) no sirven. Se reforzará en F3.
+
+## Bolsa (pestaña Hoy)
+
+Yahoo Finance, datos diarios de gráfico (`query1.finance.yahoo.com/v8/finance/chart`), sin clave: DAX, IBEX 35, EURO STOXX 50 y S&P 500. No es una API oficial; Stooq dejó de servir CSV en diciembre de 2026. Si falla, el panel lo dice y nada más se rompe.

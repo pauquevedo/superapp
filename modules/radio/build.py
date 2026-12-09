@@ -38,6 +38,7 @@ from pipeline.news import SCHEMA_VERSION  # noqa: E402
 CONFIG_NAME = "stations.config.json"
 RB_SERVERS = ("https://de1.api.radio-browser.info", "https://nl1.api.radio-browser.info", "https://at1.api.radio-browser.info")
 RB_HOME = "https://www.radio-browser.info/"
+LOGO_DIR: Path | None = None  # set by build(): where the list's own logo files are
 USER_AGENT = "superapp-radio/1.0 (+https://github.com/pauquevedo/superapp)"
 ORIGIN = "https://pauquevedo.github.io"
 HEADERS = {"User-Agent": USER_AGENT, "Origin": ORIGIN, "Accept": "*/*"}
@@ -94,7 +95,10 @@ def load_config(path: Path) -> list[dict]:
             raise ConfigError(f"{where}: la URL fija tiene que empezar por https:// (una http no suena en la web)")
         logo = str(entry.get("logo") or "").strip()
         if logo and not logo.startswith("https://"):
-            raise ConfigError(f"{where}: el logo tiene que empezar por https://")
+            local = path.parent / logo
+            if not (re.fullmatch(r"logos/[a-z0-9-]+\.(png|jpg|jpeg|webp)", logo) and local.is_file()):
+                raise ConfigError(f"{where}: el logo tiene que empezar por https:// o ser un PNG, JPG o WebP "
+                                  "de la carpeta modules/radio/logos/ (por ejemplo logos/rne.png)")
         home = str(entry.get("home") or "").strip()
         if home and not home.startswith("https://"):
             raise ConfigError(f"{where}: la web (home) tiene que empezar por https://")
@@ -403,10 +407,11 @@ def _pick_logo(cfg: dict, best: dict | None, prev: dict, fetch, logo_get) -> tup
     tried, found = set(), []
 
     def consider(url) -> bool:
-        if not url or url in tried or not str(url).startswith("https://"):
+        if not url or url in tried or not (str(url).startswith("https://") or str(url).startswith("logos/")):
             return False
         tried.add(url)
-        made = make_logo(logo_get(url) or b"")
+        local = LOGO_DIR / url if LOGO_DIR and str(url).startswith("logos/") else None
+        made = make_logo(local.read_bytes() if local and local.is_file() else (logo_get(url) or b""))
         if made:
             found.append((made[1], made[0], url))
         return bool(made and made[1] >= LOGO_SHARP)
@@ -531,7 +536,9 @@ def _safe_station(cfg: dict, now, search, check, logo_get, fetch, previous: dict
 
 
 def build(tab: dict, now, root: Path, fetch=fetch_bytes, check=check_stream, logo_get=download_logo) -> dict:
+    global LOGO_DIR
     root = Path(root)
+    LOGO_DIR = root / "modules" / "radio"  # "logos/x.png" in the list lives here
     stations = load_config(root / "modules" / "radio" / CONFIG_NAME)
     previous = _previous(root / "data" / "radio.json")
     search, rb_errors = radio_browser(fetch), []

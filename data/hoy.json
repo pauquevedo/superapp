@@ -3,9 +3,9 @@
  "tab": "hoy",
  "layout": "brief",
  "title": "Hoy",
- "description": "Berlín: el tiempo, la Autobahn, el euro y las noticias",
- "generated": "2026-12-09T20:03:23Z",
- "checked": "2026-12-09T20:03:23Z",
+ "description": "Berlín: el tiempo, la Autobahn, la bolsa y las noticias",
+ "generated": "2026-12-09T20:32:25Z",
+ "checked": "2026-12-09T20:32:25Z",
  "status": "ok",
  "sources": [
   {
@@ -41,6 +41,14 @@
    "newest": null
   },
   {
+   "id": "yahoo",
+   "name": "Yahoo Finance",
+   "home": "https://finance.yahoo.com/markets/world-indices/",
+   "status": "ok",
+   "error": null,
+   "newest": null
+  },
+  {
    "id": "nager",
    "name": "Nager.Date",
    "home": "https://date.nager.at/",
@@ -54,7 +62,7 @@
    "home": "https://www.tagesschau.de/",
    "status": "ok",
    "items": 76,
-   "newest": "2026-12-09T19:58:35Z",
+   "newest": "2026-12-09T20:28:56Z",
    "error": null
   },
   {
@@ -81,7 +89,7 @@
    "home": "https://www.rbb24.de/",
    "status": "ok",
    "items": 43,
-   "newest": "2026-12-09T19:45:12Z",
+   "newest": "2026-12-09T20:27:30Z",
    "error": null
   },
   {
@@ -90,7 +98,7 @@
    "home": "https://www.rbb24.de/politik/",
    "status": "ok",
    "items": 131,
-   "newest": "2026-12-09T20:00:24Z",
+   "newest": "2026-12-09T20:27:30Z",
    "error": null
   }
  ],
@@ -105,7 +113,7 @@
     "tmin": -0.2,
     "tmax": 7.2,
     "precip_mm": 8.0,
-    "rain_prob": 79,
+    "rain_prob": 73,
     "gust_max": 33.1
    },
    {
@@ -123,18 +131,11 @@
  },
  "roads": {
   "link": "https://verkehr.autobahn.de/",
-  "checked": "2026-12-09T20:03:23Z",
+  "checked": "2026-12-09T20:32:25Z",
   "list": [
    {
     "road": "A10",
-    "warnings": [
-     {
-      "where": "Potsdam - Michendorf-Süd",
-      "direction": "Dreieck Potsdam -> Schönefelder Kreuz",
-      "event": "Accidente",
-      "since": "2026-12-09T18:22:04Z"
-     }
-    ],
+    "warnings": [],
     "closures": [],
     "closures_total": 0
    },
@@ -147,19 +148,19 @@
       "direction": "Wilmersdorf -> Wedding"
      },
      {
+      "where": "Ringbahnbrücke",
+      "direction": "Betroffene Fahrtrichtung: Wedding/Hamburg"
+     },
+     {
       "where": "A100 RiFa Hamburg Neubau Ringbahnbrücke und Westendbrücke",
       "direction": "Avus (aus Richtung Hüttenweg)"
      },
      {
       "where": "A100 RiFa Hamburg Neubau Ringbahnbrücke und Westendbrücke",
       "direction": "Avus (aus Richtung Hüttenweg) nach A115"
-     },
-     {
-      "where": "A100 Fahrbahninstandsetzung",
-      "direction": "AS Spandauer Damm (aus Richtung Kaiserdamm) nach A100"
      }
     ],
-    "closures_total": 10
+    "closures_total": 11
    },
    {
     "road": "A111",
@@ -189,6 +190,35 @@
     {
      "pair": "EUR/CHF",
      "value": 0.9303
+    }
+   ]
+  },
+  "indices": {
+   "link": "https://finance.yahoo.com/markets/world-indices/",
+   "rows": [
+    {
+     "name": "DAX",
+     "value": 25975.26,
+     "change_pct": 0.84,
+     "date": "2026-12-09"
+    },
+    {
+     "name": "IBEX 35",
+     "value": 19467.2,
+     "change_pct": 0.35,
+     "date": "2026-12-09"
+    },
+    {
+     "name": "EURO STOXX 50",
+     "value": 6210.3,
+     "change_pct": 0.59,
+     "date": "2026-12-09"
+    },
+    {
+     "name": "S&P 500",
+     "value": 7188.64,
+     "change_pct": -0.94,
+     "date": "2026-12-09"
     }
    ]
   }
@@ -258,52 +288,50 @@
      "id": "464ddd61bb80",
      "title": "Katrin Lange (SPD) wird neue Chefin der Staatskanzlei in Brandenburg",
      "url": "https://www.rbb24.de/politik/beitrag/2026/12/katrin-lange-dietmar-woidke-brandenburg.html",
-     "source": "rbb24 Politik",
-     "source_id": "rbb24-politik",
-     "published": "2026-12-09T20:00:24Z",
+     "source": "rbb24",
+     "source_id": "rbb24",
+     "published": "2026-12-09T20:27:30Z",
+     "also": [
+      "rbb24 Politik"
+     ]
+    },
+    {
+     "id": "065194161693",
+     "title": "Nach stundenlangem Strom- und Wasserausfall in Bernau - Versorgung teilweise wiederhergestellt",
+     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/stromausfall-bernau-barnim-dezember-2026.html",
+     "source": "rbb24",
+     "source_id": "rbb24",
+     "published": "2026-12-09T20:11:29Z",
      "also": []
     },
     {
      "id": "874467a5ccf4",
      "title": "Berlins Ex-Finanzsenator ist jetzt Minister in Sachsen-Anhalt: Der Wandel des Peter Kurth",
      "url": "https://www.rbb24.de/politik/beitrag/2026/12/berlin-peter-kurth-ex-finanzsenator-wirtschaftsminister-sachsen-anhalt.html",
-     "source": "rbb24 Politik",
-     "source_id": "rbb24-politik",
+     "source": "rbb24",
+     "source_id": "rbb24",
      "published": "2026-12-09T19:31:29Z",
-     "also": []
+     "also": [
+      "rbb24 Politik"
+     ]
     },
     {
      "id": "b50afef10f5b",
      "title": "Woidke: \"Die AfD will Brandenburg zum Atomklo machen\"",
      "url": "https://www.rbb24.de/politik/beitrag/2026/12/brandenburg-dietmar-woidke-interview-afd-wahl-sachsen-anhalt.html",
-     "source": "rbb24",
-     "source_id": "rbb24",
+     "source": "rbb24 Politik",
+     "source_id": "rbb24-politik",
      "published": "2026-12-09T18:50:41Z",
-     "also": [
-      "rbb24 Politik"
-     ]
-    },
-    {
-     "id": "dea485d4b127",
-     "title": "BrandenburgTrend - die Analyse: Brandenburger unzufrieden - die AfD nicht",
-     "url": "https://www.rbb24.de/politik/beitrag/2026/12/brandenburgtrend-analyse-unzufriedenheit-neue-koalition-doppelhaushalt.html",
-     "source": "rbb24",
-     "source_id": "rbb24",
-     "published": "2026-12-09T17:00:08Z",
-     "also": [
-      "rbb24 Politik"
-     ]
+     "also": []
     },
     {
      "id": "ce3860cf004e",
      "title": "Senat sieht Russland hinter versuchter Einflussnahme auf Berlin-Wahl",
      "url": "https://www.rbb24.de/politik/beitrag/2026/12/berlin-senat-russland-einflussnahme-wahl-2026.html",
-     "source": "rbb24",
-     "source_id": "rbb24",
+     "source": "rbb24 Politik",
+     "source_id": "rbb24-politik",
      "published": "2026-12-09T16:50:24Z",
-     "also": [
-      "rbb24 Politik"
-     ]
+     "also": []
     }
    ]
   }

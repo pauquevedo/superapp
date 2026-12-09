@@ -482,3 +482,29 @@ def test_download_logo_refuses_http_pages_and_oversized_files():
     assert radio.download_logo(good, get=get).startswith(b"\x89PNG")
     assert radio.download_logo("http://l.test/logo.png", get=get) is None
     assert radio.download_logo(big, get=get) is None
+
+
+# --- logos kept in the repo (sites that rate-limit downloads, like Wikimedia) ---
+
+def test_a_logo_file_in_the_repo_is_used_without_downloading_anything(tmp_path):
+    (tmp_path / "modules" / "radio" / "logos").mkdir(parents=True)
+    (tmp_path / "modules" / "radio" / "logos" / "fritz.png").write_bytes(png(256))
+    asked = []
+
+    def logo_get(url):
+        asked.append(url)
+        return png(32)
+
+    doc = build(tmp_path, [st(url=FRITZ, logo="logos/fritz.png")], fetch=rb_fetch({}), check=checks({FRITZ: OK_MP3}),
+                logo_get=logo_get)
+    assert doc["stations"][0]["logo_from"] == "logos/fritz.png"
+    assert doc["stations"][0]["logo"].startswith("data:image/")
+    assert asked == []
+
+
+@pytest.mark.parametrize("logo", ["logos/missing.png", "../secret.png", "/etc/passwd.png", "logos/x.svg"])
+def test_a_repo_logo_must_be_an_existing_picture_in_the_logos_folder(tmp_path, logo):
+    (tmp_path / "modules" / "radio" / "logos").mkdir(parents=True)
+    path = write_config(tmp_path, [st(logo=logo)])
+    with pytest.raises(radio.ConfigError, match="logo"):
+        radio.load_config(path)
