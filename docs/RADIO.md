@@ -87,7 +87,8 @@ La app recuerda la última emisora y el volumen, pero nunca empieza a sonar sola
 ## Lo que hay que saber
 
 - **Título de la canción:** no sale. Los servidores de estas emisoras no dejan que un navegador lea el título del stream, así que solo se ve el nombre de la emisora.
-- **Europa FM:** su stream oficial solo funciona desde España (responde "HTTP 451"). Desde los servidores de GitHub sale como "No disponible ahora", y desde Alemania probablemente tampoco suene.
+- **Europa FM:** su stream oficial solo funciona desde España (responde "HTTP 451"), así que el 9 de diciembre se cambió por Cadena Dial.
+- **Logo propio:** si el logo de una emisora sale borroso, guarda un PNG cuadrado en `modules/radio/logos/` (por ejemplo `logos/rne.png`) y ponlo en el campo `"logo"` de esa emisora.
 - **Si se corta** (cambio de red, fallo del servidor), la radio vuelve a conectar sola hasta 3 veces antes de avisar.
 - **Emisoras con HLS** (COPE, Cadena 100, Rock FM): en Chrome de PC y en Firefox se usan con hls.js, que va dentro del repo (`assets/vendor/`, licencia Apache 2.0). En Safari y en Android, el navegador las reproduce solo.
 - **Podcasts:** previstos para una fase 2, todavía sin construir (ver `docs/ESTADO.md`).

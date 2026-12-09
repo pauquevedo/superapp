@@ -1,9 +1,9 @@
 {
   "_nota": "Una emisora por línea. Cómo añadir o quitar una: docs/RADIO.md",
   "stations": [
-    {"name": "RNE Radio Nacional", "country": "ES", "city": "Madrid", "search": "RNE Radio Nacional", "url": "https://dispatcher.rndfnk.com/crtve/rne1/main/mp3/high"},
-    {"name": "Radio 3", "country": "ES", "city": "Madrid", "search": "RNE Radio 3", "url": "https://dispatcher.rndfnk.com/crtve/rner3/main/mp3/high", "home": "https://www.rtve.es/"},
-    {"name": "Radio Clásica", "country": "ES", "city": "Madrid", "search": "Radio Clásica", "url": "https://dispatcher.rndfnk.com/crtve/rnerc/main/mp3/high"},
+    {"name": "RNE Radio Nacional", "country": "ES", "city": "Madrid", "search": "RNE Radio Nacional", "url": "https://dispatcher.rndfnk.com/crtve/rne1/main/mp3/high", "logo": "logos/rne.png"},
+    {"name": "Radio 3", "country": "ES", "city": "Madrid", "search": "RNE Radio 3", "url": "https://dispatcher.rndfnk.com/crtve/rner3/main/mp3/high", "home": "https://www.rtve.es/", "logo": "logos/radio3.png"},
+    {"name": "Radio Clásica", "country": "ES", "city": "Madrid", "search": "Radio Clásica", "url": "https://dispatcher.rndfnk.com/crtve/rnerc/main/mp3/high", "logo": "logos/radio-clasica.png"},
     {"name": "Cadena SER", "country": "ES", "city": "Madrid", "search": "Cadena SER", "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CADENASER.mp3"},
     {"name": "COPE", "country": "ES", "city": "Madrid", "search": "COPE", "url": "https://net1-cope.flumotion.com/playlist.m3u8", "home": "https://www.cope.es/"},
     {"name": "Onda Cero", "country": "ES", "city": "Madrid", "search": "Onda Cero", "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/OCAAC.aac", "home": "https://www.ondacero.es/"},
@@ -12,7 +12,7 @@
     {"name": "Catalunya Ràdio", "country": "ES", "city": "Barcelona", "search": "Catalunya Ràdio", "url": "https://shoutcast.ccma.cat/ccma/catalunyaradioHD.mp3", "home": "https://www.3cat.cat/catradio/"},
     {"name": "Los40", "country": "ES", "city": "Madrid", "search": "LOS40", "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40.mp3"},
     {"name": "Cadena 100", "country": "ES", "city": "Madrid", "search": "Cadena 100", "url": "https://cadena100-cope.flumotion.com/playlist.m3u8", "home": "https://www.cadena100.es/"},
-    {"name": "Europa FM", "country": "ES", "city": "Madrid", "search": "Europa FM", "url": "https://atres-live.europafm.com/live/europafm/master.m3u8", "home": "https://www.europafm.com/"},
+    {"name": "Cadena Dial", "country": "ES", "city": "Madrid", "search": "Cadena Dial", "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CADENADIAL.mp3", "home": "https://www.cadenadial.com/"},
     {"name": "Rock FM", "country": "ES", "city": "Madrid", "search": "Rock FM", "url": "https://rockfm-cope.flumotion.com/playlist.m3u8"},
     {"name": "Kiss FM", "country": "ES", "city": "Madrid", "search": "Kiss FM", "url": "https://bbkissfm.kissfmradio.cires21.com/bbkissfm.mp3"},
     {"name": "Deutschlandfunk", "country": "DE", "city": "Köln", "search": "Deutschlandfunk", "url": "https://st01.sslstream.dlf.de/dlf/01/128/mp3/stream.mp3"},

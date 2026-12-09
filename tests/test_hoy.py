@@ -110,6 +110,26 @@ def test_ecb_rates_for_dollar_pound_and_franc():
         {"pair": "EUR/USD", "value": 1.088}, {"pair": "EUR/GBP", "value": 0.8339}, {"pair": "EUR/CHF", "value": 0.9303}]}
 
 
+# --- stock indices (Yahoo Finance chart data, no key) ---
+
+def yahoo(symbol, name, closes, ts=1796835600, tz="Europe/Berlin"):
+    return {"chart": {"result": [{"meta": {"symbol": symbol, "shortName": name, "regularMarketPrice": closes[-1],
+                                           "regularMarketTime": ts, "exchangeTimezoneName": tz},
+                                  "timestamp": [ts - 86400 * (len(closes) - 1 - i) for i in range(len(closes))],
+                                  "indicators": {"quote": [{"close": closes}]}}], "error": None}}
+
+
+def test_an_index_gives_its_last_close_and_the_change_against_the_day_before():
+    row = hoy.parse_index(yahoo("^GDAXI", "DAX       P", [25812.68, None, 25758.99, 25975.26]), "DAX")
+    assert row == {"name": "DAX", "value": 25975.26, "change_pct": 0.84, "date": "2026-12-09"}
+
+
+def test_an_index_without_two_closes_is_refused():
+    import pytest
+    with pytest.raises(ValueError):
+        hoy.parse_index(yahoo("^IBEX", "IBEX 35", [None, 19467.2]), "IBEX 35")
+
+
 # --- holidays ---
 
 HOLIDAYS = [
@@ -140,6 +160,8 @@ def fake_fetch(url):
         return json.dumps(CLOSURE).encode()
     if "ecb.europa.eu" in url:
         return ECB
+    if "finance.yahoo.com" in url:
+        return json.dumps(yahoo("^X", "X", [100.0, 101.0])).encode()
     if "date.nager.at" in url and "/2026/" in url:
         return json.dumps(HOLIDAYS).encode()
     if "date.nager.at" in url and "/2027/" in url:
@@ -155,6 +177,8 @@ def test_whole_tab_builds_every_block_and_marks_a_failing_source_as_partial():
     assert [d["label"] for d in doc["weather"]["days"]] == ["Hoy", "Mañana"]
     assert [r["road"] for r in doc["roads"]["list"]] == ["A10", "A100", "A111"]
     assert doc["markets"]["fx"]["rows"][0]["pair"] == "EUR/USD"
+    assert [r["name"] for r in doc["markets"]["indices"]["rows"]] == ["DAX", "IBEX 35", "EURO STOXX 50", "S&P 500"]
+    assert doc["markets"]["indices"]["rows"][0]["change_pct"] == 1.0
     assert doc["holiday"] is None  # the holiday block needs both years, and next year's request failed
     assert [b["id"] for b in doc["news"]] == ["alemania", "berlin"]
     assert all(b["items"] for b in doc["news"])
