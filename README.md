@@ -28,7 +28,9 @@ En el navegador: index.html lee tabs.json y data/<pestaña>.json. Nunca llama a 
 | `index.html` | La app entera: HTML, CSS y JS en un solo archivo |
 | `tabs.json` | Registro de pestañas: orden, icono, nombre, pública o privada, tipo |
 | `modules/<pestaña>/sources.yaml` | Fuentes y reglas de una pestaña de noticias |
-| `modules/<pestaña>/build.py` | Script propio de una pestaña con datos especiales (Hoy, resultados de Deporte…) |
+| `modules/<pestaña>/build.py` | Script propio de una pestaña con datos especiales (Hoy, Radio, resultados de Deporte…) |
+| `modules/radio/stations.config.json` | Las emisoras de la Radio, una por línea (cómo cambiarlas: `docs/RADIO.md`) |
+| `assets/vendor/` | hls.js (licencia Apache 2.0), para las emisoras HLS en navegadores que no las reproducen solos |
 | `data/<pestaña>.json` | Datos publicados; los escribe el job diario |
 | `pipeline/` | Scripts comunes en Python: descarga de feeds, ranking, registro, runner |
 | `tests/` | Pruebas (pytest) |
@@ -36,6 +38,7 @@ En el navegador: index.html lee tabs.json y data/<pestaña>.json. Nunca llama a 
 | `.github/workflows/superapp.yml` | El job diario y la publicación |
 | `docs/ESTADO.md` | Hecho, pendiente y decisiones abiertas |
 | `docs/FUENTES.md` | Fuentes verificadas para cada pestaña |
+| `docs/RADIO.md` | Cómo funciona la Radio y cómo añadir o quitar emisoras |
 
 ## Tipos de pestaña (`kind` en `tabs.json`)
 
@@ -45,6 +48,8 @@ En el navegador: index.html lee tabs.json y data/<pestaña>.json. Nunca llama a 
 | `data` | Datos con un script propio. Necesita `modules/<id>/build.py` con `build(tab, now, root)` |
 | `external` | Enlace a otra app (o, con `embed_url`, la app dentro de la pestaña). Es Finanzas |
 | `soon` | Aviso de "llega en Fx" mientras la pestaña no existe |
+
+Una pestaña con `"refresh": "weekly"` (la Radio) solo se regenera los lunes y con "Run workflow"; el resto, cada día.
 
 Regla que comprueban los tests: una pestaña `private` nunca puede ser `news` ni `data`, porque sus datos acabarían publicados.
 

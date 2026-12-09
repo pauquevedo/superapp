@@ -124,6 +124,19 @@ Descartadas: Madridiario y Somos Madrid (feeds vacíos).
 
 Resultados y calendario de LaLiga: football-data.org, con clave gratuita (pendiente). Descartadas: BBC Sport tenis (el 9 de diciembre colaba promos que no eran deporte), sección MotoGP antigua de Marca (`e00-marca…/motogp.xml`, parada en 2025), Marca tenis (parada en noviembre), AS esports (sin feed), Punto de Break (vacío), ATP (403).
 
+## Radio (en uso, `modules/radio/stations.config.json`)
+
+28 emisoras con su URL oficial, probadas el 9 de diciembre de 2026 desde la sesión de Claude. El job las vuelve a probar cada lunes.
+
+| Proveedor | Emisoras |
+|---|---|
+| ARD (rndfnk.com, sslstream.dlf.de, icecast de WDR, SWR y NDR) | RNE, Radio 3, Radio Clásica (RTVE distribuye por la misma red), Deutschlandfunk, DLF Kultur, DLF Nova, radioeins, rbb 88.8, Antenne Brandenburg, Inforadio, Fritz, radio3, 1LIVE, Bayern 3, SWR3, NDR 2 |
+| Triton (streamtheworld) | Cadena SER, Los40 (PRISA), RAC1, Onda Cero (Atresmedia, AAC) |
+| Flumotion | COPE, Cadena 100, Rock FM (HLS), esRadio (mp3) |
+| Otros oficiales | Catalunya Ràdio (CCMA), Klassik Radio, Kiss FM (cires21), Europa FM (Atresmedia, HLS) |
+
+Catálogo y logos: Radio Browser (de1, nl1, at1), sin clave. Bloqueadas fuera de España: Europa FM (HTTP 451 y 403) y Kiss FM (corta la conexión). Descartadas: copias no oficiales de Radio Browser (mirrors), los mp3 de COPE, Cadena 100 y Rock FM (rechazan a veces la conexión segura) y la ruta `rbb/radio3` (404; radio3 sigue en la de rbbKultur).
+
 ## Hoy (en uso, `modules/hoy/`)
 
 | Qué | Fuente |
