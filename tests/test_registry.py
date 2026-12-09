@@ -5,10 +5,11 @@ from pipeline.news import load_module_config
 from pipeline.registry import build_list, load_tabs, main, validate
 
 ROOT = Path(__file__).resolve().parents[1]
-AGREED_ORDER = ["hoy", "finanzas", "politica", "juegos", "deporte", "cerca", "calendario",
+AGREED_ORDER = ["hoy", "radio", "finanzas", "politica", "juegos", "deporte", "cerca", "calendario",
                 "madrid", "espana", "adtech", "gaming-pro", "sdks"]
 F1_NEWS_TABS = ["politica", "juegos", "deporte", "madrid", "espana", "adtech", "gaming-pro", "sdks"]
 DAILY_TABS = ["hoy"] + F1_NEWS_TABS
+ALL_DATA_TABS = ["hoy", "radio"] + F1_NEWS_TABS
 
 
 def tab(id, kind="soon", order=1, visibility="public", **extra):
@@ -40,7 +41,7 @@ def test_repo_registry_is_valid():
     assert validate(load_tabs(ROOT / "tabs.json"), ROOT) == []
 
 
-def test_repo_registry_has_the_twelve_agreed_tabs_in_order():
+def test_repo_registry_has_the_agreed_tabs_in_order():
     assert [t["id"] for t in load_tabs(ROOT / "tabs.json")] == AGREED_ORDER
 
 
@@ -118,7 +119,30 @@ def test_build_list_has_only_public_tabs_with_published_data(tmp_path):
 
 def test_cli_prints_the_build_list_as_json(capsys):
     assert main(["build-list", "--root", str(ROOT)]) == 0
+    assert json.loads(capsys.readouterr().out) == ALL_DATA_TABS
+
+
+def test_cli_build_list_for_the_daily_run_leaves_out_weekly_tabs(capsys):
+    assert main(["build-list", "--for", "daily", "--root", str(ROOT)]) == 0
     assert json.loads(capsys.readouterr().out) == DAILY_TABS
+
+
+def test_radio_is_a_public_weekly_data_tab_right_after_hoy():
+    tabs = load_tabs(ROOT / "tabs.json")
+    radio = tabs[1]
+    assert (radio["id"], radio["name"], radio["icon"]) == ("radio", "Radio", "📻")
+    assert (radio["kind"], radio["visibility"], radio["refresh"]) == ("data", "public", "weekly")
+
+
+def test_refresh_must_be_daily_or_weekly(tmp_path):
+    errs = errors_for(tmp_path, [tab("a", kind="external", url="https://x.test", refresh="monthly")])
+    assert any("refresh" in e for e in errs)
+
+
+def test_weekly_tabs_are_still_published(tmp_path):
+    root = write_root(tmp_path, [tab("radio", kind="news", refresh="weekly")], modules=["radio"])
+    assert build_list(load_tabs(root / "tabs.json")) == ["radio"]
+    assert build_list(load_tabs(root / "tabs.json"), when="daily") == []
 
 
 def test_f1_news_tabs_are_live():
