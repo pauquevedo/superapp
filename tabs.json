@@ -1,8 +1,7 @@
 {
  "schema_version": "1.0",
  "tabs": [
-  {"id": "hoy", "name": "Hoy", "title": "Hoy", "icon": "🌤", "order": 1, "visibility": "public", "kind": "soon", "phase": "F4",
-   "note": "El brief de la mañana: Alemania y Berlín-Brandemburgo, el tiempo, la Autobahn y los mercados."},
+  {"id": "hoy", "name": "Hoy", "title": "Hoy", "icon": "🌤", "order": 1, "visibility": "public", "kind": "data"},
   {"id": "finanzas", "name": "Finanzas", "title": "Finanzas: radar del ciclo de la IA", "icon": "📈", "order": 2, "visibility": "public", "kind": "external",
    "url": "https://github.com/pauquevedo/cfo-app-html5", "status_label": "En construcción",
    "link_label": "Abrir el radar en GitHub", "link_hint": "Es un repositorio privado: solo se abre con tu sesión de GitHub iniciada.",

@@ -124,7 +124,7 @@ Descartadas: Madridiario y Somos Madrid (feeds vacíos).
 
 Resultados y calendario de LaLiga: football-data.org, con clave gratuita (pendiente). Descartadas: BBC Sport tenis (el 9 de diciembre colaba promos que no eran deporte), sección MotoGP antigua de Marca (`e00-marca…/motogp.xml`, parada en 2025), Marca tenis (parada en noviembre), AS esports (sin feed), Punto de Break (vacío), ATP (403).
 
-## Hoy (F4)
+## Hoy (en uso, `modules/hoy/`)
 
 | Qué | Fuente |
 |---|---|
@@ -135,7 +135,8 @@ Resultados y calendario de LaLiga: football-data.org, con clave gratuita (pendie
 | Cambio de divisas | BCE: https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml · Frankfurter: https://api.frankfurter.dev |
 | Festivos | Nager.Date: https://date.nager.at |
 
-Por verificar desde GitHub Actions: Open-Meteo y Stooq (desde la sesión de Claude cortan la conexión).
+En uso: tagesschau, DW, The Local, rbb24, Bright Sky, Autobahn, BCE y Nager.Date. Sin usar: Frankfurter (el BCE basta) y Open-Meteo (Bright Sky basta).
+Descartada: Stooq para índices de bolsa (el 9 de diciembre la descarga da 404 o corta la conexión).
 
 ## Cerca de mí (F3): Berlín y Potsdam, ocio y cultura
 

@@ -1,0 +1,183 @@
+"""Tests for the Hoy tab (modules/hoy/build.py): weather, Autobahn, markets, holidays and the two news blocks."""
+import importlib.util
+import json
+from datetime import date, datetime, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+_spec = importlib.util.spec_from_file_location("hoy_build", ROOT / "modules" / "hoy" / "build.py")
+hoy = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(hoy)
+
+NOW = datetime(2026, 12, 10, 4, 37, tzinfo=timezone.utc)  # 05:37 in Berlin
+TODAY = date(2026, 12, 10)
+
+
+def hour(day, h, temp, *, cond="dry", icon="cloudy", precip=0.0, prob=None, gust=10.0):
+    return {"timestamp": f"{day}T{h:02d}:00:00+01:00", "temperature": temp, "condition": cond, "icon": icon,
+            "precipitation": precip, "precipitation_probability": prob, "wind_gust_speed": gust}
+
+
+def weather_payload():
+    hours = [hour("2026-12-10", h, 2 + h / 4, prob=10) for h in range(24)]
+    hours[14] = hour("2026-12-10", 14, 7.5, cond="rain", icon="rain", precip=1.2, prob=70, gust=41.0)
+    hours += [hour("2026-12-11", h, -1 + h / 6, icon="clear-day" if 8 <= h <= 15 else "clear-night") for h in range(24)]
+    hours += [hour("2026-12-12", 0, 0)]
+    return {"weather": hours}
+
+
+# --- weather ---
+
+def test_weather_gives_today_and_tomorrow_with_min_max_and_rain():
+    days = hoy.parse_weather(weather_payload(), TODAY)
+    assert [d["label"] for d in days] == ["Hoy", "Mañana"]
+    today = days[0]
+    assert today["date"] == "2026-12-10"
+    assert (today["tmin"], today["tmax"]) == (2.0, 7.75)
+    assert today["precip_mm"] == 1.2
+    assert today["rain_prob"] == 70
+    assert today["gust_max"] == 41.0
+
+
+def test_weather_names_the_worst_daytime_condition_in_spanish():
+    today, tomorrow = hoy.parse_weather(weather_payload(), TODAY)
+    assert today["text"] == "Lluvia"
+    assert tomorrow["text"] == "Despejado"
+
+
+def test_weather_ignores_hours_without_temperature():
+    payload = weather_payload()
+    payload["weather"][0]["temperature"] = None
+    assert hoy.parse_weather(payload, TODAY)[0]["tmin"] == 2.25
+
+
+def test_weather_alerts_keep_headline_severity_and_times():
+    payload = {"alerts": [{"headline_de": "Amtliche WARNUNG vor GLÄTTE", "event_de": "GLÄTTE", "severity": "minor",
+                           "onset": "2026-12-10T03:00:00+00:00", "expires": "2026-12-10T10:00:00+00:00",
+                           "description_de": "long text that must not be published"}]}
+    assert hoy.parse_alerts(payload) == [{"headline": "Amtliche WARNUNG vor GLÄTTE", "severity": "minor",
+                                          "onset": "2026-12-10T03:00:00+00:00", "expires": "2026-12-10T10:00:00+00:00"}]
+
+
+# --- Autobahn ---
+
+WARNING = {"warning": [
+    {"title": "A10 | Ludwigsfelde-Ost - Genshagen", "subtitle": " Dreieck Potsdam -> Schönefelder Kreuz", "future": False,
+     "startTimestamp": "2026-12-10T04:10:00Z",
+     "description": ["Beginn: 10.12.26 um 05:10 Uhr", "", "Ereignismeldung:", "- Unfall", "- Lkw beteiligt"]},
+    {"title": "A10 | Later", "subtitle": " X -> Y", "future": True, "startTimestamp": "2026-12-11T04:10:00Z", "description": []},
+]}
+CLOSURE = {"closure": [
+    {"title": "A10 | Kreuz Oranienburg", "subtitle": " Richtung Hamburg", "future": False, "startTimestamp": None},
+    {"title": "A10 | Next week", "subtitle": "", "future": True},
+]}
+
+
+def test_road_lists_current_warnings_with_their_event_and_skips_future_ones():
+    road = hoy.parse_road("A10", WARNING, CLOSURE)
+    assert road["road"] == "A10"
+    assert road["warnings"] == [{"where": "Ludwigsfelde-Ost - Genshagen", "direction": "Dreieck Potsdam -> Schönefelder Kreuz",
+                                 "event": "Accidente", "since": "2026-12-10T04:10:00Z"}]
+
+
+def test_road_counts_current_closures_only():
+    road = hoy.parse_road("A10", WARNING, CLOSURE)
+    assert road["closures_total"] == 1
+    assert road["closures"] == [{"where": "Kreuz Oranienburg", "direction": "Richtung Hamburg"}]
+
+
+def test_road_without_events_is_quiet():
+    assert hoy.parse_road("A111", {"warning": []}, {"closure": []}) == {
+        "road": "A111", "warnings": [], "closures": [], "closures_total": 0}
+
+
+def test_common_traffic_events_are_translated_and_unknown_ones_kept():
+    assert hoy.event_es("Im Stillstand") == "Tráfico parado"
+    assert hoy.event_es("stockender Verkehr") == "Tráfico lento"
+    assert hoy.event_es("Wildwechsel") == "Wildwechsel"
+
+
+# --- markets and money ---
+
+ECB = b"""<?xml version="1.0" encoding="UTF-8"?>
+<gesmes:Envelope xmlns:gesmes="http://www.gesmes.org/xml/2002-08-01" xmlns="http://www.ecb.int/vocabulary/2002-08-01/eurofxref">
+<Cube><Cube time="2026-12-09"><Cube currency="USD" rate="1.0880"/><Cube currency="GBP" rate="0.8339"/>
+<Cube currency="CHF" rate="0.9303"/><Cube currency="JPY" rate="168.2"/></Cube></Cube></gesmes:Envelope>"""
+
+
+def test_ecb_rates_for_dollar_pound_and_franc():
+    assert hoy.parse_ecb(ECB) == {"date": "2026-12-09", "rows": [
+        {"pair": "EUR/USD", "value": 1.088}, {"pair": "EUR/GBP", "value": 0.8339}, {"pair": "EUR/CHF", "value": 0.9303}]}
+
+
+# --- holidays ---
+
+HOLIDAYS = [
+    {"date": "2026-12-08", "localName": "Old", "name": "Old", "global": True, "counties": None},
+    {"date": "2026-12-20", "localName": "Nur Bayern", "name": "Bavaria only", "global": False, "counties": ["DE-BY"]},
+    {"date": "2026-12-25", "localName": "Erster Weihnachtstag", "name": "Christmas Day", "global": True, "counties": None},
+]
+
+
+def test_next_holiday_in_brandenburg_skips_past_and_other_states():
+    assert hoy.next_holiday(HOLIDAYS, TODAY) == {"date": "2026-12-25", "name": "Erster Weihnachtstag", "days": 15}
+
+
+def test_next_holiday_counts_a_holiday_today_as_zero_days():
+    assert hoy.next_holiday(HOLIDAYS, date(2026, 12, 25))["days"] == 0
+
+
+# --- the whole tab ---
+
+def fake_fetch(url):
+    if "brightsky.dev/weather" in url:
+        return json.dumps(weather_payload()).encode()
+    if "brightsky.dev/alerts" in url:
+        return b'{"alerts": []}'
+    if "autobahn" in url and url.endswith("/warning"):
+        return json.dumps(WARNING).encode()
+    if "autobahn" in url and url.endswith("/closure"):
+        return json.dumps(CLOSURE).encode()
+    if "ecb.europa.eu" in url:
+        return ECB
+    if "date.nager.at" in url and "/2026/" in url:
+        return json.dumps(HOLIDAYS).encode()
+    if "date.nager.at" in url and "/2027/" in url:
+        raise RuntimeError("blocked")
+    return (b"<rss><channel><item><title>Titular de prueba</title><link>https://example.org/" + url.encode()[-8:]
+            + b"</link><pubDate>Thu, 10 Dec 2026 04:00:00 GMT</pubDate></item></channel></rss>")
+
+
+def test_whole_tab_builds_every_block_and_marks_a_failing_source_as_partial():
+    doc = hoy.build({"id": "hoy", "title": "Hoy"}, NOW, ROOT, fetch=fake_fetch)
+    assert doc["layout"] == "brief" and doc["tab"] == "hoy"
+    assert doc["weather"]["place"] == "Berlín"
+    assert [d["label"] for d in doc["weather"]["days"]] == ["Hoy", "Mañana"]
+    assert [r["road"] for r in doc["roads"]["list"]] == ["A10", "A100", "A111"]
+    assert doc["markets"]["fx"]["rows"][0]["pair"] == "EUR/USD"
+    assert doc["holiday"] is None  # the holiday block needs both years, and next year's request failed
+    assert [b["id"] for b in doc["news"]] == ["alemania", "berlin"]
+    assert all(b["items"] for b in doc["news"])
+    assert doc["status"] == "partial"
+    assert [s["id"] for s in doc["sources"] if s["status"] == "error"] == ["nager"]
+
+
+def test_whole_tab_is_ok_when_every_source_answers():
+    def all_up(url):
+        return json.dumps(HOLIDAYS).encode() if "date.nager.at" in url else fake_fetch(url)
+    doc = hoy.build({"id": "hoy", "title": "Hoy"}, NOW, ROOT, fetch=all_up)
+    assert doc["status"] == "ok"
+    assert doc["holiday"]["name"] == "Erster Weihnachtstag"
+
+
+def test_whole_tab_never_publishes_home_coordinates():
+    doc = json.dumps(hoy.build({"id": "hoy", "title": "Hoy"}, NOW, ROOT, fetch=fake_fetch))
+    assert "Falkensee" not in doc and "52.53" not in doc and "13.09" not in doc
+
+
+def test_whole_tab_with_nothing_reachable_is_an_error():
+    def down(url):
+        raise RuntimeError("offline")
+    doc = hoy.build({"id": "hoy", "title": "Hoy"}, NOW, ROOT, fetch=down)
+    assert doc["status"] == "error"
+    assert doc["weather"] is None and doc["roads"] is None and doc["holiday"] is None

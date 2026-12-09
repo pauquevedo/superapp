@@ -1,0 +1,14 @@
+# Hoy, bloque "Alemania": lo más importante del día en el país.
+id: hoy-alemania
+title: Alemania
+max_items: 5
+highlights: 0
+max_per_source: 2
+max_age_hours: 24
+fallback_age_hours: 72
+half_life_hours: 8
+boost_keywords: [bundesregierung, bundestag, merz, kanzler, wirtschaft, bahn, streik, wetter, unwetter, glätte]
+sources:
+  - {id: tagesschau, name: tagesschau, url: "https://www.tagesschau.de/index~rss2.xml", home: "https://www.tagesschau.de/", weight: 1.0}
+  - {id: dw, name: DW, url: "https://rss.dw.com/rdf/rss-en-top", home: "https://www.dw.com/en/", weight: 0.8}
+  - {id: thelocal, name: The Local, url: "https://feeds.thelocal.com/rss/de", home: "https://www.thelocal.de/", weight: 0.7}
