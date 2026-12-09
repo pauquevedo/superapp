@@ -1,6 +1,15 @@
 # Estado de la Superapp
 
-Actualizado el 9 de diciembre de 2026: Política dividida en dos pestañas y Finanzas con el radar dentro.
+Actualizado el 9 de diciembre de 2026: diseño nuevo (Modular) y app instalable.
+
+## Hecho: diseño Modular e instalable (rama `layout-modular`)
+
+- **6 secciones arriba** con color propio: Hoy, Radio, Finanzas, Noticias, Trabajo, Personal. Las pestañas de cada sección salen debajo (Noticias: Política ES, Política DE, Juegos, Deporte, Madrid, España; Trabajo: AdTech, Gaming pro, SDKs; Personal: Calendario, Cerca de mí). Cada sección recuerda la última pestaña abierta.
+- **Hoy en paneles de color**: tiempo (azul), Autobahn (naranja), euro (oro), próximo festivo (verde).
+- **Finanzas a pantalla completa**, sin cabecera propia.
+- **Instalable** (PWA): en el Fold, Chrome → menú ⋮ → "Añadir a pantalla de inicio". Abre sin barra del navegador y, sin conexión, enseña lo último que leyó. Icono nuevo con los 6 colores.
+- Brief del diseño: `docs/DISENO.md`. Las secciones se definen en `tabs.json` (`groups` y el campo `group` de cada pestaña).
+
 
 ## Hecho: Política en dos pestañas y Finanzas (rama `politica-es-de`)
 

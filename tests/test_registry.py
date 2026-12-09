@@ -189,3 +189,23 @@ def test_a_weekly_tab_joins_the_daily_run_when_its_last_check_is_over_six_days_o
     assert build_list(load_tabs(stale / "tabs.json"), when="daily", root=stale, now=now) == ["radio"]
     assert build_list(load_tabs(fresh / "tabs.json"), when="daily", root=fresh, now=now) == []
     assert build_list(load_tabs(missing / "tabs.json"), when="daily", root=missing, now=now) == ["radio"]
+
+
+AGREED_GROUPS = {"hoy": ["hoy"], "radio": ["radio"], "finanzas": ["finanzas"],
+                 "noticias": ["politica-es", "politica-de", "espana", "madrid", "deporte", "juegos"],
+                 "trabajo": ["adtech", "gaming-pro", "sdks"], "personal": ["calendario", "cerca"]}
+
+
+def test_every_tab_sits_in_one_of_the_six_agreed_sections():
+    from pipeline.registry import load_groups
+    groups = load_groups(ROOT / "tabs.json")
+    assert [g["id"] for g in groups] == list(AGREED_GROUPS)
+    tabs = load_tabs(ROOT / "tabs.json")
+    got = {g["id"]: [t["id"] for t in tabs if t["group"] == g["id"]] for g in groups}
+    assert {k: sorted(v) for k, v in got.items()} == {k: sorted(v) for k, v in AGREED_GROUPS.items()}
+
+
+def test_a_tab_in_an_unknown_section_is_an_error(tmp_path):
+    (tmp_path / "tabs.json").write_text(json.dumps({"schema_version": "1.0", "groups": [{"id": "hoy", "name": "Hoy", "color": "#2F6FA8"}],
+                                                     "tabs": [tab("a", group="nope")]}), encoding="utf-8")
+    assert any("group" in e for e in validate(load_tabs(tmp_path / "tabs.json"), tmp_path))

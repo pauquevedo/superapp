@@ -74,3 +74,21 @@ def test_local_fonts_referenced_by_the_page_exist():
     assert refs
     for ref in refs:
         assert (ROOT / ref).is_file(), ref
+
+
+def test_the_app_can_be_installed_with_its_own_icons():
+    import json
+    manifest = json.loads((ROOT / "manifest.webmanifest").read_text(encoding="utf-8"))
+    assert manifest["display"] == "standalone" and manifest["start_url"] == "./"
+    sizes = {i["sizes"] for i in manifest["icons"]}
+    assert {"192x192", "512x512"} <= sizes and any(i.get("purpose") == "maskable" for i in manifest["icons"])
+    for icon in manifest["icons"]:
+        assert (ROOT / icon["src"]).is_file(), icon["src"]
+    assert 'rel="manifest" href="manifest.webmanifest"' in html()
+
+
+def test_the_service_worker_only_handles_this_site_and_registers_from_the_page():
+    sw = (ROOT / "sw.js").read_text(encoding="utf-8")
+    assert "self.location.origin" in sw            # audio streams and the radar are never touched
+    assert "caches.delete" in sw                   # old versions are cleaned up
+    assert 'serviceWorker.register("sw.js")' in html()

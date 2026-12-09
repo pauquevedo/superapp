@@ -26,7 +26,9 @@ En el navegador: index.html lee tabs.json y data/<pestaña>.json. Nunca llama a 
 | Ruta | Qué es |
 |---|---|
 | `index.html` | La app entera: HTML, CSS y JS en un solo archivo |
-| `tabs.json` | Registro de pestañas: orden, icono, nombre, pública o privada, tipo |
+| `tabs.json` | Registro de pestañas: orden, icono, nombre, pública o privada, tipo y sección (`groups` define las 6 secciones y su color) |
+| `manifest.webmanifest`, `sw.js`, `assets/icons/` | Lo que hace la app instalable y que abra sin conexión |
+| `docs/DISENO.md` | El brief del diseño Modular: colores, letra, componentes |
 | `modules/<pestaña>/sources.yaml` | Fuentes y reglas de una pestaña de noticias |
 | `modules/<pestaña>/build.py` | Script propio de una pestaña con datos especiales (Hoy, Radio, resultados de Deporte…) |
 | `modules/radio/stations.config.json` | Las emisoras de la Radio, una por línea (cómo cambiarlas: `docs/RADIO.md`) |
@@ -56,7 +58,7 @@ Regla que comprueban los tests: una pestaña `private` nunca puede ser `news` ni
 ## Añadir una pestaña de noticias
 
 1. Crea `modules/<id>/sources.yaml` copiando el de AdTech y cambiando las fuentes.
-2. En `tabs.json`, cambia el `kind` de esa pestaña de `soon` a `news` (o añade una línea nueva).
+2. En `tabs.json`, cambia el `kind` de esa pestaña de `soon` a `news` (o añade una línea nueva con su `group`: la sección donde sale).
 3. Genera sus primeros datos con `python -m pipeline.run --tab <id> --out data` y súbelos con el resto: al aprobar el PR la web se publica sin pasar por las fuentes, y un test avisa si falta el archivo.
 4. Ejecuta `python -m pipeline.registry check` y `pytest`.
 
