@@ -1,0 +1,155 @@
+{
+ "schema_version": "1.0",
+ "tab": "politica-de",
+ "title": "Política de Alemania",
+ "description": "Bundesregierung, Bundestag y partidos",
+ "generated": "2026-12-09T19:52:35Z",
+ "checked": "2026-12-09T19:52:35Z",
+ "status": "ok",
+ "sources": [
+  {
+   "id": "tagesschau",
+   "name": "tagesschau",
+   "home": "https://www.tagesschau.de/inland/",
+   "status": "ok",
+   "items": 49,
+   "newest": "2026-12-09T19:39:49Z",
+   "error": null
+  },
+  {
+   "id": "spiegel",
+   "name": "Spiegel",
+   "home": "https://www.spiegel.de/politik/",
+   "status": "ok",
+   "items": 20,
+   "newest": "2026-12-09T19:39:00Z",
+   "error": null
+  },
+  {
+   "id": "faz",
+   "name": "FAZ",
+   "home": "https://www.faz.net/aktuell/politik/",
+   "status": "ok",
+   "items": 45,
+   "newest": "2026-12-09T19:15:22Z",
+   "error": null
+  },
+  {
+   "id": "zeit",
+   "name": "Zeit",
+   "home": "https://www.zeit.de/politik/",
+   "status": "ok",
+   "items": 15,
+   "newest": "2026-12-09T19:40:16Z",
+   "error": null
+  },
+  {
+   "id": "dw",
+   "name": "DW",
+   "home": "https://www.dw.com/en/germany/s-1432",
+   "status": "ok",
+   "items": 9,
+   "newest": "2026-12-09T16:42:00Z",
+   "error": null
+  }
+ ],
+ "highlights": [
+  {
+   "id": "e014562d56f4",
+   "title": "Deutschland Liveblog: Bundestag beschließt Widerspruchsregelung bei der Organspende",
+   "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-widerspruchsloesung-nimmt-erste-abstimmungshuerde-im-bundestag-faz-110093143.html",
+   "source": "FAZ",
+   "source_id": "faz",
+   "published": "2026-12-09T19:07:05Z",
+   "also": [
+    "Zeit"
+   ]
+  },
+  {
+   "id": "2d609717ec46",
+   "title": "Schwesig will für SPD-Parteivorsitz kandidieren",
+   "url": "https://www.tagesschau.de/inland/innenpolitik/spd-schwesig-kandidatur-100.html",
+   "source": "tagesschau",
+   "source_id": "tagesschau",
+   "published": "2026-12-09T19:39:49Z",
+   "also": [
+    "Spiegel"
+   ]
+  },
+  {
+   "id": "cae76d6d0c65",
+   "title": "Markus Söder: Weshalb Teile der SPD vom Kanzlertausch träumen",
+   "url": "https://www.spiegel.de/politik/deutschland/markus-soeder-weshalb-teile-der-spd-vom-kanzlertausch-traeumen-a-e277b3fe-04b7-459c-8b37-e20e93253388",
+   "source": "Spiegel",
+   "source_id": "spiegel",
+   "published": "2026-12-09T19:17:00Z",
+   "also": []
+  }
+ ],
+ "items": [
+  {
+   "id": "203bceeebcd4",
+   "title": "SPD: Manuela Schwesig gibt Kandidatur für SPD-Parteivorsitz bekannt",
+   "url": "https://www.zeit.de/politik/deutschland/2026-12/manuela-schwesig-gibt-kandidatur-fuer-spd-parteivorsitz-bekannt",
+   "source": "Zeit",
+   "source_id": "zeit",
+   "published": "2026-12-09T19:40:16Z",
+   "also": []
+  },
+  {
+   "id": "58b8d9e90627",
+   "title": "Ohne Mehrheit: Was die AfD in Sachsen-Anhalt bewirken kann",
+   "url": "https://www.faz.net/aktuell/politik/inland/afd-in-sachsen-anhalt-wie-weit-reicht-die-macht-der-neuen-regierung-201758915.html",
+   "source": "FAZ",
+   "source_id": "faz",
+   "published": "2026-12-09T19:15:22Z",
+   "also": []
+  },
+  {
+   "id": "537fafb3fa0f",
+   "title": "Nach Siegmund-Wahl in Sachsen-Anhalt: Der geschwächte Kanzler",
+   "url": "https://www.tagesschau.de/inland/innenpolitik/merz-nach-wahl-sachsen-anhalt-100.html",
+   "source": "tagesschau",
+   "source_id": "tagesschau",
+   "published": "2026-12-09T19:00:35Z",
+   "also": []
+  },
+  {
+   "id": "259bfb237f31",
+   "title": "Erst will die CDU nicht zahlen für neue Patriot-Raketen. Dann tut sie es doch, in letzter Minute",
+   "url": "https://www.spiegel.de/politik/deutschland/erst-will-die-cdu-nicht-zahlen-fuer-neue-patriot-raketen-dann-tut-sie-es-doch-in-letzter-minute-a-7f385c54-ce48-473f-87df-13d4ddb11fd1",
+   "source": "Spiegel",
+   "source_id": "spiegel",
+   "published": "2026-12-09T18:53:00Z",
+   "also": []
+  },
+  {
+   "id": "675b5bbf7383",
+   "title": "Bundesregierung in Berlin: Auf halber Strecke schon am Ende",
+   "url": "https://www.zeit.de/politik/deutschland/2026-12/koalition-berlin-cdu-spd-afd-sachsen-anhalt",
+   "source": "Zeit",
+   "source_id": "zeit",
+   "published": "2026-12-09T18:42:31Z",
+   "also": []
+  },
+  {
+   "id": "85a569349196",
+   "title": "Sachsen-Anhalt: Angela Merkel schließt CDU-Stimmen für Ulrich Siegmund nicht aus",
+   "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-angela-merkel-schliesst-cdu-stimmen-fuer-ulrich-siegmund-nicht-aus-a-8f6301ae-0456-4ade-9c37-ebe0456355c8",
+   "source": "Spiegel",
+   "source_id": "spiegel",
+   "published": "2026-12-09T17:48:00Z",
+   "also": []
+  },
+  {
+   "id": "2964eb134a63",
+   "title": "Nach Siegmund-Wahl in Sachsen-Anhalt: Tumulte im Bundestag",
+   "url": "https://www.tagesschau.de/inland/innenpolitik/merz-befragung-tumulte-100.html",
+   "source": "tagesschau",
+   "source_id": "tagesschau",
+   "published": "2026-12-09T16:28:00Z",
+   "also": []
+  }
+ ],
+ "summary": null
+}

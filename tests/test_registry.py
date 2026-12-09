@@ -5,9 +5,9 @@ from pipeline.news import load_module_config
 from pipeline.registry import build_list, load_tabs, main, validate
 
 ROOT = Path(__file__).resolve().parents[1]
-AGREED_ORDER = ["hoy", "radio", "finanzas", "politica", "juegos", "deporte", "cerca", "calendario",
+AGREED_ORDER = ["hoy", "radio", "finanzas", "politica-es", "politica-de", "juegos", "deporte", "cerca", "calendario",
                 "madrid", "espana", "adtech", "gaming-pro", "sdks"]
-F1_NEWS_TABS = ["politica", "juegos", "deporte", "madrid", "espana", "adtech", "gaming-pro", "sdks"]
+F1_NEWS_TABS = ["politica-es", "politica-de", "juegos", "deporte", "madrid", "espana", "adtech", "gaming-pro", "sdks"]
 DAILY_TABS = ["hoy"] + F1_NEWS_TABS
 ALL_DATA_TABS = ["hoy", "radio"] + F1_NEWS_TABS
 
@@ -54,6 +54,7 @@ def test_finance_tab_points_at_the_radar():
     tabs = {t["id"]: t for t in load_tabs(ROOT / "tabs.json")}
     assert tabs["finanzas"]["kind"] == "external"
     assert "cfo-app-html5" in tabs["finanzas"]["url"]
+    assert tabs["finanzas"]["embed_url"] == "https://pauquevedo.github.io/cfo-app-html5/"  # the radar, inside the tab
 
 
 def test_every_module_config_in_the_repo_loads():

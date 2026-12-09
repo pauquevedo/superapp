@@ -64,7 +64,7 @@ Descartadas: IGN (403), Steam News (sin publicar desde el 26 de noviembre).
 Por verificar desde GitHub Actions (desde la sesión de Claude dan 403): versiones publicadas de `googleads/googleads-mobile-unity`, `googleads/googleads-mobile-flutter`, `AppLovin/AppLovin-MAX-Unity-Plugin`, `prebid/prebid-mobile-android` y `prebid/prebid-mobile-ios` (`https://github.com/<repo>/releases.atom`).
 Descartadas: Google Ads Developer Blog (se ha mudado), blog de Flutter en Medium (sin publicar desde julio), Apple Developer releases (503).
 
-## Política (en uso, `modules/politica/sources.yaml`): España y Alemania
+## Política (en uso: `modules/politica-es/` y `modules/politica-de/`, una pestaña por país)
 
 | Fuente | Feed |
 |---|---|

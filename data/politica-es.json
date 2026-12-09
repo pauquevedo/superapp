@@ -1,0 +1,151 @@
+{
+ "schema_version": "1.0",
+ "tab": "politica-es",
+ "title": "Política de España",
+ "description": "Gobierno, Congreso y partidos",
+ "generated": "2026-12-09T19:52:34Z",
+ "checked": "2026-12-09T19:52:34Z",
+ "status": "ok",
+ "sources": [
+  {
+   "id": "elpais",
+   "name": "El País",
+   "home": "https://elpais.com/espana/",
+   "status": "ok",
+   "items": 19,
+   "newest": "2026-12-09T19:00:42Z",
+   "error": null
+  },
+  {
+   "id": "elmundo",
+   "name": "El Mundo",
+   "home": "https://www.elmundo.es/espana.html",
+   "status": "ok",
+   "items": 54,
+   "newest": "2026-12-09T19:33:17Z",
+   "error": null
+  },
+  {
+   "id": "abc",
+   "name": "ABC",
+   "home": "https://www.abc.es/espana/",
+   "status": "ok",
+   "items": 25,
+   "newest": "2026-12-09T19:21:29Z",
+   "error": null
+  },
+  {
+   "id": "eldiario",
+   "name": "elDiario.es",
+   "home": "https://www.eldiario.es/politica/",
+   "status": "ok",
+   "items": 20,
+   "newest": "2026-12-09T18:00:43Z",
+   "error": null
+  },
+  {
+   "id": "elconfidencial",
+   "name": "El Confidencial",
+   "home": "https://www.elconfidencial.com/espana/",
+   "status": "ok",
+   "items": 15,
+   "newest": "2026-12-09T19:21:00Z",
+   "error": null
+  }
+ ],
+ "highlights": [
+  {
+   "id": "1b5039f4a7cd",
+   "title": "El ministro Urtasun renuncia a ser diputado para dejar que otras personas lideren la nueva etapa que se abre en la izquierda",
+   "url": "https://www.elmundo.es/espana/2026/12/09/6b1998d4e4d4d804758b45a2.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-09T18:34:36Z",
+   "also": []
+  },
+  {
+   "id": "824616ab2b91",
+   "title": "Vox recurre el voto CERA en todas las provincias tras el aumento «desproporcionado» a favor del PSOE",
+   "url": "https://www.abc.es/espana/vox-recurre-actas-voto-cera-provincias-junta-20261209115647-nt.html",
+   "source": "ABC",
+   "source_id": "abc",
+   "published": "2026-12-09T19:20:52Z",
+   "also": []
+  },
+  {
+   "id": "05c2cab958b3",
+   "title": "Urtasun renuncia a recoger su acta de diputado en el Congreso aunque seguirá en la dirección de los Comuns",
+   "url": "https://www.eldiario.es/politica/urtasun-renuncia-recoger-acta-diputado-congreso-seguira-direccion-comuns_1_13725023.html",
+   "source": "elDiario.es",
+   "source_id": "eldiario",
+   "published": "2026-12-09T18:00:43Z",
+   "also": []
+  }
+ ],
+ "items": [
+  {
+   "id": "c76e019c12b1",
+   "title": "El PSOE activa el 'modo oposición' acusando a PP y Vox de «enfangar» cuestionando el sistema",
+   "url": "https://www.abc.es/espana/psoe-pone-modo-oposicion-acusando-pp-vox-20261209145948-nt.html",
+   "source": "ABC",
+   "source_id": "abc",
+   "published": "2026-12-09T19:19:33Z",
+   "also": []
+  },
+  {
+   "id": "11a24f05575e",
+   "title": "El Parlamento Europeo pospone la votación sobre el Tratado de Gibraltar: el Gobierno PP-Vox será quien decida",
+   "url": "https://www.abc.es/espana/parlamento-europeo-pospone-votacion-sobre-tratado-gibraltar-20261209201024-nt.html",
+   "source": "ABC",
+   "source_id": "abc",
+   "published": "2026-12-09T19:16:28Z",
+   "also": []
+  },
+  {
+   "id": "55b0b040dc27",
+   "title": "El PSOE exige a Feijóo que deje de cuestionar el sistema democrático: “No supieron perder las elecciones y no saben ganarlas”",
+   "url": "https://elpais.com/espana/elecciones-generales/2026-12-09/el-psoe-exige-a-feijoo-que-deje-de-cuestionar-el-sistema-democratico-no-supieron-perder-las-elecciones-y-no-saben-ganarlas.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-09T15:58:46Z",
+   "also": []
+  },
+  {
+   "id": "9d9d1020751c",
+   "title": "La Fundación Disenso, financiada por Vox, pide que el partido de Abascal entre en el Gobierno",
+   "url": "https://www.eldiario.es/politica/fundacion-disenso-financiada-vox-pide-partido-abascal-gobierno_1_13724848.html",
+   "source": "elDiario.es",
+   "source_id": "eldiario",
+   "published": "2026-12-09T15:48:14Z",
+   "also": []
+  },
+  {
+   "id": "e7bfe21777e3",
+   "title": "Moreno suprime tres impuestos verdes y la Oficina de Cambio Climático, que Vox considera que forman parte del “fanatismo climático”",
+   "url": "https://elpais.com/espana/andalucia/2026-12-09/moreno-suprime-tres-impuestos-verdes-y-la-oficina-de-cambio-climatico-que-vox-considera-que-forman-parte-del-fanatismo-climatico.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-09T15:24:18Z",
+   "also": []
+  },
+  {
+   "id": "4306557e53f9",
+   "title": "Óscar López insiste en que el relevo de Sánchez debe ser \"cuanto antes\" y Armengol le replica: \"Pido que las posiciones que tomemos mayoritariamente sean las que defendamos\"",
+   "url": "https://www.elmundo.es/espana/2026/12/09/6b194cf1fc6c83926e8b4595.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-09T14:21:47Z",
+   "also": []
+  },
+  {
+   "id": "4dbd22397e20",
+   "title": "Sánchez y Feijóo se reunirán el lunes 14 en La Moncloa para \"empezar a trabajar\" en el traspaso de poderes",
+   "url": "https://www.elmundo.es/espana/2026/12/09/6b194af6e85ece10308b457b.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-09T13:50:46Z",
+   "also": []
+  }
+ ],
+ "summary": null
+}
