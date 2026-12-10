@@ -6,7 +6,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-PAGE = ROOT / "index.html"
+PAGE = ROOT / "sa5000" / "index.html"
 CSP = ("default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; "
        "img-src 'self' data:; media-src 'self' https: blob:; connect-src 'self' https:; frame-src https:; "
        "base-uri 'none'; form-action 'none'; object-src 'none'")

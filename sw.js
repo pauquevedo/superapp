@@ -1,8 +1,8 @@
 // Superapp service worker: the app opens without a connection, with the last data it read.
 // Only this site's own files are handled; audio streams, logos and the radar go straight to the network.
-const VERSION = "superapp-v4";
+const VERSION = "superapp-v5";
 const SHELL = ["./", "index.html", "tabs.json", "manifest.webmanifest",
-  "assets/fonts/archivo-latin-wdth-wght.woff2", "assets/fonts/archivo-latin-ext-wdth-wght.woff2",
+  "assets/fonts/newsreader-latin-opsz-normal.woff2", "assets/fonts/newsreader-latin-ext-opsz-normal.woff2",
   "assets/icons/icon-192.png"];
 
 self.addEventListener("install", (event) => {

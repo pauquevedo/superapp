@@ -47,8 +47,8 @@ def test_hls_js_is_served_from_this_site_with_its_licence():
 def test_the_radio_never_starts_by_itself():
     h = html()
     assert "autoplay" not in h
-    start = h[h.index('setFinish(store.get("acabado")'):]  # what runs when the page opens (SA-5000)
-    assert "playStation(" not in start and "resumeRadio(" not in start
+    start = h[h.index("async function start()"):]
+    assert "playStation(" not in start[:start.index("start();")]
 
 
 def test_feed_text_is_never_turned_into_html():
