@@ -1,6 +1,10 @@
 # Estado de la Superapp
 
-Actualizado el 10 de diciembre de 2026 por la tarde: actualización diaria arreglada y SA-5000 completo en prueba.
+Actualizado el 10 de diciembre de 2026 a las 18:10: la app es la de antes del Hi-Fi (Calma Nórdica) y el SA-5000 queda retirado.
+
+## Hecho: SA-5000 retirado (10 dic, 18:10)
+
+Pau pidió volver a la app de antes del Hi-Fi. La principal ya lo era desde el PR #18 (mismo `index.html` que antes del SA-5000). Ahora además `/superapp/sa5000/` solo abre la app principal, se quitan la página, sus tests, la herramienta de capturas y la letra Archivo, y el service worker sube a `superapp-v6` para borrar copias viejas en los dispositivos. El SA-5000 completo sigue en git (commit `7d03c4f`). Se borró el artefacto «Superapp SA-5000» de Claude y hay uno nuevo, «Superapp», con la app de ahora (copia con los datos del día, no se actualiza).
 
 ## Hecho: la actualización de cada mañana (PR #11 y #12)
 
@@ -19,8 +23,7 @@ Pruebas: `pytest` (lógica en Node y página en Chrome con Playwright, que en Gi
 
 ## Pendiente y decisiones abiertas
 
-- PR #17 puso el SA-5000 como principal; a las 17:50 Pau pidió volver: «me gusta pero no es útil». La principal vuelve a Calma Nórdica (service worker `superapp-v5`) y el SA-5000 sigue en `/superapp/sa5000/`.
-- ¿Ficha blanca también de noche (como dice el brief) o atenuada?
+- PR #17 puso el SA-5000 como principal; a las 17:50 Pau pidió volver: «me gusta pero no es útil». La principal volvió a Calma Nórdica (PR #18) y a las 18:10 el SA-5000 quedó retirado del todo.
 - Comprobar mañana a las 04:41–07:13 que la pasada programada corre sola (Actions → superapp → "schedule").
 - El radar (`cfo-app-html5`) no publica `data/latest.json`: su página se queda cargando. Se arregla en ese repo.
 - Sin probar: Safari, Samsung Internet, los dispositivos reales y las emisoras reales.
