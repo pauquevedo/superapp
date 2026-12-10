@@ -19,7 +19,12 @@ Las claves `ANTHROPIC_API_KEY` y `GEMINI_API_KEY` ya estaban en GitHub → Setti
 | Código | `pipeline/ai.py`. Solo manda titulares (título y medio). Toda respuesta se comprueba (ids reales, textos cortados) antes de guardarse |
 | Si falla | Esa función se queda fuera ese día y la pestaña sale igual. Si un modelo no responde a nada (clave o modelo mal), el job sale en rojo como aviso, pero los datos se guardan |
 | Coste | Unas 30 llamadas al día. Estimado: menos de 1 € al mes. El resumen de cada ejecución en GitHub → Actions muestra llamadas, tokens y coste |
-| Pruebas | 21 tests nuevos con modelos simulados (sin red ni coste); capturas a 390 y 1440 px sin errores |
+| Pruebas | 24 tests nuevos con modelos simulados (sin red ni coste); capturas a 390 y 1440 px sin errores. 6 ejecuciones reales en el PR: la última, verde y sin avisos (28 llamadas, 0 fallidas) |
+| Coste real | 0,015 $ por ejecución completa, con el "Claude vs Gemini" incluido: unos 0,45 $ al mes |
+
+Ajustes tras las pruebas reales: Claude Haiku 5.5 no acepta `temperature`; los dos modelos razonan antes de contestar, así que se les deja margen de tokens; Gemini a veces devuelve el JSON dentro de una lista o con comillas sueltas, así que se lee igual y, si no, se reintenta una vez.
+
+Pendiente de ver: "Cómo lo cuenta cada país" solo sale cuando una misma noticia aparece en Política ES y en Política DE. En las pruebas de hoy no había ninguna en común, así que esa tarjeta todavía no se ha visto con datos reales.
 
 
 ## Hecho: siempre en claro y modo noche opcional (rama `diseno-claro`)
