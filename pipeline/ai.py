@@ -107,11 +107,14 @@ class Provider:
 
     def _ask(self, system: str, user: str, max_tokens: int):
         if self.name == "claude":
+            # newer models may think before answering and that counts against max_tokens: leave room
             data = self._http("https://api.anthropic.com/v1/messages",
                               {"x-api-key": self.key, "anthropic-version": "2023-06-01", "content-type": "application/json"},
-                              {"model": self.model, "max_tokens": max_tokens, "system": system,
+                              {"model": self.model, "max_tokens": max_tokens + 2048, "system": system,
                                "messages": [{"role": "user", "content": user}]})
             text = "".join(b.get("text", "") for b in data.get("content") or [] if b.get("type") == "text")
+            if data.get("stop_reason") == "max_tokens":
+                raise AIError(f"respuesta cortada por max_tokens: {text[:200]!r}")
             u = data.get("usage") or {}
             return text, int(u.get("input_tokens") or 0), int(u.get("output_tokens") or 0)
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{self.model}:generateContent"
@@ -132,13 +135,19 @@ class Provider:
             data = self._http(url, headers, body)
         parts = ((data.get("candidates") or [{}])[0].get("content") or {}).get("parts") or []
         text = "".join(p.get("text", "") for p in parts if not p.get("thought"))
+        reason = (data.get("candidates") or [{}])[0].get("finishReason")
+        if reason and reason not in ("STOP", "FINISH_REASON_UNSPECIFIED"):
+            raise AIError(f"respuesta incompleta ({reason}): {text[:200]!r}")
         u = data.get("usageMetadata") or {}
         out = int(u.get("candidatesTokenCount") or 0) + int(u.get("thoughtsTokenCount") or 0)
         return text, int(u.get("promptTokenCount") or 0), out
 
     def ask_json(self, system: str, user: str, max_tokens: int = 700) -> dict:
         text = self.ask(system, user, max_tokens)
-        return parse_json(text)
+        try:
+            return parse_json(text)
+        except AIError as exc:  # show the start of the answer in the job log (it only holds headline-based text)
+            raise AIError(f"{self.label}: {exc}. Empieza así: {text[:240]!r}") from exc
 
     def cost_usd(self) -> float:
         return (self.usage.tokens_in * self.price_in + self.usage.tokens_out * self.price_out) / 1_000_000
