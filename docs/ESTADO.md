@@ -19,7 +19,7 @@ Pruebas: `pytest` (lógica en Node y página en Chrome con Playwright, que en Gi
 
 ## Pendiente y decisiones abiertas
 
-- **Cambiar la app principal al SA-5000**: cuando Pau lo apruebe, `sa5000/index.html` pasa a ser `index.html` (y se sube la versión del service worker).
+- Hecho (PR #17): el SA-5000 es la app principal en `/superapp/`; `/superapp/sa5000/` redirige ahí y el service worker sube a `superapp-v4`.
 - ¿Ficha blanca también de noche (como dice el brief) o atenuada?
 - Comprobar mañana a las 04:41–07:13 que la pasada programada corre sola (Actions → superapp → "schedule").
 - El radar (`cfo-app-html5`) no publica `data/latest.json`: su página se queda cargando. Se arregla en ese repo.
