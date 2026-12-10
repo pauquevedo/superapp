@@ -44,7 +44,7 @@ def browser():
 
 
 def open_page(browser, base_url, width=1440, height=900, block=()):
-    ctx = browser.new_context(viewport={"width": width, "height": height})
+    ctx = browser.new_context(viewport={"width": width, "height": height}, service_workers="block")
     page = ctx.new_page()
     errors = []
     page.on("pageerror", lambda exc: errors.append(str(exc)))
@@ -213,3 +213,25 @@ def test_agenda_shows_the_clock_and_keeps_private_tabs_private(browser, base_url
     assert page.locator(".reloj .hora").inner_text().count(":") == 1
     assert page.locator(".agenda .privado").count() == 2
     assert page.locator(".agenda").inner_text().lower().count("mañana") >= 1  # labels are in capitals by CSS
+
+
+# --- F4 ---
+
+def test_old_data_says_so_on_the_sheet(browser, base_url):
+    import json
+    hoy = json.loads((ROOT / "data" / "hoy.json").read_text(encoding="utf-8"))
+    hoy["generated"] = hoy["checked"] = "2020-01-01T05:00:00Z"
+    ctx = browser.new_context(viewport={"width": 1440, "height": 900}, service_workers="block")
+    page = ctx.new_page()
+    page.route("**/data/hoy.json*", lambda route: route.fulfill(status=200, content_type="application/json", body=json.dumps(hoy)))
+    page.goto(base_url, wait_until="networkidle")
+    page.wait_for_selector("#app[data-ready='true']")
+    assert page.locator(".ficha .aviso").is_visible()
+    assert page.locator("[data-led='datos']").get_attribute("data-level") == "amber"
+
+
+def test_the_black_finish_is_remembered_without_a_flash(browser, base_url):
+    page, _ = open_page(browser, base_url)
+    page.click("button[data-key='noche']")
+    page.reload(wait_until="domcontentloaded")
+    assert page.evaluate("document.documentElement.dataset.acabado") == "negro"

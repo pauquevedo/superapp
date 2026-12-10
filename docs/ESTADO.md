@@ -1,6 +1,29 @@
 # Estado de la Superapp
 
-Actualizado el 10 de diciembre de 2026: Calma Nórdica siempre en claro, con modo noche opcional.
+Actualizado el 10 de diciembre de 2026 por la tarde: actualización diaria arreglada y SA-5000 completo en prueba.
+
+## Hecho: la actualización de cada mañana (PR #11 y #12)
+
+GitHub no lanzó la pasada programada del 10 dic (ni una desde que existe el repo; le pasa a repos nuevos). Ahora hay cuatro intentos por la mañana (04:41, 05:37, 06:23 y 07:13 en Berlín en invierno) y una red a las 16:17. Solo construye el primero que llega; los demás ven que los datos ya son de hoy y no hacen nada. Ese día se lanzó a mano y la app quedó al día.
+
+## Hecho: SA-5000 en `/superapp/sa5000/` (PR #13 a #16)
+
+| Fase | Qué |
+|---|---|
+| F1 | Hoy: previo, medidores, sintonizador y ficha, en PC, Fold abierto y Fold plegado |
+| F2 | Leer (fichas por pestaña e índice) y Radio (dial largo y 28 emisoras) |
+| F3 | Radar (monitor con el radar y mercados) y Agenda (reloj, tiempo, festivo, privadas solo con su nota) |
+| F4 | Acabado negro sin destello, aviso de datos viejos, apertura sin conexión, QA independiente |
+
+Pruebas: `pytest` (lógica en Node y página en Chrome con Playwright, que en GitHub se saltan), capturas en 1440, 884 y 412 px en los dos acabados, crítica de Gemini en cada fase y una revisión QA independiente.
+
+## Pendiente y decisiones abiertas
+
+- **Cambiar la app principal al SA-5000**: cuando Pau lo apruebe, `sa5000/index.html` pasa a ser `index.html` (y se sube la versión del service worker).
+- ¿Ficha blanca también de noche (como dice el brief) o atenuada?
+- Comprobar mañana a las 04:41–07:13 que la pasada programada corre sola (Actions → superapp → "schedule").
+- El radar (`cfo-app-html5`) no publica `data/latest.json`: su página se queda cargando. Se arregla en ese repo.
+- Sin probar: Safari, Samsung Internet, los dispositivos reales y las emisoras reales.
 
 ## Hecho: siempre en claro y modo noche opcional (rama `diseno-claro`)
 
