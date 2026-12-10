@@ -192,6 +192,16 @@ def test_school_holidays_already_running_show_as_ongoing():
 
 # --- the whole tab ---
 
+ON_THIS_DAY = {"events": [
+    {"year": 1988, "text": "Estados Unidos detona su bomba atómica Misty Echo en Nevada.", "pages": [{"title": "Bomba_atómica"}]},
+    {"year": 1948, "text": "la ONU aprueba en París la Declaración Universal de los Derechos Humanos.",
+     "pages": [{"title": "Organización_de_las_Naciones_Unidas"}, {"title": "París"},
+               {"title": "Declaración_Universal_de_los_Derechos_Humanos"}]},
+    {"year": 2014, "text": "el club River Plate se consagra campeón de la Copa Sudamericana.", "pages": [{"title": "River_Plate"}]},
+    {"year": 1710, "text": "las tropas de Felipe V derrotan a los aliados en Brihuega (España).", "pages": [{"title": "España"}]},
+]}
+
+
 def fake_fetch(url):
     if "brightsky.dev/weather" in url:
         return json.dumps(weather_payload()).encode()
@@ -211,6 +221,10 @@ def fake_fetch(url):
         raise RuntimeError("blocked")
     if "openholidaysapi.org" in url:
         return b"[]"
+    if "es.wikipedia.org" in url and "onthisday" in url:
+        return json.dumps(ON_THIS_DAY).encode()
+    if "en.wikipedia.org" in url and "onthisday" in url:
+        return json.dumps({"selected": [{"year": 1948, "text": "x"}]}).encode()
     return (b"<rss><channel><item><title>Titular de prueba</title><link>https://example.org/" + url.encode()[-8:]
             + b"</link><pubDate>Thu, 10 Dec 2026 04:00:00 GMT</pubDate></item></channel></rss>")
 
@@ -253,3 +267,56 @@ def test_whole_tab_with_nothing_reachable_is_an_error():
     doc = hoy.build({"id": "hoy", "title": "Hoy"}, NOW, ROOT, fetch=down)
     assert doc["status"] == "error"
     assert doc["weather"] is None and doc["roads"] is None and doc["holiday"] is None
+
+
+# --- "Hoy es…" and "Tal día como hoy" ---
+
+WORLD = {"fijos": {"12-01": ["Día Mundial del Sida"], "12-10": ["Día de los Derechos Humanos"],
+                   "03-21": ["Día A", "Día B"]},
+         "moviles": [[10, 0, 1, "Día Mundial del Hábitat"]]}
+
+
+def test_world_days_gives_todays_days_main_first():
+    assert hoy.world_days(date(2026, 12, 1), WORLD)["today"] == ["Día Mundial del Sida"]
+    assert hoy.world_days(date(2027, 3, 21), WORLD)["today"] == ["Día A", "Día B"]
+
+
+def test_world_days_on_a_quiet_day_points_to_the_next_one():
+    out = hoy.world_days(date(2026, 12, 6), WORLD)
+    assert out["today"] == [] and out["next"] == {"date": "2026-12-10", "names": ["Día de los Derechos Humanos"], "days": 4}
+
+
+def test_movable_world_day_falls_on_the_first_monday_of_october():
+    assert hoy.world_days_on(date(2027, 10, 4), WORLD) == ["Día Mundial del Hábitat"]
+    assert hoy.world_days_on(date(2027, 10, 11), WORLD) == []
+
+
+def test_the_real_world_days_file_loads_and_covers_the_big_ones():
+    import yaml
+    table = yaml.safe_load(hoy.WORLD_DAYS_FILE.read_text(encoding="utf-8"))
+    assert hoy.world_days_on(date(2026, 12, 1), table)[0] == "Día Mundial del Sida"
+    assert hoy.world_days_on(date(2027, 3, 8), table)[0] == "Día Internacional de la Mujer"
+    assert all(isinstance(n, str) and n.startswith("Día") for names in table["fijos"].values() for n in names)
+
+
+def test_on_this_day_prefers_a_world_event_over_tests_sport_and_local_history():
+    e = hoy.pick_event(ON_THIS_DAY, TODAY, ["Día de los Derechos Humanos"])
+    assert e["year"] == 1948
+    assert e["text"].startswith("La ONU")  # first letter capitalised
+    assert e["link"].endswith("Declaración_Universal_de_los_Derechos_Humanos")  # the specific article, not the city
+
+
+def test_on_this_day_rewards_places_beyond_europe():
+    payload = {"events": [{"year": 1520, "text": "En Wittenberg (Alemania) Lutero quema la bula.", "pages": []},
+                          {"year": 1947, "text": "Birmania se independiza del Reino Unido.", "pages": [{"title": "Birmania"}]}]}
+    assert hoy.pick_event(payload, TODAY)["year"] == 1947
+
+
+def test_on_this_day_without_events_is_none():
+    assert hoy.pick_event({"events": []}, TODAY) is None
+
+
+def test_whole_tab_carries_the_world_day_and_the_event():
+    doc = hoy.build({"id": "hoy", "title": "Hoy"}, NOW, ROOT, fetch=fake_fetch)
+    assert doc["world_days"]["today"] == ["Día de los Derechos Humanos"]
+    assert doc["on_this_day"]["year"] == 1948

@@ -298,6 +298,20 @@ main:focus { outline: none; }
   .chg { min-width: 0; justify-content: flex-start; }
 }
 
+/* Hoy es… | Tal día como hoy (Pau, 10 Dec 2026): a full-width band at the top of the front page */
+.bento > section.card.card--today, .card--today { display: grid; gap: 1.25rem; grid-template-columns: minmax(0, 1fr); padding: 1.1rem 1.25rem; }
+@media (min-width: 760px) { .bento > section.card.card--today { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 0; } .today__past { border-left: 1px solid var(--rule); padding-left: 1.5rem; } .today__day { padding-right: 1.5rem; } }
+@media (max-width: 759px) { .today__past { border-top: 1px solid var(--rule); padding-top: 1.1rem; } }
+.today__label { margin: 0 0 .45rem; color: var(--ink-2); font-size: .74rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.today__name { margin: 0; font-family: var(--serif); font-size: 1.4rem; font-weight: 500; line-height: 1.2; letter-spacing: -.01em; overflow-wrap: anywhere; }
+.today__also { margin: .45rem 0 0; color: var(--ink-2); font-size: .875rem; line-height: 1.35; }
+.today__next { margin: .35rem 0 0; color: var(--ink-2); font-size: .8125rem; }
+.today__quote { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: .1rem .9rem; align-items: baseline; }
+.today__year { grid-row: span 2; font-family: var(--serif); font-size: 2.1rem; font-weight: 500; line-height: 1; color: var(--sec-text); font-variant-numeric: tabular-nums; }
+.today__text { margin: 0; font-family: var(--serif); font-size: 1.12rem; font-style: italic; line-height: 1.4; overflow-wrap: anywhere; }
+.today__src { margin: .35rem 0 0; color: var(--ink-3); font-size: .78rem; }
+.bento > .card--today { grid-column: 1 / -1; }
+
 /* Euro */
 .fx { margin: 0; }
 .fx div { display: flex; justify-content: space-between; align-items: baseline; gap: .75rem; padding: .5rem 0; border-top: 1px solid var(--rule); }
@@ -1154,6 +1168,29 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
       items.length ? headlineList(items, false) : el("p", { class: "card__empty", text: "Sin titulares recientes." }));
   }
 
+  function todayBlock(w, past) {
+    const today = w && Array.isArray(w.today) ? w.today.filter(Boolean) : [];
+    const next = w && w.next && Array.isArray(w.next.names) && w.next.names.length ? w.next : null;
+    if (!today.length && !next && !(past && past.text)) return null;
+    const dayPart = el("div", { class: "today__day" },
+      el("p", { class: "today__label", text: today.length ? "Hoy es" : "Hoy no hay día internacional" }),
+      today.length ? [el("p", { class: "today__name", text: today[0] }),
+        today.length > 1 ? el("p", { class: "today__also", text: `También: ${today.slice(1).join(" · ")}` }) : null]
+        : next ? [el("p", { class: "today__name", text: next.names[0] }),
+          el("p", { class: "today__next", text: next.days === 1 ? "Mañana" : `Dentro de ${next.days} días, el ${dayLongFmt.format(new Date(`${next.date}T12:00:00`))}` })]
+        : null);
+    const href = past && safeHref(past.link);
+    const pastPart = past && past.text ? el("div", { class: "today__past" },
+      el("p", { class: "today__label", text: "Tal día como hoy" }),
+      el("blockquote", { class: "today__quote" },
+        el("span", { class: "today__year", text: String(past.year || "") }),
+        el("p", { class: "today__text", text: past.text }),
+        el("p", { class: "today__src" }, href
+          ? el("a", { href, target: "_blank", rel: "noopener noreferrer" }, past.source || "Wikipedia", el("span", { "aria-hidden": "true", text: " ↗" }))
+          : past.source || "Wikipedia"))) : null;
+    return el("section", { class: "card card--today", "aria-label": "Hoy es y tal día como hoy" }, dayPart, pastPart);
+  }
+
   function paintBrief(tab, doc, { offline }) {
     const news = (Array.isArray(doc.news) ? doc.news : []).filter(Boolean);
     panel.replaceChildren(
@@ -1162,6 +1199,8 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
       el("div", { class: "bento" },
         // La portada (Pau, 10 Dec 2026): bolsa arriba; el tiempo | festivos y días especiales;
         // Autobahn | euro; Alemania | Berlín-Brandemburgo; España | Madrid; Real Madrid.
+        // Arriba del todo, el día internacional y la efeméride (Pau, 10 Dec 2026).
+        todayBlock(doc.world_days, doc.on_this_day),
         stocksBlock(doc.markets),
         weatherBlock(doc.weather), holidayBlock(doc.holiday, doc.special),
         roadsBlock(doc.roads, doc.generated), moneyBlock(doc.markets),

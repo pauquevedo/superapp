@@ -11,12 +11,15 @@ from __future__ import annotations
 
 import dataclasses
 import json
+import re
 import sys
 import xml.etree.ElementTree as ET
 from collections import Counter
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
+
+import yaml
 
 ROOT = Path(__file__).resolve().parents[2]
 if str(ROOT) not in sys.path:
@@ -290,6 +293,121 @@ def upcoming_days(holidays: list[dict], school: list[dict], today: date, skip: s
     return out
 
 
+# --- "Hoy es…": international days (Pau, 10 Dec 2026) ---
+
+WORLD_DAYS_FILE = Path(__file__).resolve().parent / "dias_mundiales.yaml"
+WORLD_DAYS_LINK = "https://www.un.org/es/observances/list-days-weeks"
+
+
+def _nth_weekday(year: int, month: int, weekday: int, nth: int) -> date:
+    first = date(year, month, 1)
+    return first + timedelta(days=(weekday - first.weekday()) % 7 + 7 * (nth - 1))
+
+
+def world_days_on(day: date, table: dict) -> list[str]:
+    names = list((table.get("fijos") or {}).get(day.strftime("%m-%d")) or [])
+    for month, weekday, nth, name in table.get("moviles") or []:
+        if month == day.month and _nth_weekday(day.year, month, weekday, nth) == day:
+            names.append(name)
+    return [str(n) for n in names]
+
+
+def world_days(today: date, table: dict, look_ahead: int = 30) -> dict:
+    """Today's international days; if there is none, the next one (so the box is never empty)."""
+    names = world_days_on(today, table)
+    out = {"today": names, "next": None, "link": WORLD_DAYS_LINK}
+    if not names:
+        for i in range(1, look_ahead + 1):
+            nxt = world_days_on(today + timedelta(days=i), table)
+            if nxt:
+                out["next"] = {"date": (today + timedelta(days=i)).isoformat(), "names": nxt, "days": i}
+                break
+    return out
+
+
+# --- "Tal día como hoy": one event from Spanish Wikipedia, important and not Eurocentric (Pau, 10 Dec 2026) ---
+# Free rules, no AI: reward events of world reach and places outside Europe and the US; play down Europe- or US-only
+# events, nuclear tests, sport, routine inaugurations and very recent years.
+
+GLOBAL_WORDS = ("luna", "espacial", "vacuna", "penicilina", "onu", "naciones unidas", "unesco", "declaración universal", "premio nobel", "independiza", "independencia",
+                "abolición", "abole", "esclav", "derechos", "apartheid", "tratado", "se funda", "fundación", "constitución",
+                "revolución", "sufragio", "voto a las mujeres", "descubre", "liberado", "liberada", "sale de la cárcel", "genocidio", "terremoto", "primer ", "primera ", "pandemia", "erradica")
+WORLD_ORGS = ("onu", "naciones unidas", "unesco", "premio nobel", "cruz roja", "oms")
+BEYOND_EUROPE = (
+    "china", "japón", "hiroshima", "nagasaki", "india", "corea", "vietnam", "tailandia", "siam", "birmania", "camboya", "laos",
+    "indonesia", "filipinas", "malasia", "singapur", "pakistán", "bangladés", "sri lanka", "nepal", "tíbet", "mongolia",
+    "irán", "persia", "irak", "afganistán", "siria", "líbano", "jordania", "arabia", "yemen", "omán", "israel", "palestin",
+    "turquía", "otomano", "egipto", "etiopía", "sudáfrica", "nigeria", "kenia", "ghana", "congo", "marruecos", "argelia",
+    "túnez", "libia", "senegal", "mali", "ruanda", "tanzania", "uganda", "mozambique", "angola", "zimbabue", "namibia",
+    "sudán", "somalia", "madagascar", "camerún", "costa de marfil", "áfrica", "africano", "asia", "asiático", "árabe",
+    "méxico", "mexicano", "brasil", "argentina", "chile", "perú", "colombia", "venezuela", "cuba", "bolivia", "ecuador",
+    "haití", "guatemala", "nicaragua", "el salvador", "honduras", "panamá", "uruguay", "paraguay", "puerto rico",
+    "república dominicana", "costa rica", "jamaica", "latinoamérica", "américa latina", "inca", "azteca", "maya", "indígena",
+    "australia", "nueva zelanda", "aborigen", "maorí")
+EUROPE_US = ("españa", "francia", "parís", "reino unido", "inglaterra", "londres", "alemania", "berlín", "italia", "roma",
+             "austria", "viena", "rusia", "moscú", "estados unidos", "washington", "nueva york", "vaticano", "papa ",
+             "aragón", "castilla", "portugal", "países bajos", "bélgica", "suecia", "polonia", "grecia", "bizancio")
+DULL = (("detona", -8), ("bomba atómica", -4), ("asume la presidencia", -4), ("asume nuevamente", -4),
+        ("club", -3), ("campeón", -3), ("copa ", -2), ("torneo", -3), ("asteroide", -4), ("cometa", -4),
+        ("pirata", -2), ("pesos pesados", -4), ("combate por el título", -4), ("partido de fútbol", -3), ("olímpic", -1), ("se integra a la unión", -3), ("decreto", -1))
+WIKI_LINK = "https://es.wikipedia.org/wiki/"
+
+
+def _clean(text: str) -> str:
+    text = " ".join(str(text or "").split()).strip()
+    return text[:1].upper() + text[1:] if text else text
+
+
+SELECTED_BONUS = 6  # the year is in English Wikipedia's editor-picked "selected" list for the day: a sign it matters
+
+
+def score_event(event: dict, today: date, world_day_names: list[str] = (), selected_years: set = frozenset()) -> float:
+    pages = event.get("pages") or []
+    hay = (str(event.get("text") or "") + " " + " ".join(str(p.get("title") or "").replace("_", " ") for p in pages)).lower()
+    score = sum(4 for w in GLOBAL_WORDS if w in hay)
+    world_org = any(w in hay for w in WORLD_ORGS)
+    if any(w in hay for w in BEYOND_EUROPE):
+        score += 5
+    elif not world_org and any(w in hay for w in EUROPE_US):
+        score -= 4
+    score += sum(points for word, points in DULL if word in hay)
+    year = event.get("year")
+    if year in selected_years:
+        score += SELECTED_BONUS
+    if isinstance(year, int) and year >= today.year - 10:
+        score -= 4
+    # an event that matches today's international day (10 Dec: human rights) goes up
+    for name in world_day_names:
+        key = re.sub(r"^día\s+(internacional|mundial)?\s*(de|del|para|contra|en)?\s*(la|las|los|el)?\s*", "", name.lower())
+        if len(key) > 4 and key in hay:
+            score += 3
+    return score + min(len(pages), 6) * 0.5
+
+
+def selected_years(payload: dict | None) -> set:
+    return {e.get("year") for e in (payload or {}).get("selected") or [] if isinstance(e.get("year"), int)}
+
+
+def pick_event(payload: dict, today: date, world_day_names: list[str] = (), selected: set = frozenset()) -> dict | None:
+    events = [e for e in (payload or {}).get("events") or [] if e.get("text") and isinstance(e.get("year"), int)]
+    if not events:
+        return None
+    best = max(events, key=lambda e: (round(score_event(e, today, world_day_names, selected)), -e["year"]))
+    pages = best.get("pages") or []
+    # link the most specific article: skip pages that are just a country or a city when there is something better
+    places = BEYOND_EUROPE + EUROPE_US
+    specific = [p for p in pages if str(p.get("title") or "").replace("_", " ").lower() not in places]
+    page = max(specific, key=lambda p: len(str(p.get("title") or ""))) if specific else (pages or [None])[0]
+    title = str(page.get("title")) if page else None
+    return {"year": best["year"], "text": _clean(best["text"]),
+            "link": WIKI_LINK + title if title else f"https://es.wikipedia.org/wiki/{today.day}_de_{MONTHS_ES[today.month - 1]}",
+            "source": "Wikipedia"}
+
+
+MONTHS_ES = ("enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre",
+             "noviembre", "diciembre")
+
+
 # --- the whole tab ---
 
 def build(tab: dict, now: datetime, root: Path, fetch=fetch_bytes) -> dict:
@@ -341,6 +459,16 @@ def build(tab: dict, now: datetime, root: Path, fetch=fetch_bytes) -> dict:
                          "&languageIsoCode=DE")))
     special = upcoming_days(holidays or [], school or [], today, skip=holiday and holiday["date"])
 
+    days_table = yaml.safe_load(WORLD_DAYS_FILE.read_text(encoding="utf-8")) or {}
+    world = world_days(today, days_table)
+    md = f"{today.month:02d}/{today.day:02d}"
+    try:  # only a hint for importance: if it fails, the Spanish list is still enough
+        picked = selected_years(get_json(f"https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/{md}"))
+    except Exception:
+        picked = set()
+    on_this_day = attempt("wikipedia", "Wikipedia (efemérides)", "https://es.wikipedia.org/", lambda: pick_event(get_json(
+        f"https://es.wikipedia.org/api/rest_v1/feed/onthisday/events/{md}"), today, world["today"], picked))
+
     # Front page order (Pau, 10 Dec 2026): Alemania | Berlín-Brandemburgo, then España | Madrid, then Real Madrid.
     # España and Madrid reuse their tabs' sources, cut down to five headlines with no lead stories.
     blocks = (("alemania", root / "modules" / "hoy" / "alemania.yaml", None),
@@ -358,10 +486,11 @@ def build(tab: dict, now: datetime, root: Path, fetch=fetch_bytes) -> dict:
         news.append({"id": block_id, "title": cfg.title, "items": doc["highlights"] + doc["items"]})
 
     ok = [s for s in sources if s["status"] == "ok"]
-    has_content = any([weather, roads, markets, holiday, any(b["items"] for b in news)])
+    has_content = any([weather, roads, markets, holiday, on_this_day, any(b["items"] for b in news)])
     status = "ok" if len(ok) == len(sources) else ("partial" if has_content else "error")
     stamp = iso_z(now)
     return {"schema_version": SCHEMA_VERSION, "tab": tab.get("id", "hoy"), "layout": "brief",
             "title": tab.get("title") or "Hoy", "description": "La bolsa, el tiempo, el calendario, la Autobahn y las noticias",
             "generated": stamp, "checked": stamp, "status": status, "sources": sources,
-            "weather": weather, "roads": roads, "markets": markets, "holiday": holiday, "special": special, "news": news, "summary": None}
+            "weather": weather, "roads": roads, "markets": markets, "holiday": holiday, "special": special,
+            "world_days": world, "on_this_day": on_this_day, "news": news, "summary": None}
