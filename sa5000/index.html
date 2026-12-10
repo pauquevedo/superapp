@@ -112,7 +112,8 @@ button { font: inherit; color: inherit; }
 .selector .base { position: absolute; left: 34.76%; top: 43.04%; width: 30.48%; aspect-ratio: 1; border-radius: 50%; background: var(--pomo); box-shadow: 0 4px 8px rgba(0,0,0,.25); pointer-events: none; }
 .selector .bar { position: absolute; left: 46.19%; top: 30.38%; width: 7.62%; height: 65.82%; padding: 0; border: 0; border-radius: 8px; background: var(--barra); box-shadow: 0 3px 6px rgba(0,0,0,.3); cursor: pointer; transition: transform .35s cubic-bezier(.3,.7,.3,1); }
 .selector .bar::before { content: ""; position: absolute; left: 37.5%; top: 6.7%; width: 25%; height: 13.5%; border-radius: 2px; background: var(--marca-pomo); }
-.selector .name { position: absolute; left: 50%; bottom: 0; transform: translateX(-50%); white-space: nowrap; }
+.selector { margin-bottom: 16px; }
+.selector .name { position: absolute; left: 50%; top: 100%; transform: translateX(-50%); white-space: nowrap; }
 
 /* rotary knobs: knurled ring and a cap that turns */
 .knob { display: flex; flex-direction: column; align-items: center; gap: 8px; }
@@ -200,7 +201,7 @@ button { font: inherit; color: inherit; }
 .stations { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; padding-bottom: 12px; }
 .station { display: grid; grid-template-columns: 32px minmax(0, 1fr) 8px; align-items: center; gap: 10px; padding: 8px; border: 1px solid var(--linea); border-radius: 4px; background: #FFFFFF; color: var(--texto); text-align: left; cursor: pointer; }
 .station:hover { border-color: var(--linea-fuerte); }
-.station[aria-current="true"] { border-color: #1C1C1E; box-shadow: inset 0 0 0 1px #1C1C1E; }
+.station[aria-current="true"] { border-color: var(--linea-fuerte); background: #F4F3EF; }
 .station img, .station .ini { width: 32px; height: 32px; border-radius: 4px; object-fit: contain; background: #F4F4F5; }
 .station .ini { display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700; color: var(--texto-2); }
 .station .n { display: block; font-size: 14px; font-weight: 600; line-height: 1.2; overflow-wrap: break-word; }
@@ -299,6 +300,7 @@ dialog#estado .close { display: flex; justify-content: flex-end; }
   .tuner .vol { grid-column: 2; grid-row: 3; flex-direction: row-reverse; justify-self: end; }
   .tuner .rotary, .tuner .vol .rotary { --d: 52px; }
   .sum .t { font-size: 14px; }
+  .dialwin .tick.preset::after { display: none; }
   .reloj .front { flex-direction: column; align-items: stretch; gap: 12px; padding: 12px 14px; }
   .reloj .display { min-width: 0; }
   .monitor .front { padding: 10px; }
@@ -371,7 +373,7 @@ const L = (() => {
   const numFmts = {};
   function num(n, decimals) {
     const key = String(decimals);
-    numFmts[key] = numFmts[key] || new Intl.NumberFormat("es-ES", { minimumFractionDigits: decimals, maximumFractionDigits: decimals });
+    numFmts[key] = numFmts[key] || new Intl.NumberFormat("es-ES", { minimumFractionDigits: decimals, maximumFractionDigits: decimals, useGrouping: "always" });
     return numFmts[key].format(n).replace("-", MINUS);
   }
   function pct(n) {
