@@ -1,6 +1,19 @@
 # Estado de la Superapp
 
-Actualizado el 9 de diciembre de 2026 (noche): diseño nuevo, Calma Nórdica.
+Actualizado el 10 de diciembre de 2026: Calma Nórdica siempre en claro, con modo noche opcional.
+
+## Hecho: siempre en claro y modo noche opcional (rama `diseno-claro`)
+
+En la tablet en modo oscuro, la app salía casi negra ("super oscuro, ¿no habíamos quedado en nórdico?"). Ahora:
+
+| Qué | Cómo |
+|---|---|
+| Claro siempre | Ya no copia el modo oscuro del dispositivo. `color-scheme: only light` evita que el navegador la oscurezca por su cuenta |
+| Modo noche opcional | Botón de la luna en la cabecera. Se recuerda en cada dispositivo. Paleta pizarra polar suave, no negra |
+| Más bonito | El cielo de la tarjeta del tiempo se ve de verdad, y las tarjetas tienen un poco más de relieve |
+| Para que la app instalada se actualice | El service worker sube a `superapp-v3` |
+
+Pruebas: los tests del repo; capturas iguales con el dispositivo en claro y en oscuro; modo noche en Hoy, noticias, Radio y Calendario a 344, 390, 884 y 1440 px; el botón con teclado y lector de pantalla; la elección se mantiene al recargar.
 
 ## Hecho: diseño Calma Nórdica (rama `diseno-calma-nordica`, PR #8)
 
@@ -105,7 +118,7 @@ Cómo elige los destacados sin IA: peso de la fuente × antigüedad (cada 12 h v
 
 ## Pendiente de Pau
 
-1. Mirar el diseño Calma Nórdica en el iPad (Safari: no se pudo probar en la sesión), en el Fold plegado y abierto y en el Mac, en claro y en oscuro.
+1. Mirar la app en el iPad (Safari: no se pudo probar en la sesión), en el Fold plegado y abierto y en el Mac. Debe verse clara aunque el dispositivo esté en oscuro; la luna activa el modo noche.
 2. Aprobar el PR de la Radio (Merge pull request → Confirm merge). Al minuto o dos, la web se actualiza sola.
 3. La primera vez, lanzar el job a mano: Actions → superapp → Run workflow (pasos en `docs/RADIO.md`).
 4. Probar en el Fold: que suena, que sigue al cambiar de pestaña y que salen los controles en la pantalla de bloqueo.
@@ -132,7 +145,7 @@ Cómo elige los destacados sin IA: peso de la fuente × antigüedad (cada 12 h v
 | Deporte | Real Madrid y LaLiga, esports, tenis y MotoGP |
 | Cerca de mí | Berlín y Potsdam, ocio y cultura |
 | Calendario | Login de Google en el navegador; nada publicado |
-| Estilo | Calma Nórdica (9 de diciembre, noche). Antes: Editorial y luego Modular |
+| Estilo | Calma Nórdica, siempre en claro con modo noche opcional (10 de diciembre). Antes: Editorial y luego Modular |
 | Tiempo en Hoy | Berlín (la web es pública) |
 | Autobahn en Hoy | A10, A100 y A111 |
 | Radio | Boceto aprobado el 9 de diciembre. URLs oficiales antes que copias. hls.js alojado en el repo, no en un CDN |
