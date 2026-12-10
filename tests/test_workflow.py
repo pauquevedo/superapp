@@ -16,9 +16,13 @@ def _hour_utc(cron):
 
 def test_the_morning_has_several_scheduled_tries():
     hours = sorted(_hour_utc(s["cron"]) for s in TRIGGERS["schedule"])
-    assert len(hours) >= 3
-    assert all(3 <= h < 7 for h in hours)  # 04:00-08:00 in Berlin in winter, 05:00-09:00 in summer
+    assert len([h for h in hours if 3 <= h < 7]) >= 3  # 04:00-08:00 in Berlin in winter, 05:00-09:00 in summer
     assert all(not s["cron"].startswith("0 ") for s in TRIGGERS["schedule"])  # the top of the hour is busiest
+
+
+def test_an_afternoon_try_is_the_last_safety_net():
+    hours = [_hour_utc(s["cron"]) for s in TRIGGERS["schedule"]]
+    assert any(13 <= h < 17 for h in hours)
 
 
 def test_manual_runs_still_exist():
