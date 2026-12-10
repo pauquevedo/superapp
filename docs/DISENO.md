@@ -6,6 +6,8 @@ Elegido por Pau el 9 de diciembre de 2026 (referencias: Things 3, iA Writer y Ap
 
 Papel claro, tarjetas blancas con un filete finísimo y mucho aire. El color solo aparece cuando dice algo: el tiempo que hace, si la bolsa sube o baja, el estado de una carretera o en qué sección estás.
 
+**Siempre en claro** (decidido el 10 de diciembre, al ver en la tablet el modo oscuro automático casi negro). La app ya no copia el modo oscuro del dispositivo, y `color-scheme: only light` impide que el navegador la oscurezca por su cuenta. Para la noche hay un **modo noche opcional**: el botón de la luna en la cabecera lo activa en ese dispositivo y lo recuerda. Usa una paleta pizarra suave, no negra.
+
 ## Principios
 
 1. **El color informa, no decora.** Solo llevan color el tinte del tiempo, las insignias de la bolsa, los escudos de la Autobahn, los puntos de estado y los pequeños acentos de cada sección.
@@ -17,19 +19,19 @@ Papel claro, tarjetas blancas con un filete finísimo y mucho aire. El color sol
 
 ## Color
 
-| Token | Claro | Oscuro | Uso |
+| Token | Claro (siempre) | Noche (opcional) | Uso |
 |---|---|---|---|
-| `--bg` | `#F6F6F4` | `#111214` | Fondo (alabastro cálido) |
-| `--card` | `#FFFFFF` | `#1A1B1E` | Tarjetas |
-| `--card-subtle` | `#F0F0EC` | `#23252A` | Superficies secundarias (métricas del tiempo, insignias neutras) |
-| `--ink` | `#18181B` | `#F4F4F5` | Texto principal |
-| `--ink-2` | `#686870` | `#A1A1AA` | Texto secundario |
-| `--ink-3` | `#9A9AA3` | `#71717A` | Horas, fuentes de los titulares, pies de tarjeta y estado cuando todo va bien. Nunca para datos ni enlaces (contraste 2,8:1 sobre blanco) |
+| `--bg` | `#F6F6F4` | `#1B2026` | Fondo (alabastro cálido / pizarra polar) |
+| `--card` | `#FFFFFF` | `#242A31` | Tarjetas |
+| `--card-subtle` | `#F0F0EC` | `#2D343C` | Superficies secundarias (métricas del tiempo, insignias neutras) |
+| `--ink` | `#18181B` | `#ECEFF3` | Texto principal |
+| `--ink-2` | `#686870` | `#AEB6C1` | Texto secundario |
+| `--ink-3` | `#9A9AA3` | `#828C99` | Horas, fuentes de los titulares, pies de tarjeta y estado cuando todo va bien. Nunca para datos ni enlaces (contraste 2,8:1 sobre blanco) |
 | `--rule` | `rgba(24,24,27,.08)` | `rgba(255,255,255,.08)` | Bordes y separadores |
-| `--shadow` | `0 1px 2px rgba(0,0,0,.03), 0 4px 12px rgba(0,0,0,.02)` | `0 1px 2px rgba(0,0,0,.2)` | Sombra de las tarjetas |
-| `--ok` / `--ok-bg` | `#15803D` / 10 % | `#4ADE80` / 12 % | Sube, correcto, en directo |
-| `--warn` / `--warn-bg` | `#B45309` / 10 % | `#FBBF24` / 12 % | Aviso |
-| `--bad` / `--bad-bg` | `#B91C1C` / 10 % | `#F87171` / 12 % | Baja, error, aviso grave |
+| `--shadow` | `0 1px 2px rgba(16,24,40,.04), 0 6px 18px rgba(16,24,40,.045)` | `0 1px 2px rgba(0,0,0,.25), 0 6px 18px rgba(0,0,0,.16)` | Sombra de las tarjetas (un punto más de relieve que el brief, para que el papel "flote") |
+| `--ok` / `--ok-bg` | `#15803D` / 10 % | `#4ADE80` / 14 % | Sube, correcto, en directo |
+| `--warn` / `--warn-bg` | `#B45309` / 10 % | `#FBBF24` / 14 % | Aviso |
+| `--bad` / `--bad-bg` | `#B91C1C` / 10 % | `#F87171` / 14 % | Baja, error, aviso grave |
 
 Colores con significado propio:
 
@@ -40,11 +42,11 @@ Colores con significado propio:
 | Gotas de lluvia (iconos) | `#3B82F6` |
 | Nieve y granizo (iconos) | `#38BDF8` |
 | Barra de temperaturas | degradado `#60A5FA` → `#FBBF24` (frío → templado) |
-| Foco del teclado | `#2563EB` en claro, `#60A5FA` en oscuro |
+| Foco del teclado | `#2563EB` en claro, `#7DB4F5` de noche |
 
-**Colores de sección:** siguen en `tabs.json` (`groups`, campos `color` y `color_dark`). Aparecen solo como punto de 6 px en la pastilla de la sección, como tinte al 12 % de la subpestaña activa y de la etiqueta "Llega en F3" (16 % en oscuro, con el tono claro), en la fuente de los titulares destacados y en el punto de las listas de noticias de Hoy. El texto sobre su propio tinte lleva un 20 % de tinta (`color-mix(in srgb, var(--sec-text) 80%, var(--ink))`), para pasar de 4,5:1 en todas las secciones.
+**Colores de sección:** siguen en `tabs.json` (`groups`, campos `color` y `color_dark`). Aparecen solo como punto de 6 px en la pastilla de la sección, como tinte al 12 % de la subpestaña activa y de la etiqueta "Llega en F3" (16 % de noche, con el tono claro), en la fuente de los titulares destacados y en el punto de las listas de noticias de Hoy. El texto sobre su propio tinte lleva un 20 % de tinta (`color-mix(in srgb, var(--sec-text) 80%, var(--ink))`), para pasar de 4,5:1 en todas las secciones.
 
-**Tinte del tiempo** (degradado de arriba a abajo sobre el blanco de la tarjeta; 7–9 % en claro, 12 % en oscuro):
+**Tinte del tiempo** (un cielo suave de arriba a abajo sobre el blanco de la tarjeta; 13–15 % arriba en claro, 18 % de noche):
 
 | Clase | Cuándo (texto del DWD, sin acentos) | Tono |
 |---|---|---|
@@ -71,7 +73,7 @@ Colores con significado propio:
 
 ## Estructura de la pantalla
 
-1. **Cabecera de una línea:** "superapp" en Newsreader 600 a 1,5 rem; a la derecha, la fecha en `--ink-2` y un botón redondo de actualizar (fondo tarjeta, filete, icono en tinta).
+1. **Cabecera de una línea:** "superapp" en Newsreader 600 a 1,5 rem; a la derecha, la fecha en `--ink-2` y dos botones redondos (fondo tarjeta, filete, icono en tinta): la luna o el sol del modo noche, y actualizar.
 2. **Navegación fija arriba**, translúcida (`backdrop-filter: blur(14px)`) y con un filete abajo:
    - **Secciones:** pastillas ligeras. En reposo, texto `--ink-2` y punto de 6 px con el color de la sección. La activa, fondo tarjeta, filete, sombra suave y texto en seminegrita. Las etiquetas reservan su ancho en negrita, así la fila no "salta".
    - **Subpestañas** (solo si la sección tiene más de una): 2 rem de alto; la activa, con el tinte de la sección y el texto en su color.
@@ -140,7 +142,7 @@ Cargando · sin datos (cada tarjeta de Hoy dice "Sin datos de … en esta actual
 
 ## Pantallas probadas antes de entregar
 
-344 px (pantalla exterior del Fold antiguo), 390 px (Fold plegado y móvil), 820 px (iPad), 884 px (Fold abierto) y 1440 px (escritorio), en claro y en oscuro.
+344 px (pantalla exterior del Fold antiguo), 390 px (Fold plegado y móvil), 820–834 px (iPad), 884 px (Fold abierto), 1194 px (iPad apaisado) y 1440 px (escritorio), en claro con el dispositivo en claro y en oscuro (debe verse igual), y en modo noche.
 
 ## Para añadir una pestaña
 
