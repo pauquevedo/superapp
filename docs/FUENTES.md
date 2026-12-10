@@ -166,10 +166,6 @@ Pública desde el 10 de diciembre de 2026 (solo lleva cultura y planes de Berlí
 
 Descartadas (10 dic): berlin.de (410), visitBerlin y potsdam.de (404), tip Berlin y Museumsportal (403), Exberliner, SMB y Kulturprojekte (feed vacío), Berlin Loves You (startups, no planes), Berliner Zeitung (feed general).
 
-## Calendario (F3): Google Calendar en vivo, en el navegador
-
-No hay job ni JSON: la página pide permiso de solo lectura (`calendar.readonly`) con el acceso de Google (Google Identity Services) y lee la API de Google Calendar desde el navegador. El permiso dura una hora y solo vive en memoria. El ID de cliente va en `tabs.json` (`client_id`); no es secreto.
-
 ## Bolsa (pestaña Hoy)
 
 Yahoo Finance, datos diarios de gráfico (`query1.finance.yahoo.com/v8/finance/chart`), sin clave: DAX, IBEX 35, EURO STOXX 50 y S&P 500. No es una API oficial; Stooq dejó de servir CSV en diciembre de 2026. Si falla, el panel lo dice y nada más se rompe.

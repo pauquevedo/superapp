@@ -1,17 +1,15 @@
 # Estado de la Superapp
 
-Actualizado el 10 de diciembre de 2026 a las 21:00: F3 (Calendario y Cerca de mí) en la rama `f3-calendario-cerca`.
+Actualizado el 10 de diciembre de 2026 a las 21:15: F3 (Cerca de mí pública; Calendario descartado) en la rama `f3-calendario-cerca`.
 
-## Hecho: F3, Calendario y Cerca de mí (rama `f3-calendario-cerca`)
+## Hecho: F3, Cerca de mí (rama `f3-calendario-cerca`)
 
 | Pieza | Qué |
 |---|---|
-| Cerca de mí | Pasa a **pública** (decidido el 10 dic: solo lleva cultura de Berlín y Potsdam). Pestaña de noticias normal con 6 fuentes (`modules/cerca/sources.yaml`): Mit Vergnügen, rbb24 Kultur, Morgenpost Kultur, Tagesspiegel Kultur, Slow Travel Berlin y MAZ Potsdam filtrada. Mira hasta 4 días atrás |
-| Calendario | Nuevo tipo de pestaña `calendar`, siempre privada. Botón «Entrar con Google» → permiso de solo lectura → lee **todos los calendarios que ves** y enseña **hoy y mañana** (todo el día primero, luego por hora; lo ya pasado de hoy, atenuado; las invitaciones rechazadas no salen). Cada evento abre en Google Calendar. «Salir» retira el permiso |
-| Privacidad | El permiso dura una hora y solo vive en memoria: nada en `localStorage`, nada en un JSON, nada publicado (lo comprueba un test). La CSP solo deja cargar código de fuera a `accounts.google.com/gsi/client` |
-| Falta | El ID de cliente de Google Cloud en `tabs.json` → `client_id`. Sin él, la pestaña dice «Falta un paso» |
+| Cerca de mí | Pasa a **pública** (decidido el 10 dic: solo lleva cultura de Berlín y Potsdam). Pestaña de noticias normal con 6 fuentes (`modules/cerca/sources.yaml`): Mit Vergnügen, rbb24 Kultur, Morgenpost Kultur, Tagesspiegel Kultur, Slow Travel Berlin y MAZ Potsdam filtrada (fuera el parte policial). Mira hasta 4 días atrás |
+| Calendario | **Descartado** por Pau el 10 dic («no quiero Google Calendar, quítalo entero»): se quita la pestaña. No se creó nada en Google Cloud. La sección Personal queda solo con Cerca de mí |
 
-Pruebas: `pytest` en verde; en Chrome con un Google simulado (3 calendarios, evento de varios días, rechazado, pasado): capturas a 1440, 884 y 412 px sin errores, y ni el permiso ni los eventos quedan en el navegador. Sin probar: el login real de Google (falta el ID), Safari y el Fold real.
+Pruebas: `pytest` en verde y capturas de Cerca de mí en Chrome.
 
 ## Hecho: SA-5000 retirado (10 dic, 18:10)
 
@@ -180,7 +178,7 @@ Cómo elige los destacados sin IA: peso de la fuente × antigüedad (cada 12 h v
 | Juegos / Gaming pro | Juegos = ocio; Gaming pro = industria |
 | Deporte | Real Madrid y LaLiga, esports, tenis y MotoGP |
 | Cerca de mí | Berlín y Potsdam, ocio y cultura |
-| Calendario | Login de Google en el navegador; nada publicado. Todos los calendarios, hoy y mañana (10 dic) |
+| Calendario | Descartado (10 dic) |
 | Cerca de mí | Pública (10 dic) |
 | Estilo | Calma Nórdica, siempre en claro con modo noche opcional (10 de diciembre). Antes: Editorial y luego Modular |
 | Tiempo en Hoy | Berlín (la web es pública) |
@@ -195,7 +193,7 @@ Cómo elige los destacados sin IA: peso de la fuente × antigüedad (cada 12 h v
 5. **Hora del job**: 04:37 UTC (05:37 en Berlín en invierno, 06:37 en verano). ¿Quieres una segunda pasada por la tarde?
 6. ~~**Europa FM**~~ (resuelto: cambiada por Cadena Dial): su stream oficial está bloqueado fuera de España. Hay copias no oficiales en Radio Browser; no se usan. ¿La cambiamos por otra emisora (por ejemplo Cadena Dial o Melodía FM) o se queda por si suena desde Alemania?
 7. **Logos de RTVE**: RNE, Radio 3 y Radio Clásica usan el favicon de rtve.es, que se ve algo borroso. RTVE no publica un icono mejor; se podría poner uno a mano con `logo`.
-8. **Seguridad antes del Calendario (F3)**: para hls.js la página puede pedir datos a cualquier web https (`connect-src https:`). Hoy no guarda nada privado, así que es aceptable; antes de meter el login de Google conviene cerrarlo (por ejemplo, quitar hls.js si solo hace falta en Firefox).
+8. ~~**Seguridad antes del Calendario (F3)**~~ (ya no aplica: no hay Calendario): para hls.js la página puede pedir datos a cualquier web https (`connect-src https:`). Hoy no guarda nada privado, así que es aceptable; antes de meter el login de Google conviene cerrarlo (por ejemplo, quitar hls.js si solo hace falta en Firefox).
 9. **Gris terciario** (`--ink-3`, `#9A9AA3`, el del brief): sobre blanco da un contraste de 2,8:1, por debajo de lo recomendado para letra pequeña. Solo se usa en horas, fuentes de los titulares y pies de tarjeta (datos y enlaces van en `--ink-2`), y la línea de estado se oscurece si hay un aviso. Si en el Fold cuesta leerlo, se puede oscurecer un punto.
 
 ## A tener en cuenta (de la revisión QA del 9 de diciembre)

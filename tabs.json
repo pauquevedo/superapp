@@ -17,8 +17,6 @@
   {"id": "juegos", "group": "noticias", "name": "Juegos", "title": "Juegos", "icon": "🎮", "order": 6, "visibility": "public", "kind": "news"},
   {"id": "deporte", "group": "noticias", "name": "Deporte", "title": "Deporte", "icon": "⚽", "order": 7, "visibility": "public", "kind": "news"},
   {"id": "cerca", "group": "personal", "name": "Cerca de mí", "title": "Cerca de mí: Berlín y Potsdam", "icon": "📍", "order": 8, "visibility": "public", "kind": "news"},
-  {"id": "calendario", "group": "personal", "name": "Calendario", "title": "Calendario", "icon": "📅", "order": 9, "visibility": "private", "kind": "calendar",
-   "client_id": ""},
   {"id": "madrid", "group": "noticias", "name": "Madrid", "title": "Noticias de Madrid", "icon": "🐻", "order": 10, "visibility": "public", "kind": "news"},
   {"id": "espana", "group": "noticias", "name": "España", "title": "Noticias de España", "icon": "📰", "order": 11, "visibility": "public", "kind": "news"},
   {"id": "adtech", "group": "trabajo", "name": "AdTech", "title": "AdTech", "icon": "📡", "order": 12, "visibility": "public", "kind": "news"},

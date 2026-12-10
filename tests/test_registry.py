@@ -5,7 +5,7 @@ from pipeline.news import load_module_config
 from pipeline.registry import build_list, load_tabs, main, stale_today, validate
 
 ROOT = Path(__file__).resolve().parents[1]
-AGREED_ORDER = ["hoy", "radio", "finanzas", "politica-es", "politica-de", "juegos", "deporte", "cerca", "calendario",
+AGREED_ORDER = ["hoy", "radio", "finanzas", "politica-es", "politica-de", "juegos", "deporte", "cerca",
                 "madrid", "espana", "adtech", "gaming-pro", "sdks"]
 F1_NEWS_TABS = ["politica-es", "politica-de", "juegos", "deporte", "cerca", "madrid", "espana", "adtech", "gaming-pro", "sdks"]
 DAILY_TABS = ["hoy"] + F1_NEWS_TABS
@@ -45,21 +45,11 @@ def test_repo_registry_has_the_agreed_tabs_in_order():
     assert [t["id"] for t in load_tabs(ROOT / "tabs.json")] == AGREED_ORDER
 
 
-def test_calendar_is_private_and_nearby_is_public():
-    # F3 (10 dic 2026): Cerca de mí only has Berlin and Potsdam culture, so Pau made it public
+def test_nearby_is_public_and_there_is_no_calendar():
+    # F3 (10 dic 2026): Cerca de mí only has Berlin and Potsdam culture, so Pau made it public; he dropped the Calendar
     tabs = {t["id"]: t for t in load_tabs(ROOT / "tabs.json")}
-    assert tabs["calendario"]["visibility"] == "private" and tabs["calendario"]["kind"] == "calendar"
     assert tabs["cerca"]["visibility"] == "public" and tabs["cerca"]["kind"] == "news"
-
-
-def test_calendar_must_be_private_and_have_a_google_client_id(tmp_path):
-    errs = errors_for(tmp_path, [tab("calendario", kind="calendar", visibility="public")])
-    assert any("privado" in e for e in errs)
-    errs = errors_for(tmp_path, [tab("calendario", kind="calendar", visibility="private", client_id="mi-clave")])
-    assert any("client_id" in e for e in errs)
-    ok = "123456789012-abc123def456.apps.googleusercontent.com"
-    assert errors_for(tmp_path, [tab("calendario", kind="calendar", visibility="private", client_id=ok)]) == []
-    assert errors_for(tmp_path, [tab("calendario", kind="calendar", visibility="private", client_id="")]) == []
+    assert "calendario" not in tabs
 
 
 def test_finance_tab_points_at_the_radar():
@@ -205,7 +195,7 @@ def test_a_weekly_tab_joins_the_daily_run_when_its_last_check_is_over_six_days_o
 
 AGREED_GROUPS = {"hoy": ["hoy"], "radio": ["radio"], "finanzas": ["finanzas"],
                  "noticias": ["politica-es", "politica-de", "espana", "madrid", "deporte", "juegos"],
-                 "trabajo": ["adtech", "gaming-pro", "sdks"], "personal": ["calendario", "cerca"]}
+                 "trabajo": ["adtech", "gaming-pro", "sdks"], "personal": ["cerca"]}
 
 
 def test_every_tab_sits_in_one_of_the_six_agreed_sections():

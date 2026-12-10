@@ -23,17 +23,14 @@ def csp():
 
 def test_page_only_fetches_its_own_data_and_never_calls_an_ai():
     h = html()
-    # tabs.json and data/*.json from this site, plus the private Calendar, read live from Google in the browser
-    assert h.count("fetch(") == 2 and "async function getJSON" in h
-    assert h.count("const res = await fetch(url, { headers: { Authorization: `Bearer ${cal.token}` }") == 1
+    assert h.count("fetch(") == 1 and "async function getJSON" in h  # tabs.json and data/*.json, from this site
     for needle in ("anthropic", "openai", "generativelanguage", "api_key", "apikey"):
         assert needle not in h.lower()
 
 
 def test_other_sites_are_reached_only_over_https_and_only_for_audio_and_hls_lists():
     policy = {d.split()[0]: d.split()[1:] for d in csp().split(";") if d.strip()}
-    # no code from other sites, except Google's sign-in library for the private Calendar tab
-    assert policy["script-src"] == ["'self'", "'unsafe-inline'", "https://accounts.google.com/gsi/client"]
+    assert policy["script-src"] == ["'self'", "'unsafe-inline'"]  # no code from other sites
     assert policy["default-src"] == ["'self'"]
     assert policy["media-src"] == ["'self'", "https:", "blob:"]   # radio streams; blob: is how hls.js feeds the player
     assert policy["connect-src"] == ["'self'", "https:"]          # HLS playlists for hls.js
@@ -95,15 +92,3 @@ def test_the_service_worker_only_handles_this_site_and_registers_from_the_page()
     assert "self.location.origin" in sw            # audio streams and the radar are never touched
     assert "caches.delete" in sw                   # old versions are cleaned up
     assert 'serviceWorker.register("sw.js")' in html()
-
-
-def test_google_permission_only_lives_in_memory():
-    page = html()
-    start = page.index("// --- Calendario")
-    end = page.index("// --- Radio: one player")
-    calendar = page[start:end]
-    assert "calendar.readonly" in calendar                 # read only, never write
-    for risky in ("store.set", "localStorage", "sessionStorage", "indexedDB", "document.cookie"):
-        assert risky not in calendar, risky                   # the token is never kept in the browser
-    assert "Authorization: `Bearer ${cal.token}`" in calendar
-    assert "https://www.googleapis.com/calendar/v3" in calendar
