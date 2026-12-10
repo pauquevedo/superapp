@@ -6,7 +6,7 @@ from pipeline.registry import build_list, load_tabs, main, stale_today, validate
 
 ROOT = Path(__file__).resolve().parents[1]
 AGREED_ORDER = ["hoy", "radio", "finanzas", "politica-es", "politica-de", "juegos", "deporte", "cerca",
-                "madrid", "espana", "adtech", "gaming-pro", "sdks", "entravision", "moloco", "applovin"]
+                "madrid", "espana", "adtech", "gaming-pro", "sdks", "entravision", "moloco", "applovin", "costes"]
 F1_NEWS_TABS = ["politica-es", "politica-de", "juegos", "deporte", "cerca", "madrid", "espana", "adtech", "gaming-pro", "sdks", "entravision", "moloco", "applovin"]
 DAILY_TABS = ["hoy"] + F1_NEWS_TABS
 ALL_DATA_TABS = ["hoy", "radio"] + F1_NEWS_TABS
@@ -57,6 +57,14 @@ def test_finance_tab_points_at_the_radar():
     assert tabs["finanzas"]["kind"] == "external"
     assert "cfo-app-html5" in tabs["finanzas"]["url"]
     assert tabs["finanzas"]["embed_url"] == "https://pauquevedo.github.io/cfo-app-html5/"  # the radar, inside the tab
+
+
+def test_costs_tab_is_a_private_link_to_cost_monitor():
+    # 10 dic 2026: Cost Monitor is a private claude.ai artifact, so the tab only opens it in Pau's session, no iframe
+    tabs = {t["id"]: t for t in load_tabs(ROOT / "tabs.json")}
+    c = tabs["costes"]
+    assert c["group"] == "finanzas" and c["kind"] == "external" and c["visibility"] == "private"
+    assert c["url"].startswith("https://claude.ai/artifact/") and not c.get("embed_url")
 
 
 def test_every_module_config_in_the_repo_loads():
@@ -193,7 +201,7 @@ def test_a_weekly_tab_joins_the_daily_run_when_its_last_check_is_over_six_days_o
     assert build_list(load_tabs(missing / "tabs.json"), when="daily", root=missing, now=now) == ["radio"]
 
 
-AGREED_GROUPS = {"hoy": ["hoy"], "radio": ["radio"], "finanzas": ["finanzas"],
+AGREED_GROUPS = {"hoy": ["hoy"], "radio": ["radio"], "finanzas": ["finanzas", "costes"],
                  "noticias": ["politica-es", "politica-de", "espana", "madrid", "deporte", "juegos"],
                  "trabajo": ["adtech", "gaming-pro", "sdks", "entravision", "moloco", "applovin"], "personal": ["cerca"]}
 
