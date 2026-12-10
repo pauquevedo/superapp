@@ -2,7 +2,7 @@ import json
 from pathlib import Path
 
 from pipeline.news import load_module_config
-from pipeline.registry import build_list, load_tabs, main, validate
+from pipeline.registry import build_list, load_tabs, main, stale_today, validate
 
 ROOT = Path(__file__).resolve().parents[1]
 AGREED_ORDER = ["hoy", "radio", "finanzas", "politica-es", "politica-de", "juegos", "deporte", "cerca", "calendario",
@@ -209,3 +209,54 @@ def test_a_tab_in_an_unknown_section_is_an_error(tmp_path):
     (tmp_path / "tabs.json").write_text(json.dumps({"schema_version": "1.0", "groups": [{"id": "hoy", "name": "Hoy", "color": "#2F6FA8"}],
                                                      "tabs": [tab("a", group="nope")]}), encoding="utf-8")
     assert any("group" in e for e in validate(load_tabs(tmp_path / "tabs.json"), tmp_path))
+
+
+# --- GitHub sometimes skips a scheduled run: the morning has several tries and only the first one builds ---
+
+def _data(root, tab_id, checked):
+    d = Path(root) / "data"
+    d.mkdir(parents=True, exist_ok=True)
+    (d / f"{tab_id}.json").write_text(json.dumps({"tab": tab_id, "generated": checked, "checked": checked}),
+                                      encoding="utf-8")
+
+
+def test_stale_today_keeps_only_the_tabs_not_built_today_in_berlin(tmp_path):
+    from datetime import datetime, timezone
+    _data(tmp_path, "hoy", "2026-12-10T03:44:00Z")
+    _data(tmp_path, "adtech", "2026-12-09T20:03:25Z")
+    now = datetime(2026, 12, 10, 4, 37, tzinfo=timezone.utc)
+    assert stale_today(["hoy", "adtech"], tmp_path, now) == ["adtech"]
+
+
+def test_berlin_midnight_decides_what_counts_as_today(tmp_path):
+    from datetime import datetime, timezone
+    now = datetime(2026, 12, 10, 4, 37, tzinfo=timezone.utc)
+    _data(tmp_path, "hoy", "2026-12-09T23:30:00Z")  # 00:30 on 10 Dec in Berlin
+    assert stale_today(["hoy"], tmp_path, now) == []
+    _data(tmp_path, "hoy", "2026-12-09T22:30:00Z")  # 23:30 on 9 Dec in Berlin
+    assert stale_today(["hoy"], tmp_path, now) == ["hoy"]
+
+
+def test_summer_time_moves_berlin_midnight(tmp_path):
+    from datetime import datetime, timezone
+    now = datetime(2026, 7, 10, 3, 41, tzinfo=timezone.utc)  # 05:41 in Berlin (UTC+2)
+    _data(tmp_path, "hoy", "2026-07-09T22:30:00Z")  # 00:30 on 10 July in Berlin
+    assert stale_today(["hoy"], tmp_path, now) == []
+
+
+def test_missing_or_unreadable_data_counts_as_not_built(tmp_path):
+    from datetime import datetime, timezone
+    (tmp_path / "data").mkdir()
+    (tmp_path / "data" / "hoy.json").write_text("{", encoding="utf-8")
+    now = datetime(2026, 12, 10, 4, 37, tzinfo=timezone.utc)
+    assert stale_today(["hoy", "adtech"], tmp_path, now) == ["hoy", "adtech"]
+
+
+def test_cli_only_stale_leaves_out_tabs_already_built_today(tmp_path, capsys):
+    from datetime import datetime, timezone
+    root = write_root(tmp_path, [tab("adtech", kind="news", order=1), tab("sdks", kind="news", order=2)],
+                      modules=["adtech", "sdks"])
+    _data(root, "adtech", datetime.now(timezone.utc).isoformat())
+    _data(root, "sdks", "2020-01-01T05:00:00Z")
+    assert main(["build-list", "--for", "daily", "--only-stale", "--root", str(root)]) == 0
+    assert json.loads(capsys.readouterr().out) == ["sdks"]

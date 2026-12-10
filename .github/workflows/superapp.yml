@@ -12,7 +12,14 @@ name: superapp
 
 on:
   schedule:
+    # GitHub se salta o retrasa a veces una pasada programada (se saltó la primera, el 10 dic 2026), así que la
+    # mañana tiene cuatro intentos. Solo construye el primero que llega: los siguientes ven que los datos ya son
+    # de hoy (hora de Berlín) y no hacen nada. Si una pestaña falló, el siguiente intento la repite.
+    # Horas en UTC: en Berlín 04:41, 05:37, 06:23 y 07:13 en invierno (una hora más en verano).
+    - cron: "41 3 * * *"
     - cron: "37 4 * * *"
+    - cron: "23 5 * * *"
+    - cron: "13 6 * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -47,11 +54,22 @@ jobs:
         env:
           EVENT: ${{ github.event_name }}
         # La pasada diaria deja fuera las pestañas semanales (Radio) salvo los lunes o si su última
-        # comprobación tiene más de 6 días. "Run workflow" y los PR generan todas.
+        # comprobación tiene más de 6 días, y solo genera lo que aún no es de hoy (--only-stale).
+        # "Run workflow" y los PR generan todas.
         run: |
           WHEN=all
-          if [ "$EVENT" = "schedule" ] && [ "$(date -u +%u)" != "1" ]; then WHEN=daily; fi
-          echo "tabs=$(python -m pipeline.registry build-list --for "$WHEN")" >> "$GITHUB_OUTPUT"
+          ONLY_STALE=""
+          if [ "$EVENT" = "schedule" ]; then
+            ONLY_STALE="--only-stale"
+            if [ "$(date -u +%u)" != "1" ]; then WHEN=daily; fi
+          fi
+          TABS=$(python -m pipeline.registry build-list --for "$WHEN" $ONLY_STALE)
+          echo "tabs=$TABS" >> "$GITHUB_OUTPUT"
+          if [ "$TABS" = "[]" ]; then
+            echo "Los datos de hoy ya estaban: este intento no hace nada." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "Pestañas a generar: $TABS" >> "$GITHUB_STEP_SUMMARY"
+          fi
 
   tab:
     name: pestaña ${{ matrix.tab }}
@@ -85,7 +103,7 @@ jobs:
     name: guardar datos
     needs: [tests, tab]
     # !cancelled(): runs even if one tab failed (the others still get saved), but not if the run was cancelled
-    if: "!cancelled() && needs.tests.result == 'success' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')"
+    if: "!cancelled() && needs.tests.result == 'success' && needs.tests.outputs.tabs != '[]' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')"
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:

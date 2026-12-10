@@ -12,6 +12,12 @@ Kinds:
 
 A tab may say "refresh": "weekly": the daily job then builds it on Mondays, on "Run workflow", and on any day its
 last check is more than WEEKLY_MAX_AGE old (GitHub sometimes skips a scheduled run).
+
+GitHub skipped the very first scheduled run (10 Dec 2026), so the morning has several scheduled tries. Each try
+asks for --only-stale: the tabs whose data is not from today yet (Berlin date). The first try that runs builds
+them; the later ones find nothing left and do nothing. A tab that failed is retried by the next try.
+
+    python -m pipeline.registry build-list --for daily --only-stale
 """
 from __future__ import annotations
 
@@ -22,6 +28,7 @@ import sys
 from collections import Counter
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 from .news import load_module_config
 
@@ -31,6 +38,7 @@ WEEKLY_MAX_AGE = timedelta(days=6)
 PUBLISHED_KINDS = {"news", "data"}
 REQUIRED = ("id", "name", "icon", "order", "visibility", "kind")
 ID_PATTERN = re.compile(r"^[a-z0-9][a-z0-9-]*$")
+BERLIN = ZoneInfo("Europe/Berlin")
 
 
 def load_tabs(path: Path) -> list[dict]:
@@ -101,16 +109,36 @@ def validate(tabs: list[dict], root: Path) -> list[str]:
     return errors
 
 
+def _last_checked(root: Path, tab_id: str) -> datetime:
+    """When data/<tab>.json was last checked. Raises if it is missing or unreadable."""
+    doc = json.loads((Path(root) / "data" / f"{tab_id}.json").read_text(encoding="utf-8"))
+    checked = datetime.fromisoformat(str(doc.get("checked") or doc.get("generated")).replace("Z", "+00:00"))
+    return checked if checked.tzinfo else checked.replace(tzinfo=timezone.utc)
+
+
 def _weekly_due(root: Path | None, tab_id: str, now: datetime | None) -> bool:
     """A weekly tab is due when its data is missing, unreadable or last checked more than WEEKLY_MAX_AGE ago."""
     if root is None:
         return False
     try:
-        doc = json.loads((Path(root) / "data" / f"{tab_id}.json").read_text(encoding="utf-8"))
-        checked = datetime.fromisoformat(str(doc.get("checked") or doc.get("generated")).replace("Z", "+00:00"))
+        checked = _last_checked(root, tab_id)
     except (OSError, ValueError, TypeError, AttributeError):
         return True
     return (now or datetime.now(timezone.utc)) - checked > WEEKLY_MAX_AGE
+
+
+def stale_today(tab_ids: list[str], root: Path, now: datetime | None = None) -> list[str]:
+    """The tabs whose data was not built today, by the calendar in Berlin. Missing or unreadable data counts as not built."""
+    today = (now or datetime.now(timezone.utc)).astimezone(BERLIN).date()
+    stale = []
+    for tab_id in tab_ids:
+        try:
+            if _last_checked(root, tab_id).astimezone(BERLIN).date() == today:
+                continue
+        except (OSError, ValueError, TypeError, AttributeError):
+            pass
+        stale.append(tab_id)
+    return stale
 
 
 def build_list(tabs: list[dict], when: str = "all", root: Path | None = None, now: datetime | None = None) -> list[str]:
@@ -126,6 +154,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--root", default=".")
     parser.add_argument("--for", dest="when", choices=["all", "daily"], default="all",
                         help="daily: sin las pestañas semanales")
+    parser.add_argument("--only-stale", action="store_true",
+                        help="solo las pestañas cuyos datos aún no son de hoy (hora de Berlín)")
     args = parser.parse_args(argv)
     root = Path(args.root)
     tabs = load_tabs(root / "tabs.json")
@@ -140,7 +170,8 @@ def main(argv: list[str] | None = None) -> int:
     if errors:
         print("\n".join(errors), file=sys.stderr)
         return 1
-    print(json.dumps(build_list(tabs, args.when, root=root)))
+    ids = build_list(tabs, args.when, root=root)
+    print(json.dumps(stale_today(ids, root) if args.only_stale else ids))
     return 0
 
 
