@@ -1,0 +1,27 @@
+# Juegos > Xbox: Xbox Wire, Pure Xbox, Windows Central y, de los medios generales, solo lo de Xbox.
+# Fuentes comprobadas el 11 de diciembre de 2026 (ver docs/FUENTES.md).
+# Para añadir una fuente, copia un bloque de "sources" y cambia id, name, url y home.
+# weight: importancia de 0 a 1. filter: true = solo entran sus titulares con alguna palabra de filter_keywords.
+
+id: xbox
+title: Xbox
+description: Xbox, Game Pass y lanzamientos de Microsoft
+
+max_items: 10
+highlights: 3
+max_age_hours: 36
+fallback_age_hours: 168
+half_life_hours: 12
+
+max_per_source: 3
+boost_keywords: [game pass, lanzamiento, xbox showcase, análisis, review, tráiler, trailer, oferta, gratis]
+filter_keywords: [xbox, game pass, microsoft gaming, bethesda, activision, blizzard]
+
+sources:
+  - {id: xboxwire, name: Xbox Wire, url: "https://news.xbox.com/en-us/feed/", home: "https://news.xbox.com/en-us/", weight: 1.0}
+  - {id: purexbox, name: Pure Xbox, url: "https://www.purexbox.com/feeds/latest", home: "https://www.purexbox.com/", weight: 0.9}
+  - {id: windowscentral, name: Windows Central, url: "https://www.windowscentral.com/feeds/tag/xbox", home: "https://www.windowscentral.com/", weight: 0.7}
+  - {id: xboxera, name: XboxEra, url: "https://www.xboxera.com/feed/", home: "https://www.xboxera.com/", weight: 0.6}
+  - {id: vandal, name: Vandal, url: "https://vandal.elespanol.com/xml.cgi", home: "https://vandal.elespanol.com/", weight: 0.7, filter: true}
+  - {id: 3djuegos, name: 3DJuegos, url: "https://www.3djuegos.com/feedburner.xml", home: "https://www.3djuegos.com/", weight: 0.7, filter: true}
+  - {id: eurogamer-es, name: Eurogamer.es, url: "https://www.eurogamer.es/feed", home: "https://www.eurogamer.es/", weight: 0.7, filter: true}

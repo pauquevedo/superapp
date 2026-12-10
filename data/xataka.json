@@ -1,0 +1,134 @@
+{
+ "schema_version": "1.0",
+ "tab": "xataka",
+ "title": "Xataka",
+ "description": "Xataka y VidaExtra, su web de videojuegos",
+ "generated": "2026-12-10T23:32:32Z",
+ "checked": "2026-12-10T23:32:32Z",
+ "status": "ok",
+ "sources": [
+  {
+   "id": "xataka",
+   "name": "Xataka",
+   "home": "https://www.xataka.com/",
+   "status": "ok",
+   "items": 30,
+   "newest": "2026-12-10T21:01:20Z",
+   "error": null
+  },
+  {
+   "id": "vidaextra",
+   "name": "VidaExtra",
+   "home": "https://www.vidaextra.com/",
+   "status": "ok",
+   "items": 20,
+   "newest": "2026-12-10T19:31:24Z",
+   "error": null
+  }
+ ],
+ "highlights": [
+  {
+   "id": "55164157ade4",
+   "title": "Linus Torvalds llevaba años sufriendo cortes en el WiFi de su portátil. Lo ha arreglado tocando una línea de código",
+   "url": "https://www.xataka.com/aplicaciones/linus-torvalds-llevaba-anos-sufriendo-cortes-wifi-su-portatil-ha-arreglado-tocando-linea-codigo",
+   "source": "Xataka",
+   "source_id": "xataka",
+   "published": "2026-12-10T21:01:20Z",
+   "also": [],
+   "image": "https://i.blogs.es/5f7ede/linux-torvalds/1024_2000.jpeg"
+  },
+  {
+   "id": "07b900365e80",
+   "title": "The Game Awards 2026: todos los juegos confirmados (y los filtrados) para la gala de Geoff Keighley",
+   "url": "https://www.vidaextra.com/eventos/the-game-awards-2026-todos-juegos-confirmados-filtrados-para-gala-geoff-keighley",
+   "source": "VidaExtra",
+   "source_id": "vidaextra",
+   "published": "2026-12-10T16:31:26Z",
+   "also": [],
+   "image": "https://i.blogs.es/c148b7/tga_key_art_side/1024_2000.jpeg"
+  },
+  {
+   "id": "6bedd0e14f99",
+   "title": "Una gran empresa de software ha dejado de admitir nuevos alumnos de programación: ahora quiere enseñar a diseñar chips",
+   "url": "https://www.xataka.com/empresas-y-economia/gran-empresa-software-ha-dejado-admitir-nuevos-alumnos-programacion-ahora-quiere-ensenar-a-disenar-chips",
+   "source": "Xataka",
+   "source_id": "xataka",
+   "published": "2026-12-10T20:01:23Z",
+   "also": [],
+   "image": "https://i.blogs.es/7906e2/diseno-chips-1/1024_2000.jpeg"
+  }
+ ],
+ "items": [
+  {
+   "id": "c48646e8ae0c",
+   "title": "Path of Exile 2: hora de lanzamiento, mantenimiento, cuánto ocupará y las novedades de la versión 1.0",
+   "url": "https://www.vidaextra.com/rpg/path-of-exile-2-hora-lanzamiento-mantenimiento-cuanto-ocupara-novedades-version-1-0",
+   "source": "VidaExtra",
+   "source_id": "vidaextra",
+   "published": "2026-12-10T19:31:24Z",
+   "also": [],
+   "image": "https://i.blogs.es/fad81d/path-of-exile-2/1024_2000.jpeg"
+  },
+  {
+   "id": "d927d5930c69",
+   "title": "El año de Messi fuera de los campos de fútbol es para enmarcar: primero Spider-Man y ahora Harry Potter",
+   "url": "https://www.vidaextra.com/series/ano-messi-fuera-campos-futbol-para-enmarcar-primero-spider-man-ahora-harry-potter",
+   "source": "VidaExtra",
+   "source_id": "vidaextra",
+   "published": "2026-12-10T19:01:23Z",
+   "also": [],
+   "image": "https://i.blogs.es/ad8f2e/messi/1024_2000.jpeg"
+  },
+  {
+   "id": "48f95acb1bcd",
+   "title": "La saga BioShock se renueva al completo y gratis en todas las plataformas con sus Legacy Edition: aquí tienes todas las mejoras",
+   "url": "https://www.vidaextra.com/fps/saga-bioshock-se-renueva-al-completo-gratis-todas-plataformas-sus-legacy-edition-aqui-tienes-todas-mejoras",
+   "source": "VidaExtra",
+   "source_id": "vidaextra",
+   "published": "2026-12-10T18:58:32Z",
+   "also": [],
+   "image": "https://i.blogs.es/9add17/bioshock/1024_2000.jpeg"
+  },
+  {
+   "id": "80725fb8ab86",
+   "title": "España recortó las ayudas a las renovables hace una década y ahora tres empresas le persiguen para cobrar 49 millones",
+   "url": "https://www.xataka.com/energia/espana-recorto-ayudas-a-renovables-hace-decada-ahora-tres-empresas-persiguen-estados-unidos-para-cobrar-49-millones",
+   "source": "Xataka",
+   "source_id": "xataka",
+   "published": "2026-12-10T18:45:25Z",
+   "also": [],
+   "image": "https://i.blogs.es/046091/tim-mossholder-3xl3li5gjqg-unsplash/1024_2000.jpeg"
+  },
+  {
+   "id": "efec66bb624e",
+   "title": "Este jugador posee el mismo juego de Xbox 418 veces, y ni siquiera es que sea realmente bueno",
+   "url": "https://www.vidaextra.com/aventura-plataformas/este-jugador-posee-juego-xbox-418-veces-siquiera-que-sea-realmente-bueno",
+   "source": "VidaExtra",
+   "source_id": "vidaextra",
+   "published": "2026-12-10T15:19:47Z",
+   "also": [],
+   "image": "https://i.blogs.es/b460bc/kinect-adventures-xbox/1024_2000.jpeg"
+  },
+  {
+   "id": "13f90fb86dda",
+   "title": "PlayStation Pulse, análisis: Sony saca nota con unos planares de audio 3D sin disparar el precio",
+   "url": "https://www.xataka.com/auriculares/playstation-pulse-analisis-sony-saca-nota-unos-planares-audio-3d-conexion-inmediata-ps5-pc-ps-portal-99-99-euros",
+   "source": "Xataka",
+   "source_id": "xataka",
+   "published": "2026-12-10T15:01:23Z",
+   "also": [],
+   "image": "https://i.blogs.es/5b91bf/img_1405/1024_2000.jpeg"
+  },
+  {
+   "id": "f5ca61a174e9",
+   "title": "Que el juego más vendido de Steam te anime a emborrachar una súcubo no es lo único que me ha hecho arquear la ceja",
+   "url": "https://www.vidaextra.com/casual-games/que-juego-vendido-steam-te-anime-a-emborrachar-sucubo-no-unico-que-me-ha-hecho-arquear-ceja",
+   "source": "VidaExtra",
+   "source_id": "vidaextra",
+   "published": "2026-12-10T12:20:22Z",
+   "also": [],
+   "image": "https://i.blogs.es/a5865d/drunken_goddess_sales_12_09_26_top_768x432_out/1024_2000.jpeg"
+  }
+ ],
+ "summary": null
+}

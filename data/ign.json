@@ -1,0 +1,134 @@
+{
+ "schema_version": "1.0",
+ "tab": "ign",
+ "title": "IGN",
+ "description": "IGN España e IGN",
+ "generated": "2026-12-10T23:32:33Z",
+ "checked": "2026-12-10T23:32:33Z",
+ "status": "ok",
+ "sources": [
+  {
+   "id": "ign-es",
+   "name": "IGN España",
+   "home": "https://es.ign.com/",
+   "status": "ok",
+   "items": 40,
+   "newest": "2026-12-10T21:57:45Z",
+   "error": null
+  },
+  {
+   "id": "ign",
+   "name": "IGN",
+   "home": "https://www.ign.com/",
+   "status": "ok",
+   "items": 20,
+   "newest": "2026-12-10T22:22:46Z",
+   "error": null
+  }
+ ],
+ "highlights": [
+  {
+   "id": "e84bc98436da",
+   "title": "El nuevo tráiler de El caballero de los Siete Reinos presenta a un personaje clave de las novelas y confirma fecha para la temporada 2",
+   "url": "https://es.ign.com/juego-de-tronos/236408/el-nuevo-trailer-de-el-caballero-de-los-siete-reinos-presenta-a-un-personaje-clave-de-las-novelas-y",
+   "source": "IGN España",
+   "source_id": "ign-es",
+   "published": "2026-12-10T20:02:41Z",
+   "also": [],
+   "image": "https://sm.ign.com/ign_es/news/d/debut-trai/debut-trailer-for-a-knight-of-the-seven-kingdoms-season-2-gi_dfcs.jpg"
+  },
+  {
+   "id": "338b8de06ecd",
+   "title": "PlayStation, Xbox y Nintendo tienen algo en común que muchos jugadores parecen empeñados en ignorar",
+   "url": "https://es.ign.com/videojuegos/236357/playstation-xbox-y-nintendo-tienen-algo-en-comun-que-muchos-jugadores-parecen-empenados-en-ignorar",
+   "source": "IGN España",
+   "source_id": "ign-es",
+   "published": "2026-12-10T21:57:45Z",
+   "also": [],
+   "image": "https://sm.ign.com/ign_es/screenshot/default/kirby-and-the-world-beyond_hp5p.jpg"
+  },
+  {
+   "id": "91f9677721ea",
+   "title": "A Knight of the Seven Kingdoms: What We Know So Far About Season 2",
+   "url": "https://www.ign.com/articles/a-knight-of-the-seven-kingdoms-what-we-know-so-far-about-season-2",
+   "source": "IGN",
+   "source_id": "ign",
+   "published": "2026-12-10T19:40:00Z",
+   "also": [],
+   "image": "https://assets-prd.ignimgs.com/2026/12/10/akotsk-s2-teaser-keyart-1280-1796931370882.jpg"
+  }
+ ],
+ "items": [
+  {
+   "id": "11c05ba8b2db",
+   "title": "The Debut Review",
+   "url": "https://www.ign.com/articles/the-debut-review",
+   "source": "IGN",
+   "source_id": "ign",
+   "published": "2026-12-10T21:02:33Z",
+   "also": [],
+   "image": "https://assets-prd.ignimgs.com/2026/12/10/thedebut-still02r-1796930498074.jpg"
+  },
+  {
+   "id": "86f4940f4d64",
+   "title": "Este juego de Nintendo Switch dejó bien claro el enorme —y desaprovechado— potencial del personaje",
+   "url": "https://es.ign.com/compras/236412/este-juego-de-nintendo-switch-dejo-bien-claro-el-enorme-y-desaprovechado-potencial-del-personaje",
+   "source": "IGN España",
+   "source_id": "ign-es",
+   "published": "2026-12-10T20:57:54Z",
+   "also": [],
+   "image": "https://sm.ign.com/ign_es/screenshot/default/princess-peach-showtime-de-nintendo-switch_rmc6.jpg"
+  },
+  {
+   "id": "99cf794839e7",
+   "title": "El live-action de Cómo entrenar a tu dragón 2 presenta su primer tráiler, y decir que luce espectacular es quedarse corto",
+   "url": "https://es.ign.com/how-to-train-your-dragon-2-live-action/236410/el-live-action-de-como-entrenar-a-tu-dragon-2-presenta-su-primer-trailer-y-decir-que-luce-espectacul",
+   "source": "IGN España",
+   "source_id": "ign-es",
+   "published": "2026-12-10T20:16:14Z",
+   "also": [],
+   "image": "https://sm.ign.com/ign_es/news/l/live-actio/live-action-how-to-train-your-dragon-2-movie-gets-first-trai_2zg5.jpg"
+  },
+  {
+   "id": "10b79f6c2de4",
+   "title": "Xbox and Marvel Reveal the Doombox Series X and Controller - Screenshots",
+   "url": "https://es.ign.com/avengers-the-kang-dynasty/236406/xbox-and-marvel-reveal-the-doombox-series-x-and-controller-screenshots",
+   "source": "IGN España",
+   "source_id": "ign-es",
+   "published": "2026-12-10T19:09:21Z",
+   "also": [],
+   "image": "https://sm.ign.com/ign_es/gallery/x/xbox-and-m/xbox-and-marvel-reveal-the-doombox-series-x-and-controller-s_fpa5.jpg"
+  },
+  {
+   "id": "be991dd6e6af",
+   "title": "Microsoft presenta una bonita Xbox Series X de Vengadores: Doomsday, aunque no todos podrán tenerla",
+   "url": "https://es.ign.com/avengers-the-kang-dynasty/236405/microsoft-presenta-una-bonita-xbox-series-x-de-vengadores-doomsday-aunque-no-todos-podran-tenerla",
+   "source": "IGN España",
+   "source_id": "ign-es",
+   "published": "2026-12-10T19:09:21Z",
+   "also": [],
+   "image": "https://sm.ign.com/ign_es/news/x/xbox-partn/xbox-partners-with-avengers-doomsday-for-doombox-series-x-an_bp8t.jpg"
+  },
+  {
+   "id": "0dc646634b6b",
+   "title": "Humble’s Award Nomination Bundle Includes Citizen Sleeper, Disco Elysium, and 6 More Games for $15",
+   "url": "https://www.ign.com/articles/humble-bundle-award-nomination-bundle-2026",
+   "source": "IGN",
+   "source_id": "ign",
+   "published": "2026-12-10T19:04:20Z",
+   "also": [],
+   "image": "https://assets1.ignimgs.com/2021/02/09/disco-elysium-final-cut-1612872686961.jpg"
+  },
+  {
+   "id": "3bf15973fd11",
+   "title": "Una de las obras ciberpunk más influyentes tendrá una adaptación, y su nuevo tráiler esconde una IP que está despertando la curiosidad de los fans",
+   "url": "https://es.ign.com/ciencia-ficcion/236400/una-de-las-obras-ciberpunk-mas-influyentes-tendra-una-adaptacion-y-su-nuevo-trailer-esconde-una-ip-q",
+   "source": "IGN España",
+   "source_id": "ign-es",
+   "published": "2026-12-10T17:58:50Z",
+   "also": [],
+   "image": "https://sm.ign.com/ign_es/screenshot/default/neuromante-obra-ciberpunk_gr43.jpg"
+  }
+ ],
+ "summary": null
+}

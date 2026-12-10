@@ -5,6 +5,7 @@
   {"id": "radio", "name": "Radio", "color": "#3A3732", "color_dark": "#8C857A"},
   {"id": "finanzas", "name": "Finanzas", "color": "#9A6B0C", "color_dark": "#E0B04A"},
   {"id": "noticias", "name": "Noticias", "color": "#2E7D5B", "color_dark": "#5FB08B"},
+  {"id": "juegos", "name": "Juegos", "color": "#6B4FA0", "color_dark": "#A58BD6"},
   {"id": "trabajo", "name": "Trabajo", "color": "#B9531F", "color_dark": "#EE8B57"},
   {"id": "personal", "name": "Personal", "color": "#A8322D", "color_dark": "#D86660"}
  ],
@@ -14,7 +15,6 @@
   {"id": "finanzas", "group": "finanzas", "name": "Finanzas", "title": "Finanzas: radar del ciclo de la IA", "icon": "📈", "order": 3, "visibility": "public", "kind": "external", "url": "https://pauquevedo.github.io/cfo-app-html5/", "embed_url": "https://pauquevedo.github.io/cfo-app-html5/"},
   {"id": "politica-es", "group": "noticias", "name": "Política ES", "title": "Política de España", "icon": "🏛", "order": 4, "visibility": "public", "kind": "news"},
   {"id": "politica-de", "group": "noticias", "name": "Política DE", "title": "Política de Alemania", "icon": "🏛", "order": 5, "visibility": "public", "kind": "news"},
-  {"id": "juegos", "group": "noticias", "name": "Juegos", "title": "Juegos", "icon": "🎮", "order": 6, "visibility": "public", "kind": "news"},
   {"id": "deporte", "group": "noticias", "name": "Deporte", "title": "Deporte", "icon": "⚽", "order": 7, "visibility": "public", "kind": "news"},
   {"id": "cerca", "group": "personal", "name": "Cerca de mí", "title": "Cerca de mí: Berlín y Potsdam", "icon": "📍", "order": 8, "visibility": "public", "kind": "news"},
   {"id": "madrid", "group": "noticias", "name": "Madrid", "title": "Noticias de Madrid", "icon": "🐻", "order": 10, "visibility": "public", "kind": "news"},
@@ -25,6 +25,12 @@
   {"id": "entravision", "group": "trabajo", "name": "Entravision", "title": "Entravision", "icon": "📺", "order": 15, "visibility": "public", "kind": "news"},
   {"id": "moloco", "group": "trabajo", "name": "Moloco", "title": "Moloco", "icon": "🎯", "order": 16, "visibility": "public", "kind": "news"},
   {"id": "applovin", "group": "trabajo", "name": "AppLovin", "title": "AppLovin", "icon": "📈", "order": 17, "visibility": "public", "kind": "news"},
-  {"id": "costes", "group": "finanzas", "name": "Costes", "title": "Cost Monitor: costes de IA", "icon": "💶", "order": 18, "visibility": "private", "kind": "external", "url": "https://claude.ai/artifact/8yBPgzGQmLyz81c3vWuL5U", "note": "Gasto mensual, previsión y alertas, proveedores y créditos, y uso de Claude por modelo.", "link_label": "Abrir Cost Monitor", "link_hint": "Se abre en Claude con tu sesión. Solo tú puedes verlo."}
+  {"id": "costes", "group": "finanzas", "name": "Costes", "title": "Cost Monitor: costes de IA", "icon": "💶", "order": 18, "visibility": "private", "kind": "external", "url": "https://claude.ai/artifact/8yBPgzGQmLyz81c3vWuL5U", "note": "Gasto mensual, previsión y alertas, proveedores y créditos, y uso de Claude por modelo.", "link_label": "Abrir Cost Monitor", "link_hint": "Se abre en Claude con tu sesión. Solo tú puedes verlo."},
+  {"id": "xataka", "group": "juegos", "name": "Xataka", "title": "Juegos: Xataka", "icon": "🎮", "order": 19, "visibility": "public", "kind": "news"},
+  {"id": "ign", "group": "juegos", "name": "IGN", "title": "Juegos: IGN", "icon": "🎬", "order": 20, "visibility": "public", "kind": "news"},
+  {"id": "nintendo", "group": "juegos", "name": "Nintendo", "title": "Juegos: Nintendo", "icon": "🍄", "order": 21, "visibility": "public", "kind": "news"},
+  {"id": "pc", "group": "juegos", "name": "PC", "title": "Juegos: PC", "icon": "🖥", "order": 22, "visibility": "public", "kind": "news"},
+  {"id": "playstation", "group": "juegos", "name": "PlayStation", "title": "Juegos: PlayStation", "icon": "🎮", "order": 23, "visibility": "public", "kind": "news"},
+  {"id": "xbox", "group": "juegos", "name": "Xbox", "title": "Juegos: Xbox", "icon": "🟢", "order": 24, "visibility": "public", "kind": "news"}
  ]
 }

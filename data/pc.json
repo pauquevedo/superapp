@@ -1,0 +1,181 @@
+{
+ "schema_version": "1.0",
+ "tab": "pc",
+ "title": "PC",
+ "description": "Juegos de PC, Steam y Steam Deck",
+ "generated": "2026-12-10T23:32:35Z",
+ "checked": "2026-12-10T23:32:35Z",
+ "status": "ok",
+ "sources": [
+  {
+   "id": "pcgamer",
+   "name": "PC Gamer",
+   "home": "https://www.pcgamer.com/",
+   "status": "ok",
+   "items": 50,
+   "newest": "2026-12-10T23:11:34Z",
+   "error": null
+  },
+  {
+   "id": "rps",
+   "name": "Rock Paper Shotgun",
+   "home": "https://www.rockpapershotgun.com/",
+   "status": "ok",
+   "items": 100,
+   "newest": "2026-12-10T18:08:40Z",
+   "error": null
+  },
+  {
+   "id": "pcgamesn",
+   "name": "PCGamesN",
+   "home": "https://www.pcgamesn.com/",
+   "status": "ok",
+   "items": 75,
+   "newest": "2026-12-10T16:35:51Z",
+   "error": null
+  },
+  {
+   "id": "steam",
+   "name": "Steam",
+   "home": "https://store.steampowered.com/news/",
+   "status": "ok",
+   "items": 10,
+   "newest": "2026-12-10T23:26:00Z",
+   "error": null
+  },
+  {
+   "id": "vandal",
+   "name": "Vandal",
+   "home": "https://vandal.elespanol.com/",
+   "status": "ok",
+   "items": 30,
+   "newest": "2026-12-10T22:56:56Z",
+   "error": null
+  },
+  {
+   "id": "3djuegos",
+   "name": "3DJuegos",
+   "home": "https://www.3djuegos.com/",
+   "status": "ok",
+   "items": 27,
+   "newest": "2026-12-10T21:03:09Z",
+   "error": null
+  },
+  {
+   "id": "eurogamer-es",
+   "name": "Eurogamer.es",
+   "home": "https://www.eurogamer.es/",
+   "status": "ok",
+   "items": 100,
+   "newest": "2026-12-10T19:12:10Z",
+   "error": null
+  }
+ ],
+ "highlights": [
+  {
+   "id": "c233e30697cf",
+   "title": "Get the world's first 'quadruple-A' game for free in the Epic Games Store's 2026 Holiday Sale",
+   "url": "https://www.pcgamer.com/games/get-the-worlds-first-quadruple-a-game-for-free-in-the-epic-games-stores-2026-holiday-sale/",
+   "source": "PC Gamer",
+   "source_id": "pcgamer",
+   "published": "2026-12-10T21:26:28Z",
+   "also": [],
+   "image": "https://cdn.mos.cms.futurecdn.net/ZW7gKTc94wRkih5rr6vfK6-1920-80.png"
+  },
+  {
+   "id": "8d0189d9ed90",
+   "title": "Blizzard admits the new WoW: Forever raid is \"a bit harder than we expected\"",
+   "url": "https://store.steampowered.com/news/group/38509069/view/692028372031636372",
+   "source": "Steam",
+   "source_id": "steam",
+   "published": "2026-12-10T23:06:59Z",
+   "also": [],
+   "image": "https://cdn.mos.cms.futurecdn.net/QFMjmt3ySrLBwcJD3PvKq8-1920-80.jpg"
+  },
+  {
+   "id": "61d4e605fd25",
+   "title": "New Control Resonant demo lets you try the action-RPG's most sublimely surreal level, as its latest update adds new items and photo mode",
+   "url": "https://www.rockpapershotgun.com/new-control-resonant-demo-lets-you-try-the-action-rpgs-most-sublimely-surreal-level-as-its-latest-update-adds-new-items-and-photo-mode",
+   "source": "Rock Paper Shotgun",
+   "source_id": "rps",
+   "published": "2026-12-10T15:18:20Z",
+   "also": [],
+   "image": "https://assetsio.gnwcdn.com/Control-Resonant-patterned-outfit.png?width=690&quality=85&format=jpg&auto=webp"
+  }
+ ],
+ "items": [
+  {
+   "id": "f70fb3c9e365",
+   "title": "The Bioshock Remasters are now Bioshock Legacy Editions, updated with 'Lore-expanding Newspaper and Journal collectibles' and some quality-of-life tweaks",
+   "url": "https://www.pcgamer.com/games/fps/the-bioshock-remasters-are-now-bioshock-legacy-editions-updated-with-lore-expanding-newspaper-and-journal-collectibles-and-some-quality-of-life-tweaks/",
+   "source": "PC Gamer",
+   "source_id": "pcgamer",
+   "published": "2026-12-10T23:11:34Z",
+   "also": [
+    "Steam"
+   ],
+   "image": "https://cdn.mos.cms.futurecdn.net/BcwyFmKigZkQzv2yXvXxPS-1920-80.jpg"
+  },
+  {
+   "id": "0283c7686308",
+   "title": "As we await BioShock 4, original trilogy gets a Legacy Collection with \"lore-expanding collectibles\"",
+   "url": "https://store.steampowered.com/news/group/38509069/view/692028372031636374",
+   "source": "Steam",
+   "source_id": "steam",
+   "published": "2026-12-10T23:06:59Z",
+   "also": [],
+   "image": "https://cdn.mos.cms.futurecdn.net/iG4s6mxGqxS8SWYUFD2oyd-1920-80.jpg"
+  },
+  {
+   "id": "81623105d2fc",
+   "title": "CloverPit VR Brings Never-Ending Debt Horror To Quest & PC VR In Early 2027",
+   "url": "https://store.steampowered.com/news/group/25080149/view/681895385810076201",
+   "source": "Steam",
+   "source_id": "steam",
+   "published": "2026-12-10T22:17:26Z",
+   "also": [],
+   "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/CloverPit_VR_MainCapsule_v2.webp"
+  },
+  {
+   "id": "3319c56769ef",
+   "title": "Rizz Dungeon: Skeleton Key to My Heart's name still makes my millenial heart cringe, but with its release date now in sight I'm still looking forward to it",
+   "url": "https://www.rockpapershotgun.com/rizz-dungeon-skeleton-key-to-my-hearts-name-still-makes-my-millenial-heart-cringe-but-with-its-release-date-now-in-sight-im-still-looking-forward-to-it",
+   "source": "Rock Paper Shotgun",
+   "source_id": "rps",
+   "published": "2026-12-10T18:08:40Z",
+   "also": [],
+   "image": "https://assetsio.gnwcdn.com/rizz-dungeon-release-date.jpg?width=690&quality=85&format=jpg&auto=webp"
+  },
+  {
+   "id": "9f23d999a267",
+   "title": "Control Resonant gets a free demo on Steam, plus a major update that adds photo mode and 'Story mode' difficulty",
+   "url": "https://www.pcgamer.com/games/action/control-resonant-gets-a-free-demo-on-steam-plus-a-major-update-that-adds-photo-mode-and-story-mode-difficulty/",
+   "source": "PC Gamer",
+   "source_id": "pcgamer",
+   "published": "2026-12-10T17:31:50Z",
+   "also": [],
+   "image": "https://cdn.mos.cms.futurecdn.net/CXGp73XHJmyU6RY9MzfGzM-1920-80.jpg"
+  },
+  {
+   "id": "e11c460f2d7f",
+   "title": "Skull and Bones is this week's Epic Games Store free game",
+   "url": "https://www.pcgamesn.com/skull-bones/free-epic-games",
+   "source": "PCGamesN",
+   "source_id": "pcgamesn",
+   "published": "2026-12-10T16:35:51Z",
+   "also": [],
+   "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/skull-and-bones-free-epic-games-store-deluxe-edition.jpg"
+  },
+  {
+   "id": "a3976d0bf313",
+   "title": "You only live once in 007 First Light's free new DLC, cos it adds campaign permadeath alongside a roguelite challenge mode and weakness-detecting techno goggles",
+   "url": "https://www.rockpapershotgun.com/you-only-live-once-in-007-first-lights-free-new-dlc-cos-it-adds-campaign-permadeath-alongside-a-roguelite-challenge-mode-and-weakness-detecting-techno-goggles",
+   "source": "Rock Paper Shotgun",
+   "source_id": "rps",
+   "published": "2026-12-10T14:30:00Z",
+   "also": [],
+   "image": "https://assetsio.gnwcdn.com/007-first-light-you-only-live-once-free-dlc-01.jpg?width=690&quality=85&format=jpg&auto=webp"
+  }
+ ],
+ "summary": null
+}

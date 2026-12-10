@@ -1,0 +1,179 @@
+{
+ "schema_version": "1.0",
+ "tab": "xbox",
+ "title": "Xbox",
+ "description": "Xbox, Game Pass y lanzamientos de Microsoft",
+ "generated": "2026-12-10T23:32:37Z",
+ "checked": "2026-12-10T23:32:37Z",
+ "status": "ok",
+ "sources": [
+  {
+   "id": "xboxwire",
+   "name": "Xbox Wire",
+   "home": "https://news.xbox.com/en-us/",
+   "status": "ok",
+   "items": 10,
+   "newest": "2026-12-10T21:30:00Z",
+   "error": null
+  },
+  {
+   "id": "purexbox",
+   "name": "Pure Xbox",
+   "home": "https://www.purexbox.com/",
+   "status": "ok",
+   "items": 25,
+   "newest": "2026-12-10T22:30:00Z",
+   "error": null
+  },
+  {
+   "id": "windowscentral",
+   "name": "Windows Central",
+   "home": "https://www.windowscentral.com/",
+   "status": "ok",
+   "items": 50,
+   "newest": "2026-12-10T12:00:00Z",
+   "error": null
+  },
+  {
+   "id": "xboxera",
+   "name": "XboxEra",
+   "home": "https://www.xboxera.com/",
+   "status": "ok",
+   "items": 10,
+   "newest": "2026-12-10T20:53:26Z",
+   "error": null
+  },
+  {
+   "id": "vandal",
+   "name": "Vandal",
+   "home": "https://vandal.elespanol.com/",
+   "status": "ok",
+   "items": 30,
+   "newest": "2026-12-10T22:56:56Z",
+   "error": null
+  },
+  {
+   "id": "3djuegos",
+   "name": "3DJuegos",
+   "home": "https://www.3djuegos.com/",
+   "status": "ok",
+   "items": 27,
+   "newest": "2026-12-10T21:03:09Z",
+   "error": null
+  },
+  {
+   "id": "eurogamer-es",
+   "name": "Eurogamer.es",
+   "home": "https://www.eurogamer.es/",
+   "status": "ok",
+   "items": 100,
+   "newest": "2026-12-10T19:12:10Z",
+   "error": null
+  }
+ ],
+ "highlights": [
+  {
+   "id": "0b91488ab019",
+   "title": "Three BioShock 'Legacy' Games Added To Xbox Game Pass, Complete With Multiple Upgrades",
+   "url": "https://www.purexbox.com/news/2026/12/three-bioshock-legacy-games-added-to-xbox-game-pass-complete-with-multiple-upgrades",
+   "source": "Pure Xbox",
+   "source_id": "purexbox",
+   "published": "2026-12-10T19:58:00Z",
+   "also": [],
+   "image": "https://images.purexbox.com/2d0298afdf598/large.jpg"
+  },
+  {
+   "id": "4eead7977485",
+   "title": "Bringing RuneScape’s Iconic Prayer Skill to Dragonwilds",
+   "url": "https://news.xbox.com/en-us/2026/12/10/bringing-runescapes-iconic-prayer-skill-to-dragonwilds/",
+   "source": "Xbox Wire",
+   "source_id": "xboxwire",
+   "published": "2026-12-10T21:00:00Z",
+   "also": [],
+   "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/SS_Prayer_Battle_No_Logo_1080p-6d36725e10b230a5ab2b-1024x576.jpg"
+  },
+  {
+   "id": "7419e05a71f2",
+   "title": "Every Game Coming to Xbox Game Pass in 2027",
+   "url": "https://playday.one/2026/12/10/every-game-coming-to-xbox-game-pass-in-2027/",
+   "source": "XboxEra",
+   "source_id": "xboxera",
+   "published": "2026-12-10T20:53:26Z",
+   "also": [],
+   "image": "https://i0.wp.com/playday.one/wp-content/uploads/2026/11/Xbox-Splash-scaled.png?fit=2048%2C1152&ssl=1"
+  }
+ ],
+ "items": [
+  {
+   "id": "d3e23f440096",
+   "title": "Live: Watch The Game Awards 2026 Showcase Here",
+   "url": "https://www.purexbox.com/news/2026/12/live-watch-the-game-awards-2026-showcase-here",
+   "source": "Pure Xbox",
+   "source_id": "purexbox",
+   "published": "2026-12-10T22:30:00Z",
+   "also": [],
+   "image": "https://images.purexbox.com/84bda22b2b92c/large.jpg"
+  },
+  {
+   "id": "9eb5dd290f28",
+   "title": "Return to Arrakis with Microsoft Flight Simulator 2024 Dune Ornithopter Expansion",
+   "url": "https://news.xbox.com/en-us/2026/12/10/return-to-arrakis-with-microsoft-flight-simulator-2024-dune-ornithopter-expansion/",
+   "source": "Xbox Wire",
+   "source_id": "xboxwire",
+   "published": "2026-12-10T21:30:00Z",
+   "also": [],
+   "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/MSFS_Dune_NoSnipe_NoLogo-c2f4f8694d321a9854fa.jpg"
+  },
+  {
+   "id": "2fa7b0d8831c",
+   "title": "BioShock: Legacy Collection Live on All Platforms — Available on Game Pass",
+   "url": "https://playday.one/2026/12/10/bioshock-legacy-collection-live-on-xbox-store/",
+   "source": "XboxEra",
+   "source_id": "xboxera",
+   "published": "2026-12-10T18:32:52Z",
+   "also": [],
+   "image": "https://i0.wp.com/playday.one/wp-content/uploads/2026/12/Bioshock-legacy-edition-scaled.jpg?fit=2048%2C1152&ssl=1"
+  },
+  {
+   "id": "2dd69c1a9a52",
+   "title": "10 Million Pixels | Review",
+   "url": "https://playday.one/2026/12/10/10-million-pixels-review/",
+   "source": "XboxEra",
+   "source_id": "xboxera",
+   "published": "2026-12-10T18:00:00Z",
+   "also": [],
+   "image": "https://i0.wp.com/playday.one/wp-content/uploads/2026/12/10-Million-Pixels-Review-GIF.gif?fit=800%2C450&ssl=1"
+  },
+  {
+   "id": "a61dd6b74798",
+   "title": "Xbox Unveils The 'Doombox' Series X Console In Partnership With Marvel Studios",
+   "url": "https://www.purexbox.com/news/2026/12/xbox-unveils-the-doombox-series-x-console-in-partnership-with-marvel-studios",
+   "source": "Pure Xbox",
+   "source_id": "purexbox",
+   "published": "2026-12-10T16:45:00Z",
+   "also": [],
+   "image": "https://images.purexbox.com/d2f5837b0ace1/large.jpg"
+  },
+  {
+   "id": "7875598e9064",
+   "title": "Free Play Days – EA SPORTS Takeover: FC 27, Madden NFL 27, NHL 27, and More",
+   "url": "https://news.xbox.com/en-us/2026/12/10/free-play-days-ea-sports-takeover-december-2026/",
+   "source": "Xbox Wire",
+   "source_id": "xboxwire",
+   "published": "2026-12-10T16:00:00Z",
+   "also": [],
+   "image": "https://store-images.s-microsoft.com/image/apps.51278.14192401188976353.df8d7fd5-ec6f-4089-881c-43dae2258f0a.997655f5-2317-4dbf-910b-ed5e072fe70f?w=400&h=600"
+  },
+  {
+   "id": "ad837a268953",
+   "title": "Star Wars: Knights of the Old Republic remake has leaked — It's coming to Game Pass",
+   "url": "https://www.windowscentral.com/gaming/xbox/xbox-leaks-star-wars-knights-of-the-old-republic-remake-trailer",
+   "source": "Windows Central",
+   "source_id": "windowscentral",
+   "published": "2026-12-10T10:24:52Z",
+   "also": [],
+   "image": "https://cdn.mos.cms.futurecdn.net/RBH2qsD8B8whFyWtNiyZfM-1920-80.jpg"
+  }
+ ],
+ "summary": null
+}

@@ -1,0 +1,21 @@
+# Juegos > IGN: IGN España primero y la IGN de EE. UU. detrás.
+# Fuentes comprobadas el 11 de diciembre de 2026 (ver docs/FUENTES.md).
+# Para añadir una fuente, copia un bloque de "sources" y cambia id, name, url y home.
+# weight: importancia de 0 a 1. filter: true = solo entran sus titulares con alguna palabra de filter_keywords.
+
+id: ign
+title: IGN
+description: IGN España e IGN
+
+max_items: 10
+highlights: 3
+max_age_hours: 36
+fallback_age_hours: 168
+half_life_hours: 12
+
+max_per_source: 7
+boost_keywords: [análisis, review, tráiler, trailer, switch 2, ps5, xbox, pc, steam, lanzamiento, release date]
+
+sources:
+  - {id: ign-es, name: IGN España, url: "https://es.ign.com/feed.xml", home: "https://es.ign.com/", weight: 1.0}
+  - {id: ign, name: IGN, url: "https://feeds.feedburner.com/ign/all", home: "https://www.ign.com/", weight: 0.8}
