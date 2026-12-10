@@ -1049,8 +1049,8 @@ async function getJSON(path, fresh) {
     const hoy = state.docs.hoy;
     const cells = [L.weather(hoy), L.roads(hoy), L.markets(hoy, state.pair).other, L.holiday(hoy)];
     const zona = state.zona;
-    const main = L.headlines(state.docs, zona, state.now, zona === "todo" ? 6 : 8);
-    const work = zona === "todo" ? L.headlines(state.docs, "trabajo", state.now, 2) : [];
+    const main = L.headlines(state.docs, zona, state.now, zona === "todo" ? 6 : 8, zona === "todo" ? 2 : 4);
+    const work = zona === "todo" ? L.headlines(state.docs, "trabajo", state.now, 2, 1) : [];
     const zoneName = L.ZONE_LABELS.find(([z]) => z === zona)[1];
     return el("section", { class: "ficha", "aria-labelledby": "ficha-t" },
       el("div", { class: "head" }, el("h2", { class: "lb", id: "ficha-t", text: "Programa de hoy" }),
