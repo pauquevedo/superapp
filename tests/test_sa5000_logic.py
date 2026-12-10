@@ -201,3 +201,47 @@ def test_status_marks_missing_and_old_tabs():
 
 def test_presets_are_the_four_favourites():
     assert run("L.PRESETS") == ["rne-radio-nacional", "cadena-ser", "deutschlandfunk", "radioeins"]
+
+
+# --- F2: Leer and Radio ---
+
+def news_doc(n_high, n_items, prefix):
+    return {"generated": "2026-12-10T04:41:00Z", "status": "ok",
+            "highlights": [item(f"{prefix}H{i}", "ABC", "2026-12-10T09:00:00Z") for i in range(n_high)],
+            "items": [item(f"{prefix}I{i}", "ABC", "2026-12-10T08:00:00Z") for i in range(n_items)]}
+
+
+TABS = [{"id": "espana", "name": "España", "title": "Noticias de España"},
+        {"id": "politica-es", "name": "Política ES", "title": "Política de España"},
+        {"id": "madrid", "name": "Madrid", "title": "Noticias de Madrid"},
+        {"id": "adtech", "name": "AdTech", "title": "AdTech"}]
+
+
+def test_reading_list_follows_the_zone_and_caps_at_ten():
+    docs = {"espana": news_doc(3, 9, "e"), "politica-es": news_doc(3, 7, "p")}
+    got = run('L.readingList(docs, "espana", tabs)', docs=docs, tabs=TABS)
+    assert [s["id"] for s in got] == ["espana", "politica-es", "madrid"]
+    assert got[0]["title"] == "Noticias de España"
+    assert (len(got[0]["highlights"]), len(got[0]["items"])) == (3, 7)
+    assert got[2]["missing"] is True and got[2]["items"] == []
+
+
+def test_reading_list_takes_the_hoy_sections_for_alemania():
+    docs = {"hoy": {"generated": "2026-12-10T04:41:00Z",
+                    "news": [{"id": "alemania", "title": "Alemania", "items": [item("A", "DW", "2026-12-10T09:00:00Z")]},
+                             {"id": "berlin", "title": "Berlín y Brandemburgo", "items": []}]}}
+    got = run('L.readingList(docs, "alemania", tabs)', docs=docs, tabs=TABS)
+    assert [(s["id"], s["title"]) for s in got][:2] == [("hoy-alemania", "Alemania"), ("hoy-berlin", "Berlín y Brandemburgo")]
+    assert [h["title"] for h in got[0]["items"]] == ["A"]
+
+
+def test_reading_list_for_todo_ends_with_work():
+    got = run('L.readingList({}, "todo", tabs).map(s => s.id)', tabs=TABS)
+    assert got[-3:] == ["adtech", "gaming-pro", "sdks"] and got[0] == "hoy-alemania"
+
+
+def test_dial_spreads_each_country_over_its_band():
+    stations = [{"id": "a", "name": "A", "country": "ES"}, {"id": "b", "name": "B", "country": "ES"},
+                {"id": "c", "name": "C", "country": "DE"}, {"id": "d", "name": "D", "country": "DE"}]
+    assert run("L.dial(stations).map(s => [s.id, s.x])", stations=stations) == [
+        ["a", 13.5], ["b", 36.5], ["c", 63.5], ["d", 86.5]]

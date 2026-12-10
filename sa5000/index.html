@@ -141,7 +141,19 @@ button { font: inherit; color: inherit; }
 .stage .row { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 
 /* SINTONIZADOR */
-.tuner .front { padding: 14px 24px; display: flex; align-items: center; gap: 20px; }
+.tuner .front { padding: 14px 24px; display: flex; flex-direction: column; gap: 16px; }
+.tuner .ctrls { display: flex; align-items: center; gap: 20px; }
+/* the long dial of the tuner, only in RADIO */
+.dialwin { display: none; position: relative; height: 78px; border-radius: 4px; background: radial-gradient(ellipse 70% 90% at 50% 115%, rgba(255,186,110,.13), rgba(255,186,110,0) 70%), var(--ventana); box-shadow: inset 0 0 0 2px var(--ventana-borde), inset 0 4px 12px rgba(0,0,0,.8); cursor: pointer; overflow: hidden; }
+#app[data-entrada="radio"] .dialwin { display: block; }
+.dialwin::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(170deg, rgba(255,255,255,.14) 0%, rgba(255,255,255,.04) 40%, rgba(255,255,255,0) 41%); }
+.dialwin .ticks { position: absolute; left: 16px; right: 16px; top: 0; bottom: 0; }
+.dialwin .rule { position: absolute; left: 0; right: 0; top: 30px; border-top: 1px solid rgba(247,235,210,.32); }
+.dialwin .band { position: absolute; top: 10px; color: var(--display-2); }
+.dialwin .tick { position: absolute; top: 30px; width: 1px; height: 12px; background: var(--display-2); transform: translateX(-50%); }
+.dialwin .tick.preset { height: 20px; background: var(--display); }
+.dialwin .tick.preset::after { content: attr(data-label); position: absolute; top: 24px; left: 50%; transform: translateX(-50%); font-stretch: 112%; font-size: 8.5px; letter-spacing: .12em; color: var(--display-2); text-transform: uppercase; }
+.dialwin .pointer { position: absolute; top: 5px; bottom: 5px; width: 3px; margin-left: -1.5px; border-radius: 1px; background: #FF5A3C; box-shadow: 0 0 6px #FF5A3C, 0 0 14px rgba(255,90,60,.55); transition: left .35s cubic-bezier(.3,.7,.3,1); }
 .display { flex: 0 0 270px; min-width: 0; display: flex; flex-direction: column; gap: 4px; padding: 10px 14px; border-radius: 4px; background: var(--ventana); box-shadow: inset 0 0 0 2px var(--ventana-borde), inset 0 3px 10px rgba(0,0,0,.8); }
 .display .top { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
 .display .top .lb { flex: none; }
@@ -173,6 +185,32 @@ button { font: inherit; color: inherit; }
 .ficha .empty { margin: 0; padding: 16px 0; font-size: 15px; color: var(--texto-2); }
 .ficha .soon p { margin: 10px 0 14px; font-size: 15px; line-height: 1.45; }
 
+/* LEER and RADIO sheets */
+.indice ol { margin: 10px 0 6px; padding: 0; list-style: none; columns: 2; column-gap: 24px; }
+.indice li { break-inside: avoid; }
+.indice button { display: flex; width: 100%; justify-content: space-between; gap: 10px; padding: 7px 0; border: 0; border-bottom: 1px solid var(--linea); background: none; color: var(--texto); font-size: 14px; text-align: left; cursor: pointer; }
+.indice button:hover .n { text-decoration: underline; }
+.indice .c { color: var(--texto-2); font-variant-numeric: tabular-nums; }
+.it.dest h3 { font-size: 19px; line-height: 1.2; font-weight: 650; letter-spacing: -0.01em; }
+.lectura .list > .it:first-child { padding-top: 14px; }
+.emisoras .grupo h3 { margin: 16px 0 8px; }
+.stations { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; padding-bottom: 12px; }
+.station { display: grid; grid-template-columns: 32px minmax(0, 1fr) 8px; align-items: center; gap: 10px; padding: 8px; border: 1px solid var(--linea); border-radius: 4px; background: #FFFFFF; color: var(--texto); text-align: left; cursor: pointer; }
+.station:hover { border-color: var(--linea-fuerte); }
+.station[aria-current="true"] { border-color: #1C1C1E; box-shadow: inset 0 0 0 1px #1C1C1E; }
+.station img, .station .ini { width: 32px; height: 32px; border-radius: 4px; object-fit: contain; background: #F4F4F5; }
+.station .ini { display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700; color: var(--texto-2); }
+.station .n { display: block; font-size: 14px; font-weight: 600; line-height: 1.2; overflow-wrap: break-word; }
+.station .c { display: block; font-size: 12px; color: var(--texto-2); }
+.station .led[data-level="off"] { background: #C9CBCE; }
+@media (min-width: 1200px) {
+  #app[data-entrada="radio"] .rack { position: sticky; top: 32px; }
+  /* LEER on a wide screen: the rack takes two of three columns and the sheets fill the rest, three abreast */
+  #app[data-entrada="leer"] { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  #app[data-entrada="leer"] .rack { grid-column: 1 / span 2; }
+  #app[data-entrada="leer"] .side { display: contents; }
+}
+
 /* ESTADO panel */
 dialog#estado { width: min(460px, calc(100vw - 32px)); padding: 22px 26px 18px; border: 0; border-radius: 4px; background: var(--ficha); color: var(--texto); box-shadow: 0 20px 50px rgba(0,0,0,.35); }
 dialog#estado::backdrop { background: rgba(20,20,22,.45); }
@@ -188,6 +226,8 @@ dialog#estado .close { display: flex; justify-content: flex-end; }
   #app { grid-template-columns: minmax(0, 1fr); max-width: 920px; padding: 24px 24px 32px; gap: 18px; }
   .rack, .side { display: contents; }
   .stage { order: 1; } .previo { order: 2; } .side > * { order: 3; } .tuner { order: 4; }
+  #app[data-entrada="radio"] .tuner { order: 3; }
+  #app[data-entrada="radio"] .side > * { order: 4; }
 }
 @media (min-width: 700px) and (max-width: 1199px) {
   .ficha .list { column-count: 2; column-gap: 28px; }
@@ -203,7 +243,8 @@ dialog#estado .close { display: flex; justify-content: flex-end; }
   .previo .rotary { --d: 96px; }
   .previo .keys { grid-column: 1 / -1; grid-row: 3; gap: 14px; }
   .brand { grid-column: 1 / -1; grid-row: 4; }
-  .tuner .front { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px 12px; padding: 12px 14px; }
+  .tuner .front { padding: 12px 14px; gap: 12px; }
+  .tuner .ctrls { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px 12px; }
   .display { grid-column: 1; grid-row: 1; flex-basis: auto; }
   .tuner .knob { grid-column: 2; grid-row: 1; margin-left: 0; flex-direction: column-reverse; gap: 6px; }
   .presets { grid-column: 1 / -1; grid-row: 2; justify-content: space-between; }
@@ -223,13 +264,16 @@ dialog#estado .close { display: flex; justify-content: flex-end; }
   /* the two outer labels go under their dot, so two knobs fit side by side */
   .selector .opt.w { left: 22.7% !important; top: 55% !important; transform: translate(-50%, 0); }
   .selector .opt.e { left: 77.3% !important; top: 55% !important; transform: translate(-50%, 0); }
-  .tuner .front { grid-template-columns: 1fr 1fr; }
+  .tuner .ctrls { grid-template-columns: 1fr 1fr; }
   .display { grid-column: 1 / -1; }
   .presets { grid-row: 2; }
   .tuner .knob { grid-column: 1; grid-row: 3; flex-direction: row-reverse; justify-self: start; gap: 10px; }
   .tuner .vol { grid-column: 2; grid-row: 3; flex-direction: row-reverse; justify-self: end; }
   .tuner .rotary, .tuner .vol .rotary { --d: 52px; }
   .sum .t { font-size: 14px; }
+  .station { grid-template-columns: 28px minmax(0, 1fr) 6px; gap: 8px; padding: 7px 6px; }
+  .station img, .station .ini { width: 28px; height: 28px; }
+  .station .n { font-size: 13px; overflow-wrap: normal; hyphens: auto; }
   .sum .s { font-size: 12.5px; }
   .previo .keys { justify-content: space-between; gap: 6px; }
   .presets .cap { width: 48px; }
@@ -459,8 +503,40 @@ const L = (() => {
 
   const PRESETS = ["rne-radio-nacional", "cadena-ser", "deutschlandfunk", "radioeins"];
 
+  // LEER: one sheet per tab of the zone, at most 10 headlines each with up to 3 highlights on top.
+  // "Todo" reads everything, work last.
+  function readingList(docs, zone, tabs) {
+    const refs = zone === "todo" ? [...ZONES.todo, ...ZONES.trabajo] : ZONES[zone] || [];
+    docs = docs || {};
+    return refs.map((ref) => {
+      if (ref.startsWith("hoy:")) {
+        const id = ref.slice(4);
+        const section = ((docs.hoy && docs.hoy.news) || []).find((x) => x && x.id === id);
+        return { id: `hoy-${id}`, tab: "hoy", title: (section && section.title) || cap(id), generated: (docs.hoy && docs.hoy.generated) || null,
+          missing: !section, highlights: [], items: ((section && section.items) || []).slice(0, 10) };
+      }
+      const doc = docs[ref];
+      const tab = (tabs || []).find((t) => t.id === ref) || {};
+      const highlights = ((doc && doc.highlights) || []).slice(0, 3);
+      return { id: ref, tab: ref, title: tab.title || (doc && doc.title) || tab.name || ref, generated: (doc && doc.generated) || null,
+        missing: !doc, highlights, items: ((doc && doc.items) || []).slice(0, 10 - highlights.length) };
+    });
+  }
+  const cap = (text) => (text ? text[0].toUpperCase() + text.slice(1) : "");
+
+  // RADIO: where each station sits on the dial, España on the left half and Alemania on the right.
+  function dial(stations) {
+    const bands = { ES: [2, 48], DE: [52, 98] };
+    const out = [];
+    for (const [country, [from, to]] of Object.entries(bands)) {
+      const group = (stations || []).filter((st) => st && st.country === country);
+      group.forEach((st, i) => out.push({ id: st.id, name: st.name, country, x: Math.round((from + (to - from) * (i + 0.5) / group.length) * 100) / 100 }));
+    }
+    return out;
+  }
+
   return { berlinDay, isToday, longDate, when, dayMonth, num, pct, needleAngle, listJoin, sourcesLine, ZONES,
-    ZONE_LABELS, ENTRADAS, headlines, weather, roads, alerts, holiday, markets, status, PRESETS };
+    ZONE_LABELS, ENTRADAS, headlines, weather, roads, alerts, holiday, markets, status, PRESETS, readingList, dial };
 })();
 /* </logica> */
 
@@ -713,6 +789,12 @@ async function getJSON(path, fresh) {
     }
     sintonia.setMax(Math.max(1, list.length));
     sintonia.set(stationIndex() + 1);
+    for (const old of dialTicks.querySelectorAll(".tick")) old.remove();
+    for (const mark of L.dial(list)) {
+      const p = L.PRESETS.indexOf(mark.id);
+      dialTicks.insertBefore(el("span", { class: p >= 0 ? "tick preset" : "tick", "data-id": mark.id,
+        "data-label": p >= 0 ? PRESET_LABELS[p] : null, style: `left:${mark.x}%` }), pointer);
+    }
   }
 
   function paintTuner() {
@@ -733,6 +815,14 @@ async function getJSON(path, fresh) {
     }
     const i = stationIndex();
     if (i >= 0) sintonia.set(i + 1);
+    const mark = st ? L.dial(radio.list).find((m) => m.id === st.id) : null;
+    pointer.style.left = `${mark ? mark.x : 0}%`;
+    for (const node of document.querySelectorAll(".emisoras button.station")) {
+      const on = !!st && node.dataset.id === st.id;
+      if (on) node.setAttribute("aria-current", "true"); else node.removeAttribute("aria-current");
+      const l = node.querySelector(".led");
+      if (l) l.dataset.level = !on ? "off" : s === "live" ? "amber" : s === "loading" ? "pulse" : "white";
+    }
   }
 
   function setState(next) {
@@ -996,15 +1086,27 @@ async function getJSON(path, fresh) {
   const sintonia = rotary({ name: "sintonia", label: "Sintonía", min: 1, max: 1, step: 1, value: 1, cls: "line",
     text: (v) => (radio.list[v - 1] ? radio.list[v - 1].name : "Sin emisoras"), onChange: (v) => tuneTo(v - 1),
     onTap: () => tuneTo((stationIndex() + 1) % Math.max(1, radio.list.length)) });
-  const tuner = unit("tuner", "Sintonizador",
+  const dialTicks = el("div", { class: "ticks" }, el("span", { class: "rule" }), el("span", { class: "lb band", style: "left:0", text: "España" }),
+    el("span", { class: "lb band", style: "left:52%", text: "Alemania" }));
+  const pointer = el("span", { class: "pointer", style: "left:0" });
+  dialTicks.append(pointer);
+  const dialwin = el("div", { class: "dialwin", "aria-hidden": "true", onclick: (e) => {
+    const box = dialTicks.getBoundingClientRect();
+    const x = (e.clientX - box.left) / box.width * 100;
+    const marks = L.dial(radio.list);
+    if (!marks.length) return;
+    const near = marks.reduce((a, b) => (Math.abs(b.x - x) < Math.abs(a.x - x) ? b : a));
+    tuneTo(radio.list.findIndex((st) => st.id === near.id));
+  } }, dialTicks);
+  const tuner = unit("tuner", "Sintonizador", dialwin, el("div", { class: "ctrls" },
     el("div", { class: "display", role: "status" }, el("div", { class: "top" }, show.st, show.band), show.line),
     el("div", { class: "presets" }, ...presets, directo),
-    el("div", { class: "knob" }, el("p", { class: "lb", "aria-hidden": "true", text: "Sintonía" }), sintonia.node));
+    el("div", { class: "knob" }, el("p", { class: "lb", "aria-hidden": "true", text: "Sintonía" }), sintonia.node)));
 
   // On the folded Fold the volume joins the tuner: the radio controls stay together and the headlines come up.
   const folded = matchMedia("(max-width: 599px)");
   const placeVolume = () => {
-    if (folded.matches) tuner.querySelector(".front").append(volumenWrap);
+    if (folded.matches) tuner.querySelector(".ctrls").append(volumenWrap);
     else previo.querySelector(".keys").before(volumenWrap);
   };
   placeVolume();
@@ -1039,10 +1141,10 @@ async function getJSON(path, fresh) {
     stageCaption.textContent = latest ? `Último dato del ${latest}. Escala de −2 % a +2 %` : "Bolsa sin datos";
     medidor.querySelector(".cap").textContent = state.pair === 0 ? "DAX y S&P" : "IBEX y Stoxx";
   }
-  function story(h, top) {
+  function story(h, kind) {
     const href = safeHref(h.url);
     const title = href ? el("a", { href, target: "_blank", rel: "noopener", text: h.title }) : h.title;
-    return el("article", { class: top ? "it top" : "it", "data-tab": h.tab },
+    return el("article", { class: kind === true || kind === "top" ? "it top" : kind === "dest" ? "it dest" : "it", "data-tab": h.tab },
       el("h3", {}, title), el("p", { class: "meta", text: L.sourcesLine(h, state.now) }));
   }
   function fichaHoy() {
@@ -1062,14 +1164,65 @@ async function getJSON(path, fresh) {
       work.length ? el("h3", { class: "lb sub", text: "Trabajo" }) : null,
       work.length ? el("div", { class: "list" }, work.map((h) => story(h, false))) : null);
   }
+  const whenLong = (iso) => (L.isToday(iso, state.now) ? `hoy a las ${L.when(iso, state.now)}` : L.when(iso, state.now));
+  function lectura() {
+    const zoneName = L.ZONE_LABELS.find(([z]) => z === state.zona)[1];
+    const sections = L.readingList(state.docs, state.zona, state.tabs);
+    const total = sections.reduce((n, sec) => n + sec.highlights.length + sec.items.length, 0);
+    const jump = (id) => {
+      const target = document.getElementById(`s-${id}`);
+      if (!target) return;
+      target.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+      target.setAttribute("tabindex", "-1");
+      target.focus({ preventScroll: true });
+    };
+    const indice = el("nav", { class: "ficha indice", "aria-labelledby": "ind-t" },
+      el("div", { class: "head" }, el("h2", { class: "lb", id: "ind-t", text: `Leer: ${zoneName}` }),
+        el("p", { class: "date", text: `${total} titulares en ${sections.length} ${sections.length === 1 ? "ficha" : "fichas"}` })),
+      el("ol", {}, sections.map((sec) => el("li", {}, el("button", { type: "button", onclick: () => jump(sec.id) },
+        el("span", { class: "n", text: sec.title }),
+        el("span", { class: "c", text: sec.missing ? "sin datos" : String(sec.highlights.length + sec.items.length) }))))));
+    return [indice, ...sections.map((sec) => {
+      const list = [...sec.highlights.map((h) => story({ ...h, tab: sec.tab }, "dest")), ...sec.items.map((h) => story({ ...h, tab: sec.tab }, false))];
+      return el("section", { class: "ficha lectura", "data-tab": sec.tab, "aria-labelledby": `s-${sec.id}` },
+        el("div", { class: "head" }, el("h2", { class: "lb", id: `s-${sec.id}`, text: sec.title }),
+          el("p", { class: "date", text: sec.missing ? "Sin datos ahora mismo" : sec.generated ? `Actualizado ${whenLong(sec.generated)}` : "" })),
+        list.length ? el("div", { class: "list" }, list) : el("p", { class: "empty", text: `No hay titulares de ${zoneName} aquí ahora mismo.` }));
+    })];
+  }
+  const initials = (name) => String(name || "?").split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join("").toUpperCase();
+  function emisoras() {
+    const doc = state.docs.radio;
+    const total = doc && Array.isArray(doc.stations) ? doc.stations.length : 0;
+    const checked = doc && (doc.checked || doc.generated);
+    const groups = [["ES", "España"], ["DE", "Alemania"]].map(([code, name]) => {
+      const list = radio.list.filter((st) => st.country === code);
+      if (!list.length) return null;
+      return el("div", { class: "grupo" }, el("h3", { class: "lb", text: `${name}, ${list.length}` }),
+        el("div", { class: "stations" }, list.map((st) => {
+          const logo = safeLogo(st.logo);
+          return el("button", { type: "button", class: "station", "data-id": st.id, onclick: () => tapStation(st.id) },
+            logo ? el("img", { src: logo, alt: "", width: "32", height: "32" }) : el("span", { class: "ini", "aria-hidden": "true", text: initials(st.name) }),
+            el("span", { class: "nm" }, el("span", { class: "n", lang: st.country === "DE" ? "de" : "es", text: st.name }),
+              el("span", { class: "c", text: st.city || "" })),
+            el("span", { class: "led", "data-level": "off", "aria-hidden": "true" }));
+        })));
+    });
+    return el("section", { class: "ficha emisoras", "aria-labelledby": "em-t" },
+      el("div", { class: "head" }, el("h2", { class: "lb", id: "em-t", text: "Emisoras" }),
+        el("p", { class: "date", text: checked ? `Comprobadas ${whenLong(checked)}: suenan ${radio.list.length} de ${total}` : "" })),
+      radio.list.length ? groups : el("p", { class: "empty", text: "No hay emisoras disponibles ahora mismo." }));
+  }
   function fichaSoon(name) {
     return el("section", { class: "ficha soon" }, el("h2", { class: "lb", text: name }),
       el("p", { text: "Llega en la siguiente fase del SA-5000." }));
   }
   function paintSide() {
-    const views = { hoy: fichaHoy, leer: () => fichaSoon("Leer"), radio: () => fichaSoon("Radio"),
+    const views = { hoy: fichaHoy, leer: lectura, radio: emisoras,
       radar: () => fichaSoon("Radar"), agenda: () => fichaSoon("Agenda") };
-    side.replaceChildren((views[state.entrada] || fichaHoy)());
+    const out = (views[state.entrada] || fichaHoy)();
+    side.replaceChildren(...[out].flat());
+    if (state.entrada === "radio") paintTuner();
   }
   function paintAll() {
     paintLeds();
