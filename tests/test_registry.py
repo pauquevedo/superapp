@@ -7,9 +7,9 @@ from pipeline.registry import build_list, load_tabs, main, stale_today, validate
 ROOT = Path(__file__).resolve().parents[1]
 AGREED_ORDER = ["hoy", "radio", "finanzas", "politica-es", "politica-de", "deporte", "cerca",
                 "madrid", "espana", "adtech", "gaming-pro", "sdks", "entravision", "moloco", "applovin", "costes",
-                "xataka", "ign", "nintendo", "pc", "playstation", "xbox"]
+                "xataka", "ign", "nintendo", "pc", "playstation", "xbox", "juegos-moviles"]
 F1_NEWS_TABS = ["politica-es", "politica-de", "deporte", "cerca", "madrid", "espana", "adtech", "gaming-pro", "sdks", "entravision", "moloco", "applovin",
-                "xataka", "ign", "nintendo", "pc", "playstation", "xbox"]
+                "xataka", "ign", "nintendo", "pc", "playstation", "xbox", "juegos-moviles"]
 DAILY_TABS = ["hoy"] + F1_NEWS_TABS
 ALL_DATA_TABS = ["hoy", "radio"] + F1_NEWS_TABS
 
@@ -205,7 +205,7 @@ def test_a_weekly_tab_joins_the_daily_run_when_its_last_check_is_over_six_days_o
 
 AGREED_GROUPS = {"hoy": ["hoy"], "radio": ["radio"], "finanzas": ["finanzas", "costes"],
                  "noticias": ["politica-es", "politica-de", "espana", "madrid", "deporte"],
-                 "juegos": ["xataka", "ign", "nintendo", "pc", "playstation", "xbox"],
+                 "juegos": ["xataka", "ign", "nintendo", "pc", "playstation", "xbox", "juegos-moviles"],
                  "trabajo": ["adtech", "gaming-pro", "sdks", "entravision", "moloco", "applovin"], "personal": ["cerca"]}
 
 
