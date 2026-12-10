@@ -211,6 +211,31 @@ button { font: inherit; color: inherit; }
   #app[data-entrada="leer"] .side { display: contents; }
 }
 
+/* RADAR: the monitor and the market sheet */
+.monitor .front { padding: 16px 20px 14px; display: flex; flex-direction: column; gap: 12px; }
+.screen { padding: 10px; border-radius: 4px; background: var(--ventana); box-shadow: inset 0 0 0 2px var(--ventana-borde), inset 0 4px 14px rgba(0,0,0,.8); }
+.screen iframe { display: block; width: 100%; height: min(72vh, 660px); border: 0; border-radius: 2px; background: #FFFFFF; }
+.monitor .row { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+a.kc, a.kc:hover { text-decoration: none; }
+.mercados table { width: 100%; margin: 12px 0 4px; border-collapse: collapse; font-size: 14px; }
+.mercados th { padding: 0 0 6px; font-size: 12px; font-weight: 500; color: var(--texto-2); text-align: left; }
+.mercados tbody th { padding: 9px 0; font-size: 14px; font-weight: 600; color: var(--texto); border-top: 1px solid var(--linea); }
+.mercados td { padding: 9px 0 9px 12px; border-top: 1px solid var(--linea); white-space: nowrap; }
+.mercados .num { text-align: right; }
+.mercados .fx { margin: 8px 0 0; padding: 0; list-style: none; font-size: 14px; }
+.mercados .fx li { display: flex; justify-content: space-between; padding: 7px 0; border-top: 1px solid var(--linea); }
+.mercados .more { margin: 12px 0 8px; font-size: 13px; }
+.mercados .more a { text-decoration: underline; }
+/* AGENDA: the clock and the sheet */
+.reloj .front { padding: 16px 24px; display: flex; align-items: center; gap: 28px; }
+.reloj .display { flex: 0 0 auto; min-width: 250px; padding: 12px 18px; }
+.reloj .hora { margin: 0; font-stretch: 112%; font-size: 44px; font-weight: 300; line-height: 1; color: var(--display); text-shadow: 0 0 10px rgba(255,236,200,.5); }
+.reloj .next .t { margin: 6px 0 0; font-size: 17px; font-weight: 600; color: var(--rotulo-fuerte); }
+.agenda .dia, .agenda .fest, .agenda .privado { padding: 14px 0; border-bottom: 1px solid var(--linea); }
+.agenda .privado:last-child { border-bottom: 0; }
+.agenda h3 { margin: 4px 0; font-size: 17px; font-weight: 600; }
+.agenda .s { margin: 2px 0 0; font-size: 13.5px; line-height: 1.4; color: var(--texto-2); }
+
 /* ESTADO panel */
 dialog#estado { width: min(460px, calc(100vw - 32px)); padding: 22px 26px 18px; border: 0; border-radius: 4px; background: var(--ficha); color: var(--texto); box-shadow: 0 20px 50px rgba(0,0,0,.35); }
 dialog#estado::backdrop { background: rgba(20,20,22,.45); }
@@ -225,7 +250,7 @@ dialog#estado .close { display: flex; justify-content: flex-end; }
 @media (max-width: 1199px) {
   #app { grid-template-columns: minmax(0, 1fr); max-width: 920px; padding: 24px 24px 32px; gap: 18px; }
   .rack, .side { display: contents; }
-  .stage { order: 1; } .previo { order: 2; } .side > * { order: 3; } .tuner { order: 4; }
+  .stage { order: 1; } .monitor { order: 1; } .reloj { order: 1; } .previo { order: 2; } .side > * { order: 3; } .tuner { order: 4; }
   #app[data-entrada="radio"] .tuner { order: 3; }
   #app[data-entrada="radio"] .side > * { order: 4; }
 }
@@ -271,6 +296,10 @@ dialog#estado .close { display: flex; justify-content: flex-end; }
   .tuner .vol { grid-column: 2; grid-row: 3; flex-direction: row-reverse; justify-self: end; }
   .tuner .rotary, .tuner .vol .rotary { --d: 52px; }
   .sum .t { font-size: 14px; }
+  .reloj .front { flex-direction: column; align-items: stretch; gap: 12px; padding: 12px 14px; }
+  .reloj .display { min-width: 0; }
+  .monitor .front { padding: 10px; }
+  .screen { padding: 6px; }
   .station { grid-template-columns: 28px minmax(0, 1fr) 6px; gap: 8px; padding: 7px 6px; }
   .station img, .station .ini { width: 28px; height: 28px; }
   .station .n { font-size: 13px; overflow-wrap: normal; hyphens: auto; }
@@ -524,6 +553,46 @@ const L = (() => {
   }
   const cap = (text) => (text ? text[0].toUpperCase() + text.slice(1) : "");
 
+  // The line under the meters: one date if both share it, each date otherwise.
+  function stageCaption(meters) {
+    const dated = (meters || []).filter((m) => m && m.date);
+    if (!dated.length) return "Bolsa sin datos";
+    const scale = `Escala de ${MINUS}2${NBSP}% a +2${NBSP}%`;
+    const days = [...new Set(dated.map((m) => m.date))];
+    if (days.length === 1) return `Último dato del ${dayMonth(days[0])}. ${scale}`;
+    return `${dated.map((m) => `${m.name}, ${dayMonth(m.date)}`).join("; ")}. ${scale}`;
+  }
+
+  // RADAR: every index and the euro, formatted for a table.
+  function marketTable(hoy) {
+    const m = (hoy && hoy.markets) || {};
+    const rows = ((m.indices && m.indices.rows) || []).filter(Boolean).map((r) => ({
+      name: r.name, value: typeof r.value === "number" ? num(r.value, 2) : "—", pct: pct(r.change_pct), date: dayMonth(r.date),
+      up: typeof r.change_pct === "number" && r.change_pct > 0 }));
+    const fx = ((m.fx && m.fx.rows) || []).filter(Boolean).map((r) => ({ pair: r.pair, value: typeof r.value === "number" ? num(r.value, 4) : "—" }));
+    return { rows, fx, fxDate: dayMonth(m.fx && m.fx.date), link: (m.indices && m.indices.link) || null };
+  }
+
+  // AGENDA: today and tomorrow, the next public holiday and the private tabs (only their note, never data).
+  const dateLong = (ymd) => (/^\d{4}-\d{2}-\d{2}$/.test(String(ymd || "")) ? longDate(new Date(`${ymd}T12:00:00Z`)) : "");
+  function agenda(hoy, tabs, now) {
+    const today = berlinDay(now || new Date());
+    const days = ((hoy && hoy.weather && hoy.weather.days) || []).filter(Boolean).slice(0, 2).map((d) => {
+      const diff = Math.round((Date.parse(d.date) - Date.parse(today)) / 86400000);
+      const parts = [];
+      if (typeof d.rain_prob === "number") parts.push(`${Math.round(d.rain_prob)}${NBSP}% de lluvia`);
+      if (typeof d.gust_max === "number") parts.push(`rachas de ${Math.round(d.gust_max)}${NBSP}km/h`);
+      const range = typeof d.tmin === "number" && typeof d.tmax === "number" ? `de ${Math.round(d.tmin)}° a ${Math.round(d.tmax)}°` : "";
+      return { label: diff === 0 ? "Hoy" : diff === 1 ? "Mañana" : cap(weekdayFmt.format(new Date(`${d.date}T12:00:00Z`))),
+        date: dateLong(d.date), title: [d.text, range].filter(Boolean).join(", "), sub: parts.join(", ") };
+    });
+    const h = hoy && hoy.holiday;
+    const holidayInfo = h && h.name ? { title: HOLIDAYS_ES[h.name] || h.name,
+      sub: [dateLong(h.date), h.days === 0 ? "hoy" : h.days === 1 ? "mañana" : `en ${h.days} días`].filter(Boolean).join(", ") } : null;
+    const priv = (tabs || []).filter((t) => t && t.visibility === "private").map((t) => ({ id: t.id, title: t.name || t.id, note: t.note || "" }));
+    return { days, holiday: holidayInfo, private: priv };
+  }
+
   // RADIO: where each station sits on the dial, España on the left half and Alemania on the right.
   function dial(stations) {
     const bands = { ES: [2, 48], DE: [52, 98] };
@@ -536,7 +605,8 @@ const L = (() => {
   }
 
   return { berlinDay, isToday, longDate, when, dayMonth, num, pct, needleAngle, listJoin, sourcesLine, ZONES,
-    ZONE_LABELS, ENTRADAS, headlines, weather, roads, alerts, holiday, markets, status, PRESETS, readingList, dial };
+    ZONE_LABELS, ENTRADAS, headlines, weather, roads, alerts, holiday, markets, status, PRESETS, readingList, dial,
+    marketTable, agenda, stageCaption };
 })();
 /* </logica> */
 
@@ -1111,8 +1181,37 @@ async function getJSON(path, fresh) {
   };
   placeVolume();
   try { folded.addEventListener("change", placeVolume); } catch { folded.addListener(placeVolume); }
+  // RADAR: the radar page on a monitor, loaded only the first time you go there.
+  let monitor = null;
+  function ensureMonitor() {
+    if (monitor) return monitor;
+    const fin = state.tabs.find((t) => t.id === "finanzas") || {};
+    const raw = fin.embed_url || fin.url || "https://pauquevedo.github.io/cfo-app-html5/";
+    const src = typeof raw === "string" && raw.startsWith("https://") ? raw : "https://pauquevedo.github.io/cfo-app-html5/";
+    monitor = unit("monitor", "Monitor: radar del ciclo de la IA",
+      el("div", { class: "screen" }, el("iframe", { src, title: "Radar del ciclo de la IA", loading: "lazy", referrerpolicy: "no-referrer" })),
+      el("div", { class: "row" }, el("p", { class: "lb", text: "Radar del ciclo de la IA" }),
+        el("a", { class: "kc", href: src, target: "_blank", rel: "noopener" }, el("span", { class: "lb", text: "Abrir" }),
+          el("span", { class: "cap wide", "aria-hidden": "true", text: "Pantalla completa" }))));
+    stage.after(monitor);
+    return monitor;
+  }
+
+  // AGENDA: a clock with the date and the next public holiday.
+  const clock = { hora: el("p", { class: "hora" }), fecha: el("p", { class: "lb" }), fiesta: el("p", { class: "t" }), timer: 0 };
+  const reloj = unit("reloj", "Reloj",
+    el("div", { class: "display" }, clock.hora, clock.fecha),
+    el("div", { class: "next" }, el("p", { class: "lb", text: "Próximo festivo" }), clock.fiesta));
+  function tick() {
+    const now = new Date();
+    clock.hora.textContent = L.when(now, now);
+    clock.fecha.textContent = L.longDate(now);
+    const a = L.agenda(state.docs.hoy, state.tabs, now);
+    const sub = a.holiday ? a.holiday.sub.charAt(0).toLowerCase() + a.holiday.sub.slice(1) : "";
+    clock.fiesta.textContent = a.holiday ? `${a.holiday.title}, ${sub}` : "Sin festivos cerca";
+  }
   const side = el("div", { class: "side" });
-  app.append(el("div", { class: "rack" }, previo, stage, tuner), side);
+  app.append(el("div", { class: "rack" }, previo, stage, reloj, tuner), side);
 
   const dialog = el("dialog", { id: "estado", "aria-labelledby": "estado-t" });
   dialog.addEventListener("click", (e) => { if (e.target === dialog) dialog.close(); });
@@ -1136,9 +1235,7 @@ async function getJSON(path, fresh) {
   function paintStage() {
     const m = L.markets(state.docs.hoy, state.pair);
     m.meters.forEach((meter, i) => dials[i].update(meter));
-    const dates = m.meters.map((x) => x.date).filter(Boolean).sort();
-    const latest = dates.length ? L.dayMonth(dates[dates.length - 1]) : "";
-    stageCaption.textContent = latest ? `Último dato del ${latest}. Escala de −2 % a +2 %` : "Bolsa sin datos";
+    stageCaption.textContent = L.stageCaption(m.meters);
     medidor.querySelector(".cap").textContent = state.pair === 0 ? "DAX y S&P" : "IBEX y Stoxx";
   }
   function story(h, kind) {
@@ -1213,13 +1310,41 @@ async function getJSON(path, fresh) {
         el("p", { class: "date", text: checked ? `Comprobadas ${whenLong(checked)}: suenan ${radio.list.length} de ${total}` : "" })),
       radio.list.length ? groups : el("p", { class: "empty", text: "No hay emisoras disponibles ahora mismo." }));
   }
+  function mercados() {
+    const t = L.marketTable(state.docs.hoy);
+    const head = el("tr", {}, el("th", { scope: "col", text: "Índice" }), el("th", { scope: "col", class: "num", text: "Puntos" }),
+      el("th", { scope: "col", class: "num", text: "Cambio" }), el("th", { scope: "col", class: "num", text: "Fecha" }));
+    const link = safeHref(t.link);
+    return el("section", { class: "ficha mercados", "aria-labelledby": "mk-t" },
+      el("div", { class: "head" }, el("h2", { class: "lb", id: "mk-t", text: "Mercados" }),
+        el("p", { class: "date", text: "Último dato de cada bolsa" })),
+      t.rows.length ? el("table", {}, el("thead", {}, head), el("tbody", {}, t.rows.map((r) => el("tr", {},
+        el("th", { scope: "row", text: r.name }), el("td", { class: "num", text: r.value }), el("td", { class: "num", text: r.pct }),
+        el("td", { class: "num", text: r.date })))))
+        : el("p", { class: "empty", text: "Sin datos de bolsa ahora mismo." }),
+      t.fx.length ? el("h3", { class: "lb sub", text: t.fxDate ? `Euro, BCE del ${t.fxDate}` : "Euro" }) : null,
+      t.fx.length ? el("ul", { class: "fx" }, t.fx.map((r) => el("li", {}, el("span", { text: r.pair }), el("span", { class: "num", text: r.value })))) : null,
+      link ? el("p", { class: "more" }, el("a", { href: link, target: "_blank", rel: "noopener", text: "Más índices en Yahoo Finanzas" })) : null);
+  }
+  function fichaAgenda() {
+    const a = L.agenda(state.docs.hoy, state.tabs, state.now);
+    const block = (cls, label, title, sub) => el("div", { class: cls }, el("p", { class: "lb", text: label }),
+      el("h3", { text: title }), sub ? el("p", { class: "s", text: sub }) : null);
+    return el("section", { class: "ficha agenda", "aria-labelledby": "ag-t" },
+      el("div", { class: "head" }, el("h2", { class: "lb", id: "ag-t", text: "Agenda" }), el("p", { class: "date", text: L.longDate(state.now) })),
+      a.days.length ? a.days.map((d) => block("dia", `${d.label}, ${d.date}`, d.title, d.sub))
+        : el("p", { class: "empty", text: "Sin datos del tiempo ahora mismo." }),
+      a.holiday ? block("fest", "Próximo festivo en Berlín", a.holiday.title, a.holiday.sub) : null,
+      a.private.map((x) => el("div", { class: "privado", "data-tab": x.id }, el("p", { class: "lb", text: "Privado" }),
+        el("h3", { text: x.title }), el("p", { class: "s", text: x.note }),
+        /no se publica/i.test(x.note) ? null : el("p", { class: "s", text: "No se publica nada en la web." }))));
+  }
   function fichaSoon(name) {
     return el("section", { class: "ficha soon" }, el("h2", { class: "lb", text: name }),
       el("p", { text: "Llega en la siguiente fase del SA-5000." }));
   }
   function paintSide() {
-    const views = { hoy: fichaHoy, leer: lectura, radio: emisoras,
-      radar: () => fichaSoon("Radar"), agenda: () => fichaSoon("Agenda") };
+    const views = { hoy: fichaHoy, leer: lectura, radio: emisoras, radar: mercados, agenda: fichaAgenda };
     const out = (views[state.entrada] || fichaHoy)();
     side.replaceChildren(...[out].flat());
     if (state.entrada === "radio") paintTuner();
@@ -1237,6 +1362,11 @@ async function getJSON(path, fresh) {
     app.dataset.entrada = value;
     entrada.set(value);
     stage.hidden = !(value === "hoy" || value === "radar");
+    reloj.hidden = value !== "agenda";
+    if (value === "radar") ensureMonitor();
+    if (monitor) monitor.hidden = value !== "radar";
+    clearInterval(clock.timer);
+    if (value === "agenda") { tick(); clock.timer = setInterval(tick, 15000); }
     try { history.replaceState(null, "", value === "hoy" ? location.pathname : `#${value}`); } catch { /* file:// */ }
     paintSide();
     announce(`Entrada: ${L.ENTRADAS.find(([v]) => v === value)[1]}`);

@@ -193,3 +193,23 @@ def test_leer_has_an_index_that_jumps_to_each_sheet(browser, base_url):
     assert entries.count() == page.locator(".lectura").count()
     entries.nth(5).click()
     assert page.locator("#app").get_attribute("data-entrada") == "leer"
+
+
+# --- F3: Radar and Agenda ---
+
+def test_radar_shows_the_radar_page_and_every_market(browser, base_url):
+    page, _ = open_page(browser, base_url)
+    assert page.locator("iframe").count() == 0  # the radar only loads when you go there
+    page.click("[data-knob='entrada'] button[data-value='radar']")
+    frame = page.locator(".monitor iframe")
+    assert frame.get_attribute("src") == "https://pauquevedo.github.io/cfo-app-html5/"
+    assert page.locator(".mercados tbody tr").count() == 4
+    assert page.locator("[data-meter]").first.is_visible()
+
+
+def test_agenda_shows_the_clock_and_keeps_private_tabs_private(browser, base_url):
+    page, _ = open_page(browser, base_url)
+    page.click("[data-knob='entrada'] button[data-value='agenda']")
+    assert page.locator(".reloj .hora").inner_text().count(":") == 1
+    assert page.locator(".agenda .privado").count() == 2
+    assert page.locator(".agenda").inner_text().lower().count("mañana") >= 1  # labels are in capitals by CSS
