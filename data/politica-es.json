@@ -3,8 +3,8 @@
  "tab": "politica-es",
  "title": "Política de España",
  "description": "Gobierno, Congreso y partidos",
- "generated": "2026-12-10T20:08:46Z",
- "checked": "2026-12-10T20:08:46Z",
+ "generated": "2026-12-10T23:50:04Z",
+ "checked": "2026-12-10T23:50:04Z",
  "status": "ok",
  "sources": [
   {
@@ -22,7 +22,7 @@
    "home": "https://www.elmundo.es/espana.html",
    "status": "ok",
    "items": 56,
-   "newest": "2026-12-10T19:39:59Z",
+   "newest": "2026-12-10T23:03:02Z",
    "error": null
   },
   {
@@ -31,7 +31,7 @@
    "home": "https://www.abc.es/espana/",
    "status": "ok",
    "items": 25,
-   "newest": "2026-12-10T19:41:22Z",
+   "newest": "2026-12-10T21:59:41Z",
    "error": null
   },
   {
@@ -40,7 +40,7 @@
    "home": "https://www.eldiario.es/politica/",
    "status": "ok",
    "items": 20,
-   "newest": "2026-12-10T12:26:24Z",
+   "newest": "2026-12-10T23:30:59Z",
    "error": null
   },
   {
@@ -55,14 +55,76 @@
  ],
  "highlights": [
   {
-   "id": "c5d2531f1b5c",
-   "title": "La excusa de Sánchez para no votar el reparto presupuestario europeo: alega que no puede ir en funciones tras haber acudido así a cuatro cumbres en el pasado",
-   "url": "https://www.elmundo.es/espana/2026/12/10/6b1afe9421efa067168b456d.html",
+   "id": "e8711f54b1f5",
+   "title": "Illa no quiere tener su \"procés\" con el Gobierno de Feijóo",
+   "url": "https://www.elmundo.es/cataluna/2026/12/11/6b1afda2e9cf4a10788b4596.html",
    "source": "El Mundo",
    "source_id": "elmundo",
-   "published": "2026-12-10T19:39:59Z",
+   "published": "2026-12-10T23:03:02Z",
    "also": [],
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969313850801.jpg"
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969312671735.jpg"
+  },
+  {
+   "id": "86dd6a3d931c",
+   "title": "El juez Pedraz prolonga la sospecha sobre Pedro Sánchez y deja su futuro en manos de Santos Cerdán",
+   "url": "https://www.eldiario.es/politica/juez-pedraz-prolonga-sospecha-pedro-sanchez-deja-futuro-manos-santos-cerdan_1_13728522.html",
+   "source": "elDiario.es",
+   "source_id": "eldiario",
+   "published": "2026-12-10T21:40:20Z",
+   "also": [],
+   "image": "https://static.eldiario.es/clip/33173f3d-b517-43d1-a93f-569c548c16ca_16-9-discover-aspect-ratio_default_0_x1148y711.jpg"
+  },
+  {
+   "id": "7cf73058e250",
+   "title": "Estupor y críticas en Bruselas por la maniobra de Sánchez",
+   "url": "https://www.abc.es/espana/estupor-criticas-bruselas-maniobra-sanchez-20261210183517-nt.html",
+   "source": "ABC",
+   "source_id": "abc",
+   "published": "2026-12-10T21:24:30Z",
+   "also": [],
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/10/1521308792-U40803038890r6E-1200x840@diario_abc.jpg"
+  }
+ ],
+ "items": [
+  {
+   "id": "5be0eed9119a",
+   "title": "Casi 300 colectivos piden al Gobierno que dé asilo a Fergie Chambers y denuncian la \"represión\" del movimiento propalestino",
+   "url": "https://www.eldiario.es/politica/300-colectivos-piden-gobierno-asilo-fergie-chambers-denuncian-represion-movimiento-propalestino_1_13728107.html",
+   "source": "elDiario.es",
+   "source_id": "eldiario",
+   "published": "2026-12-10T23:30:59Z",
+   "also": [],
+   "image": "https://static.eldiario.es/clip/80ba3aff-bce9-4073-8f7d-80c46fb53e6e_16-9-discover-aspect-ratio_default_0.jpg"
+  },
+  {
+   "id": "fe076c61d249",
+   "title": "PP y Vox blindarán la apertura de fosas en una nueva Ley de Concordia: \"Basta ya de bandos\"",
+   "url": "https://www.elmundo.es/espana/2026/12/10/6b1ae7a2fdddff381e8b459e.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-10T21:45:33Z",
+   "also": [],
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969339336893.jpg"
+  },
+  {
+   "id": "13753394fdb2",
+   "title": "La última maniobra de Sánchez en Bruselas para regalarle a Feijóo una cumbre endiablada: \"¿No sabía hasta ahora que no podría votar? Es malo para Europa\"",
+   "url": "https://www.elmundo.es/espana/2026/12/10/6b1ab8b1e85ece337e8b4590.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-10T21:45:24Z",
+   "also": [],
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969300922091.jpg"
+  },
+  {
+   "id": "d8666c1661dd",
+   "title": "Maíllo reúne a la cúpula de IU presionado por el batacazo del 29N y pendiente de decidir si asiste a la cumbre de Otegi",
+   "url": "https://www.eldiario.es/politica/maillo-reune-cupula-iu-presionado-batacazo-29n-pendiente-decidir-si-asiste-cumbre-otegi_1_13726835.html",
+   "source": "elDiario.es",
+   "source_id": "eldiario",
+   "published": "2026-12-10T21:40:21Z",
+   "also": [],
+   "image": "https://static.eldiario.es/clip/0cc01067-80d6-40ba-9067-0c7b38eefe47_16-9-discover-aspect-ratio_default_0_x917y316.jpg"
   },
   {
    "id": "34a5bba6b163",
@@ -70,22 +132,10 @@
    "url": "https://www.abc.es/espana/castilla-la-mancha/vox-acusa-page-haber-fracasado-dirigir-gobierno-20261210202117-nt.html",
    "source": "ABC",
    "source_id": "abc",
-   "published": "2026-12-10T19:29:26Z",
+   "published": "2026-12-10T20:05:14Z",
    "also": [],
    "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/10/55701356414_10698a813f_o-R3TOUQoQbkcUF8q8yOP31oJ-1200x840@diario_abc.jpg"
   },
-  {
-   "id": "294e6fde386c",
-   "title": "Sánchez logra aplazar a enero la negociación del presupuesto europeo",
-   "url": "https://elpais.com/espana/elecciones-generales/2026-12-10/sanchez-logra-aplazar-a-enero-la-negociacion-del-presupuesto-europeo.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-10T17:28:50Z",
-   "also": [],
-   "image": "https://imagenes.elpais.com/resizer/v2/KCXH2BDK5NMV7B7BEWMIEX2WXI.jpg?auth=5c8002081b6cdea4bc5b40760164e22a6425ed542bea79fe9c75eebeb37bfabe"
-  }
- ],
- "items": [
   {
    "id": "c06ae9fde114",
    "title": "Page se muestra “preocupado” por “qué pueda pasar” con la violencia machista y la discriminación a inmigrantes con el nuevo Gobierno",
@@ -97,64 +147,14 @@
    "image": "https://imagenes.elpais.com/resizer/v2/E2KUIAMQ5VN3DEWKI5MMD4KJ5U.jpg?auth=5a4a0226e1223af883e5550237ff7d4ccc378f4480267fce0885b24dfbd2cd76"
   },
   {
-   "id": "7cf73058e250",
-   "title": "Estupor y críticas en Bruselas por la maniobra de Sánchez",
-   "url": "https://www.abc.es/espana/estupor-criticas-bruselas-maniobra-sanchez-20261210183517-nt.html",
-   "source": "ABC",
-   "source_id": "abc",
-   "published": "2026-12-10T18:56:43Z",
-   "also": [],
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/10/1521308792-U40803038890r6E-1200x840@diario_abc.jpg"
-  },
-  {
-   "id": "46e977dd8e76",
-   "title": "El PP busca fórmulas para revisar el acuerdo sobre Gibraltar que Sánchez aprobó a su espalda",
-   "url": "https://www.abc.es/espana/pp-busca-formulas-revisar-acuerdo-sobre-gibraltar-20261210132131-nt.html",
-   "source": "ABC",
-   "source_id": "abc",
-   "published": "2026-12-10T18:28:27Z",
-   "also": [],
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/10/1507713981-RxSWr1Pia0KAUK5Uhq7ivCO-1200x840@diario_abc.jpg"
-  },
-  {
-   "id": "00f43a7930d2",
-   "title": "PP y Vox confirman las primeras reuniones presenciales una semana después del arranque de la negociación: \"El ánimo de entendimiento es total\"",
-   "url": "https://www.elmundo.es/espana/2026/12/10/6b1addfffc6c8379328b45a9.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-10T17:18:17Z",
-   "also": [],
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963259619960.jpg"
-  },
-  {
-   "id": "0c1d991ac3ab",
-   "title": "La Junta Electoral pide a la Fiscalía investigar a Ester Muñoz por un posible delito por hacer propaganda del PP el día de las elecciones",
-   "url": "https://www.elmundo.es/espana/2026/12/10/6b1acf0dfc6c83871b8b4594.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-10T16:46:56Z",
-   "also": [],
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969205917454.jpg"
-  },
-  {
-   "id": "e71cc92663db",
-   "title": "El PP confirma que derogará la ley de memoria democrática y la de amnistía",
-   "url": "https://elpais.com/espana/2026-12-10/el-pp-apuesta-a-que-el-23-de-diciembre-ya-habra-acuerdo-con-vox.html",
+   "id": "294e6fde386c",
+   "title": "Sánchez logra aplazar a enero la negociación del presupuesto europeo",
+   "url": "https://elpais.com/espana/elecciones-generales/2026-12-10/sanchez-logra-aplazar-a-enero-la-negociacion-del-presupuesto-europeo.html",
    "source": "El País",
    "source_id": "elpais",
-   "published": "2026-12-10T12:41:18Z",
+   "published": "2026-12-10T17:28:50Z",
    "also": [],
-   "image": "https://imagenes.elpais.com/resizer/v2/CIRGJLYTAVDV3DLLETP5FJA2CE.jpg?auth=eca48f1834188351435820a94fb8df07b029e63e2df0963b72f94ca802ccd82c"
-  },
-  {
-   "id": "a0a0835dfab5",
-   "title": "El presidente del Consejo Europeo acuerda posponer la cumbre a enero para que acuda Feijóo como presidente",
-   "url": "https://www.eldiario.es/politica/sanchez-pide-posponer-consejo-europeo-diciembre-finales-enero-acuda-feijoo-presidente_1_13727093.html",
-   "source": "elDiario.es",
-   "source_id": "eldiario",
-   "published": "2026-12-10T12:12:55Z",
-   "also": [],
-   "image": "https://static.eldiario.es/clip/10a70d8c-cc4f-4b66-a55b-a5debf91a427_16-9-discover-aspect-ratio_default_0_x998y355.jpg"
+   "image": "https://imagenes.elpais.com/resizer/v2/KCXH2BDK5NMV7B7BEWMIEX2WXI.jpg?auth=5c8002081b6cdea4bc5b40760164e22a6425ed542bea79fe9c75eebeb37bfabe"
   }
  ],
  "summary": null

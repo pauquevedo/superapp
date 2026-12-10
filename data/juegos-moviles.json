@@ -3,9 +3,9 @@
  "tab": "juegos-moviles",
  "title": "Juegos móviles",
  "description": "Juegos para iPhone y Android, lanzamientos y noticias del sector móvil",
- "generated": "2026-12-10T23:36:47Z",
- "checked": "2026-12-10T23:36:47Z",
- "status": "ok",
+ "generated": "2026-12-10T23:50:04Z",
+ "checked": "2026-12-10T23:50:04Z",
+ "status": "partial",
  "sources": [
   {
    "id": "pocketgamer",
@@ -38,10 +38,10 @@
    "id": "gamingonphone",
    "name": "Gaming on Phone",
    "home": "https://www.gamingonphone.com/",
-   "status": "ok",
-   "items": 10,
-   "newest": "2026-12-10T22:00:00Z",
-   "error": null
+   "status": "error",
+   "items": 0,
+   "newest": null,
+   "error": "HTTP 403"
   },
   {
    "id": "hobbyconsolas",
@@ -58,7 +58,7 @@
    "home": "https://vandal.elespanol.com/",
    "status": "ok",
    "items": 30,
-   "newest": "2026-12-10T22:56:56Z",
+   "newest": "2026-12-10T23:32:20Z",
    "error": null
   },
   {
@@ -93,27 +93,17 @@
    "image": "https://media.pocketgamer.biz/images/142594/90447/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee_l660.jpg"
   },
   {
-   "id": "e2697dbae677",
-   "title": "Tiny Lands Deluxe Edition is bringing its relaxing isometric puzzle experience to mobile soon; pre-registrations are now open",
-   "url": "https://gamingonphone.com/news/tiny-lands-deluxe-edition-is-bringing-its-relaxing-isometric-puzzle-experience-to-mobile-soon-pre-registrations-are-now-open/",
-   "source": "Gaming on Phone",
-   "source_id": "gamingonphone",
-   "published": "2026-12-10T17:00:00Z",
+   "id": "7cad1ff48bae",
+   "title": "Voting closes in our 2026 community awards TOMORROW",
+   "url": "https://mobilegamer.biz/nominate-your-work-heroes-in-our-2026-community-awards/",
+   "source": "Mobile Gamer",
+   "source_id": "mobilegamer",
+   "published": "2026-12-10T15:00:00Z",
    "also": [],
-   "image": "https://i0.wp.com/gamingonphone.com/wp-content/uploads/2026/12/Tiny-Lands-Deluxe-Edition-mobile-cover.jpg"
+   "image": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/11/mobilegamerbiz-community-awards-2026.jpg?fit=1200%2C592&ssl=1"
   }
  ],
  "items": [
-  {
-   "id": "ddad2b9e8181",
-   "title": "Heartopia celebrates the festive holiday with new events, clothes, furniture and more this December 2026",
-   "url": "https://gamingonphone.com/news/heartopia-celebrates-the-festive-holiday-with-new-events-clothes-furniture-and-more-this-december-2026/",
-   "source": "Gaming on Phone",
-   "source_id": "gamingonphone",
-   "published": "2026-12-10T22:00:00Z",
-   "also": [],
-   "image": "https://i0.wp.com/gamingonphone.com/wp-content/uploads/2026/12/Heartopia-December-2026-festive-season-events-cover.jpg"
-  },
   {
    "id": "ef922f076656",
    "title": "Hard Shutdown tasks you with hacking and slashing through an abandoned mining facility, out now",
@@ -155,24 +145,34 @@
    "image": "https://media.pocketgamer.biz/images/142596/90450/fastspringpocketgamersteeringbannercourtwebstorenotext-1_l660.jpg"
   },
   {
-   "id": "35f34da75375",
-   "title": "Experience a cosy town builder in Little Horizons, where handmade clay streets come alive on mobile",
-   "url": "https://gamingonphone.com/news/experience-a-cosy-town-builder-in-little-horizons-where-handmade-clay-streets-come-alive-on-mobile/",
-   "source": "Gaming on Phone",
-   "source_id": "gamingonphone",
-   "published": "2026-12-10T15:00:00Z",
-   "also": [],
-   "image": "https://i0.wp.com/gamingonphone.com/wp-content/uploads/2026/12/Little-Horizons-available-mobile-cover.jpg"
-  },
-  {
-   "id": "7cad1ff48bae",
-   "title": "Voting closes in our 2026 community awards TOMORROW",
-   "url": "https://mobilegamer.biz/nominate-your-work-heroes-in-our-2026-community-awards/",
+   "id": "dcb1d5c234d4",
+   "title": "Coin Master maker Moon Active is cutting 200 staff despite record revenue",
+   "url": "https://mobilegamer.biz/coin-master-maker-moon-active-is-cutting-200-staff-despite-record-revenue/",
    "source": "Mobile Gamer",
    "source_id": "mobilegamer",
-   "published": "2026-12-10T15:00:00Z",
+   "published": "2026-12-10T10:47:51Z",
    "also": [],
-   "image": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/11/mobilegamerbiz-community-awards-2026.jpg?fit=1200%2C592&ssl=1"
+   "image": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2025/01/moon-active-coin-master.jpg?fit=1193%2C494&ssl=1"
+  },
+  {
+   "id": "7aa910ddc481",
+   "title": "El Gobierno aclara cuánto ha costado Kill Democracy y pide a El Hormiguero que rectifique: No fueron 5 millones",
+   "url": "https://vandal.elespanol.com/noticia/2026344020/el-gobierno-aclara-cuanto-ha-costado-kill-democracy-y-pide-a-el-hormiguero-que-rectifique-no-fueron-5-millones/",
+   "source": "Vandal",
+   "source_id": "vandal",
+   "published": "2026-12-10T09:34:00Z",
+   "also": [],
+   "image": "https://media.vandal.net/m/12-2026/10/20261210105877_1.jpg"
+  },
+  {
+   "id": "a87891fc2805",
+   "title": "On the podcast: Playrix and Playtika cuts, Monopoly Go ads, Amazon’s dodgy handhelds, November’s top games, more",
+   "url": "https://mobilegamer.biz/subscribe-to-the-mobilegamer-biz-podcast-now/",
+   "source": "Mobile Gamer",
+   "source_id": "mobilegamer",
+   "published": "2026-12-10T09:10:00Z",
+   "also": [],
+   "image": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/01/mobilegamerbiz-digest-podcast-e1790855796601.png?fit=1200%2C376&ssl=1"
   }
  ],
  "summary": null

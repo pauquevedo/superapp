@@ -3,8 +3,8 @@
  "tab": "adtech",
  "title": "AdTech",
  "description": "Programática, móvil, CTV y medición",
- "generated": "2026-12-10T20:08:36Z",
- "checked": "2026-12-10T20:08:36Z",
+ "generated": "2026-12-10T23:50:06Z",
+ "checked": "2026-12-10T23:50:06Z",
  "status": "ok",
  "sources": [
   {
@@ -58,7 +58,7 @@
    "home": "https://ppc.land/",
    "status": "ok",
    "items": 100,
-   "newest": "2026-12-10T06:56:38Z",
+   "newest": "2026-12-10T22:50:35Z",
    "error": null
   },
   {
@@ -67,7 +67,7 @@
    "home": "https://adage.com/",
    "status": "ok",
    "items": 100,
-   "newest": "2026-12-10T18:42:22Z",
+   "newest": "2026-12-10T22:05:21Z",
    "error": null
   },
   {
@@ -76,7 +76,7 @@
    "home": "https://www.adweek.com/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-10T14:57:34Z",
+   "newest": "2026-12-10T18:18:00Z",
    "error": null
   },
   {
@@ -85,11 +85,21 @@
    "home": "https://www.tvtechnology.com/",
    "status": "ok",
    "items": 50,
-   "newest": "2026-12-10T17:23:35Z",
+   "newest": "2026-12-10T21:20:19Z",
    "error": null
   }
  ],
  "highlights": [
+  {
+   "id": "e6d8be8c2627",
+   "title": "Streaming TV sellers that withhold data will lose out, IAS's Nick Welch says",
+   "url": "https://ppc.land/streaming-tv-sellers-that-withhold-data-will-lose-out-iass-nick-welch-says/",
+   "source": "PPC Land",
+   "source_id": "ppcland",
+   "published": "2026-12-10T22:40:49Z",
+   "also": [],
+   "image": "https://ppc.land/content/images/2026/12/ias-nick-welch-ctv-publishers-data-transparency-invalid-traffic-curtained-tv-wind-up-bunnies.jpg"
+  },
   {
    "id": "98168ac55b85",
    "title": "AI is not a strategy, but making good choices can be",
@@ -109,19 +119,29 @@
    "published": "2026-12-10T13:00:00Z",
    "also": [],
    "image": "https://cdn.exchangewire.com/wp-content/uploads/2026/12/Adeliade-Media-Science.png"
-  },
-  {
-   "id": "4a81704b4938",
-   "title": "Profound Wants Software Companies To Market To Coding Agents, Not Just Humans",
-   "url": "https://www.adexchanger.com/ai/profound-wants-software-companies-to-market-to-coding-agents-not-just-humans/",
-   "source": "AdExchanger",
-   "source_id": "adexchanger",
-   "published": "2026-12-10T14:00:16Z",
-   "also": [],
-   "image": "https://www.adexchanger.com/wp-content/uploads/2026/12/shutterstock_2769603423-scaled.jpg"
   }
  ],
  "items": [
+  {
+   "id": "b477f250592c",
+   "title": "VAB's TV measurement directory grows to 24 firms, two owned by Viant",
+   "url": "https://ppc.land/vabs-tv-measurement-directory-grows-to-24-firms-two-owned-by-viant/",
+   "source": "PPC Land",
+   "source_id": "ppcland",
+   "published": "2026-12-10T22:35:37Z",
+   "also": [],
+   "image": "https://ppc.land/content/images/2026/12/vab-tv-measurement-directory-24-firms-viant-ownership-card-index-self-awarded-stars.jpg"
+  },
+  {
+   "id": "9fda2cda7dd2",
+   "title": "Deals, not code, slow Europe's cross-media measurement, CIMM and WFA find",
+   "url": "https://ppc.land/deals-not-code-slow-europes-cross-media-measurement-cimm-and-wfa-find/",
+   "source": "PPC Land",
+   "source_id": "ppcland",
+   "published": "2026-12-10T22:24:00Z",
+   "also": [],
+   "image": "https://ppc.land/content/images/2026/12/cimm-wfa-european-cross-media-measurement-review-stitched-console-tv-unsigned-contract.jpg"
+  },
   {
    "id": "ea723fcb0859",
    "title": "Why more creative isn’t the same as smarter creative",
@@ -153,14 +173,14 @@
    "image": "https://cdn.exchangewire.com/wp-content/uploads/2026/12/impact.com-image.jpg"
   },
   {
-   "id": "e76a90d59a6a",
-   "title": "Why The Old Rules Of Media Optimization No Longer Work",
-   "url": "https://www.adexchanger.com/content-studio/why-the-old-rules-of-media-optimization-no-longer-work/",
+   "id": "4a81704b4938",
+   "title": "Profound Wants Software Companies To Market To Coding Agents, Not Just Humans",
+   "url": "https://www.adexchanger.com/ai/profound-wants-software-companies-to-market-to-coding-agents-not-just-humans/",
    "source": "AdExchanger",
    "source_id": "adexchanger",
-   "published": "2026-12-10T13:00:49Z",
+   "published": "2026-12-10T14:00:16Z",
    "also": [],
-   "image": "https://www.adexchanger.com/wp-content/uploads/2026/12/Snap_RickLucas_headshot-V1.png"
+   "image": "https://www.adexchanger.com/wp-content/uploads/2026/12/shutterstock_2769603423-scaled.jpg"
   },
   {
    "id": "7c07389f60f7",
@@ -171,26 +191,6 @@
    "published": "2026-12-10T12:28:41Z",
    "also": [],
    "image": "https://cdn.exchangewire.com/wp-content/uploads/2026/02/Happydemics-logo-620-x-350-.png"
-  },
-  {
-   "id": "22f6845d62ca",
-   "title": "More Streams, Less Local?",
-   "url": "https://www.tvrev.com/news/more-streams-less-local",
-   "source": "TVREV",
-   "source_id": "tvrev",
-   "published": "2026-12-10T10:23:31Z",
-   "also": [],
-   "image": "https://images.squarespace-cdn.com/content/v1/60df3ea739725c04ca27d651/1796926217424-3HOB3KA62E8UTISVVEQM/NewsON.png?format=1500w"
-  },
-  {
-   "id": "08565267b8b6",
-   "title": "TF1 Announces M6 Merger in Latest Consolidation Attempt",
-   "url": "https://videoweek.com/2026/12/10/tf1-announces-m6-merger-in-latest-acquisition-attempt/",
-   "source": "VideoWeek",
-   "source_id": "videoweek",
-   "published": "2026-12-10T10:15:07Z",
-   "also": [],
-   "image": "https://videoweek.com/wp-content/uploads/2022/09/tf1-building-1024x512.jpg"
   }
  ],
  "summary": null

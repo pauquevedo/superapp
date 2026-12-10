@@ -3,8 +3,8 @@
  "tab": "pc",
  "title": "PC",
  "description": "Juegos de PC, Steam y Steam Deck",
- "generated": "2026-12-10T23:32:35Z",
- "checked": "2026-12-10T23:32:35Z",
+ "generated": "2026-12-10T23:50:08Z",
+ "checked": "2026-12-10T23:50:08Z",
  "status": "ok",
  "sources": [
   {
@@ -49,7 +49,7 @@
    "home": "https://vandal.elespanol.com/",
    "status": "ok",
    "items": 30,
-   "newest": "2026-12-10T22:56:56Z",
+   "newest": "2026-12-10T23:32:20Z",
    "error": null
   },
   {

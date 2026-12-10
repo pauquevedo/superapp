@@ -3,8 +3,8 @@
  "tab": "xbox",
  "title": "Xbox",
  "description": "Xbox, Game Pass y lanzamientos de Microsoft",
- "generated": "2026-12-10T23:32:37Z",
- "checked": "2026-12-10T23:32:37Z",
+ "generated": "2026-12-10T23:50:03Z",
+ "checked": "2026-12-10T23:50:03Z",
  "status": "ok",
  "sources": [
   {
@@ -49,7 +49,7 @@
    "home": "https://vandal.elespanol.com/",
    "status": "ok",
    "items": 30,
-   "newest": "2026-12-10T22:56:56Z",
+   "newest": "2026-12-10T23:32:20Z",
    "error": null
   },
   {

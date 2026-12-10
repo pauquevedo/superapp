@@ -3,8 +3,8 @@
  "tab": "playstation",
  "title": "PlayStation",
  "description": "PS5, PS Plus y lanzamientos de PlayStation",
- "generated": "2026-12-10T23:32:36Z",
- "checked": "2026-12-10T23:32:36Z",
+ "generated": "2026-12-10T23:50:12Z",
+ "checked": "2026-12-10T23:50:12Z",
  "status": "ok",
  "sources": [
   {
@@ -40,7 +40,7 @@
    "home": "https://vandal.elespanol.com/",
    "status": "ok",
    "items": 30,
-   "newest": "2026-12-10T22:56:56Z",
+   "newest": "2026-12-10T23:32:20Z",
    "error": null
   },
   {

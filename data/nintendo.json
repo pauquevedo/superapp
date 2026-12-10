@@ -3,8 +3,8 @@
  "tab": "nintendo",
  "title": "Nintendo",
  "description": "Switch 2, lanzamientos y noticias de Nintendo",
- "generated": "2026-12-10T23:32:33Z",
- "checked": "2026-12-10T23:32:33Z",
+ "generated": "2026-12-10T23:50:06Z",
+ "checked": "2026-12-10T23:50:06Z",
  "status": "ok",
  "sources": [
   {
@@ -40,7 +40,7 @@
    "home": "https://vandal.elespanol.com/",
    "status": "ok",
    "items": 30,
-   "newest": "2026-12-10T22:56:56Z",
+   "newest": "2026-12-10T23:32:20Z",
    "error": null
   },
   {

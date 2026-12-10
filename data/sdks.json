@@ -3,8 +3,8 @@
  "tab": "sdks",
  "title": "SDKs",
  "description": "Android, Apple, Google Ads, IAB Tech Lab, Unity y Godot",
- "generated": "2026-12-10T20:11:19Z",
- "checked": "2026-12-10T20:11:19Z",
+ "generated": "2026-12-10T23:50:16Z",
+ "checked": "2026-12-10T23:50:16Z",
  "status": "ok",
  "sources": [
   {
@@ -58,7 +58,7 @@
    "home": "https://godotengine.org/",
    "status": "ok",
    "items": 15,
-   "newest": "2026-12-08T12:00:00Z",
+   "newest": "2026-12-10T16:00:00Z",
    "error": null
   }
  ],
@@ -106,6 +106,15 @@
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/UCP_checkout_hero.max-600x600.format-webp.webp"
   },
   {
+   "id": "ea39a8e22156",
+   "title": "Godot 4.8 – Putting all the pieces together",
+   "url": "https://godotengine.org/article/godot-4-8-putting-all-the-pieces-together/",
+   "source": "Godot",
+   "source_id": "godot",
+   "published": "2026-12-10T16:00:00Z",
+   "also": []
+  },
+  {
    "id": "eae650c5b508",
    "title": "Migrate your Views UI to Jetpack Compose with Android Studio",
    "url": "https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose",
@@ -134,16 +143,6 @@
    "published": "2026-12-09T00:00:00Z",
    "also": [],
    "image": "https://cdn.sanity.io/images/fuvbjjlp/production/abeb475cfcd8c4468f4b364bdb71920d545b830f-1920x1080.png"
-  },
-  {
-   "id": "1d9f958848f8",
-   "title": "Reaching the goal: When is your game ready to publish?",
-   "url": "https://unity.com/blog/when-is-your-video-game-ready-to-publish",
-   "source": "Unity",
-   "source_id": "unity",
-   "published": "2026-12-09T00:00:00Z",
-   "also": [],
-   "image": "https://cdn.sanity.io/images/fuvbjjlp/production/62c7c66a8230d1020c8fda3517ebfe04cf1c7509-1920x1080.png"
   },
   {
    "id": "28ef97eb43ae",

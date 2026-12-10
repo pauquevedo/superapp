@@ -3,8 +3,8 @@
  "tab": "madrid",
  "title": "Noticias de Madrid",
  "description": "Ciudad y Comunidad de Madrid",
- "generated": "2026-12-10T20:08:56Z",
- "checked": "2026-12-10T20:08:56Z",
+ "generated": "2026-12-10T23:50:03Z",
+ "checked": "2026-12-10T23:50:03Z",
  "status": "ok",
  "sources": [
   {
@@ -12,7 +12,7 @@
    "name": "Telemadrid",
    "home": "https://www.telemadrid.es/",
    "status": "ok",
-   "items": 31,
+   "items": 30,
    "newest": "2026-12-10T19:47:43Z",
    "error": null
   },
@@ -22,7 +22,7 @@
    "home": "https://elpais.com/espana/madrid/",
    "status": "ok",
    "items": 33,
-   "newest": "2026-12-10T18:10:23Z",
+   "newest": "2026-12-10T23:05:00Z",
    "error": null
   },
   {
@@ -30,8 +30,8 @@
    "name": "El Mundo Madrid",
    "home": "https://www.elmundo.es/madrid.html",
    "status": "ok",
-   "items": 47,
-   "newest": "2026-12-10T17:35:40Z",
+   "items": 49,
+   "newest": "2026-12-10T23:06:18Z",
    "error": null
   },
   {
@@ -49,7 +49,7 @@
    "home": "https://www.eldiario.es/madrid/",
    "status": "ok",
    "items": 64,
-   "newest": "2026-12-10T15:05:27Z",
+   "newest": "2026-12-10T21:40:30Z",
    "error": null
   },
   {
@@ -73,14 +73,76 @@
  ],
  "highlights": [
   {
-   "id": "685b67da2362",
-   "title": "El autobús de la Navidad de la EMT vuelve a Cibeles para recoger las cartas a los Reyes Magos",
-   "url": "https://www.abc.es/espana/madrid/autobus-navidad-emt-vuelve-cibeles-recoger-cartas-20261210142228-nt.html",
-   "source": "ABC Madrid",
-   "source_id": "abc",
-   "published": "2026-12-10T17:40:38Z",
+   "id": "7edd41e1b9b3",
+   "title": "Almeida tropieza tres veces con los buses de hidrógeno y fía ahora la apuesta verde de EMT a los vehículos eléctricos",
+   "url": "https://www.eldiario.es/madrid/somos/almeida-tropieza-tres-veces-buses-hidrogeno-fia-ahora-apuesta-verde-emt-vehiculos-electricos_1_13723312.html",
+   "source": "elDiario.es Madrid",
+   "source_id": "eldiario",
+   "published": "2026-12-10T21:40:30Z",
    "also": [],
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/10/Autobus-con-Isidra-la-camella-navidena-de-EMT-Madrid-1495x1000-RbgjYOjJmstIIjMtd8nVFPM-1200x840@diario_abc.jpeg"
+   "image": "https://static.eldiario.es/clip/d3d76b50-828e-41a5-9a0e-73e3037d87b0_16-9-discover-aspect-ratio_default_0.jpg"
+  },
+  {
+   "id": "860b7b7dcf9f",
+   "title": "Ayuso y Vox, un tira y afloja de 24 meses con la inmigración que vuelve en días \"vitales\" (y que ya mira a mayo)",
+   "url": "https://www.elmundo.es/madrid/2026/12/11/6b1ab223fdddff10528b4583.html",
+   "source": "El Mundo Madrid",
+   "source_id": "elmundo",
+   "published": "2026-12-10T23:06:08Z",
+   "also": [],
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969117617278.jpg"
+  },
+  {
+   "id": "628bd722939b",
+   "title": "Julieta recibió los pulmones más pequeños del mundo, de apenas ocho centímetros",
+   "url": "https://elpais.com/espana/madrid/2026-12-11/julieta-recibio-los-pulmones-mas-pequenos-del-mundo-de-apenas-ocho-centimetros.html",
+   "source": "El País Madrid",
+   "source_id": "elpais",
+   "published": "2026-12-10T23:05:00Z",
+   "also": [],
+   "image": "https://imagenes.elpais.com/resizer/v2/S6RBTB2AGRA4TONSWRIYL7C7ZY.jpg?auth=c34660821e85c0930405b9132ff07095615d8286a95beeaeba13de9b8c945ad7"
+  }
+ ],
+ "items": [
+  {
+   "id": "a7a9c10efae5",
+   "title": "Nuevas medidas para controlar a los tuk-tuk en las calles de Madrid: las empresas que los usen tendrán un mes para inscribirse en un registro municipal",
+   "url": "https://www.elmundo.es/madrid/2026/12/11/6b1ae09121efa0da648b459d.html",
+   "source": "El Mundo Madrid",
+   "source_id": "elmundo",
+   "published": "2026-12-10T23:06:06Z",
+   "also": [],
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969236427289.jpg"
+  },
+  {
+   "id": "9fd79abd43b6",
+   "title": "La camella Isidra recoge cartas para los Reyes Magos en un bus de la EMT con parada en Oriente",
+   "url": "https://www.eldiario.es/madrid/somos/camella-isidra-recoge-cartas-reyes-magos-bus-emt-parada-oriente_1_13727371.html",
+   "source": "elDiario.es Madrid",
+   "source_id": "eldiario",
+   "published": "2026-12-10T20:00:38Z",
+   "also": [],
+   "image": "https://static.eldiario.es/clip/e298b41f-e10d-438b-8c44-88c64d76a02b_16-9-discover-aspect-ratio_default_0_x773y331.jpg"
+  },
+  {
+   "id": "f1ab80c23fe2",
+   "title": "Pitingo lleva las 'Navidades del Mundo' al Teatro Calderón con su nueva gira",
+   "url": "https://www.telemadrid.es/programas/madrid-directo/pitingo-lleva-navidad-mundo-teatro_1_2868491.html",
+   "source": "Telemadrid",
+   "source_id": "telemadrid",
+   "published": "2026-12-10T19:47:43Z",
+   "also": [],
+   "image": "https://static.telemadrid.es/clip/849ac517-0d75-4cd3-9fe2-75a033a25464_source-aspect-ratio_default_0.jpg"
+  },
+  {
+   "id": "96d48d98725a",
+   "title": "Más de 300 años de historia: así ha evolucionado la RAE hasta elegir a su primera directora",
+   "url": "https://www.telemadrid.es/noticias/cultura/300-anos-historia-evolucionado-rae_1_2868396.html",
+   "source": "Telemadrid",
+   "source_id": "telemadrid",
+   "published": "2026-12-10T18:54:05Z",
+   "also": [],
+   "image": "https://static.telemadrid.es/clip/ff4bef4f-2265-4626-8f2d-4a7d420f5c8e_source-aspect-ratio_default_0.jpg"
   },
   {
    "id": "c402cc8a9daf",
@@ -93,38 +155,6 @@
    "image": "https://imagenes.elpais.com/resizer/v2/BICQJ54GSFFSJLLLTFMHDDOS3U.jpg?auth=b9b8b3d6dba181757d0c40f9d8ca2fdc07d35ccaeddb02b5ba77429696818080"
   },
   {
-   "id": "f1ab80c23fe2",
-   "title": "Pitingo lleva las 'Navidades del Mundo' al Teatro Calderón con su nueva gira",
-   "url": "https://www.telemadrid.es/programas/madrid-directo/pitingo-lleva-navidad-mundo-teatro_1_2868491.html",
-   "source": "Telemadrid",
-   "source_id": "telemadrid",
-   "published": "2026-12-10T19:47:43Z",
-   "also": [],
-   "image": "https://static.telemadrid.es/clip/849ac517-0d75-4cd3-9fe2-75a033a25464_source-aspect-ratio_default_0.jpg"
-  }
- ],
- "items": [
-  {
-   "id": "96d48d98725a",
-   "title": "Más de 300 años de historia: así ha evolucionado la RAE hasta elegir a su primera directora",
-   "url": "https://www.telemadrid.es/noticias/cultura/300-anos-historia-evolucionado-rae_1_2868396.html",
-   "source": "Telemadrid",
-   "source_id": "telemadrid",
-   "published": "2026-12-10T18:54:05Z",
-   "also": [],
-   "image": "https://static.telemadrid.es/clip/ff4bef4f-2265-4626-8f2d-4a7d420f5c8e_source-aspect-ratio_default_0.jpg"
-  },
-  {
-   "id": "e9e6e4fa786a",
-   "title": "Madrid aprueba la ley de Digitalización que prohíbe usar datos públicos para las 'apps' privadas y garantiza la atención presencial",
-   "url": "https://www.20minutos.es/madrid/madrid-prohibe-las-empresas-colaboradoras-usar-datos-publicos-para-entrenar-sus-apps-se-obliga-garantizar-asistencia-presencial_7071890_0.html",
-   "source": "20minutos Madrid",
-   "source_id": "20minutos",
-   "published": "2026-12-10T18:09:17Z",
-   "also": [],
-   "image": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2025/10/28/6900abb80b685.r_d.1821-731-7199.jpeg"
-  },
-  {
    "id": "ba6d8d86a2af",
    "title": "Madrid crea un registro obligatorio para controlar el fenómeno de los tuk-tuk",
    "url": "https://www.abc.es/espana/madrid/madrid-crea-registro-obligatorio-controlar-fenomeno-tuktuk-20261210131304-nt.html",
@@ -135,44 +165,14 @@
    "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/10/1484375512-RGwPkEgU4yUKnGpQOdMwNlK-1200x840@diario_abc.jpg"
   },
   {
-   "id": "5c424a293bef",
-   "title": "Un hombre, acuchillado mientras tendía la ropa en la azotea en el distrito de Chamartín (Madrid)",
-   "url": "https://elpais.com/espana/madrid/2026-12-10/un-hombre-acuchillado-mientras-tendia-la-ropa-en-la-azotea-en-el-distrito-de-chamartin-madrid.html",
-   "source": "El País Madrid",
-   "source_id": "elpais",
-   "published": "2026-12-10T17:41:17Z",
+   "id": "685b67da2362",
+   "title": "El autobús de la Navidad de la EMT vuelve a Cibeles para recoger las cartas a los Reyes Magos",
+   "url": "https://www.abc.es/espana/madrid/autobus-navidad-emt-vuelve-cibeles-recoger-cartas-20261210142228-nt.html",
+   "source": "ABC Madrid",
+   "source_id": "abc",
+   "published": "2026-12-10T17:40:38Z",
    "also": [],
-   "image": "https://imagenes.elpais.com/resizer/v2/GY2F744VDJGGLE5R4B7VHKIHSI.png?auth=d5c3bd768f246cb30f61ef151a05f9918d805fb6d23ff199dd581fb2a9f23ef2"
-  },
-  {
-   "id": "da8bc30fffaf",
-   "title": "El Mercado de Vallehermoso y Madrid Secreto revelan sus secretos gastronómicos del 12 al 19 de diciembre",
-   "url": "https://www.elmundo.es/madrid/2026/12/10/6b1ae217e85ece15618b459a.html",
-   "source": "El Mundo Madrid",
-   "source_id": "elmundo",
-   "published": "2026-12-10T17:35:40Z",
-   "also": [],
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969240488454.jpg"
-  },
-  {
-   "id": "5c0c928ed9bc",
-   "title": "Conocer la historia de Madrid a bordo de un autobús municipal: el viaje literario que propone Carmen Santamaría",
-   "url": "https://www.eldiario.es/madrid/somos/conocer-historia-madrid-bordo-autobus-municipal-viaje-literario-propone-carmen-santamaria_1_13588894.html",
-   "source": "elDiario.es Madrid",
-   "source_id": "eldiario",
-   "published": "2026-12-10T15:05:27Z",
-   "also": [],
-   "image": "https://static.eldiario.es/clip/a69d134e-9483-4e5c-a028-e7180ec6b8fb_16-9-discover-aspect-ratio_default_0.jpg"
-  },
-  {
-   "id": "10a3c69b3151",
-   "title": "El Ayuntamiento de Madrid exigirá a las agencias de viajes una comunicación previa para la circulación de tuk tuks",
-   "url": "https://www.eldiario.es/madrid/somos/ayuntamiento-madrid-exigira-agencias-viajes-comunicacion-previa-circulacion-tuk-tuks_1_13726878.html",
-   "source": "elDiario.es Madrid",
-   "source_id": "eldiario",
-   "published": "2026-12-10T11:46:26Z",
-   "also": [],
-   "image": "https://static.eldiario.es/clip/6eb60f15-4419-48ff-934b-9aee9255040d_16-9-discover-aspect-ratio_default_0.jpg"
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/10/Autobus-con-Isidra-la-camella-navidena-de-EMT-Madrid-1495x1000-RbgjYOjJmstIIjMtd8nVFPM-1200x840@diario_abc.jpeg"
   }
  ],
  "summary": null

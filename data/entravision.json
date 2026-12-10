@@ -3,8 +3,8 @@
  "tab": "entravision",
  "title": "Entravision",
  "description": "Entravision en las noticias: medios, Smadex, resultados y bolsa",
- "generated": "2026-12-10T20:11:13Z",
- "checked": "2026-12-10T20:11:13Z",
+ "generated": "2026-12-10T23:50:04Z",
+ "checked": "2026-12-10T23:50:04Z",
  "status": "ok",
  "sources": [
   {
@@ -39,7 +39,7 @@
    "name": "Google News ES",
    "home": "https://news.google.com/search?q=%22Entravision%22&hl=es-419",
    "status": "ok",
-   "items": 51,
+   "items": 52,
    "newest": "2026-10-26T07:00:00Z",
    "error": null
   },

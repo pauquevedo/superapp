@@ -3,8 +3,8 @@
  "tab": "politica-de",
  "title": "Política de Alemania",
  "description": "Bundesregierung, Bundestag y partidos",
- "generated": "2026-12-10T20:08:48Z",
- "checked": "2026-12-10T20:08:48Z",
+ "generated": "2026-12-10T23:50:04Z",
+ "checked": "2026-12-10T23:50:04Z",
  "status": "ok",
  "sources": [
   {
@@ -13,7 +13,7 @@
    "home": "https://www.tagesschau.de/inland/",
    "status": "ok",
    "items": 49,
-   "newest": "2026-12-10T19:37:24Z",
+   "newest": "2026-12-10T20:54:11Z",
    "error": null
   },
   {
@@ -22,7 +22,7 @@
    "home": "https://www.spiegel.de/politik/",
    "status": "ok",
    "items": 20,
-   "newest": "2026-12-10T19:04:00Z",
+   "newest": "2026-12-10T21:01:00Z",
    "error": null
   },
   {
@@ -30,8 +30,8 @@
    "name": "FAZ",
    "home": "https://www.faz.net/aktuell/politik/",
    "status": "ok",
-   "items": 46,
-   "newest": "2026-12-10T18:49:04Z",
+   "items": 45,
+   "newest": "2026-12-10T21:56:40Z",
    "error": null
   },
   {
@@ -40,7 +40,7 @@
    "home": "https://www.zeit.de/politik/",
    "status": "ok",
    "items": 15,
-   "newest": "2026-12-10T19:36:42Z",
+   "newest": "2026-12-10T21:07:25Z",
    "error": null
   },
   {
@@ -55,6 +55,60 @@
  ],
  "highlights": [
   {
+   "id": "93a54262bf5f",
+   "title": "Friedrich Merz: Erstes Treffen mit Siegmund wird zur Belastungsprobe",
+   "url": "https://www.spiegel.de/politik/friedrich-merz-erstes-treffen-mit-siegmund-wird-zur-belastungsprobe-a-85bcd5c4-f7ec-4d39-9608-18ae7c12adce",
+   "source": "Spiegel",
+   "source_id": "spiegel",
+   "published": "2026-12-10T21:01:00Z",
+   "also": [],
+   "image": "https://cdn.prod.www.spiegel.de/images/3c7db3fb-3a4c-4510-9b23-a9b46550c11f_w520_r2.08_fpx48_fpy50.jpg"
+  },
+  {
+   "id": "c0474dbf9c54",
+   "title": "Erste MPK mit AfD-Beteiligung: Die Länder üben den neuen Spagat",
+   "url": "https://www.tagesschau.de/inland/innenpolitik/mpk-siegmund-100.html",
+   "source": "tagesschau",
+   "source_id": "tagesschau",
+   "published": "2026-12-10T20:54:11Z",
+   "also": [],
+   "image": "https://images.tagesschau.de/image/23b8b03c-0386-43e1-a686-ef6065aeab22/AAABomGrAj0/AAABnSSvrFg/16x9-big/siegmund-284.jpg?width=1920"
+  },
+  {
+   "id": "632d86407113",
+   "title": "»Was jetzt?«: Erster AfD-Ministerpräsident: Wie verändert das Deutschland?",
+   "url": "https://www.zeit.de/politik/2026-12/afd-sachsen-anhalt-ulrich-siegmund-ministerpraesident-cdu-mariam-lau-was-jetzt-videopodcast",
+   "source": "Zeit",
+   "source_id": "zeit",
+   "published": "2026-12-10T20:40:19Z",
+   "also": [],
+   "image": "https://img.zeit.de/politik/2026-12/wjdw-sachsen-anhalt-afd-ulrich-siegmund/original__640x360"
+  }
+ ],
+ "items": [
+  {
+   "id": "aefba5035fde",
+   "title": "Ministerpräsidentenkonferenz: »Streitige« Diskussion zwischen Merz und Siegmund über Ukrainehilfen",
+   "url": "https://www.zeit.de/politik/deutschland/2026-12/ministerpraesidentenkonferenz-berlin-afd-ulrich-siegmund",
+   "source": "Zeit",
+   "source_id": "zeit",
+   "published": "2026-12-10T21:07:25Z",
+   "also": [],
+   "image": "https://img.zeit.de/politik/2026-12/germany-politics-government-meeting-bild/original__640x360"
+  },
+  {
+   "id": "8c02d8049248",
+   "title": "Ursula von der Leyen: Keine dritte Amtszeit als EU-Kommissionspräsidentin",
+   "url": "https://www.spiegel.de/politik/ursula-von-der-leyen-keine-dritte-amtszeit-als-eu-kommissionspraesidentin-a-759749c0-ab77-432a-9130-785930b0e5a3",
+   "source": "Spiegel",
+   "source_id": "spiegel",
+   "published": "2026-12-10T20:37:00Z",
+   "also": [
+    "Zeit"
+   ],
+   "image": "https://cdn.prod.www.spiegel.de/images/68a39bcd-1b6c-423c-a93e-c6a2fafa412d_w520_r2.08_fpx54.65_fpy50.jpg"
+  },
+  {
    "id": "fe6bf8f5402f",
    "title": "Klingbeil will offenbar Bovenschulte als möglichen Nachfolger",
    "url": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-klingbeil-bovenschulte-100.html",
@@ -63,6 +117,16 @@
    "published": "2026-12-10T19:37:24Z",
    "also": [],
    "image": "https://images.tagesschau.de/image/f4867a80-1d32-49b9-8246-6a99dccb7a9f/AAABomE9dZs/AAABnSSvrFg/16x9-big/klingbeil-486.jpg?width=1920"
+  },
+  {
+   "id": "0550a3cf5cff",
+   "title": "Schnieder warnt vor Normalisierung von AfD-Ministern",
+   "url": "https://www.tagesschau.de/inland/innenpolitik/mpk-interview-schnieder-100.html",
+   "source": "tagesschau",
+   "source_id": "tagesschau",
+   "published": "2026-12-10T18:53:39Z",
+   "also": [],
+   "image": "https://images.tagesschau.de/image/95405236-5f8c-48aa-8a5f-7712d9ea7f9f/AAABomEuKpA/AAABnSSvrFg/16x9-big/sendungsbild-1841048.jpg?width=1920"
   },
   {
    "id": "ffb1f867d7ee",
@@ -83,48 +147,6 @@
    "published": "2026-12-10T17:11:32Z",
    "also": [],
    "image": "https://media0.faz.net/image/4c301615d25e/w4178h2350x0y390/b3e4fde1-20be-46db-87d2-19553c32b739-4Z8A2444.jpg/sitznachbarn-aus.webp"
-  }
- ],
- "items": [
-  {
-   "id": "6cbef1a53647",
-   "title": "Ulrich Siegmund: Einer von 16",
-   "url": "https://www.zeit.de/politik/deutschland/2026-12/ulrich-siegmund-afd-ministerpraesidentenkonferenz-friedrich-merz-kanzleramt",
-   "source": "Zeit",
-   "source_id": "zeit",
-   "published": "2026-12-10T19:18:18Z",
-   "also": [],
-   "image": "https://img.zeit.de/politik/deutschland/2026-12/ulrich-siegmund-afd-ministerpraesidentenkonferenz-friedrich-merz-kanzleramt-bild-1/original__640x360"
-  },
-  {
-   "id": "78091a801469",
-   "title": "Peter Altmaier: Früherer Wirtschaftsminister sieht Deutschland nach Siegmund-Wahl in einer »Staatskrise«",
-   "url": "https://www.spiegel.de/politik/peter-altmaier-frueherer-wirtschaftsminister-sieht-deutschland-nach-siegmund-wahl-in-einer-staatskrise-a-567a2011-241c-45c4-afe8-45c92a94f930",
-   "source": "Spiegel",
-   "source_id": "spiegel",
-   "published": "2026-12-10T19:04:00Z",
-   "also": [],
-   "image": "https://cdn.prod.www.spiegel.de/images/ab8ff146-4ef6-43c6-8e01-90f2a910dff4_w520_r2.08_fpx48.08_fpy49.99.jpg"
-  },
-  {
-   "id": "0550a3cf5cff",
-   "title": "Schnieder warnt vor Normalisierung von AfD-Ministern",
-   "url": "https://www.tagesschau.de/inland/innenpolitik/mpk-interview-schnieder-100.html",
-   "source": "tagesschau",
-   "source_id": "tagesschau",
-   "published": "2026-12-10T18:53:39Z",
-   "also": [],
-   "image": "https://images.tagesschau.de/image/95405236-5f8c-48aa-8a5f-7712d9ea7f9f/AAABomEuKpA/AAABnSSvrFg/16x9-big/sendungsbild-1841048.jpg?width=1920"
-  },
-  {
-   "id": "3acd6ffda094",
-   "title": "Kann die AfD die Medienstaatsverträge kündigen?",
-   "url": "https://www.tagesschau.de/inland/innenpolitik/faq-kuendigung-staatsvertrag-100.html",
-   "source": "tagesschau",
-   "source_id": "tagesschau",
-   "published": "2026-12-10T18:20:12Z",
-   "also": [],
-   "image": "https://images.tagesschau.de/image/8c488c59-32a4-4e24-87ae-22aee112549a/AAABomEvMdk/AAABnSSvrFg/16x9-big/mdr-684.jpg?width=1920"
   },
   {
    "id": "fab7b0752af3",
@@ -135,26 +157,6 @@
    "published": "2026-12-10T17:07:03Z",
    "also": [],
    "image": "https://media0.faz.net/image/d3bd797bcb6b/w6000h3375x0y313/202612/3198d6e7-ac5e-4f13-9d52-39754e0a3590/pressekonferenz-in-berlin-olaf.webp"
-  },
-  {
-   "id": "9e932fd465cc",
-   "title": "Manuela Schwesig: Die Frau gegen Blau will die SPD führen – kann das gelingen?",
-   "url": "https://www.zeit.de/politik/2026-12/manuela-schwesig-spd-parteivorsitz-koalition-nachrichtenpodcast",
-   "source": "Zeit",
-   "source_id": "zeit",
-   "published": "2026-12-10T16:07:42Z",
-   "also": [],
-   "image": "https://img.zeit.de/politik/2026-12/manuela-schwesig-spd-parteivorsitz-koalition-nachrichtenpodcast-bild/original__640x360"
-  },
-  {
-   "id": "ae042102c71f",
-   "title": "CDU-Mitgliedschaft: Mohring hat sich zur Geisel der AfD gemacht",
-   "url": "https://www.faz.net/aktuell/politik/inland/mike-mohring-hat-sich-zur-geisel-der-afd-gemacht-201763658.html",
-   "source": "FAZ",
-   "source_id": "faz",
-   "published": "2026-12-10T14:23:25Z",
-   "also": [],
-   "image": "https://media0.faz.net/image/7f3ba84016d8/w3000h1687x0y57/202011/43600.0.18846427/wem-dient-er-mike-mohring-2020.webp"
   }
  ],
  "summary": null
