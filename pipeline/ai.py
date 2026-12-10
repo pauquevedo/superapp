@@ -201,8 +201,10 @@ def ref(item: dict) -> dict:
 
 def valid_ids(raw, known: set[str]) -> list[str]:
     out = []
-    for x in raw if isinstance(raw, list) else []:
-        x = str(x).strip("[] ")
+    for x in raw if isinstance(raw, list) else [raw] if raw else []:
+        x = str(x).strip("[]() ")
+        if x not in known:  # the model may wrap the id ("[ab12…] Titular", "id: ab12…"): find it inside
+            x = next((k for k in known if k in x), x)
         if x in known and x not in out:
             out.append(x)
     return out
@@ -229,7 +231,7 @@ def summary(doc: dict, writer: Provider, checker: Provider) -> dict | None:
         if isinstance(ln, dict) and clean(ln.get("text"), LINE_MAX):  # ids are a hint; the checker decides
             lines.append({"text": clean(ln["text"], LINE_MAX), "ids": valid_ids(ln["ids"], known)})
     if not lines:
-        raise AIError("el resumen no trae líneas válidas")
+        raise AIError(f"el resumen no trae líneas válidas: {json.dumps(draft, ensure_ascii=False)[:240]}")
     numbered = "\n".join(f"{n}. {ln['text']}" for n, ln in enumerate(lines, 1))
     review = checker.ask_json(
         f"Eres un verificador de datos estricto. {NEUTRAL}",
@@ -283,14 +285,19 @@ def consensus(doc: dict, providers: list[Provider], audience: str) -> dict | Non
             print(f"::warning title=ia/{doc.get('tab')}/consenso/{p.name}::{exc}")
             continue
         asked.append(p.name)
+        before = sum(p.name in e["by"] for e in picks.values())
         for pk in (got.get("picks") or [])[:3]:
-            iid = valid_ids([pk.get("id")] if isinstance(pk, dict) else [], set(by_id))
+            iid = valid_ids([pk.get("id")] if isinstance(pk, dict) else [pk], set(by_id))
             if not iid:
                 continue
             entry = picks.setdefault(iid[0], {**ref(by_id[iid[0]]), "by": [], "why": {}})
             if p.name not in entry["by"]:
                 entry["by"].append(p.name)
-                entry["why"][p.name] = clean(pk.get("why"), WHY_MAX)
+                entry["why"][p.name] = clean(pk.get("why") if isinstance(pk, dict) else "", WHY_MAX)
+        if sum(p.name in e["by"] for e in picks.values()) == before:
+            asked.remove(p.name)
+            print(f"::warning title=ia/{doc.get('tab')}/consenso/{p.name}::sin ids válidos: "
+                  f"{json.dumps(got, ensure_ascii=False)[:240]}")
     if len(asked) < 2 or not picks:  # a consensus needs both voices
         return None
     order = [i["id"] for i in items]
@@ -323,7 +330,8 @@ def versus(docs: list[dict], claude: Provider, gemini: Provider, question: str, 
     both = (f"Pregunta: {question}\n\nRespuesta A (Claude):\n- " + "\n- ".join(answers["claude"]) +
             "\n\nRespuesta B (Gemini):\n- " + "\n- ".join(answers["gemini"]) +
             "\n\nEn español, una frase de como mucho 200 caracteres para cada cosa: en qué coinciden y en qué "
-            "difieren de verdad (si no difieren en nada importante, dilo).\n"
+            "difieren de verdad (si no difieren en nada importante, dilo). Llama a cada respuesta por su nombre "
+            "(Claude, Gemini), nunca «A» o «B».\n"
             'Formato: {"agree": "...", "differ": "..."}')
     cmp = gemini.ask_json(f"Comparas dos análisis con imparcialidad. {NEUTRAL}", both, 400)
     year, week, _ = now.isocalendar()
