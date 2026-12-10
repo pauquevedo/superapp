@@ -3,8 +3,8 @@
  "tab": "adtech",
  "title": "AdTech",
  "description": "Programática, móvil, CTV y medición",
- "generated": "2026-12-10T18:21:00Z",
- "checked": "2026-12-10T18:21:00Z",
+ "generated": "2026-12-10T20:08:36Z",
+ "checked": "2026-12-10T20:08:36Z",
  "status": "ok",
  "sources": [
   {
@@ -67,7 +67,7 @@
    "home": "https://adage.com/",
    "status": "ok",
    "items": 100,
-   "newest": "2026-12-10T18:05:12Z",
+   "newest": "2026-12-10T18:42:22Z",
    "error": null
   },
   {
@@ -76,7 +76,7 @@
    "home": "https://www.adweek.com/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-10T12:33:38Z",
+   "newest": "2026-12-10T14:57:34Z",
    "error": null
   },
   {
@@ -97,7 +97,8 @@
    "source": "Digiday",
    "source_id": "digiday",
    "published": "2026-12-10T17:12:31Z",
-   "also": []
+   "also": [],
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2026/12/Tradeshow2.jpg"
   },
   {
    "id": "6e626d638db0",
@@ -106,7 +107,8 @@
    "source": "ExchangeWire",
    "source_id": "exchangewire",
    "published": "2026-12-10T13:00:00Z",
-   "also": []
+   "also": [],
+   "image": "https://cdn.exchangewire.com/wp-content/uploads/2026/12/Adeliade-Media-Science.png"
   },
   {
    "id": "4a81704b4938",
@@ -115,7 +117,8 @@
    "source": "AdExchanger",
    "source_id": "adexchanger",
    "published": "2026-12-10T14:00:16Z",
-   "also": []
+   "also": [],
+   "image": "https://www.adexchanger.com/wp-content/uploads/2026/12/shutterstock_2769603423-scaled.jpg"
   }
  ],
  "items": [
@@ -126,7 +129,8 @@
    "source": "Digiday",
    "source_id": "digiday",
    "published": "2026-12-10T17:00:31Z",
-   "also": []
+   "also": [],
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2026/12/Creative-3.jpg"
   },
   {
    "id": "912069fe7203",
@@ -135,7 +139,8 @@
    "source": "Digiday",
    "source_id": "digiday",
    "published": "2026-12-10T15:56:53Z",
-   "also": []
+   "also": [],
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2024/05/robot-creative-digiday.jpg"
   },
   {
    "id": "d252039fdda6",
@@ -144,7 +149,8 @@
    "source": "ExchangeWire",
    "source_id": "exchangewire",
    "published": "2026-12-10T15:16:03Z",
-   "also": []
+   "also": [],
+   "image": "https://cdn.exchangewire.com/wp-content/uploads/2026/12/impact.com-image.jpg"
   },
   {
    "id": "e76a90d59a6a",
@@ -153,7 +159,8 @@
    "source": "AdExchanger",
    "source_id": "adexchanger",
    "published": "2026-12-10T13:00:49Z",
-   "also": []
+   "also": [],
+   "image": "https://www.adexchanger.com/wp-content/uploads/2026/12/Snap_RickLucas_headshot-V1.png"
   },
   {
    "id": "7c07389f60f7",
@@ -162,7 +169,8 @@
    "source": "ExchangeWire",
    "source_id": "exchangewire",
    "published": "2026-12-10T12:28:41Z",
-   "also": []
+   "also": [],
+   "image": "https://cdn.exchangewire.com/wp-content/uploads/2026/02/Happydemics-logo-620-x-350-.png"
   },
   {
    "id": "22f6845d62ca",
@@ -171,16 +179,18 @@
    "source": "TVREV",
    "source_id": "tvrev",
    "published": "2026-12-10T10:23:31Z",
-   "also": []
+   "also": [],
+   "image": "https://images.squarespace-cdn.com/content/v1/60df3ea739725c04ca27d651/1796926217424-3HOB3KA62E8UTISVVEQM/NewsON.png?format=1500w"
   },
   {
-   "id": "978f1a31b292",
-   "title": "2027 Will Be Full Of Curveballs",
-   "url": "https://www.adexchanger.com/the-big-story/2027-will-be-full-of-curveballs/",
-   "source": "AdExchanger",
-   "source_id": "adexchanger",
-   "published": "2026-12-10T10:00:28Z",
-   "also": []
+   "id": "08565267b8b6",
+   "title": "TF1 Announces M6 Merger in Latest Consolidation Attempt",
+   "url": "https://videoweek.com/2026/12/10/tf1-announces-m6-merger-in-latest-acquisition-attempt/",
+   "source": "VideoWeek",
+   "source_id": "videoweek",
+   "published": "2026-12-10T10:15:07Z",
+   "also": [],
+   "image": "https://videoweek.com/wp-content/uploads/2022/09/tf1-building-1024x512.jpg"
   }
  ],
  "summary": null

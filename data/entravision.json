@@ -1,0 +1,185 @@
+{
+ "schema_version": "1.0",
+ "tab": "entravision",
+ "title": "Entravision",
+ "description": "Entravision en las noticias: medios, Smadex, resultados y bolsa",
+ "generated": "2026-12-10T20:11:13Z",
+ "checked": "2026-12-10T20:11:13Z",
+ "status": "ok",
+ "sources": [
+  {
+   "id": "bing",
+   "name": "Bing News",
+   "home": "https://www.bing.com/news/search?q=%22Entravision%22",
+   "status": "ok",
+   "items": 11,
+   "newest": "2026-12-10T07:50:00Z",
+   "error": null
+  },
+  {
+   "id": "bing-week",
+   "name": "Bing News",
+   "home": "https://www.bing.com/news/search?q=Entravision",
+   "status": "ok",
+   "items": 10,
+   "newest": "2026-12-10T07:50:00Z",
+   "error": null
+  },
+  {
+   "id": "gnews",
+   "name": "Google News",
+   "home": "https://news.google.com/search?q=%22Entravision%22",
+   "status": "ok",
+   "items": 100,
+   "newest": "2026-12-10T11:05:55Z",
+   "error": null
+  },
+  {
+   "id": "gnews-es",
+   "name": "Google News ES",
+   "home": "https://news.google.com/search?q=%22Entravision%22&hl=es-419",
+   "status": "ok",
+   "items": 51,
+   "newest": "2026-10-26T07:00:00Z",
+   "error": null
+  },
+  {
+   "id": "adexchanger",
+   "name": "AdExchanger",
+   "home": "https://www.adexchanger.com/",
+   "status": "ok",
+   "items": 10,
+   "newest": "2026-12-10T14:00:16Z",
+   "error": null
+  },
+  {
+   "id": "digiday",
+   "name": "Digiday",
+   "home": "https://digiday.com/",
+   "status": "ok",
+   "items": 15,
+   "newest": "2026-12-10T17:12:31Z",
+   "error": null
+  },
+  {
+   "id": "pocketgamer",
+   "name": "PocketGamer.biz",
+   "home": "https://www.pocketgamer.biz/",
+   "status": "ok",
+   "items": 50,
+   "newest": "2026-12-10T18:00:00Z",
+   "error": null
+  },
+  {
+   "id": "mobilegamer",
+   "name": "MobileGamer.biz",
+   "home": "https://mobilegamer.biz/",
+   "status": "ok",
+   "items": 10,
+   "newest": "2026-12-10T15:00:00Z",
+   "error": null
+  }
+ ],
+ "highlights": [
+  {
+   "id": "1697ad495bb6",
+   "title": "Digital Advertising Revenue Growth Strengthens ATS Segment for Entravision Corporation (EVC)",
+   "url": "https://finance.yahoo.com/media-advertising/articles/digital-advertising-revenue-growth-strengthens-164123059.html",
+   "source": "Yahoo Finance",
+   "source_id": "bing:yahoo-finance",
+   "published": "2026-12-08T08:41:00Z",
+   "also": [],
+   "image": "https://s.yimg.com/lo/mysterio/api/c912652479338c92fe82c9e7fbcd2f07d85be7ac36f9efa0fceda168a8edc804/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2F0b60ae71d40bd95950944d0469de84b4.jpg"
+  },
+  {
+   "id": "05f2484b4d9c",
+   "title": "Entravision Settles with FCC Over Kidvid Violations",
+   "url": "https://www.tvtechnology.com/regulatory-legal/fcc/entravision-settles-with-fcc-over-kidvid-violations",
+   "source": "TV Tech",
+   "source_id": "bing:tv-tech",
+   "published": "2026-12-01T11:29:00Z",
+   "also": [
+    "TVTechnology"
+   ],
+   "image": "https://cdn.mos.cms.futurecdn.net/WurCM7wF57bq4M2NtuBxdK-980-75.jpg"
+  },
+  {
+   "id": "2bde798f0498",
+   "title": "Consent Decree Clears Entravision Of Univision-Fueled KidVid Rule Flubs",
+   "url": "https://rbr.com/consent-decree-clears-tv-license-renewals-for-entravision/",
+   "source": "Radio & Television Business Report",
+   "source_id": "bing:radio-television-business-report",
+   "published": "2026-12-01T13:01:00Z",
+   "also": [],
+   "image": "https://rbr.com/wp-content/uploads/Entravision-Logo-Stacked.png"
+  }
+ ],
+ "items": [
+  {
+   "id": "274da383c7c9",
+   "title": "Entravision launches Reyna platform targeting $1.3 trillion Latina market",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQay11YmFVSndGcU44VmxocF9kN0ZFYWRvVldHRW5KMkpvRlFCVnVIZjloNVdZS0h2Y09oT2lsUjZyLXdEUExWY2U3dXJjYzZTNmNfSHdGamF2cmRrVk54WnJNdVdRZUwzbDhLaGRWZWlIM1hJbTd6WHdzNnJkbDh4ZGdrQV90bmRuRTJiOXlIX1NJNG9HSU9kMlhsVk5hamVxQmxqLURqM3pxeXBtMk1xUFlpMWVtTG9HTFY3cTVKcw?oc=5",
+   "source": "scanx.trade",
+   "source_id": "gnews:scanx-trade",
+   "published": "2026-12-01T07:40:30Z",
+   "also": []
+  },
+  {
+   "id": "fd7786092137",
+   "title": "Entravision shuts down AHORA streaming news channel, lays off staff",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWlhkWmtVWkk4cU1lcGZzVF8xb0lpTjBaQ19Ka0I3a2VqTFZ5NXhOMU1aeGVTd2U3UkNwVHh6RTlhcG5ZOExGbmlOZ2tjMUtXSXhaZ2JuMnA4RXI1aXlnSVlwMWgyalhOZ1VwLVpTNGR1UkRQUXAzVkQ3enRwRjEza2wwckZ4WmNaUVl1Vy1PRFJKT1g2dmJKaXdnVUxhQ1ZLd2VNdXRqQWdRdw?oc=5",
+   "source": "Media Moves",
+   "source_id": "gnews:media-moves",
+   "published": "2026-11-19T08:00:00Z",
+   "also": []
+  },
+  {
+   "id": "a35eb21f136b",
+   "title": "EVC Shares Rally 25% as Q3 Earnings Rebound on Ad Tech Growth",
+   "url": "https://www.theglobeandmail.com/investing/markets/stocks/EVC/pressreleases/8786352/evc-shares-rally-25-as-q3-earnings-rebound-on-ad-tech-growth/",
+   "source": "The Globe and Mail",
+   "source_id": "bing:the-globe-and-mail",
+   "published": "2026-11-11T11:14:00Z",
+   "also": []
+  },
+  {
+   "id": "1c7598299f9a",
+   "title": "Entravision sells Tampa station for $30M",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPS3hRR2x0RkMxSzRfR0tTYmRESF8zMlNhWEczaWlGc2NvWDR6Wl80bDlYYnRmSHpHVGdMckdOZVpXZlVoX3NHWDNOWEUwNHR2OW1fR2ZrVjNmQlhfTHd1YU54ZVhmOE9VQ0xUQnM4T3ozT0UwMVIyeElTXzZMZFp4TjZXVkRKUQ?oc=5",
+   "source": "Media Moves",
+   "source_id": "gnews:media-moves",
+   "published": "2026-11-10T08:00:00Z",
+   "also": []
+  },
+  {
+   "id": "03dbf1bf82ed",
+   "title": "Entravision: Smadex Is Still Growing And Management Is Finally Addressing Media (NYSE:EVC)",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZkIwV24xQ0Y5aE94NmdQa19iQzNaRHZJX1UxaXVfakVCSFMxVnFHakRMaWU3Z19hWHVpVFZqSEkyQWl6a2VtMnRDbHN1eWt0b1g0Qk02Z0xXdFczdEMwNG1EbDRxN1MySjFwRFE4UmpxV0NybF9aN290bXNqX2k3c3BiNjlHVTgyeWhJTHhaVE1rbjd0bWM2M1I5RmNkd3Q0RUE2V0MzV3htWFN1RlhRd1V0UEJwbFVLVkVj?oc=5",
+   "source": "Seeking Alpha",
+   "source_id": "gnews:seeking-alpha",
+   "published": "2026-11-08T08:00:00Z",
+   "also": []
+  },
+  {
+   "id": "46281e39ee6a",
+   "title": "Entravision Communications Q3 Earnings Call Highlights",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM1dGVUd5SDFCbkZvZGtOaWRYc3RhZ3ZiOTVfNm5jZkFkUkQwWW43MkJwZElXMy1icmZEaFo3LWtGSmdoQlBwLTIwVDhHTk1KNGVDRTdiVzdnb0dXQlBjWTRhN05kR1FsVXRNSXotU1VidUd6aDNubFRpOE16Q0k0czNaMTBKVnVLbzRHOW9KRQ?oc=5",
+   "source": "Nasdaq",
+   "source_id": "gnews:nasdaq",
+   "published": "2026-11-07T08:00:00Z",
+   "also": [],
+   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F818b8645c55663feb2d47d694fc72f9142ecc2c8-1280x720.jpg&w=1200&op=resize"
+  },
+  {
+   "id": "5cb1c3f17f15",
+   "title": "Hội nghị công bố kết quả kinh doanh Q3 2026 của Entravision (EVC): Doanh thu ATS tăng vọt 133%",
+   "url": "https://www.tradingkey.com/vn/news/transcripts/262294014-",
+   "source": "tradingkey",
+   "source_id": "bing:tradingkey",
+   "published": "2026-11-06T14:03:00Z",
+   "also": [],
+   "image": "https://www.bing.com/th?id=ONUT._BCXkUy507TviPEfxblqqg&pid=News"
+  }
+ ],
+ "summary": null
+}

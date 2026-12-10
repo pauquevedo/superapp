@@ -9,6 +9,7 @@ from typing import Callable
 import yaml
 
 from .feeds import FetchError, parse_feed
+from .photos import add_photos
 from .model import ModuleConfig, Source, iso_z
 from .rank import select
 
@@ -30,7 +31,8 @@ def load_module_config(path: Path) -> ModuleConfig:
         if not 0 < weight <= 1:
             raise ValueError(f"{path}: weight de '{sid}' tiene que estar entre 0 y 1")
         sources.append(Source(id=sid, name=str(entry["name"]), url=url, home=str(entry.get("home", "")),
-                              weight=weight, filter=bool(entry.get("filter", False))))
+                              weight=weight, filter=bool(entry.get("filter", False)),
+                              aggregator=bool(entry.get("aggregator", False))))
     if not sources:
         raise ValueError(f"{path}: no hay fuentes")
     max_items = int(raw.get("max_items", MAX_ITEMS_ALLOWED))
@@ -46,6 +48,10 @@ def load_module_config(path: Path) -> ModuleConfig:
         half_life_hours=float(raw.get("half_life_hours", 12)),
         boost_keywords=tuple(str(k) for k in raw.get("boost_keywords") or ()),
         filter_keywords=tuple(str(k) for k in raw.get("filter_keywords") or ()),
+        exclude_keywords=tuple(str(k) for k in raw.get("exclude_keywords") or ()),
+        exclude_sources=tuple(str(k).lower() for k in raw.get("exclude_sources") or ()),
+        latin_only=bool(raw.get("latin_only", False)),
+        photos=bool(raw.get("photos", True)),
     )
 
 
@@ -57,7 +63,7 @@ def _error_text(exc: Exception) -> str:
 def build_news_doc(cfg: ModuleConfig, now: datetime, fetch: Callable[[str], bytes]) -> dict:
     def one(src: Source):
         try:
-            got = parse_feed(fetch(src.url), source_id=src.id, source=src.name, now=now)
+            got = parse_feed(fetch(src.url), source_id=src.id, source=src.name, now=now, aggregator=src.aggregator)
             return got, ("ok" if got else "empty"), None
         except Exception as exc:  # each source fails alone
             return [], "error", _error_text(exc)
@@ -72,6 +78,8 @@ def build_news_doc(cfg: ModuleConfig, now: datetime, fetch: Callable[[str], byte
                         "newest": iso_z(max(i.published for i in got)) if got else None, "error": error})
 
     highlights, rest = select(items, cfg, now)
+    if cfg.photos:
+        add_photos(highlights + rest, fetch)
     if all(s["status"] == "ok" for s in sources):
         status = "ok"
     elif highlights or rest:

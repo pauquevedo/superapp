@@ -7,7 +7,7 @@ import re
 import time
 from datetime import datetime, timezone
 from typing import Callable
-from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
+from urllib.parse import parse_qs, parse_qsl, urlencode, urlsplit, urlunsplit
 
 import feedparser
 import requests
@@ -88,7 +88,77 @@ def _entry_time(entry) -> datetime | None:
     return datetime.fromtimestamp(calendar.timegm(parsed), tz=timezone.utc)
 
 
-def parse_feed(content: bytes, *, source_id: str, source: str, now: datetime) -> list[Item]:
+_IMG_TAG = re.compile(r"<img[^>]+src=[\"']([^\"']+)[\"']", re.I)
+_IMG_EXT = re.compile(r"\.(?:jpe?g|png|webp|gif|avif)(?:$|[?#])", re.I)
+_SLUG = re.compile(r"[^a-z0-9]+")
+MAX_IMAGE_URL = 1000
+
+
+def photo_url(url: str | None) -> str:
+    """A photo address the page can show: https only (http is upgraded), no data: or other schemes."""
+    if not url or not isinstance(url, str):
+        return ""
+    url = html.unescape(url.strip())
+    if url.startswith("//"):
+        url = "https:" + url
+    if url.startswith("http://"):
+        url = "https://" + url[len("http://"):]
+    parts = urlsplit(url)
+    if parts.scheme != "https" or not parts.netloc or len(url) > MAX_IMAGE_URL or '"' in url or " " in url:
+        return ""
+    if parts.netloc.endswith("bing.com") and parts.path == "/th":  # Bing News thumbnail: as it is (asking for a size
+        query = [(k, v) for k, v in parse_qsl(parts.query) if k in ("id", "pid")]  # pads small photos with white)
+        url = urlunsplit(("https", "www.bing.com", "/th", urlencode(query), ""))
+    return url
+
+
+def _entry_image(entry) -> str:
+    candidates = []
+    for media in (entry.get("media_content") or []):
+        kind = (media.get("medium") or media.get("type") or "").lower()
+        if kind.startswith("image") or (not kind and _IMG_EXT.search(media.get("url") or "")):
+            candidates.append(media.get("url"))
+    candidates += [m.get("url") for m in entry.get("media_thumbnail") or []]
+    candidates += [l.get("href") for l in entry.get("links") or []
+                   if l.get("rel") == "enclosure" and str(l.get("type", "")).startswith("image")]
+    candidates.append(entry.get("news_image"))  # Bing News
+    for field_ in ("summary", "content"):
+        raw = entry.get(field_)
+        texts = [c.get("value", "") for c in raw] if isinstance(raw, list) else [raw or ""]
+        for text in texts:
+            m = _IMG_TAG.search(text)
+            if m:
+                candidates.append(m.group(1))
+    for c in candidates:
+        url = photo_url(c)
+        if url:
+            return url
+    return ""
+
+
+def _unwrap(link: str) -> str:
+    """Bing News wraps each article in a click-tracking address; keep the article's own address."""
+    parts = urlsplit(link)
+    if parts.netloc.endswith("bing.com") and parts.path.lower() == "/news/apiclick.aspx":
+        real = parse_qs(parts.query).get("url", [""])[0]
+        if safe_url(real):
+            return real
+    return link
+
+
+def _publisher(entry) -> str:
+    src = entry.get("source")
+    name = src.get("title") if isinstance(src, dict) else None
+    name = name or entry.get("news_source") or ""
+    name = clean_title(name)
+    if name.startswith(("http://", "https://")):  # some Google News entries name the medium only by its address
+        name = urlsplit(name).netloc.removeprefix("www.")
+    return re.sub(r"\s+on MSN$", "", name)  # "Barron's on MSN" -> "Barron's"
+
+
+def parse_feed(content: bytes, *, source_id: str, source: str, now: datetime, aggregator: bool = False) -> list[Item]:
+    """Headlines of one feed. With aggregator=True (Google News, Bing News) each headline keeps its own medium as
+    its source ("<source_id>:<medium>"), so the per-source limits and the "also in" note work per medium."""
     parsed = feedparser.parse(content)
     items: list[Item] = []
     for entry in parsed.entries:
@@ -97,7 +167,15 @@ def parse_feed(content: bytes, *, source_id: str, source: str, now: datetime) ->
         published = _entry_time(entry)
         if not title or not link or not published:
             continue
+        sid, name = source_id, source
+        if aggregator:
+            link = _unwrap(link)
+            publisher = _publisher(entry)
+            if publisher:
+                if title.endswith(f" - {publisher}"):  # Google News adds the medium to the title
+                    title = title[: -len(publisher) - 3].rstrip()
+                sid, name = f"{source_id}:{_SLUG.sub('-', publisher.lower()).strip('-')}", publisher
         summary = clean_title(entry.get("summary"))
-        items.append(Item(title=title, url=normalize_url(link), source_id=source_id, source=source,
-                          published=min(published, now), match_text=f"{title} {summary}"))
+        items.append(Item(title=title, url=normalize_url(link), source_id=sid, source=name,
+                          published=min(published, now), match_text=f"{title} {summary}", image=_entry_image(entry)))
     return items

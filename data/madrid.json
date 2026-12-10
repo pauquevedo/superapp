@@ -3,8 +3,8 @@
  "tab": "madrid",
  "title": "Noticias de Madrid",
  "description": "Ciudad y Comunidad de Madrid",
- "generated": "2026-12-10T18:21:00Z",
- "checked": "2026-12-10T18:21:00Z",
+ "generated": "2026-12-10T20:08:56Z",
+ "checked": "2026-12-10T20:08:56Z",
  "status": "ok",
  "sources": [
   {
@@ -12,8 +12,8 @@
    "name": "Telemadrid",
    "home": "https://www.telemadrid.es/",
    "status": "ok",
-   "items": 30,
-   "newest": "2026-12-10T18:06:41Z",
+   "items": 31,
+   "newest": "2026-12-10T19:47:43Z",
    "error": null
   },
   {
@@ -79,7 +79,8 @@
    "source": "ABC Madrid",
    "source_id": "abc",
    "published": "2026-12-10T17:40:38Z",
-   "also": []
+   "also": [],
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/10/Autobus-con-Isidra-la-camella-navidena-de-EMT-Madrid-1495x1000-RbgjYOjJmstIIjMtd8nVFPM-1200x840@diario_abc.jpeg"
   },
   {
    "id": "c402cc8a9daf",
@@ -88,19 +89,31 @@
    "source": "El País Madrid",
    "source_id": "elpais",
    "published": "2026-12-10T18:10:23Z",
-   "also": []
+   "also": [],
+   "image": "https://imagenes.elpais.com/resizer/v2/BICQJ54GSFFSJLLLTFMHDDOS3U.jpg?auth=b9b8b3d6dba181757d0c40f9d8ca2fdc07d35ccaeddb02b5ba77429696818080"
   },
   {
-   "id": "ef8f87713d86",
-   "title": "El Eurogrupo reclama a España que presente los Presupuestos de 2027 y cumpla las reglas fiscales",
-   "url": "https://www.telemadrid.es/noticias/internacional/eurogrupo-reclama-espana-presente-presupuestos-2027_1_2868285.html",
+   "id": "f1ab80c23fe2",
+   "title": "Pitingo lleva las 'Navidades del Mundo' al Teatro Calderón con su nueva gira",
+   "url": "https://www.telemadrid.es/programas/madrid-directo/pitingo-lleva-navidad-mundo-teatro_1_2868491.html",
    "source": "Telemadrid",
    "source_id": "telemadrid",
-   "published": "2026-12-10T18:06:41Z",
-   "also": []
+   "published": "2026-12-10T19:47:43Z",
+   "also": [],
+   "image": "https://static.telemadrid.es/clip/849ac517-0d75-4cd3-9fe2-75a033a25464_source-aspect-ratio_default_0.jpg"
   }
  ],
  "items": [
+  {
+   "id": "96d48d98725a",
+   "title": "Más de 300 años de historia: así ha evolucionado la RAE hasta elegir a su primera directora",
+   "url": "https://www.telemadrid.es/noticias/cultura/300-anos-historia-evolucionado-rae_1_2868396.html",
+   "source": "Telemadrid",
+   "source_id": "telemadrid",
+   "published": "2026-12-10T18:54:05Z",
+   "also": [],
+   "image": "https://static.telemadrid.es/clip/ff4bef4f-2265-4626-8f2d-4a7d420f5c8e_source-aspect-ratio_default_0.jpg"
+  },
   {
    "id": "e9e6e4fa786a",
    "title": "Madrid aprueba la ley de Digitalización que prohíbe usar datos públicos para las 'apps' privadas y garantiza la atención presencial",
@@ -108,7 +121,8 @@
    "source": "20minutos Madrid",
    "source_id": "20minutos",
    "published": "2026-12-10T18:09:17Z",
-   "also": []
+   "also": [],
+   "image": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2025/10/28/6900abb80b685.r_d.1821-731-7199.jpeg"
   },
   {
    "id": "ba6d8d86a2af",
@@ -117,16 +131,8 @@
    "source": "ABC Madrid",
    "source_id": "abc",
    "published": "2026-12-10T18:00:46Z",
-   "also": []
-  },
-  {
-   "id": "772adb78a529",
-   "title": "Vuelve a operar el servicio de la L9 entre Arganda y Rivas Futura tras más de 8 horas de interrupción",
-   "url": "https://www.telemadrid.es/noticias/madrid/vuelve-operar-servicio-l9-arganda_1_2868272.html",
-   "source": "Telemadrid",
-   "source_id": "telemadrid",
-   "published": "2026-12-10T17:48:56Z",
-   "also": []
+   "also": [],
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/10/1484375512-RGwPkEgU4yUKnGpQOdMwNlK-1200x840@diario_abc.jpg"
   },
   {
    "id": "5c424a293bef",
@@ -135,7 +141,8 @@
    "source": "El País Madrid",
    "source_id": "elpais",
    "published": "2026-12-10T17:41:17Z",
-   "also": []
+   "also": [],
+   "image": "https://imagenes.elpais.com/resizer/v2/GY2F744VDJGGLE5R4B7VHKIHSI.png?auth=d5c3bd768f246cb30f61ef151a05f9918d805fb6d23ff199dd581fb2a9f23ef2"
   },
   {
    "id": "da8bc30fffaf",
@@ -144,7 +151,8 @@
    "source": "El Mundo Madrid",
    "source_id": "elmundo",
    "published": "2026-12-10T17:35:40Z",
-   "also": []
+   "also": [],
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969240488454.jpg"
   },
   {
    "id": "5c0c928ed9bc",
@@ -153,7 +161,8 @@
    "source": "elDiario.es Madrid",
    "source_id": "eldiario",
    "published": "2026-12-10T15:05:27Z",
-   "also": []
+   "also": [],
+   "image": "https://static.eldiario.es/clip/a69d134e-9483-4e5c-a028-e7180ec6b8fb_16-9-discover-aspect-ratio_default_0.jpg"
   },
   {
    "id": "10a3c69b3151",
@@ -162,7 +171,8 @@
    "source": "elDiario.es Madrid",
    "source_id": "eldiario",
    "published": "2026-12-10T11:46:26Z",
-   "also": []
+   "also": [],
+   "image": "https://static.eldiario.es/clip/6eb60f15-4419-48ff-934b-9aee9255040d_16-9-discover-aspect-ratio_default_0.jpg"
   }
  ],
  "summary": null

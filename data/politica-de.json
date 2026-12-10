@@ -3,8 +3,8 @@
  "tab": "politica-de",
  "title": "Política de Alemania",
  "description": "Bundesregierung, Bundestag y partidos",
- "generated": "2026-12-10T18:21:14Z",
- "checked": "2026-12-10T18:21:14Z",
+ "generated": "2026-12-10T20:08:48Z",
+ "checked": "2026-12-10T20:08:48Z",
  "status": "ok",
  "sources": [
   {
@@ -13,7 +13,7 @@
    "home": "https://www.tagesschau.de/inland/",
    "status": "ok",
    "items": 49,
-   "newest": "2026-12-10T18:20:12Z",
+   "newest": "2026-12-10T19:37:24Z",
    "error": null
   },
   {
@@ -22,7 +22,7 @@
    "home": "https://www.spiegel.de/politik/",
    "status": "ok",
    "items": 20,
-   "newest": "2026-12-10T18:11:00Z",
+   "newest": "2026-12-10T19:04:00Z",
    "error": null
   },
   {
@@ -31,7 +31,7 @@
    "home": "https://www.faz.net/aktuell/politik/",
    "status": "ok",
    "items": 46,
-   "newest": "2026-12-10T17:52:42Z",
+   "newest": "2026-12-10T18:49:04Z",
    "error": null
   },
   {
@@ -40,7 +40,7 @@
    "home": "https://www.zeit.de/politik/",
    "status": "ok",
    "items": 15,
-   "newest": "2026-12-10T18:04:11Z",
+   "newest": "2026-12-10T19:36:42Z",
    "error": null
   },
   {
@@ -55,15 +55,14 @@
  ],
  "highlights": [
   {
-   "id": "a9f875694340",
-   "title": "Neue AfD-Regierung: Sachsen-Anhalts Finanzminister erlässt Haushaltssperre",
-   "url": "https://www.tagesschau.de/inland/innenpolitik/kurth-haushaltssperre-100.html",
+   "id": "fe6bf8f5402f",
+   "title": "Klingbeil will offenbar Bovenschulte als möglichen Nachfolger",
+   "url": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-klingbeil-bovenschulte-100.html",
    "source": "tagesschau",
    "source_id": "tagesschau",
-   "published": "2026-12-10T15:24:56Z",
-   "also": [
-    "Zeit"
-   ]
+   "published": "2026-12-10T19:37:24Z",
+   "also": [],
+   "image": "https://images.tagesschau.de/image/f4867a80-1d32-49b9-8246-6a99dccb7a9f/AAABomE9dZs/AAABnSSvrFg/16x9-big/klingbeil-486.jpg?width=1920"
   },
   {
    "id": "ffb1f867d7ee",
@@ -72,7 +71,8 @@
    "source": "Spiegel",
    "source_id": "spiegel",
    "published": "2026-12-10T18:11:00Z",
-   "also": []
+   "also": [],
+   "image": "https://cdn.prod.www.spiegel.de/images/ff14d442-c524-4518-aded-3e6b22e5d229_w520_r2.08_fpx44.67_fpy55.01.jpg"
   },
   {
    "id": "4393c7623f0a",
@@ -81,10 +81,41 @@
    "source": "FAZ",
    "source_id": "faz",
    "published": "2026-12-10T17:11:32Z",
-   "also": []
+   "also": [],
+   "image": "https://media0.faz.net/image/4c301615d25e/w4178h2350x0y390/b3e4fde1-20be-46db-87d2-19553c32b739-4Z8A2444.jpg/sitznachbarn-aus.webp"
   }
  ],
  "items": [
+  {
+   "id": "6cbef1a53647",
+   "title": "Ulrich Siegmund: Einer von 16",
+   "url": "https://www.zeit.de/politik/deutschland/2026-12/ulrich-siegmund-afd-ministerpraesidentenkonferenz-friedrich-merz-kanzleramt",
+   "source": "Zeit",
+   "source_id": "zeit",
+   "published": "2026-12-10T19:18:18Z",
+   "also": [],
+   "image": "https://img.zeit.de/politik/deutschland/2026-12/ulrich-siegmund-afd-ministerpraesidentenkonferenz-friedrich-merz-kanzleramt-bild-1/original__640x360"
+  },
+  {
+   "id": "78091a801469",
+   "title": "Peter Altmaier: Früherer Wirtschaftsminister sieht Deutschland nach Siegmund-Wahl in einer »Staatskrise«",
+   "url": "https://www.spiegel.de/politik/peter-altmaier-frueherer-wirtschaftsminister-sieht-deutschland-nach-siegmund-wahl-in-einer-staatskrise-a-567a2011-241c-45c4-afe8-45c92a94f930",
+   "source": "Spiegel",
+   "source_id": "spiegel",
+   "published": "2026-12-10T19:04:00Z",
+   "also": [],
+   "image": "https://cdn.prod.www.spiegel.de/images/ab8ff146-4ef6-43c6-8e01-90f2a910dff4_w520_r2.08_fpx48.08_fpy49.99.jpg"
+  },
+  {
+   "id": "0550a3cf5cff",
+   "title": "Schnieder warnt vor Normalisierung von AfD-Ministern",
+   "url": "https://www.tagesschau.de/inland/innenpolitik/mpk-interview-schnieder-100.html",
+   "source": "tagesschau",
+   "source_id": "tagesschau",
+   "published": "2026-12-10T18:53:39Z",
+   "also": [],
+   "image": "https://images.tagesschau.de/image/95405236-5f8c-48aa-8a5f-7712d9ea7f9f/AAABomEuKpA/AAABnSSvrFg/16x9-big/sendungsbild-1841048.jpg?width=1920"
+  },
   {
    "id": "3acd6ffda094",
    "title": "Kann die AfD die Medienstaatsverträge kündigen?",
@@ -92,16 +123,8 @@
    "source": "tagesschau",
    "source_id": "tagesschau",
    "published": "2026-12-10T18:20:12Z",
-   "also": []
-  },
-  {
-   "id": "aefba5035fde",
-   "title": "Ministerpräsidentenkonferenz: »Streitige« Diskussion zwischen Merz und Siegmund über Ukrainehilfen",
-   "url": "https://www.zeit.de/politik/deutschland/2026-12/ministerpraesidentenkonferenz-berlin-afd-ulrich-siegmund",
-   "source": "Zeit",
-   "source_id": "zeit",
-   "published": "2026-12-10T18:04:11Z",
-   "also": []
+   "also": [],
+   "image": "https://images.tagesschau.de/image/8c488c59-32a4-4e24-87ae-22aee112549a/AAABomEvMdk/AAABnSSvrFg/16x9-big/mdr-684.jpg?width=1920"
   },
   {
    "id": "fab7b0752af3",
@@ -110,25 +133,8 @@
    "source": "FAZ",
    "source_id": "faz",
    "published": "2026-12-10T17:07:03Z",
-   "also": []
-  },
-  {
-   "id": "74b002eac6c8",
-   "title": "AfD-Regierung in Sachsen-Anhalt: Felix und Laurens Nothdurft und ihre HdJ-Vergangenheit",
-   "url": "https://www.spiegel.de/politik/afd-regierung-in-sachsen-anhalt-felix-und-laurens-nothdurft-und-ihre-hdj-vergangenheit-a-3d3464f7-a213-4738-a8da-41a816ee8ba0",
-   "source": "Spiegel",
-   "source_id": "spiegel",
-   "published": "2026-12-10T16:53:00Z",
-   "also": []
-  },
-  {
-   "id": "f28e8f127174",
-   "title": "Sachsen-Anhalt : AfD will Medienstaatsverträge kündigen",
-   "url": "https://www.tagesschau.de/inland/innenpolitik/kuendigung-medienstaatsvertraege-sachsen-anhalt-100.html",
-   "source": "tagesschau",
-   "source_id": "tagesschau",
-   "published": "2026-12-10T16:11:44Z",
-   "also": []
+   "also": [],
+   "image": "https://media0.faz.net/image/d3bd797bcb6b/w6000h3375x0y313/202612/3198d6e7-ac5e-4f13-9d52-39754e0a3590/pressekonferenz-in-berlin-olaf.webp"
   },
   {
    "id": "9e932fd465cc",
@@ -137,7 +143,8 @@
    "source": "Zeit",
    "source_id": "zeit",
    "published": "2026-12-10T16:07:42Z",
-   "also": []
+   "also": [],
+   "image": "https://img.zeit.de/politik/2026-12/manuela-schwesig-spd-parteivorsitz-koalition-nachrichtenpodcast-bild/original__640x360"
   },
   {
    "id": "ae042102c71f",
@@ -146,7 +153,8 @@
    "source": "FAZ",
    "source_id": "faz",
    "published": "2026-12-10T14:23:25Z",
-   "also": []
+   "also": [],
+   "image": "https://media0.faz.net/image/7f3ba84016d8/w3000h1687x0y57/202011/43600.0.18846427/wem-dient-er-mike-mohring-2020.webp"
   }
  ],
  "summary": null

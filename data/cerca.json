@@ -3,8 +3,8 @@
  "tab": "cerca",
  "title": "Cerca de mí",
  "description": "Ocio, cultura y planes en Berlín y Potsdam",
- "generated": "2026-12-10T19:43:22Z",
- "checked": "2026-12-10T19:43:22Z",
+ "generated": "2026-12-10T20:08:53Z",
+ "checked": "2026-12-10T20:08:53Z",
  "status": "ok",
  "sources": [
   {
@@ -70,7 +70,8 @@
    "source": "MAZ Potsdam",
    "source_id": "mazpotsdam",
    "published": "2026-12-10T17:10:03Z",
-   "also": []
+   "also": [],
+   "image": "https://www.maz-online.de/resizer/v2/4FKP5MLMBBACVHXSCQ3225WGUI.jpeg?auth=3ffeb97b1838e4db41739a47ab7d9fb111d5eb8d109fe3f2bfc7e6a8e87a5c86&quality=70&width=596"
   },
   {
    "id": "135300e7500b",
@@ -79,7 +80,8 @@
    "source": "Berliner Morgenpost Kultur",
    "source_id": "morgenpost",
    "published": "2026-12-10T15:11:44Z",
-   "also": []
+   "also": [],
+   "image": "https://img.sparknews.funkemedien.de/413911882/413911882_1796915504_v16_9_600.jpeg"
   },
   {
    "id": "cc064cef3a18",
@@ -88,7 +90,8 @@
    "source": "Tagesspiegel Kultur",
    "source_id": "tagesspiegel",
    "published": "2026-12-10T12:18:32Z",
-   "also": []
+   "also": [],
+   "image": "https://www.tagesspiegel.de/images/16391541/alternates/BASE_4_3_W220/1796901689000/261208-214450-staatsoper-berlin-peteradamik-ad22613.jpeg"
   }
  ],
  "items": [
@@ -99,7 +102,8 @@
    "source": "MAZ Potsdam",
    "source_id": "mazpotsdam",
    "published": "2026-12-10T17:21:39Z",
-   "also": []
+   "also": [],
+   "image": "https://www.maz-online.de/resizer/v2/UXIT6BPED5HXLNBRH6LFL6YKWI.jpg?auth=b302b2d37515b5c41048ec0b07037849d2e2762e3a9aa6cecb2f15662eb1a94a&quality=70&width=596"
   },
   {
    "id": "397fc33dc7db",
@@ -108,7 +112,8 @@
    "source": "Tagesspiegel Kultur",
    "source_id": "tagesspiegel",
    "published": "2026-12-10T15:18:30Z",
-   "also": []
+   "also": [],
+   "image": "https://www.tagesspiegel.de/images/16391049/alternates/BASE_4_3_W220/1796896780000/a-small-boy-2-5-years-old-fell-on-the-ice-in-the-winter-ice-skating-mom-raises-her-son-happy-smiles-learning-skating-support-the-first-fall-free-space-for-text.jpeg"
   },
   {
    "id": "b406a88a26e7",
@@ -117,7 +122,8 @@
    "source": "Berliner Morgenpost Kultur",
    "source_id": "morgenpost",
    "published": "2026-12-10T14:06:20Z",
-   "also": []
+   "also": [],
+   "image": "https://img.sparknews.funkemedien.de/413889859/413889859_1796725035_v16_9_600.jpeg"
   },
   {
    "id": "5bac5f67466a",
@@ -126,7 +132,8 @@
    "source": "Berliner Morgenpost Kultur",
    "source_id": "morgenpost",
    "published": "2026-12-10T13:26:01Z",
-   "also": []
+   "also": [],
+   "image": "https://img.sparknews.funkemedien.de/413801441/413801441_1795868463_v16_9_600.jpeg"
   },
   {
    "id": "2a53709ae033",
@@ -135,7 +142,8 @@
    "source": "Tagesspiegel Kultur",
    "source_id": "tagesspiegel",
    "published": "2026-12-10T12:09:43Z",
-   "also": []
+   "also": [],
+   "image": "https://www.tagesspiegel.de/images/16391308/alternates/BASE_4_3_W220/1796899040000/gaertner-e-bauakademie-aii61a-001.jpeg"
   },
   {
    "id": "94de686776ea",
@@ -144,7 +152,8 @@
    "source": "rbb24 Kultur",
    "source_id": "rbb24kultur",
    "published": "2026-12-10T12:09:43Z",
-   "also": []
+   "also": [],
+   "image": "https://www.rbb-online.de/content/dam/rbb/rbb/rbb24/2026/2026_12/imago-images/cate-blanchett.jpg.jpg/size=1280x720.jpg"
   },
   {
    "id": "3e200f2b0b39",
@@ -153,7 +162,8 @@
    "source": "MAZ Potsdam",
    "source_id": "mazpotsdam",
    "published": "2026-12-10T07:32:00Z",
-   "also": []
+   "also": [],
+   "image": "https://www.maz-online.de/resizer/v2/4YH66SBFUBANDG34ANC7W7VXRU.jpg?auth=3128b9a971fa108a6abc83ce2e9775a989666caf0469020ce86b090adc525c5c&quality=70&width=596"
   }
  ],
  "summary": null

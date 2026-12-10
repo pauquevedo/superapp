@@ -21,6 +21,7 @@ class Item:
     published: datetime
     match_text: str = ""
     also: list[str] = field(default_factory=list)
+    image: str = ""  # https URL of the article's photo (from the feed or the article's og:image); shown hotlinked
 
     @property
     def id(self) -> str:
@@ -28,8 +29,11 @@ class Item:
         return hashlib.sha1(normalize_url(self.url).encode("utf-8")).hexdigest()[:12]
 
     def to_json(self) -> dict:
-        return {"id": self.id, "title": self.title, "url": self.url, "source": self.source,
-                "source_id": self.source_id, "published": iso_z(self.published), "also": list(self.also)}
+        out = {"id": self.id, "title": self.title, "url": self.url, "source": self.source,
+               "source_id": self.source_id, "published": iso_z(self.published), "also": list(self.also)}
+        if self.image:
+            out["image"] = self.image
+        return out
 
 
 @dataclass(frozen=True)
@@ -40,6 +44,7 @@ class Source:
     home: str = ""
     weight: float = 1.0
     filter: bool = False
+    aggregator: bool = False  # Google News / Bing News: each headline carries its own medium
 
 
 @dataclass(frozen=True)
@@ -56,3 +61,7 @@ class ModuleConfig:
     half_life_hours: float = 12
     boost_keywords: tuple[str, ...] = ()
     filter_keywords: tuple[str, ...] = ()
+    exclude_keywords: tuple[str, ...] = ()  # headlines with any of these never enter (stock-quote pages and similar)
+    exclude_sources: tuple[str, ...] = ()  # media never shown (stock-quote sites that Bing or Google News bring)
+    latin_only: bool = False  # only headlines in Latin script (Spanish, English, German…): drops Chinese, Korean, Japanese
+    photos: bool = True  # look up the photo of each chosen headline that has none

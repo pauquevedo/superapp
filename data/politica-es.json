@@ -3,8 +3,8 @@
  "tab": "politica-es",
  "title": "Política de España",
  "description": "Gobierno, Congreso y partidos",
- "generated": "2026-12-10T18:21:02Z",
- "checked": "2026-12-10T18:21:02Z",
+ "generated": "2026-12-10T20:08:46Z",
+ "checked": "2026-12-10T20:08:46Z",
  "status": "ok",
  "sources": [
   {
@@ -13,7 +13,7 @@
    "home": "https://elpais.com/espana/",
    "status": "ok",
    "items": 19,
-   "newest": "2026-12-10T17:28:50Z",
+   "newest": "2026-12-10T19:03:54Z",
    "error": null
   },
   {
@@ -21,8 +21,8 @@
    "name": "El Mundo",
    "home": "https://www.elmundo.es/espana.html",
    "status": "ok",
-   "items": 57,
-   "newest": "2026-12-10T17:18:17Z",
+   "items": 56,
+   "newest": "2026-12-10T19:39:59Z",
    "error": null
   },
   {
@@ -31,7 +31,7 @@
    "home": "https://www.abc.es/espana/",
    "status": "ok",
    "items": 25,
-   "newest": "2026-12-10T17:56:07Z",
+   "newest": "2026-12-10T19:41:22Z",
    "error": null
   },
   {
@@ -55,13 +55,66 @@
  ],
  "highlights": [
   {
+   "id": "c5d2531f1b5c",
+   "title": "La excusa de Sánchez para no votar el reparto presupuestario europeo: alega que no puede ir en funciones tras haber acudido así a cuatro cumbres en el pasado",
+   "url": "https://www.elmundo.es/espana/2026/12/10/6b1afe9421efa067168b456d.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-10T19:39:59Z",
+   "also": [],
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969313850801.jpg"
+  },
+  {
+   "id": "34a5bba6b163",
+   "title": "Vox acusa a Page de haber «fracasado» y dirigir un «gobierno de incompetentes»",
+   "url": "https://www.abc.es/espana/castilla-la-mancha/vox-acusa-page-haber-fracasado-dirigir-gobierno-20261210202117-nt.html",
+   "source": "ABC",
+   "source_id": "abc",
+   "published": "2026-12-10T19:29:26Z",
+   "also": [],
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/10/55701356414_10698a813f_o-R3TOUQoQbkcUF8q8yOP31oJ-1200x840@diario_abc.jpg"
+  },
+  {
    "id": "294e6fde386c",
    "title": "Sánchez logra aplazar a enero la negociación del presupuesto europeo",
    "url": "https://elpais.com/espana/elecciones-generales/2026-12-10/sanchez-logra-aplazar-a-enero-la-negociacion-del-presupuesto-europeo.html",
    "source": "El País",
    "source_id": "elpais",
    "published": "2026-12-10T17:28:50Z",
-   "also": []
+   "also": [],
+   "image": "https://imagenes.elpais.com/resizer/v2/KCXH2BDK5NMV7B7BEWMIEX2WXI.jpg?auth=5c8002081b6cdea4bc5b40760164e22a6425ed542bea79fe9c75eebeb37bfabe"
+  }
+ ],
+ "items": [
+  {
+   "id": "c06ae9fde114",
+   "title": "Page se muestra “preocupado” por “qué pueda pasar” con la violencia machista y la discriminación a inmigrantes con el nuevo Gobierno",
+   "url": "https://elpais.com/espana/2026-12-10/page-se-muestra-preocupado-por-que-pueda-pasar-con-la-igualdad-y-el-feminismo-con-el-nuevo-gobierno.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-10T19:03:54Z",
+   "also": [],
+   "image": "https://imagenes.elpais.com/resizer/v2/E2KUIAMQ5VN3DEWKI5MMD4KJ5U.jpg?auth=5a4a0226e1223af883e5550237ff7d4ccc378f4480267fce0885b24dfbd2cd76"
+  },
+  {
+   "id": "7cf73058e250",
+   "title": "Estupor y críticas en Bruselas por la maniobra de Sánchez",
+   "url": "https://www.abc.es/espana/estupor-criticas-bruselas-maniobra-sanchez-20261210183517-nt.html",
+   "source": "ABC",
+   "source_id": "abc",
+   "published": "2026-12-10T18:56:43Z",
+   "also": [],
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/10/1521308792-U40803038890r6E-1200x840@diario_abc.jpg"
+  },
+  {
+   "id": "46e977dd8e76",
+   "title": "El PP busca fórmulas para revisar el acuerdo sobre Gibraltar que Sánchez aprobó a su espalda",
+   "url": "https://www.abc.es/espana/pp-busca-formulas-revisar-acuerdo-sobre-gibraltar-20261210132131-nt.html",
+   "source": "ABC",
+   "source_id": "abc",
+   "published": "2026-12-10T18:28:27Z",
+   "also": [],
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/10/1507713981-RxSWr1Pia0KAUK5Uhq7ivCO-1200x840@diario_abc.jpg"
   },
   {
    "id": "00f43a7930d2",
@@ -70,36 +123,8 @@
    "source": "El Mundo",
    "source_id": "elmundo",
    "published": "2026-12-10T17:18:17Z",
-   "also": []
-  },
-  {
-   "id": "91ab71835c61",
-   "title": "Sánchez logra aplazar el Consejo Europeo sin consensuarlo con Feijóo",
-   "url": "https://www.abc.es/espana/sanchez-pide-bruselas-retrasar-consejo-europeo-interferir-20261210132351-nt.html",
-   "source": "ABC",
-   "source_id": "abc",
-   "published": "2026-12-10T17:42:11Z",
-   "also": []
-  }
- ],
- "items": [
-  {
-   "id": "2a5958d8d39e",
-   "title": "Rosario Sánchez renuncia a ser la candidata del PSOE a la presidencia de Baleares",
-   "url": "https://www.abc.es/espana/baleares/rosario-sanchez-renuncia-candidata-psoe-presidencia-baleares-20261210183952-nt.html",
-   "source": "ABC",
-   "source_id": "abc",
-   "published": "2026-12-10T17:39:53Z",
-   "also": []
-  },
-  {
-   "id": "cdd7cce3ab83",
-   "title": "PP y Vox aseguran que las negociaciones avanzan en la «línea correcta»",
-   "url": "https://www.abc.es/espana/pp-vox-desvelan-negociaciones-avanzan-linea-correcta-20261210180746-nt.html",
-   "source": "ABC",
-   "source_id": "abc",
-   "published": "2026-12-10T17:38:00Z",
-   "also": []
+   "also": [],
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963259619960.jpg"
   },
   {
    "id": "0c1d991ac3ab",
@@ -108,16 +133,8 @@
    "source": "El Mundo",
    "source_id": "elmundo",
    "published": "2026-12-10T16:46:56Z",
-   "also": []
-  },
-  {
-   "id": "cd009767d34d",
-   "title": "Pedraz respalda a la UCO en el 'caso Cloacas' y recuerda que tenía la \"obligación\" de informar de los indicios contra Pedro Sánchez",
-   "url": "https://www.elmundo.es/espana/2026/12/10/6b1a9c02fc6c8333088b459d.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-10T16:28:52Z",
-   "also": []
+   "also": [],
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969205917454.jpg"
   },
   {
    "id": "e71cc92663db",
@@ -126,7 +143,8 @@
    "source": "El País",
    "source_id": "elpais",
    "published": "2026-12-10T12:41:18Z",
-   "also": []
+   "also": [],
+   "image": "https://imagenes.elpais.com/resizer/v2/CIRGJLYTAVDV3DLLETP5FJA2CE.jpg?auth=eca48f1834188351435820a94fb8df07b029e63e2df0963b72f94ca802ccd82c"
   },
   {
    "id": "a0a0835dfab5",
@@ -135,16 +153,8 @@
    "source": "elDiario.es",
    "source_id": "eldiario",
    "published": "2026-12-10T12:12:55Z",
-   "also": []
-  },
-  {
-   "id": "b01a5a64db92",
-   "title": "Vox critica al PP sobre los acuerdos con los socialdemócratas en Bruselas: \"Van en línea opuesta a la negociación\"",
-   "url": "https://www.eldiario.es/politica/vox-critica-pp-acuerdos-socialdemocratas-bruselas-linea-opuesta-negociacion_1_13727003.html",
-   "source": "elDiario.es",
-   "source_id": "eldiario",
-   "published": "2026-12-10T11:49:39Z",
-   "also": []
+   "also": [],
+   "image": "https://static.eldiario.es/clip/10a70d8c-cc4f-4b66-a55b-a5debf91a427_16-9-discover-aspect-ratio_default_0_x998y355.jpg"
   }
  ],
  "summary": null

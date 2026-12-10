@@ -1,6 +1,19 @@
 # Estado de la Superapp
 
-Actualizado el 10 de diciembre de 2026 a las 21:15: F3 (Cerca de mí pública; Calendario descartado) en la rama `f3-calendario-cerca`.
+Actualizado el 10 de diciembre de 2026 a las 21:30: Trabajo con Entravision, Moloco y AppLovin, y fotos en las noticias (rama `trabajo-empresas-fotos`).
+
+## Hecho: empresas en Trabajo y fotos (rama `trabajo-empresas-fotos`)
+
+| Pieza | Qué |
+|---|---|
+| Entravision, Moloco, AppLovin | Tres pestañas nuevas en Trabajo, una por empresa: lo que cuentan los medios (Bing News, Google News y prensa del sector filtrada). Detalle en `docs/FUENTES.md` |
+| Fotos | Todas las pestañas de noticias y las listas de Hoy llevan foto: grande en el primer destacado, arriba en los otros dos (PC) o a la derecha (móvil), y miniatura en cada titular |
+| Seguridad | La CSP deja cargar imágenes https de otros sitios (`img-src 'self' data: https:`); código y datos siguen saliendo solo de la web |
+| Pipeline | Fuentes «agregadoras» (cada titular con su medio), `exclude_keywords`, `exclude_sources` y `latin_only` por pestaña |
+
+Pruebas: `pytest` (más `tests/test_photos.py`), datos reales generados de todas las pestañas de noticias y capturas a 1440, 884 y 412 px de AppLovin, Moloco y SDKs: todas las fotos cargan y no hay errores.
+
+Abierto: Moloco y Entravision salen con unas 5 fotos de 10 (sus noticias de Google News a menudo no aparecen en Bing). Moloco tiene pocas noticias propias: tira de los últimos 3 meses.
 
 ## Hecho: F3, Cerca de mí (rama `f3-calendario-cerca`)
 
