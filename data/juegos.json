@@ -3,8 +3,8 @@
  "tab": "juegos",
  "title": "Juegos",
  "description": "Lanzamientos y noticias de Switch 2, PS5, PC y Xbox",
- "generated": "2026-12-10T18:21:01Z",
- "checked": "2026-12-10T18:21:01Z",
+ "generated": "2026-12-10T20:08:49Z",
+ "checked": "2026-12-10T20:08:49Z",
  "status": "ok",
  "sources": [
   {
@@ -13,7 +13,7 @@
    "home": "https://vandal.elespanol.com/",
    "status": "ok",
    "items": 30,
-   "newest": "2026-12-10T18:09:00Z",
+   "newest": "2026-12-10T18:17:00Z",
    "error": null
   },
   {
@@ -22,7 +22,7 @@
    "home": "https://www.3djuegos.com/",
    "status": "ok",
    "items": 27,
-   "newest": "2026-12-10T17:45:28Z",
+   "newest": "2026-12-10T20:01:24Z",
    "error": null
   },
   {
@@ -31,7 +31,7 @@
    "home": "https://www.eurogamer.es/",
    "status": "ok",
    "items": 100,
-   "newest": "2026-12-10T16:26:40Z",
+   "newest": "2026-12-10T19:12:10Z",
    "error": null
   },
   {
@@ -40,7 +40,7 @@
    "home": "https://www.nintenderos.com/",
    "status": "ok",
    "items": 9,
-   "newest": "2026-12-10T18:10:16Z",
+   "newest": "2026-12-10T20:00:18Z",
    "error": null
   },
   {
@@ -58,7 +58,7 @@
    "home": "https://www.nintendolife.com/",
    "status": "ok",
    "items": 25,
-   "newest": "2026-12-10T16:30:00Z",
+   "newest": "2026-12-10T20:00:00Z",
    "error": null
   },
   {
@@ -67,7 +67,7 @@
    "home": "https://www.pcgamer.com/",
    "status": "ok",
    "items": 50,
-   "newest": "2026-12-10T17:31:50Z",
+   "newest": "2026-12-10T19:55:01Z",
    "error": null
   },
   {
@@ -85,7 +85,7 @@
    "home": "https://www.polygon.com/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-10T17:58:01Z",
+   "newest": "2026-12-10T19:00:18Z",
    "error": null
   },
   {
@@ -103,11 +103,83 @@
    "home": "https://news.xbox.com/en-us/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-10T16:00:00Z",
+   "newest": "2026-12-10T20:00:00Z",
    "error": null
   }
  ],
  "highlights": [
+  {
+   "id": "d87a9e37ecff",
+   "title": "Más de seis meses después de su estreno, 007 First Light recibe un DLC gratis con muerte permanente",
+   "url": "https://vandal.elespanol.com/noticia/2026344043/mas-de-seis-meses-despues-de-su-estreno-007-first-light-recibe-un-dlc-gratis-con-muerte-permanente/",
+   "source": "Vandal",
+   "source_id": "vandal",
+   "published": "2026-12-10T18:17:00Z",
+   "also": [],
+   "image": "https://media.vandal.net/m/93/93044/007-first-light-202652613182350_1.jpg"
+  },
+  {
+   "id": "603715d4e4a3",
+   "title": "La serie sucesora real de Vikingos, hecha por su creador, ya tiene tráiler y luce demencial. Llega en nada y promete recuperar su espíritu original",
+   "url": "https://www.3djuegos.com/tv-series/noticias/serie-sucesora-real-vikingos-hecha-su-creador-tiene-trailer-luce-demencial-llega-nada-promete-recuperar-su-espiritu-original",
+   "source": "3DJuegos",
+   "source_id": "3djuegos",
+   "published": "2026-12-10T20:01:24Z",
+   "also": [],
+   "image": "https://i.blogs.es/f1ff11/vikingos/1024_2000.jpeg"
+  },
+  {
+   "id": "57a2f195da70",
+   "title": "Juegos de Nintendo Switch 2 más baratos: Mario Kart World por 66€ y hasta un 19% menos en la eShop",
+   "url": "https://www.nintenderos.com/2026/12/juegos-de-nintendo-switch-2-mas-baratos-mario-kart-world-por-66e-y-hasta-un-19-menos-en-la-eshop/",
+   "source": "Nintenderos",
+   "source_id": "nintenderos",
+   "published": "2026-12-10T20:00:18Z",
+   "also": [],
+   "image": "https://i.imgur.com/14ts9Fc.png"
+  }
+ ],
+ "items": [
+  {
+   "id": "710ca7929a9d",
+   "title": "Bioshock Collection Receives Surprise Update, Now Enhanced On Switch 2",
+   "url": "https://www.nintendolife.com/news/2026/12/bioshock-collection-receives-surprise-update-now-enhanced-on-switch-2",
+   "source": "Nintendo Life",
+   "source_id": "nintendolife",
+   "published": "2026-12-10T20:00:00Z",
+   "also": [],
+   "image": "https://images.nintendolife.com/109771cf1001d/large.jpg"
+  },
+  {
+   "id": "e605c947f927",
+   "title": "BioShock: The Collection se actualiza con mejoras gráficas, compatibilidad con 60 FPS en Nintendo Switch 2 y más",
+   "url": "https://www.nintenderos.com/nintendo-switch-2/bioshock-the-collection-se-actualiza-con-mejoras-graficas-compatibilidad-con-60-fps-en-nintendo-switch-2-y-mas/",
+   "source": "Nintenderos",
+   "source_id": "nintenderos",
+   "published": "2026-12-10T19:45:02Z",
+   "also": [],
+   "image": "https://www.nintenderos.com/wp-content/uploads/2026/12/HZM2ue9WEAAjEaR.jpg"
+  },
+  {
+   "id": "afade15783e1",
+   "title": "Desdentado vuelve a volar en el tráiler de Cómo entrenar a tu dragón 2, y la saga tiene claro que el pequeño Furia Nocturna es su mejor arma para conquistar al público, también en acción real",
+   "url": "https://www.3djuegos.com/tv-series/noticias/desdentado-vuelve-a-volar-trailer-como-entrenar-a-tu-dragon-2-saga-tiene-claro-que-pequeno-furia-nocturna-su-mejor-arma-para-conquistar-al-publico-tambien-accion-real",
+   "source": "3DJuegos",
+   "source_id": "3djuegos",
+   "published": "2026-12-10T18:31:23Z",
+   "also": [],
+   "image": "https://i.blogs.es/46584f/como-entrenar-dragon-2-00/1024_2000.jpeg"
+  },
+  {
+   "id": "84636f3d7d02",
+   "title": "Mr. Records se publicará el 25 de marzo de 2027",
+   "url": "https://www.eurogamer.es/mr-records-se-publicara-el-25-de-marzo-de-2027",
+   "source": "Eurogamer.es",
+   "source_id": "eurogamer-es",
+   "published": "2026-12-10T18:26:10Z",
+   "also": [],
+   "image": "https://assetsio.gnwcdn.com/MR-RECORDS-Date_12-09-26-1440x81.jpg?width=690&quality=85&format=jpg&auto=webp"
+  },
   {
    "id": "c5a5d11fd073",
    "title": "La nueva PlayStation Portal llega a Japón con 128 GB y Sony aún no ha explicado para qué",
@@ -115,16 +187,8 @@
    "source": "Vandal",
    "source_id": "vandal",
    "published": "2026-12-10T18:09:00Z",
-   "also": []
-  },
-  {
-   "id": "411d1b071619",
-   "title": "Tienes buenas razones para volver a controlar a James Bond. Te esperan más contenidos con el nuevo DLC gratis de 007 First Light",
-   "url": "https://www.3djuegos.com/juegos/007-first-light/noticias/tienes-buenas-razones-para-volver-a-controlar-a-james-bond-te-esperan-contenidos-nuevo-dlc-gratis-007-first-light",
-   "source": "3DJuegos",
-   "source_id": "3djuegos",
-   "published": "2026-12-10T17:45:28Z",
-   "also": []
+   "also": [],
+   "image": "https://media.vandal.net/m/12-2026/10/202612101993171_1.jpg"
   },
   {
    "id": "9f23d999a267",
@@ -133,45 +197,8 @@
    "source": "PC Gamer",
    "source_id": "pcgamer",
    "published": "2026-12-10T17:31:50Z",
-   "also": []
-  }
- ],
- "items": [
-  {
-   "id": "5134b9af6ac9",
-   "title": "Castlevania: Belmont’s Curse recibirá próximamente esta actualización en Nintendo Switch",
-   "url": "https://www.nintenderos.com/2026/12/castlevania-belmonts-curse-recibira-proximamente-esta-actualizacion-en-nintendo-switch/",
-   "source": "Nintenderos",
-   "source_id": "nintenderos",
-   "published": "2026-12-10T18:09:37Z",
-   "also": []
-  },
-  {
-   "id": "ab5aa3e4f593",
-   "title": "Pokémon Pokopia ya tiene disponible su evento navideño de Delibird y esto es todo lo que debes saber",
-   "url": "https://www.nintenderos.com/nintendo-switch-2/pokemon-pokopia-ya-tiene-disponible-su-evento-navideno-de-delibird-y-esto-es-todo-lo-que-debes-saber/",
-   "source": "Nintenderos",
-   "source_id": "nintenderos",
-   "published": "2026-12-10T17:24:46Z",
-   "also": []
-  },
-  {
-   "id": "42eacebe725a",
-   "title": "El juego que Ubisoft definió como un \"Cuádruple A\" ahora puede ser tuyo gratis y para siempre. El primer regalo misterioso de Epic Games es Skull & Bones",
-   "url": "https://www.3djuegos.com/juegos/skull-bones/noticias/juego-que-ubisoft-definio-como-cuadruple-a-ahora-puede-ser-tuyo-gratis-para-siempre-primer-regalo-misterioso-epic-games-skull-bones",
-   "source": "3DJuegos",
-   "source_id": "3djuegos",
-   "published": "2026-12-10T16:35:28Z",
-   "also": []
-  },
-  {
-   "id": "dfd8df506ba0",
-   "title": "Esta canción de GTA 6 está volviendo locos a los jugadores: ¿Es la sucesora del Monte Chiliad de GTA 5?",
-   "url": "https://vandal.elespanol.com/noticia/2026344038/esta-cancion-de-gta-6-esta-volviendo-locos-a-los-jugadores-es-la-sucesora-del-monte-chiliad-de-gta-5/",
-   "source": "Vandal",
-   "source_id": "vandal",
-   "published": "2026-12-10T16:30:00Z",
-   "also": []
+   "also": [],
+   "image": "https://cdn.mos.cms.futurecdn.net/CXGp73XHJmyU6RY9MzfGzM-1920-80.jpg"
   },
   {
    "id": "2bf7f5653fb5",
@@ -180,25 +207,8 @@
    "source": "Nintendo Life",
    "source_id": "nintendolife",
    "published": "2026-12-10T16:30:00Z",
-   "also": []
-  },
-  {
-   "id": "bcb551e8ddeb",
-   "title": "Control Resonant gets Steam demo alongside major update, adding a new difficulty, QSSR support on PS5, Photo Mode, and more",
-   "url": "https://www.eurogamer.net/control-resonant-update-1-5-steam-demo-ps5-qssr",
-   "source": "Eurogamer",
-   "source_id": "eurogamer",
-   "published": "2026-12-10T15:18:20Z",
-   "also": []
-  },
-  {
-   "id": "8fbd43f32aec",
-   "title": "Japanese Charts: Dragon Quest Monsters Destroys GTA 6 And Legend Of Zelda: Ocarina Of Time",
-   "url": "https://www.nintendolife.com/news/2026/12/japanese-charts-dragon-quest-monsters-destroys-gta-6-and-legend-of-zelda-ocarina-of-time",
-   "source": "Nintendo Life",
-   "source_id": "nintendolife",
-   "published": "2026-12-10T15:15:00Z",
-   "also": []
+   "also": [],
+   "image": "https://images.nintendolife.com/ffd8c784c6fec/large.jpg"
   }
  ],
  "summary": null

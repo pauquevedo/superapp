@@ -6,8 +6,8 @@ from pipeline.registry import build_list, load_tabs, main, stale_today, validate
 
 ROOT = Path(__file__).resolve().parents[1]
 AGREED_ORDER = ["hoy", "radio", "finanzas", "politica-es", "politica-de", "juegos", "deporte", "cerca",
-                "madrid", "espana", "adtech", "gaming-pro", "sdks"]
-F1_NEWS_TABS = ["politica-es", "politica-de", "juegos", "deporte", "cerca", "madrid", "espana", "adtech", "gaming-pro", "sdks"]
+                "madrid", "espana", "adtech", "gaming-pro", "sdks", "entravision", "moloco", "applovin"]
+F1_NEWS_TABS = ["politica-es", "politica-de", "juegos", "deporte", "cerca", "madrid", "espana", "adtech", "gaming-pro", "sdks", "entravision", "moloco", "applovin"]
 DAILY_TABS = ["hoy"] + F1_NEWS_TABS
 ALL_DATA_TABS = ["hoy", "radio"] + F1_NEWS_TABS
 
@@ -195,7 +195,7 @@ def test_a_weekly_tab_joins_the_daily_run_when_its_last_check_is_over_six_days_o
 
 AGREED_GROUPS = {"hoy": ["hoy"], "radio": ["radio"], "finanzas": ["finanzas"],
                  "noticias": ["politica-es", "politica-de", "espana", "madrid", "deporte", "juegos"],
-                 "trabajo": ["adtech", "gaming-pro", "sdks"], "personal": ["cerca"]}
+                 "trabajo": ["adtech", "gaming-pro", "sdks", "entravision", "moloco", "applovin"], "personal": ["cerca"]}
 
 
 def test_every_tab_sits_in_one_of_the_six_agreed_sections():

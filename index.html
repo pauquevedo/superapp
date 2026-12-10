@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self' https: blob:; connect-src 'self' https:; frame-src https:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https:; media-src 'self' https: blob:; connect-src 'self' https:; frame-src https:; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="robots" content="noindex, nofollow">
 <meta name="color-scheme" content="only light">
@@ -344,7 +344,6 @@ main:focus { outline: none; }
 .story__src { color: var(--sec-text); font-weight: 600; }
 .story__meta time { color: var(--ink-3); font-variant-numeric: tabular-nums; }
 .story__title { margin: 0; font-family: var(--serif); font-weight: 500; text-wrap: balance; }
-.story--lead { padding: 1.5rem; }
 .story--lead .story__title { font-size: clamp(1.5rem, 1.15rem + 1.5vw, 2.25rem); line-height: 1.12; letter-spacing: -.012em; }
 .story--side .story__title { font-size: 1.2rem; line-height: 1.26; }
 .story__also { margin: auto 0 0; padding-top: .7rem; color: var(--ink-3); font-size: .8125rem; }
@@ -359,10 +358,34 @@ main:focus { outline: none; }
   .story--lead { grid-column: span 7; }
   .story--lead:only-child { grid-column: 1 / -1; }
   .front__side { display: grid; grid-column: span 5; grid-auto-rows: 1fr; gap: var(--gap); }
-  .story--lead { padding: 1.75rem; }
+  .story--lead { --pad: 1.75rem; }
   /* the lead headline sits at the foot of its card, like a cover */
   .story--lead:not(:only-child) .story__meta { margin-top: auto; padding-top: 1.5rem; }
   .story--lead:not(:only-child) .story__also { margin-top: 0; }
+}
+/* photos of the news: hotlinked from each medium, never sending which page asked; if one fails it just disappears */
+.photo { display: block; margin: 0; overflow: hidden; background: color-mix(in srgb, var(--ink) 6%, var(--card)); }
+.photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.story--lead { --pad: 1.5rem; padding: var(--pad); }
+.story--lead > .photo { aspect-ratio: 16 / 9; max-height: 24rem; margin: calc(-1 * var(--pad)) calc(-1 * var(--pad)) 1.25rem;
+  border-radius: var(--r) var(--r) 0 0; }
+.story--side.has-photo { display: grid; grid-template-columns: minmax(0, 1fr) 6.5rem; column-gap: 1rem; align-content: start; }
+.story--side.has-photo > :not(.photo) { grid-column: 1; }
+.story--side.has-photo > .photo { grid-column: 2; grid-row: 1 / span 3; align-self: start; aspect-ratio: 1; border-radius: calc(var(--r) * .6); }
+.headlines li.has-photo { grid-template-columns: 3.3rem minmax(0, 1fr) 4.5rem; }
+.wire .headlines li.has-photo { grid-template-columns: 4.1rem minmax(0, 1fr) 6rem; }
+.headlines li > .photo { aspect-ratio: 4 / 3; align-self: start; border-radius: calc(var(--r) * .5); }
+@media (min-width: 900px) {  /* next to the lead, the side stories have room for their photo on top */
+  .front__side .story--side.has-photo { display: flex; }
+  .front__side .story--side.has-photo > .photo { order: -1; align-self: stretch; flex: 1 1 8rem; min-height: 8rem;
+    aspect-ratio: auto; margin: -1.25rem -1.25rem 1rem; border-radius: var(--r) var(--r) 0 0; }
+  /* the lead's photo takes whatever height the column leaves, so the card has no empty band */
+  .story--lead.has-photo > .photo { flex: 1 1 auto; aspect-ratio: auto; min-height: 16rem; max-height: none; }
+  .story--lead.has-photo:not(:only-child) .story__meta { margin-top: 0; padding-top: 0; }
+}
+@media (max-width: 459px) {
+  .wire .headlines li.has-photo { grid-template-columns: 3.3rem minmax(0, 1fr) 4.5rem; }
+  .story--side.has-photo { grid-template-columns: minmax(0, 1fr) 5.25rem; }
 }
 .below { display: grid; gap: var(--gap); margin-top: var(--gap); }
 .wire.card { padding: 1.1rem 1.25rem; }
@@ -769,13 +792,32 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
       el("span", { class: "sr-only", text: `${label}: ` }), el("span", { text }));
   }
 
+  // The article's photo, linked to the article. Only https addresses; if it does not load, it is removed.
+  const PHOTO_URL = /^https:\/\/[^\s"'<>]+$/;
+  function photo(item, eager) {
+    if (!item || typeof item.image !== "string" || !PHOTO_URL.test(item.image) || !safeHref(item.url)) return null;
+    const img = el("img", { src: item.image, alt: "", loading: eager ? "eager" : "lazy", decoding: "async",
+      referrerpolicy: "no-referrer", draggable: "false" });
+    const fig = el("a", { class: "photo", href: item.url, target: "_blank", rel: "noopener noreferrer", tabindex: "-1",
+      "aria-hidden": "true" }, img);
+    img.addEventListener("error", () => {
+      const host = fig.parentElement;
+      fig.remove();
+      if (host) host.classList.remove("has-photo");
+    }, { once: true });
+    return fig;
+  }
+
   function story(item, size) {
     const also = Array.isArray(item.also) && item.also.length ? el("p", { class: "story__also", text: `También en ${listJoin(item.also)}` }) : null;
-    return el("article", { class: `card story story--${size}` },
+    const pic = photo(item, size === "lead");
+    return el("article", { class: `card story story--${size}${pic ? " has-photo" : ""}` },
+      size === "lead" ? pic : null,
       el("p", { class: "story__meta" }, el("span", { class: "story__src", text: item.source || "" }),
         el("time", { datetime: item.published || "", text: whenShort(item.published) })),
       el(size === "lead" ? "h3" : "h4", { class: "story__title" }, outLink(item.url, item.title || "(sin título)")),
-      also);
+      also,
+      size === "lead" ? null : pic);
   }
 
   function sourcesBox(doc) {
@@ -800,11 +842,15 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
 
   // time, title and source: the same list in Hoy and in the news tabs
   function headlineList(items, withAlso) {
-    return el("ul", { class: "headlines" }, items.map((i) => el("li", {},
-      el("time", { datetime: i.published || "", text: whenShort(i.published) }),
-      el("div", {}, outLink(i.url, i.title || "(sin título)", "headline"),
-        el("span", { class: "headline__src", text: withAlso && Array.isArray(i.also) && i.also.length
-          ? `${i.source || ""}, también en ${listJoin(i.also)}` : i.source || "" })))));
+    return el("ul", { class: "headlines" }, items.map((i) => {
+      const pic = photo(i, false);
+      return el("li", { class: pic ? "has-photo" : null },
+        el("time", { datetime: i.published || "", text: whenShort(i.published) }),
+        el("div", {}, outLink(i.url, i.title || "(sin título)", "headline"),
+          el("span", { class: "headline__src", text: withAlso && Array.isArray(i.also) && i.also.length
+            ? `${i.source || ""}, también en ${listJoin(i.also)}` : i.source || "" })),
+        pic);
+    }));
   }
 
   function paintNews(tab, doc, { offline }) {

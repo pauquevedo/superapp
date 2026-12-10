@@ -3,8 +3,8 @@
  "tab": "espana",
  "title": "Noticias de España",
  "description": "Lo más importante del día en España",
- "generated": "2026-12-10T18:21:00Z",
- "checked": "2026-12-10T18:21:00Z",
+ "generated": "2026-12-10T20:08:57Z",
+ "checked": "2026-12-10T20:08:57Z",
  "status": "ok",
  "sources": [
   {
@@ -12,8 +12,8 @@
    "name": "El País",
    "home": "https://elpais.com/",
    "status": "ok",
-   "items": 153,
-   "newest": "2026-12-10T18:17:12Z",
+   "items": 155,
+   "newest": "2026-12-10T20:04:03Z",
    "error": null
   },
   {
@@ -21,8 +21,8 @@
    "name": "El Mundo",
    "home": "https://www.elmundo.es/",
    "status": "ok",
-   "items": 26,
-   "newest": "2026-12-10T17:37:07Z",
+   "items": 24,
+   "newest": "2026-12-10T19:39:59Z",
    "error": null
   },
   {
@@ -31,7 +31,7 @@
    "home": "https://www.abc.es/",
    "status": "ok",
    "items": 25,
-   "newest": "2026-12-10T18:06:36Z",
+   "newest": "2026-12-10T19:34:30Z",
    "error": null
   },
   {
@@ -39,8 +39,8 @@
    "name": "elDiario.es",
    "home": "https://www.eldiario.es/",
    "status": "ok",
-   "items": 111,
-   "newest": "2026-12-10T17:35:48Z",
+   "items": 112,
+   "newest": "2026-12-10T19:19:54Z",
    "error": null
   },
   {
@@ -49,7 +49,7 @@
    "home": "https://www.lavanguardia.com/",
    "status": "ok",
    "items": 144,
-   "newest": "2026-12-10T17:58:11Z",
+   "newest": "2026-12-10T19:19:55Z",
    "error": null
   },
   {
@@ -66,76 +66,107 @@
    "name": "20minutos",
    "home": "https://www.20minutos.es/",
    "status": "ok",
-   "items": 192,
-   "newest": "2026-12-10T18:08:20Z",
+   "items": 195,
+   "newest": "2026-12-10T19:14:10Z",
    "error": null
   }
  ],
  "highlights": [
   {
-   "id": "59847511a115",
-   "title": "Ryanair amplía su presencia en España y lanza una advertencia a Feijóo para que no suba las tasas aeroportuarias",
-   "url": "https://www.abc.es/economia/ryanair-amplia-presencia-espana-lanza-advertencia-feijoo-20261210101912-nt.html",
-   "source": "ABC",
-   "source_id": "abc",
-   "published": "2026-12-10T17:09:30Z",
-   "also": []
-  },
-  {
-   "id": "294e6fde386c",
-   "title": "Sánchez logra aplazar a enero la negociación del presupuesto europeo",
-   "url": "https://elpais.com/espana/elecciones-generales/2026-12-10/sanchez-logra-aplazar-a-enero-la-negociacion-del-presupuesto-europeo.html",
+   "id": "b6040560c6e8",
+   "title": "Revelado el comprador del vestido de la venganza de Diana de Gales: el Museo de la Moda de Chile",
+   "url": "https://elpais.com/gente/2026-12-10/revelado-el-comprador-del-vestido-de-la-venganza-de-diana-de-gales-el-museo-de-la-moda-de-chile.html",
    "source": "El País",
    "source_id": "elpais",
-   "published": "2026-12-10T17:28:50Z",
-   "also": []
+   "published": "2026-12-10T19:22:47Z",
+   "also": [
+    "La Vanguardia"
+   ],
+   "image": "https://imagenes.elpais.com/resizer/v2/5VXAZSY4RNO6JNNULNMHO56Z4Q.jpg?auth=c4be33c977cbd2ebfe62236cb8fa9aafa21555fbf1f8c44d11775c5b072c284b"
   },
   {
-   "id": "282cbe2583cc",
-   "title": "Barcelona quiere ampliar en 300 millones su presupuesto y paliar \"posibles recortes\" del gobierno de PP y Vox",
-   "url": "https://www.eldiario.es/catalunya/barcelona-plantea-ampliar-300-millones-escudo-social-paliar-posibles-recortes-gobierno-pp-vox_1_13727866.html",
+   "id": "c5d2531f1b5c",
+   "title": "La excusa de Sánchez para no votar el reparto presupuestario europeo: alega que no puede ir en funciones tras haber acudido así a cuatro cumbres en el pasado",
+   "url": "https://www.elmundo.es/espana/2026/12/10/6b1afe9421efa067168b456d.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-10T19:39:59Z",
+   "also": [],
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969313850801.jpg"
+  },
+  {
+   "id": "e35e3c7d221b",
+   "title": "Jensen Huang promete reforzar el control de los chips y se disculpa ante el Congreso de EEUU: \"Cometí un grave error personal\"",
+   "url": "https://www.eldiario.es/economia/jensen-huang-promete-reforzar-control-chips-disculpa-congreso-eeuu-cometi-grave-error-personal_1_13728612.html",
    "source": "elDiario.es",
    "source_id": "eldiario",
-   "published": "2026-12-10T15:44:45Z",
-   "also": []
+   "published": "2026-12-10T19:09:25Z",
+   "also": [],
+   "image": "https://static.eldiario.es/clip/dffa53b5-2e3d-43d7-8994-d414dad8ed5e_16-9-discover-aspect-ratio_default_0_x1074y360.jpg"
   }
  ],
  "items": [
   {
+   "id": "c06ae9fde114",
+   "title": "Page se muestra “preocupado” por “qué pueda pasar” con la violencia machista y la discriminación a inmigrantes con el nuevo Gobierno",
+   "url": "https://elpais.com/espana/2026-12-10/page-se-muestra-preocupado-por-que-pueda-pasar-con-la-igualdad-y-el-feminismo-con-el-nuevo-gobierno.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-10T19:03:54Z",
+   "also": [],
+   "image": "https://imagenes.elpais.com/resizer/v2/E2KUIAMQ5VN3DEWKI5MMD4KJ5U.jpg?auth=5a4a0226e1223af883e5550237ff7d4ccc378f4480267fce0885b24dfbd2cd76"
+  },
+  {
+   "id": "7cf73058e250",
+   "title": "Estupor y críticas en Bruselas por la maniobra de Sánchez",
+   "url": "https://www.abc.es/espana/estupor-criticas-bruselas-maniobra-sanchez-20261210183517-nt.html",
+   "source": "ABC",
+   "source_id": "abc",
+   "published": "2026-12-10T18:56:42Z",
+   "also": [],
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/10/1521308792-U40803038890r6E-1200x840@diario_abc.jpg"
+  },
+  {
+   "id": "2902c537a5aa",
+   "title": "La denunciante de Alves se plantea recurrir su absolución ante el Constitucional",
+   "url": "https://www.abc.es/deportes/denunciante-alves-plantea-recurrir-absolucion-ante-constitucional-20261210174855-nt.html",
+   "source": "ABC",
+   "source_id": "abc",
+   "published": "2026-12-10T18:33:37Z",
+   "also": [],
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/10/dani-alves-efe-RNB76jT6bA0Gms9UdveUQPN-1200x840@diario_abc.jpeg"
+  },
+  {
+   "id": "6509779759e6",
+   "title": "Inés Fernández-Ordóñez gana a Cebrián y se convierte en la primera mujer en dirigir la RAE",
+   "url": "https://www.eldiario.es/cultura/ines-fernandez-ordonez-gana-cebrian-convierte-primera-mujer-dirigir-rae_1_13727871.html",
+   "source": "elDiario.es",
+   "source_id": "eldiario",
+   "published": "2026-12-10T18:24:56Z",
+   "also": [
+    "ABC"
+   ],
+   "image": "https://static.eldiario.es/clip/4ded7e34-02b2-4a40-a8b1-b30faa910290_16-9-discover-aspect-ratio_default_0_x985y439.jpg"
+  },
+  {
+   "id": "5183607ea19b",
+   "title": "La producción audiovisual genera más de 5.000 millones y sostiene 75.000 empleos anuales",
+   "url": "https://www.lavanguardia.com/cultura/20261210/11705273/produccion-audiovisual-genera-mas-5-000-millones-euros-mantiene-75-000-empleos-anuales.html",
+   "source": "La Vanguardia",
+   "source_id": "lavanguardia",
+   "published": "2026-12-10T18:10:40Z",
+   "also": [],
+   "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/10/6b1ae95d2fbb6.r_d.2060-1181-0.jpeg"
+  },
+  {
    "id": "e4cd2933a223",
-   "title": "El Senado de EE.UU. votará mañana para evitar 'in extremis' el cierre de Gobierno",
+   "title": "El Senado de EE.UU. votará este viernes para evitar 'in extremis' el cierre de Gobierno",
    "url": "https://www.lavanguardia.com/internacional/20261210/11705261/senado-ee-uu-votara-manana-evitar-in-extremis-cierre-gobierno.html",
    "source": "La Vanguardia",
    "source_id": "lavanguardia",
    "published": "2026-12-10T17:56:49Z",
-   "also": []
-  },
-  {
-   "id": "b26450f32c37",
-   "title": "La fiscalía da por buena la sentencia contra los Pujol y no recurrirá ante el Tribunal Supremo",
-   "url": "https://www.lavanguardia.com/politica/20261210/11705236/fiscalia-da-buena-sentencia-pujol-recurrira-tribunal-supremo.html",
-   "source": "La Vanguardia",
-   "source_id": "lavanguardia",
-   "published": "2026-12-10T17:32:31Z",
-   "also": []
-  },
-  {
-   "id": "e1948050a80b",
-   "title": "Page critica a Vox por la prioridad nacional en Sanidad: \"Lo único prioritario son los enfermos\"",
-   "url": "https://www.eldiario.es/castilla-la-mancha/politica/page-critica-vox-prioridad-nacional-sanidad-unico-prioritario-son-enfermos_1_13726983.html",
-   "source": "elDiario.es",
-   "source_id": "eldiario",
-   "published": "2026-12-10T17:29:25Z",
-   "also": []
-  },
-  {
-   "id": "0f58be624990",
-   "title": "Jensen Huang testifica en el Congreso para aclarar si conocía el desvío de chips de Nvidia a China",
-   "url": "https://elpais.com/us/2026-12-10/jensen-huang-testifica-en-el-congreso-para-aclarar-si-conocia-el-desvio-de-chips-de-nvidia-a-china.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-10T16:47:34Z",
-   "also": []
+   "also": [],
+   "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/10/6b1ae75bb059b.jpeg"
   },
   {
    "id": "cd009767d34d",
@@ -144,25 +175,8 @@
    "source": "El Mundo",
    "source_id": "elmundo",
    "published": "2026-12-10T16:28:52Z",
-   "also": []
-  },
-  {
-   "id": "5fd1d1d267ab",
-   "title": "PP y Vox se recelan mutuamente",
-   "url": "https://www.elmundo.es/espana/2026/12/10/6b1ac6e4e9cf4aad118b458b.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-10T15:58:17Z",
-   "also": []
-  },
-  {
-   "id": "aef6557cca73",
-   "title": "Okupa una casa en Estremera y su propietario acumula ya 17.000 euros en deudas tras más de dos años de impago",
-   "url": "https://www.abc.es/espana/madrid/okupa-casa-estremera-propietario-acumula-17000-euros-20261210133816-nt.html",
-   "source": "ABC",
-   "source_id": "abc",
-   "published": "2026-12-10T15:39:06Z",
-   "also": []
+   "also": [],
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/03/18/17738580368926.jpg"
   }
  ],
  "summary": null

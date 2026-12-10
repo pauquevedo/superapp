@@ -1,0 +1,34 @@
+# Pestaña Moloco: todo lo que cuentan las noticias sobre Moloco (Trabajo, desde el 10 dic 2026).
+# Bing News y Google News buscan la empresa en todos los medios; cada titular lleva su propio medio.
+# Bing (los más recientes y los de la última semana) da el enlace directo y la foto; Google News solo enlaza a través de Google y sin foto.
+# Los medios del sector (filtrados) completan. filter: true = solo entran titulares que nombran a la empresa.
+
+id: moloco
+title: Moloco
+description: Moloco en las noticias
+
+max_items: 10
+highlights: 3
+max_per_source: 2
+max_age_hours: 168        # una empresa sale menos que un tema: se mira la última semana...
+fallback_age_hours: 2160  # ...y si no llegan a 10, los últimos 3 meses
+half_life_hours: 72
+
+filter_keywords: [moloco]
+# Páginas de cotización y fichas de bolsa, que no son noticias.
+exclude_keywords: ["stock price, news, quote", "price, news, quote", "stock quote", "stock price today", "share price",
+                   "historical prices", "stock chart", "stock price & news", "stock forecast", "price target",
+                   audincourt, orchestre, concert, spectacle, festival de musique]  # Le Moloco: sala de conciertos en Francia
+latin_only: true   # solo titulares en alfabeto latino (fuera chino, coreano, japonés)
+
+# Webs de cotizaciones que no cuentan nada.
+exclude_sources: [MarketScreener, StockTitan, Stock Traders Daily, Kalkine Media, MarketBeat, Investing.com, TipRanks]
+
+sources:
+  - {id: bing, name: Bing News, url: "https://www.bing.com/news/search?q=%22Moloco%22&format=rss&qft=sortbydate%3d%221%22&setlang=en-us&mkt=en-us", home: "https://www.bing.com/news/search?q=%22Moloco%22", weight: 1.0, aggregator: true, filter: true}
+  - {id: bing-week, name: Bing News, url: "https://www.bing.com/news/search?q=%22Moloco%22&format=rss&qft=interval%3d%228%22&setlang=en-us&mkt=en-us", home: "https://www.bing.com/news/search?q=Moloco", weight: 1.0, aggregator: true, filter: true}
+  - {id: gnews, name: Google News, url: "https://news.google.com/rss/search?q=%22Moloco%22&hl=en-US&gl=US&ceid=US:en", home: "https://news.google.com/search?q=%22Moloco%22", weight: 0.85, aggregator: true, filter: true}
+  - {id: adexchanger, name: AdExchanger, url: "https://www.adexchanger.com/feed/", home: "https://www.adexchanger.com/", weight: 1.0, filter: true}
+  - {id: digiday, name: Digiday, url: "https://digiday.com/feed/", home: "https://digiday.com/", weight: 0.9, filter: true}
+  - {id: pocketgamer, name: PocketGamer.biz, url: "https://www.pocketgamer.biz/rss/", home: "https://www.pocketgamer.biz/", weight: 0.9, filter: true}
+  - {id: mobilegamer, name: MobileGamer.biz, url: "https://mobilegamer.biz/feed/", home: "https://mobilegamer.biz/", weight: 0.9, filter: true}

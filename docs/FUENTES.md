@@ -169,3 +169,20 @@ Descartadas (10 dic): berlin.de (410), visitBerlin y potsdam.de (404), tip Berli
 ## Bolsa (pestaña Hoy)
 
 Yahoo Finance, datos diarios de gráfico (`query1.finance.yahoo.com/v8/finance/chart`), sin clave: DAX, IBEX 35, EURO STOXX 50 y S&P 500. No es una API oficial; Stooq dejó de servir CSV en diciembre de 2026. Si falla, el panel lo dice y nada más se rompe.
+
+
+## Trabajo → Entravision, Moloco y AppLovin (desde el 10 dic 2026, `modules/<empresa>/`)
+
+Todo lo que cuentan los medios sobre cada empresa. Mira la última semana y, si no salen 10, hasta 3 meses atrás.
+
+| Fuente | Qué da |
+|---|---|
+| Bing News (dos búsquedas: lo más reciente y la última semana) | Enlace directo al artículo, medio y foto. `https://www.bing.com/news/search?q="<Empresa>"&format=rss` |
+| Google News (y en español para Entravision) | Más medios, pero enlaza a través de Google y sin foto: se busca el mismo titular en Bing para sacar el enlace directo y la foto |
+| AdExchanger, Digiday, PocketGamer.biz, MobileGamer.biz | Solo titulares que nombran a la empresa |
+
+Filtros: fuera las fichas de bolsa («stock price, news, quote»…), las webs de cotizaciones (MarketScreener, StockTitan, Kalkine…) y los titulares en chino, coreano o japonés. Moloco además excluye «Le Moloco», una sala de conciertos francesa.
+
+## Fotos de las noticias (todas las pestañas de noticias y Hoy, desde el 10 dic 2026)
+
+`pipeline/photos.py`. Para cada titular elegido: la foto del feed (media:content, enclosure, `<img>`, Bing); si no trae, la `og:image` del artículo; si el enlace es de Google News, la del mismo titular en Bing. Los 3 destacados cambian la miniatura pequeña de Bing por la foto del artículo. Solo se guarda la dirección (https); la página la carga del medio sin decir desde dónde (`referrerpolicy=no-referrer`) y, si falla, la quita. Con la misma noticia en dos medios gana la que tiene foto. Prueba del 10 dic: 10 de 10 con foto en todas las pestañas de noticias salvo Entravision y Moloco (unas 5 de 10: muchas de sus noticias son de Google News sin pareja en Bing).

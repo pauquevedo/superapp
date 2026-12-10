@@ -21,6 +21,9 @@
   {"id": "espana", "group": "noticias", "name": "España", "title": "Noticias de España", "icon": "📰", "order": 11, "visibility": "public", "kind": "news"},
   {"id": "adtech", "group": "trabajo", "name": "AdTech", "title": "AdTech", "icon": "📡", "order": 12, "visibility": "public", "kind": "news"},
   {"id": "gaming-pro", "group": "trabajo", "name": "Gaming pro", "title": "Gaming profesional", "icon": "🕹", "order": 13, "visibility": "public", "kind": "news"},
-  {"id": "sdks", "group": "trabajo", "name": "SDKs", "title": "SDKs", "icon": "🧩", "order": 14, "visibility": "public", "kind": "news"}
+  {"id": "sdks", "group": "trabajo", "name": "SDKs", "title": "SDKs", "icon": "🧩", "order": 14, "visibility": "public", "kind": "news"},
+  {"id": "entravision", "group": "trabajo", "name": "Entravision", "title": "Entravision", "icon": "📺", "order": 15, "visibility": "public", "kind": "news"},
+  {"id": "moloco", "group": "trabajo", "name": "Moloco", "title": "Moloco", "icon": "🎯", "order": 16, "visibility": "public", "kind": "news"},
+  {"id": "applovin", "group": "trabajo", "name": "AppLovin", "title": "AppLovin", "icon": "📈", "order": 17, "visibility": "public", "kind": "news"}
  ]
 }

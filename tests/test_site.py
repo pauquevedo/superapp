@@ -34,7 +34,7 @@ def test_other_sites_are_reached_only_over_https_and_only_for_audio_and_hls_list
     assert policy["default-src"] == ["'self'"]
     assert policy["media-src"] == ["'self'", "https:", "blob:"]   # radio streams; blob: is how hls.js feeds the player
     assert policy["connect-src"] == ["'self'", "https:"]          # HLS playlists for hls.js
-    assert policy["img-src"] == ["'self'", "data:"]               # station logos travel inside radio.json
+    assert policy["img-src"] == ["'self'", "data:", "https:"]     # logos inside radio.json; news photos from each medium
     assert "http:" not in csp()
 
 

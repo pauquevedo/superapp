@@ -3,8 +3,8 @@
  "tab": "sdks",
  "title": "SDKs",
  "description": "Android, Apple, Google Ads, IAB Tech Lab, Unity y Godot",
- "generated": "2026-12-10T18:21:14Z",
- "checked": "2026-12-10T18:21:14Z",
+ "generated": "2026-12-10T20:11:19Z",
+ "checked": "2026-12-10T20:11:19Z",
  "status": "ok",
  "sources": [
   {
@@ -40,7 +40,7 @@
    "home": "https://iabtechlab.com/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-02T18:24:45Z",
+   "newest": "2026-12-10T18:57:46Z",
    "error": null
   },
   {
@@ -70,7 +70,8 @@
    "source": "Google Ads & Commerce",
    "source_id": "googleads",
    "published": "2026-12-10T17:00:00Z",
-   "also": []
+   "also": [],
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Demand_Gen_Drop_-_December_2026.max-600x600.format-webp.webp"
   },
   {
    "id": "964d1fe674eb",
@@ -79,16 +80,18 @@
    "source": "Android Developers Blog",
    "source_id": "android",
    "published": "2026-12-10T00:00:00Z",
-   "also": []
+   "also": [],
+   "image": "https://developer.android.com/static/blog/assets/image_7_41c39ddd7d_2uTjPV.webp"
   },
   {
-   "id": "8b8b8aeea2c7",
-   "title": "Unity 6.7 LTS: The best Unity to date, and a bridge to Unity 7",
-   "url": "https://unity.com/blog/unity-6.7-lts-is-now-available",
-   "source": "Unity",
-   "source_id": "unity",
-   "published": "2026-12-09T00:00:00Z",
-   "also": []
+   "id": "d12c15b34d5b",
+   "title": "Content Taxonomy 3.2 and LLM-Ready Category Descriptions Are Open for Public Comment",
+   "url": "https://iabtechlab.com/content-taxonomy-3-2-and-llm-ready-category-descriptions-are-open-for-public-comment/",
+   "source": "IAB Tech Lab",
+   "source_id": "iabtechlab",
+   "published": "2026-12-10T18:57:46Z",
+   "also": [],
+   "image": "https://iabtechlab.com/wp-content/uploads/2026/12/AdProductTax_1200x628.png"
   }
  ],
  "items": [
@@ -99,7 +102,8 @@
    "source": "Google Ads & Commerce",
    "source_id": "googleads",
    "published": "2026-12-10T17:00:00Z",
-   "also": []
+   "also": [],
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/UCP_checkout_hero.max-600x600.format-webp.webp"
   },
   {
    "id": "eae650c5b508",
@@ -108,7 +112,8 @@
    "source": "Android Developers Blog",
    "source_id": "android",
    "published": "2026-12-09T00:00:00Z",
-   "also": []
+   "also": [],
+   "image": "https://developer.android.com/static/blog/assets/ABL_177_02_6ea1088ef1_Z1X4urb.webp"
   },
   {
    "id": "97baa3df57c9",
@@ -117,7 +122,18 @@
    "source": "Android Developers Blog",
    "source_id": "android",
    "published": "2026-12-09T00:00:00Z",
-   "also": []
+   "also": [],
+   "image": "https://developer.android.com/static/blog/assets/ABL_176_Opinionated_Build_Guidance_for_Large_Projects_02_63ea297b64_23TU4i.webp"
+  },
+  {
+   "id": "8b8b8aeea2c7",
+   "title": "Unity 6.7 LTS: The best Unity to date, and a bridge to Unity 7",
+   "url": "https://unity.com/blog/unity-6.7-lts-is-now-available",
+   "source": "Unity",
+   "source_id": "unity",
+   "published": "2026-12-09T00:00:00Z",
+   "also": [],
+   "image": "https://cdn.sanity.io/images/fuvbjjlp/production/abeb475cfcd8c4468f4b364bdb71920d545b830f-1920x1080.png"
   },
   {
    "id": "1d9f958848f8",
@@ -126,16 +142,8 @@
    "source": "Unity",
    "source_id": "unity",
    "published": "2026-12-09T00:00:00Z",
-   "also": []
-  },
-  {
-   "id": "2a08a4d35e78",
-   "title": "How Hell Maiden uses Unity’s Timeline for roguelite levels",
-   "url": "https://unity.com/blog/hell-maiden-unity-timeline-level-design",
-   "source": "Unity",
-   "source_id": "unity",
-   "published": "2026-12-09T00:00:00Z",
-   "also": []
+   "also": [],
+   "image": "https://cdn.sanity.io/images/fuvbjjlp/production/62c7c66a8230d1020c8fda3517ebfe04cf1c7509-1920x1080.png"
   },
   {
    "id": "28ef97eb43ae",
@@ -144,7 +152,8 @@
    "source": "Apple Developer News",
    "source_id": "apple",
    "published": "2026-12-08T17:00:55Z",
-   "also": []
+   "also": [],
+   "image": "https://devimages-cdn.apple.com/wwdc-services/articles/images/7B544D74-64D5-4486-9ED6-5FA68B45CB7F/1024.png"
   },
   {
    "id": "2539737451c2",
@@ -153,7 +162,8 @@
    "source": "Google Ads & Commerce",
    "source_id": "googleads",
    "published": "2026-12-08T17:00:00Z",
-   "also": []
+   "also": [],
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp"
   }
  ],
  "summary": null
