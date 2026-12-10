@@ -24,7 +24,7 @@ Pruebas: `pytest` (lógica en Node y página en Chrome con Playwright, que en Gi
 ## Pendiente y decisiones abiertas
 
 - PR #17 puso el SA-5000 como principal; a las 17:50 Pau pidió volver: «me gusta pero no es útil». La principal volvió a Calma Nórdica (PR #18) y a las 18:10 el SA-5000 quedó retirado del todo.
-- Comprobar mañana a las 04:41–07:13 que la pasada programada corre sola (Actions → superapp → "schedule").
+- Refresco de la mañana (10 dic, 19:10): tres intentos antes de las 06:30 de Berlín (04:41, 05:17, 05:53; más 07:13 y 16:17). Cada intento lanza primero el radar de Finanzas (`cfo-app-html5`, solo se le pide ejecutar su daily-refresh) y luego la superapp. Necesita el secreto `RADAR_TOKEN`. Hasta el 10 dic ninguno de los dos repos había corrido nunca por horario: comprobar el 11 dic a las 06:35.
 - El radar (`cfo-app-html5`) no publica `data/latest.json`: su página se queda cargando. Se arregla en ese repo.
 - Sin probar: Safari, Samsung Internet, los dispositivos reales y las emisoras reales.
 
