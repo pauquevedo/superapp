@@ -7,6 +7,7 @@
 <meta name="theme-color" content="#E5E4E0">
 <title>superapp SA-5000</title>
 <link rel="icon" href="../assets/icons/icon-192.png">
+<script>try { if (JSON.parse(localStorage.getItem("sa5000:acabado")) === "negro") document.documentElement.dataset.acabado = "negro"; } catch (e) { /* first visit or private mode */ }</script>
 <style>
 /* Archivo (SIL Open Font License, assets/fonts/OFL-Archivo.txt), variable in weight and width, served from this site */
 @font-face {
@@ -175,6 +176,7 @@ button { font: inherit; color: inherit; }
 .sum .t { font-size: 15px; font-weight: 600; }
 .sum .s { font-size: 13px; color: var(--texto-2); }
 .ficha .zone { padding: 14px 0 0; }
+.ficha .aviso { margin: 12px 0 0; padding: 8px 10px; border-radius: 3px; background: #FFF3E0; color: #7A4A00; font-size: 13.5px; }
 .it { padding: 11px 0; border-bottom: 1px solid var(--linea); break-inside: avoid; }
 .it h3 { margin: 0 0 4px; font-size: 16.5px; line-height: 1.25; font-weight: 600; overflow-wrap: break-word; }
 .it.top { padding-top: 16px; }
@@ -1255,6 +1257,8 @@ async function getJSON(path, fresh) {
       el("div", { class: "head" }, el("h2", { class: "lb", id: "ficha-t", text: "Programa de hoy" }),
         el("p", { class: "date", text: L.longDate(state.now) })),
       el("div", { class: "sum" }, cells.map((c) => el("div", {}, el("p", { class: "t", text: c.title }), el("p", { class: "s", text: c.sub || "" })))),
+      hoy && L.isToday(hoy.generated, state.now) ? null : el("p", { class: "aviso", role: "status",
+        text: hoy ? `Ojo: estos datos son de ${L.when(hoy.generated, state.now)}. Pulsa ACTUALIZAR o mira ESTADO.` : "Ojo: no he podido leer los datos de hoy. Pulsa ACTUALIZAR." }),
       zona === "todo" ? null : el("p", { class: "lb zone", text: `Titulares: ${zoneName}` }),
       main.length ? el("div", { class: "list" }, main.map((h, i) => story(h, i === 0)))
         : el("p", { class: "empty", text: "No hay titulares de esta zona ahora mismo." }),
@@ -1428,6 +1432,8 @@ async function getJSON(path, fresh) {
   window.addEventListener("hashchange", () => go(fromHash()));
   mediaHandlers();
   load(false);
+  // Opens without a connection with the last data it read (the app's own service worker, network first).
+  if ("serviceWorker" in navigator) navigator.serviceWorker.register("../sw.js", { scope: "../" }).catch(() => { /* not on file:// */ });
 })();
 </script>
 </body>
