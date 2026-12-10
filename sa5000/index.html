@@ -84,9 +84,9 @@ button { font: inherit; color: inherit; }
 
 /* LEDs */
 .led { flex: 0 0 auto; display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--led-off); }
-.led[data-level="white"] { background: var(--led-blanco); box-shadow: 0 0 6px #FFFFFF, 0 0 2px #6E7177; }
-.led[data-level="amber"], .led[data-level="pulse"] { background: var(--led-ambar); box-shadow: 0 0 7px var(--led-ambar); }
-.led[data-level="green"] { background: var(--led-verde); box-shadow: 0 0 7px var(--led-verde); }
+.led[data-level="white"] { background: var(--led-blanco); box-shadow: 0 0 7px #FFFFFF, 0 0 2px #6E7177; }
+.led[data-level="amber"], .led[data-level="pulse"] { background: var(--led-ambar); box-shadow: 0 0 9px var(--led-ambar), 0 0 2px var(--led-ambar); }
+.led[data-level="green"] { background: var(--led-verde); box-shadow: 0 0 9px var(--led-verde), 0 0 2px var(--led-verde); }
 .led[data-level="pulse"] { animation: pulso 1s ease-in-out infinite alternate; }
 @keyframes pulso { from { opacity: .3; } to { opacity: 1; } }
 .leds { margin: 0; padding: 0 0 0 14px; list-style: none; display: flex; flex-direction: column; gap: 11px; }
@@ -140,6 +140,7 @@ button { font: inherit; color: inherit; }
 .dial .who { position: absolute; left: 4.6%; bottom: 7%; color: var(--tinta); }
 .dial .val { position: absolute; right: 4.6%; bottom: 4.5%; margin: 0; font-size: 16px; font-weight: 600; color: var(--tinta); }
 .stage .row { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.stage .row > .lb { font-weight: 600; }
 
 /* SINTONIZADOR */
 .tuner .front { padding: 14px 24px; display: flex; flex-direction: column; gap: 16px; }
@@ -308,7 +309,7 @@ dialog#estado .close { display: flex; justify-content: flex-end; }
   .sum .s { font-size: 12.5px; }
   .previo .keys { justify-content: space-between; gap: 6px; }
   .presets .cap { width: 48px; }
-  .ficha { padding: 16px 16px 8px; }
+  .ficha { padding: 16px 18px 8px; }
   .it.top h3 { font-size: 22px; }
   .sum { gap: 10px 14px; }
 }
