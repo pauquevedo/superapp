@@ -1,6 +1,31 @@
 # Estado de la Superapp
 
-Actualizado el 10 de diciembre de 2026: Calma Nórdica siempre en claro, con modo noche opcional.
+Actualizado el 10 de diciembre de 2026: capa de IA con Claude y Gemini contrastándose (rama `ia-contraste`).
+
+## Hecho: Claude y Gemini se contrastan (rama `ia-contraste`)
+
+Las claves `ANTHROPIC_API_KEY` y `GEMINI_API_KEY` ya estaban en GitHub → Settings → Secrets and variables → Actions. Ahora las usa un job nuevo, **IA (Claude y Gemini)**, que corre después de las pestañas y antes de guardar los datos. La página sigue sin llamar a ninguna IA.
+
+| Función | Dónde | Cómo |
+|---|---|---|
+| Resumen verificado | Las 9 pestañas de noticias | Gemini escribe 3 líneas; Claude comprueba cada una contra los titulares: la deja, la corrige o la descarta |
+| Lo clave, según dos IAs | AdTech, Gaming pro, SDKs | Cada modelo elige 3 titulares sin ver al otro; arriba los que eligen los dos |
+| Claude vs Gemini | AdTech, los lunes | Misma pregunta a los dos, en dos columnas, y una línea de en qué coinciden y en qué difieren. Se queda toda la semana |
+| Cómo lo cuenta cada país | Política ES y DE | Claude busca una noticia que salga en los dos países; los dos modelos describen el enfoque de cada prensa, sin opinar |
+
+| Pieza | Detalle |
+|---|---|
+| Configuración | `ai.yaml`: modelos (`claude-haiku-5-5`, `gemini-3.5-flash-lite`), pestañas de cada función, la pregunta semanal y el freno de 45 llamadas por ejecución |
+| Código | `pipeline/ai.py`. Solo manda titulares (título y medio). Toda respuesta se comprueba (ids reales, textos cortados) antes de guardarse |
+| Si falla | Esa función se queda fuera ese día y la pestaña sale igual. Si un modelo no responde a nada (clave o modelo mal), el job sale en rojo como aviso, pero los datos se guardan |
+| Coste | Unas 30 llamadas al día. Estimado: menos de 1 € al mes. El resumen de cada ejecución en GitHub → Actions muestra llamadas, tokens y coste |
+| Pruebas | 24 tests nuevos con modelos simulados (sin red ni coste); capturas a 390 y 1440 px sin errores. 6 ejecuciones reales en el PR: la última, verde y sin avisos (28 llamadas, 0 fallidas) |
+| Coste real | 0,015 $ por ejecución completa, con el "Claude vs Gemini" incluido: unos 0,45 $ al mes |
+
+Ajustes tras las pruebas reales: Claude Haiku 5.5 no acepta `temperature`; los dos modelos razonan antes de contestar, así que se les deja margen de tokens; Gemini a veces devuelve el JSON dentro de una lista o con comillas sueltas, así que se lee igual y, si no, se reintenta una vez.
+
+Pendiente de ver: "Cómo lo cuenta cada país" solo sale cuando una misma noticia aparece en Política ES y en Política DE. En las pruebas de hoy no había ninguna en común, así que esa tarjeta todavía no se ha visto con datos reales.
+
 
 ## Hecho: siempre en claro y modo noche opcional (rama `diseno-claro`)
 
