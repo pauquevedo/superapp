@@ -133,6 +133,7 @@ def test_budget_stops_calls():
 
 def test_json_is_read_even_inside_code_fences_and_broken_json_fails():
     assert ai.parse_json('```json\n{"a": 1}\n```') == {"a": 1}
+    assert ai.parse_json('{"a": 1}\n{"b": 2}') == {"a": 1}
     with pytest.raises(ai.AIError):
         ai.parse_json("no hay json aquí")
 
@@ -207,6 +208,7 @@ def test_requests_carry_the_key_only_in_headers_and_ask_for_json():
     assert body["generationConfig"]["responseMimeType"] == "application/json"
     url, headers, body = fc.calls[0]
     assert headers["x-api-key"] == "k1" and body["model"] == "claude-haiku-5-5"
+    assert "temperature" not in body  # rejected by the newer Claude models
 
 
 def test_config_names_only_public_news_tabs():

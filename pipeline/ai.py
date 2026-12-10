@@ -109,13 +109,15 @@ class Provider:
         if self.name == "claude":
             data = self._http("https://api.anthropic.com/v1/messages",
                               {"x-api-key": self.key, "anthropic-version": "2023-06-01", "content-type": "application/json"},
-                              {"model": self.model, "max_tokens": max_tokens, "temperature": 0.2, "system": system,
+                              {"model": self.model, "max_tokens": max_tokens, "system": system,
                                "messages": [{"role": "user", "content": user}]})
             text = "".join(b.get("text", "") for b in data.get("content") or [] if b.get("type") == "text")
             u = data.get("usage") or {}
             return text, int(u.get("input_tokens") or 0), int(u.get("output_tokens") or 0)
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{self.model}:generateContent"
-        gen = {"temperature": 0.2, "maxOutputTokens": max_tokens, "responseMimeType": "application/json"}
+        # thinking tokens count against maxOutputTokens: leave room so the JSON is never cut short
+        gen = {"temperature": 0.2, "maxOutputTokens": max_tokens + (2048 if self.thinking_level else 0),
+               "responseMimeType": "application/json"}
         if self.thinking_level:
             gen["thinkingConfig"] = {"thinkingLevel": self.thinking_level}
         body = {"systemInstruction": {"parts": [{"text": system}]},
@@ -145,11 +147,11 @@ class Provider:
 def parse_json(text: str) -> dict:
     t = (text or "").strip()
     t = re.sub(r"^```(?:json)?\s*|\s*```$", "", t)
-    start, end = t.find("{"), t.rfind("}")
-    if start < 0 or end <= start:
+    start = t.find("{")
+    if start < 0:
         raise AIError("la respuesta no trae JSON")
     try:
-        data = json.loads(t[start:end + 1])
+        data, _ = json.JSONDecoder().raw_decode(t[start:])  # the first object; anything after it is ignored
     except ValueError as exc:
         raise AIError(f"JSON roto: {exc}") from exc
     if not isinstance(data, dict):
