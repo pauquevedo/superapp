@@ -1,5 +1,20 @@
 # Estado de la Superapp
 
+Actualizado el 11 de diciembre de 2026 a las 01:00: Juegos pasa a sección propia con subpestañas (rama `juegos-subpestanas`).
+
+## Hecho: Juegos con subpestañas (rama `juegos-subpestanas`)
+
+| Pieza | Qué |
+|---|---|
+| Sección | **Juegos** sale de Noticias y es una sección propia en la fila de arriba (morado), detrás de Noticias |
+| Subpestañas | Xataka · IGN · Nintendo · PC · PlayStation · Xbox; cada una con 10 titulares, 3 destacados y foto |
+| Fuentes | 17 feeds (detalle en `docs/FUENTES.md`). En las de plataforma, Vandal, 3DJuegos y Eurogamer.es entran filtradas |
+| Quitado | La pestaña Juegos antigua (`modules/juegos`, `data/juegos.json`) |
+| Service worker | `superapp-v11` |
+
+Abierto: Xataka va entera (también tecnología que no es de juegos). Si Pau la quiere solo de juegos, es poner
+`filter: true` a Xataka y una lista de `filter_keywords`.
+
 Actualizado el 10 de diciembre de 2026 a las 22:45: nueva portada de Hoy (rama `hoy-portada`).
 
 ## Hecho: «Hoy es…» y «Tal día como hoy» en la portada (rama `portada-dias-efemeride`)

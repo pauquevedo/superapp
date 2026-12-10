@@ -32,23 +32,35 @@ Descartadas: MobileDevMemo (feed vacío), Business of Apps (HTTP 403), AdMonster
 | Deconstructor of Fun | https://www.deconstructoroffun.com/blog?format=rss |
 | 80 Level | https://80.lv/feed/ |
 
-## Juegos (en uso, `modules/juegos/sources.yaml`)
+## Juegos (sección propia desde el 11 dic 2026, una subpestaña por fuente o plataforma)
 
-| Fuente | Feed |
-|---|---|
-| Vandal | https://vandal.elespanol.com/xml.cgi |
-| 3DJuegos | https://www.3djuegos.com/feedburner.xml |
-| Eurogamer.es | https://www.eurogamer.es/feed |
-| Nintenderos | https://www.nintenderos.com/feed/ |
-| Eurogamer | https://www.eurogamer.net/feed |
-| Nintendo Life | https://www.nintendolife.com/feeds/latest |
-| PC Gamer | https://www.pcgamer.com/rss/ |
-| Rock Paper Shotgun | https://www.rockpapershotgun.com/feed |
-| Polygon | https://www.polygon.com/rss/index.xml |
-| PlayStation Blog | https://blog.playstation.com/feed/ |
-| Xbox Wire | https://news.xbox.com/en-us/feed/ |
+Comprobadas el 11 de diciembre de 2026. En Nintendo, PC, PlayStation y Xbox, Vandal, 3DJuegos y Eurogamer.es entran
+filtradas: solo sus titulares con alguna palabra de la plataforma (`filter_keywords` de cada módulo).
 
-Descartadas: IGN (403), Steam News (sin publicar desde el 26 de noviembre).
+| Subpestaña | Fuente | Feed |
+|---|---|---|
+| Xataka | Xataka (entera) | https://www.xataka.com/feedburner.xml |
+| Xataka | VidaExtra | https://www.vidaextra.com/feedburner.xml |
+| IGN | IGN España | https://es.ign.com/feed.xml |
+| IGN | IGN | https://feeds.feedburner.com/ign/all |
+| Nintendo | Nintenderos | https://www.nintenderos.com/feed/ |
+| Nintendo | Nintendo Life | https://www.nintendolife.com/feeds/latest |
+| Nintendo | My Nintendo News | https://mynintendonews.com/feed/ |
+| PC | PC Gamer | https://www.pcgamer.com/rss/ |
+| PC | Rock Paper Shotgun | https://www.rockpapershotgun.com/feed |
+| PC | PCGamesN | https://www.pcgamesn.com/mainrss.xml |
+| PC | Steam | https://store.steampowered.com/feeds/news/ |
+| PlayStation | PlayStation Blog ES | https://blog.es.playstation.com/feed/ |
+| PlayStation | Push Square | https://www.pushsquare.com/feeds/latest |
+| PlayStation | PlayStation Blog | https://blog.playstation.com/feed/ |
+| Xbox | Xbox Wire | https://news.xbox.com/en-us/feed/ |
+| Xbox | Pure Xbox | https://www.purexbox.com/feeds/latest |
+| Xbox | Windows Central (Xbox) | https://www.windowscentral.com/feeds/tag/xbox |
+| Xbox | XboxEra | https://www.xboxera.com/feed/ |
+| Nintendo, PC, PS, Xbox | Vandal, 3DJuegos, Eurogamer.es (filtradas) | ver arriba en la tabla antigua |
+
+Descartadas: www.ign.com/rss y feeds.ign.com (403), la categoría de videojuegos de Xataka (no tiene feed),
+nintendo.com/es-es (sin RSS).
 
 ## SDKs (en uso, `modules/sdks/sources.yaml`)
 

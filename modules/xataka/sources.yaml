@@ -1,0 +1,21 @@
+# Juegos > Xataka: Xataka entero y VidaExtra, su web de videojuegos.
+# Fuentes comprobadas el 11 de diciembre de 2026 (ver docs/FUENTES.md).
+# Para añadir una fuente, copia un bloque de "sources" y cambia id, name, url y home.
+# weight: importancia de 0 a 1. filter: true = solo entran sus titulares con alguna palabra de filter_keywords.
+
+id: xataka
+title: Xataka
+description: Xataka y VidaExtra, su web de videojuegos
+
+max_items: 10
+highlights: 3
+max_age_hours: 36
+fallback_age_hours: 168
+half_life_hours: 12
+
+max_per_source: 6
+boost_keywords: [videojuegos, consola, switch 2, ps5, playstation, xbox, steam, steam deck, nintendo, gaming, game pass]
+
+sources:
+  - {id: xataka, name: Xataka, url: "https://www.xataka.com/feedburner.xml", home: "https://www.xataka.com/", weight: 1.0}
+  - {id: vidaextra, name: VidaExtra, url: "https://www.vidaextra.com/feedburner.xml", home: "https://www.vidaextra.com/", weight: 1.0}

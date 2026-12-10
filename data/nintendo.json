@@ -1,0 +1,170 @@
+{
+ "schema_version": "1.0",
+ "tab": "nintendo",
+ "title": "Nintendo",
+ "description": "Switch 2, lanzamientos y noticias de Nintendo",
+ "generated": "2026-12-10T23:32:33Z",
+ "checked": "2026-12-10T23:32:33Z",
+ "status": "ok",
+ "sources": [
+  {
+   "id": "nintenderos",
+   "name": "Nintenderos",
+   "home": "https://www.nintenderos.com/",
+   "status": "ok",
+   "items": 9,
+   "newest": "2026-12-10T21:50:17Z",
+   "error": null
+  },
+  {
+   "id": "nintendolife",
+   "name": "Nintendo Life",
+   "home": "https://www.nintendolife.com/",
+   "status": "ok",
+   "items": 25,
+   "newest": "2026-12-10T20:00:00Z",
+   "error": null
+  },
+  {
+   "id": "mynintendonews",
+   "name": "My Nintendo News",
+   "home": "https://mynintendonews.com/",
+   "status": "ok",
+   "items": 15,
+   "newest": "2026-12-10T22:18:30Z",
+   "error": null
+  },
+  {
+   "id": "vandal",
+   "name": "Vandal",
+   "home": "https://vandal.elespanol.com/",
+   "status": "ok",
+   "items": 30,
+   "newest": "2026-12-10T22:56:56Z",
+   "error": null
+  },
+  {
+   "id": "3djuegos",
+   "name": "3DJuegos",
+   "home": "https://www.3djuegos.com/",
+   "status": "ok",
+   "items": 27,
+   "newest": "2026-12-10T21:03:09Z",
+   "error": null
+  },
+  {
+   "id": "eurogamer-es",
+   "name": "Eurogamer.es",
+   "home": "https://www.eurogamer.es/",
+   "status": "ok",
+   "items": 100,
+   "newest": "2026-12-10T19:12:10Z",
+   "error": null
+  }
+ ],
+ "highlights": [
+  {
+   "id": "57a2f195da70",
+   "title": "Juegos de Nintendo Switch 2 más baratos: Mario Kart World por 66€ y hasta un 19% menos en la eShop",
+   "url": "https://www.nintenderos.com/2026/12/juegos-de-nintendo-switch-2-mas-baratos-mario-kart-world-por-66e-y-hasta-un-19-menos-en-la-eshop/",
+   "source": "Nintenderos",
+   "source_id": "nintenderos",
+   "published": "2026-12-10T20:00:18Z",
+   "also": [],
+   "image": "https://i.imgur.com/14ts9Fc.png"
+  },
+  {
+   "id": "710ca7929a9d",
+   "title": "Bioshock Collection Receives Surprise Update, Now Enhanced On Switch 2",
+   "url": "https://www.nintendolife.com/news/2026/12/bioshock-collection-receives-surprise-update-now-enhanced-on-switch-2",
+   "source": "Nintendo Life",
+   "source_id": "nintendolife",
+   "published": "2026-12-10T20:00:00Z",
+   "also": [],
+   "image": "https://images.nintendolife.com/109771cf1001d/large.jpg"
+  },
+  {
+   "id": "b7e326fa6d41",
+   "title": "Bioshock Collection now Bioshock Legacy Collection includes DLC and enhanced on Switch 2 (update notes)",
+   "url": "https://mynintendonews.com/2026/12/10/bioshock-collection-now-bioshock-legacy-collection-includes-dlc-and-enhanced-on-switch-2-update-notes/",
+   "source": "My Nintendo News",
+   "source_id": "mynintendonews",
+   "published": "2026-12-10T22:18:30Z",
+   "also": [],
+   "image": "https://i0.wp.com/mynintendonews.com/wp-content/uploads/2026/12/bioshock_legacy_collection.jpg?fit=3840%2C2160&ssl=1"
+  }
+ ],
+ "items": [
+  {
+   "id": "4980e06c2557",
+   "title": "Square Enix afirma que ha habido “muchas peticiones” para que Final Fantasy XI salga en Nintendo Switch",
+   "url": "https://www.nintenderos.com/2026/12/square-enix-afirma-que-ha-habido-muchas-peticiones-para-que-final-fantasy-xi-salga-en-nintendo-switch/",
+   "source": "Nintenderos",
+   "source_id": "nintenderos",
+   "published": "2026-12-10T21:08:30Z",
+   "also": [],
+   "image": "https://www.nintenderos.com/wp-content/uploads/2026/12/6900d2d632349-1200x630.jpg"
+  },
+  {
+   "id": "bef4d209795e",
+   "title": "Minecraft recibe este DLC de Shrek",
+   "url": "https://www.nintenderos.com/nintendo-switch-2/minecraft-recibe-este-dlc-de-shrek/",
+   "source": "Nintenderos",
+   "source_id": "nintenderos",
+   "published": "2026-12-10T19:37:57Z",
+   "also": [],
+   "image": "https://i.ytimg.com/vi/dA78OFusCkU/hqdefault.jpg"
+  },
+  {
+   "id": "f5c70bdc6400",
+   "title": "Professor Layton and the New World of Steam sells over 500,000 units in 1 day",
+   "url": "https://mynintendonews.com/2026/12/10/professor-layton-and-the-new-world-of-steam-sells-over-500000-units-in-1-day/",
+   "source": "My Nintendo News",
+   "source_id": "mynintendonews",
+   "published": "2026-12-10T17:31:18Z",
+   "also": [],
+   "image": "https://i0.wp.com/mynintendonews.com/wp-content/uploads/2026/12/professor_layton__new_world_of_steam.jpeg?fit=1240%2C698&ssl=1"
+  },
+  {
+   "id": "ff615fbee9e1",
+   "title": "US: Nintendo Download for 10th December, 2026",
+   "url": "https://mynintendonews.com/2026/12/10/us-nintendo-download-for-10th-december-2026/",
+   "source": "My Nintendo News",
+   "source_id": "mynintendonews",
+   "published": "2026-12-10T16:55:13Z",
+   "also": [],
+   "image": "https://i0.wp.com/mynintendonews.com/wp-content/uploads/2026/12/yooka_laylee_definitive_edition.jpeg?fit=1240%2C698&ssl=1"
+  },
+  {
+   "id": "8fbd43f32aec",
+   "title": "Japanese Charts: Dragon Quest Monsters Destroys GTA 6 And Legend Of Zelda: Ocarina Of Time",
+   "url": "https://www.nintendolife.com/news/2026/12/japanese-charts-dragon-quest-monsters-destroys-gta-6-and-legend-of-zelda-ocarina-of-time",
+   "source": "Nintendo Life",
+   "source_id": "nintendolife",
+   "published": "2026-12-10T15:15:00Z",
+   "also": [],
+   "image": "https://images.nintendolife.com/1db08cf41ddaf/large.jpg"
+  },
+  {
+   "id": "986cb4ca3a1c",
+   "title": "GTA 6 decae en Japón y el nuevo Dragon Quest se convierte en el juego más vendido de la semana",
+   "url": "https://vandal.elespanol.com/noticia/2026344035/gta-6-decae-en-japon-y-el-nuevo-dragon-quest-se-convierte-en-el-juego-mas-vendido-de-la-semana/",
+   "source": "Vandal",
+   "source_id": "vandal",
+   "published": "2026-12-10T15:07:00Z",
+   "also": [],
+   "image": "https://media.vandal.net/m/23/235097/dragon-quest-monsters-el-reino-marchito-20261231358499_29.jpg"
+  },
+  {
+   "id": "c3eff2e49b38",
+   "title": "PSA: Minecraft Finally Updated With The Switch 2 Control Scheme We All Wanted",
+   "url": "https://www.nintendolife.com/news/2026/12/psa-minecraft-finally-updated-with-the-switch-2-control-scheme-we-all-wanted",
+   "source": "Nintendo Life",
+   "source_id": "nintendolife",
+   "published": "2026-12-10T14:30:00Z",
+   "also": [],
+   "image": "https://images.nintendolife.com/b79d9aeb0bbfc/large.jpg"
+  }
+ ],
+ "summary": null
+}

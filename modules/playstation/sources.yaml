@@ -1,0 +1,26 @@
+# Juegos > PlayStation: blog oficial (España y global), Push Square y, de los medios generales, solo lo de PlayStation.
+# Fuentes comprobadas el 11 de diciembre de 2026 (ver docs/FUENTES.md).
+# Para añadir una fuente, copia un bloque de "sources" y cambia id, name, url y home.
+# weight: importancia de 0 a 1. filter: true = solo entran sus titulares con alguna palabra de filter_keywords.
+
+id: playstation
+title: PlayStation
+description: PS5, PS Plus y lanzamientos de PlayStation
+
+max_items: 10
+highlights: 3
+max_age_hours: 36
+fallback_age_hours: 168
+half_life_hours: 12
+
+max_per_source: 3
+boost_keywords: [ps plus, lanzamiento, state of play, análisis, review, tráiler, trailer, oferta, gratis]
+filter_keywords: [playstation, ps5, ps4, ps plus, ps portal, dualsense, state of play, sony]
+
+sources:
+  - {id: psblog-es, name: PlayStation Blog ES, url: "https://blog.es.playstation.com/feed/", home: "https://blog.es.playstation.com/", weight: 1.0}
+  - {id: pushsquare, name: Push Square, url: "https://www.pushsquare.com/feeds/latest", home: "https://www.pushsquare.com/", weight: 0.9}
+  - {id: psblog, name: PlayStation Blog, url: "https://blog.playstation.com/feed/", home: "https://blog.playstation.com/", weight: 0.7}
+  - {id: vandal, name: Vandal, url: "https://vandal.elespanol.com/xml.cgi", home: "https://vandal.elespanol.com/", weight: 0.7, filter: true}
+  - {id: 3djuegos, name: 3DJuegos, url: "https://www.3djuegos.com/feedburner.xml", home: "https://www.3djuegos.com/", weight: 0.7, filter: true}
+  - {id: eurogamer-es, name: Eurogamer.es, url: "https://www.eurogamer.es/feed", home: "https://www.eurogamer.es/", weight: 0.7, filter: true}

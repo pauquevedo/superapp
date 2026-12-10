@@ -1,0 +1,26 @@
+# Juegos > Nintendo: webs dedicadas y, de los medios generales, solo lo que hable de Nintendo.
+# Fuentes comprobadas el 11 de diciembre de 2026 (ver docs/FUENTES.md).
+# Para añadir una fuente, copia un bloque de "sources" y cambia id, name, url y home.
+# weight: importancia de 0 a 1. filter: true = solo entran sus titulares con alguna palabra de filter_keywords.
+
+id: nintendo
+title: Nintendo
+description: Switch 2, lanzamientos y noticias de Nintendo
+
+max_items: 10
+highlights: 3
+max_age_hours: 36
+fallback_age_hours: 168
+half_life_hours: 12
+
+max_per_source: 3
+boost_keywords: [switch 2, nintendo direct, lanzamiento, análisis, review, tráiler, trailer, oferta, gratis]
+filter_keywords: [nintendo, switch, mario, zelda, pokémon, pokemon, kirby, metroid, donkey kong, smash bros, animal crossing, splatoon]
+
+sources:
+  - {id: nintenderos, name: Nintenderos, url: "https://www.nintenderos.com/feed/", home: "https://www.nintenderos.com/", weight: 1.0}
+  - {id: nintendolife, name: Nintendo Life, url: "https://www.nintendolife.com/feeds/latest", home: "https://www.nintendolife.com/", weight: 0.9}
+  - {id: mynintendonews, name: My Nintendo News, url: "https://mynintendonews.com/feed/", home: "https://mynintendonews.com/", weight: 0.7}
+  - {id: vandal, name: Vandal, url: "https://vandal.elespanol.com/xml.cgi", home: "https://vandal.elespanol.com/", weight: 0.7, filter: true}
+  - {id: 3djuegos, name: 3DJuegos, url: "https://www.3djuegos.com/feedburner.xml", home: "https://www.3djuegos.com/", weight: 0.7, filter: true}
+  - {id: eurogamer-es, name: Eurogamer.es, url: "https://www.eurogamer.es/feed", home: "https://www.eurogamer.es/", weight: 0.7, filter: true}

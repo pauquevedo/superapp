@@ -1,0 +1,27 @@
+# Juegos > PC: webs de PC, noticias de Steam y, de los medios generales, solo lo de PC.
+# Fuentes comprobadas el 11 de diciembre de 2026 (ver docs/FUENTES.md).
+# Para añadir una fuente, copia un bloque de "sources" y cambia id, name, url y home.
+# weight: importancia de 0 a 1. filter: true = solo entran sus titulares con alguna palabra de filter_keywords.
+
+id: pc
+title: PC
+description: Juegos de PC, Steam y Steam Deck
+
+max_items: 10
+highlights: 3
+max_age_hours: 36
+fallback_age_hours: 168
+half_life_hours: 12
+
+max_per_source: 3
+boost_keywords: [steam, steam deck, gratis, free, oferta, sale, lanzamiento, review, análisis, world of warcraft, like a dragon, yakuza]
+filter_keywords: [pc, steam, steam deck, epic games, gog, nvidia, rtx, amd, windows]
+
+sources:
+  - {id: pcgamer, name: PC Gamer, url: "https://www.pcgamer.com/rss/", home: "https://www.pcgamer.com/", weight: 1.0}
+  - {id: rps, name: Rock Paper Shotgun, url: "https://www.rockpapershotgun.com/feed", home: "https://www.rockpapershotgun.com/", weight: 0.9}
+  - {id: pcgamesn, name: PCGamesN, url: "https://www.pcgamesn.com/mainrss.xml", home: "https://www.pcgamesn.com/", weight: 0.8}
+  - {id: steam, name: Steam, url: "https://store.steampowered.com/feeds/news/", home: "https://store.steampowered.com/news/", weight: 0.6}
+  - {id: vandal, name: Vandal, url: "https://vandal.elespanol.com/xml.cgi", home: "https://vandal.elespanol.com/", weight: 0.7, filter: true}
+  - {id: 3djuegos, name: 3DJuegos, url: "https://www.3djuegos.com/feedburner.xml", home: "https://www.3djuegos.com/", weight: 0.7, filter: true}
+  - {id: eurogamer-es, name: Eurogamer.es, url: "https://www.eurogamer.es/feed", home: "https://www.eurogamer.es/", weight: 0.7, filter: true}
