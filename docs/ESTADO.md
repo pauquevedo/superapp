@@ -19,7 +19,7 @@ Pruebas: `pytest` (lógica en Node y página en Chrome con Playwright, que en Gi
 
 ## Pendiente y decisiones abiertas
 
-- Hecho (PR #17): el SA-5000 es la app principal en `/superapp/`; `/superapp/sa5000/` redirige ahí y el service worker sube a `superapp-v4`.
+- PR #17 puso el SA-5000 como principal; a las 17:50 Pau pidió volver: «me gusta pero no es útil». La principal vuelve a Calma Nórdica (service worker `superapp-v5`) y el SA-5000 sigue en `/superapp/sa5000/`.
 - ¿Ficha blanca también de noche (como dice el brief) o atenuada?
 - Comprobar mañana a las 04:41–07:13 que la pasada programada corre sola (Actions → superapp → "schedule").
 - El radar (`cfo-app-html5`) no publica `data/latest.json`: su página se queda cargando. Se arregla en ese repo.

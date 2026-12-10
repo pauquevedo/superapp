@@ -8,7 +8,7 @@ from pathlib import Path
 import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
-PAGE = ROOT / "index.html"
+PAGE = ROOT / "sa5000" / "index.html"
 NODE = shutil.which("node")
 pytestmark = pytest.mark.skipif(NODE is None, reason="hace falta Node para probar la lógica de la página")
 
