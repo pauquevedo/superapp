@@ -28,6 +28,209 @@ body { margin: 0; background: #E5E4E0; color: #1C1C1E; font-family: "Archivo", s
 <script>
 "use strict";
 
+/* <logica> */
+// Pure functions, no DOM and no network: tests/test_sa5000_logic.py runs this block in Node.
+const L = (() => {
+  const TZ = "Europe/Berlin";
+  const NBSP = " ", MINUS = "−";
+  const MONTHS = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre",
+    "noviembre", "diciembre"];
+  const dayFmt = new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit" });
+  const timeFmt = new Intl.DateTimeFormat("en-GB", { timeZone: TZ, hour: "2-digit", minute: "2-digit", hourCycle: "h23" });
+  const weekdayFmt = new Intl.DateTimeFormat("es-ES", { timeZone: TZ, weekday: "long" });
+
+  const toDate = (v) => {
+    if (v instanceof Date) return isNaN(v) ? null : v;
+    if (!v) return null;
+    const d = new Date(v);
+    return isNaN(d) ? null : d;
+  };
+  const berlinDay = (v) => { const d = toDate(v); return d ? dayFmt.format(d) : ""; };   // "2026-12-10"
+  const isToday = (v, now) => { const d = berlinDay(v); return d !== "" && d === berlinDay(now || new Date()); };
+  const daysBetween = (v, now) => Math.round((Date.parse(berlinDay(now)) - Date.parse(berlinDay(v))) / 86400000);
+  const dayMonth = (ymd) => {               // "2026-12-10" -> "10 de diciembre", read as a calendar date
+    const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(ymd || ""));
+    return m ? `${Number(m[3])} de ${MONTHS[Number(m[2]) - 1]}` : "";
+  };
+  function longDate(now) {
+    const d = toDate(now) || new Date();
+    const day = berlinDay(d);
+    const weekday = weekdayFmt.format(d);
+    return `${weekday[0].toUpperCase()}${weekday.slice(1)} ${dayMonth(day)}`;
+  }
+  function when(v, now) {
+    const d = toDate(v);
+    if (!d) return "";
+    const n = toDate(now) || new Date();
+    const time = timeFmt.format(d);
+    const diff = daysBetween(d, n);
+    if (diff <= 0) return time;
+    if (diff === 1) return `ayer a las ${time}`;
+    if (diff < 7) return `${weekdayFmt.format(d)} ${Number(berlinDay(d).slice(8))} a las ${time}`;
+    return dayMonth(berlinDay(d));
+  }
+
+  const numFmts = {};
+  function num(n, decimals) {
+    const key = String(decimals);
+    numFmts[key] = numFmts[key] || new Intl.NumberFormat("es-ES", { minimumFractionDigits: decimals, maximumFractionDigits: decimals });
+    return numFmts[key].format(n).replace("-", MINUS);
+  }
+  function pct(n) {
+    if (typeof n !== "number" || !isFinite(n)) return "";
+    const r = Math.round(n * 100) / 100;
+    const sign = r > 0 ? "+" : r < 0 ? MINUS : "";
+    return `${sign}${num(Math.abs(r), 2)}${NBSP}%`;
+  }
+  function needleAngle(p) {                 // degrees from vertical: ±45 at ±2 %, pinned just past the end
+    if (typeof p !== "number" || !isFinite(p)) return 0;
+    return Math.round(Math.max(-2.2, Math.min(2.2, p)) * 2250) / 100;
+  }
+  function listJoin(names) {
+    const list = names.filter(Boolean);
+    if (list.length < 2) return list.join("");
+    return `${list.slice(0, -1).join(", ")} y ${list[list.length - 1]}`;
+  }
+  function outlets(item) {
+    const seen = [];
+    for (const name of [item.source, ...(item.also || [])]) if (name && !seen.includes(name)) seen.push(name);
+    return seen;
+  }
+  function sourcesLine(item, now) {
+    const time = when(item.published, now);
+    return [listJoin(outlets(item)), time].filter(Boolean).join(", ");
+  }
+
+  // The TITULARES knob. "hoy:<section>" reads a news section of hoy.json; the rest are news tabs.
+  const ZONES = {
+    todo: ["hoy:alemania", "hoy:berlin", "politica-de", "espana", "politica-es", "madrid", "deporte", "juegos"],
+    alemania: ["hoy:alemania", "hoy:berlin", "politica-de"],
+    espana: ["espana", "politica-es", "madrid"],
+    trabajo: ["adtech", "gaming-pro", "sdks"],
+    ocio: ["deporte", "juegos"],
+  };
+  const ZONE_LABELS = [["todo", "TODO"], ["alemania", "ALEMANIA"], ["espana", "ESPAÑA"], ["trabajo", "TRABAJO"], ["ocio", "OCIO"]];
+  const ENTRADAS = [["hoy", "HOY"], ["leer", "LEER"], ["radio", "RADIO"], ["radar", "RADAR"], ["agenda", "AGENDA"]];
+
+  function itemsOf(docs, ref) {
+    if (ref.startsWith("hoy:")) {
+      const section = ((docs.hoy && docs.hoy.news) || []).find((s) => s && s.id === ref.slice(4));
+      return ((section && section.items) || []).map((it) => ({ ...it, tab: "hoy" }));
+    }
+    const doc = docs[ref];
+    if (!doc) return [];
+    return [...(doc.highlights || []), ...(doc.items || [])].map((it) => ({ ...it, tab: ref }));
+  }
+  function headlines(docs, zone, now, limit) {
+    const byKey = new Map();
+    for (const ref of ZONES[zone] || []) {
+      for (const it of itemsOf(docs || {}, ref)) {
+        if (!it || !it.title) continue;
+        const key = it.url || it.title;
+        const known = byKey.get(key);
+        if (!known) { byKey.set(key, { ...it, also: outlets(it).slice(1) }); continue; }
+        for (const name of outlets(it)) if (name !== known.source && !known.also.includes(name)) known.also.push(name);
+      }
+    }
+    const all = [...byKey.values()];
+    const n = (toDate(now) || new Date()).getTime();
+    const recent = all.filter((it) => { const d = toDate(it.published); return d && n - d.getTime() <= 36 * 3600000; });
+    const pool = recent.length ? recent : all;
+    const time = (it) => { const d = toDate(it.published); return d ? d.getTime() : 0; };
+    pool.sort((a, b) => (b.also.length - a.also.length) || (time(b) - time(a)));
+    return pool.slice(0, limit).map((it) => ({ title: it.title, url: it.url, source: it.source, also: it.also,
+      published: it.published, tab: it.tab }));
+  }
+
+  function weather(hoy) {
+    const w = hoy && hoy.weather;
+    const d = w && w.days && w.days[0];
+    if (!d) return { title: "Berlín", sub: "Sin datos del tiempo", led: "off" };
+    const parts = [];
+    if (typeof d.rain_prob === "number") parts.push(`${Math.round(d.rain_prob)}${NBSP}% de lluvia`);
+    if (typeof d.gust_max === "number") parts.push(`rachas de ${Math.round(d.gust_max)}${NBSP}km/h`);
+    const temp = typeof d.tmax === "number" ? `${Math.round(d.tmax)}°` : "";
+    const title = [w.place || "Berlín", temp, String(d.text || "").toLowerCase()].filter(Boolean).join(", ");
+    const wet = (d.rain_prob || 0) >= 50 || (d.precip_mm || 0) >= 1;
+    return { title, sub: parts.join(", "), led: wet ? "amber" : "off" };
+  }
+  function roads(hoy) {
+    const list = hoy && hoy.roads && hoy.roads.list;
+    if (!Array.isArray(list)) return { title: "Autobahn", sub: "Sin datos", led: "off" };
+    const warned = list.filter((r) => (r.warnings || []).length).map((r) => r.road);
+    const works = list.filter((r) => (r.closures_total || (r.closures || []).length) > 0).map((r) => r.road);
+    return {
+      title: warned.length ? `Autobahn: incidencias en ${listJoin(warned)}` : "Autobahn despejada",
+      sub: works.length ? `Obras en ${listJoin(works)}` : "Sin obras con cortes",
+      led: warned.length ? "amber" : "green",
+    };
+  }
+  function alerts(hoy) {
+    const list = hoy && hoy.weather && hoy.weather.alerts;
+    if (!Array.isArray(list)) return { text: "Sin datos de avisos", led: "off" };
+    if (!list.length) return { text: "Sin avisos del DWD", led: "off" };
+    const first = list[0] || {};
+    return { text: first.headline || first.event || "Aviso del DWD", led: "amber" };
+  }
+  const HOLIDAYS_ES = {
+    "Neujahr": "Año Nuevo", "Internationaler Frauentag": "Día de la Mujer", "Karfreitag": "Viernes Santo",
+    "Ostersonntag": "Domingo de Pascua", "Ostermontag": "Lunes de Pascua", "Tag der Arbeit": "Día del Trabajo",
+    "Christi Himmelfahrt": "Ascensión", "Pfingstsonntag": "Domingo de Pentecostés", "Pfingstmontag": "Lunes de Pentecostés",
+    "Tag der Deutschen Einheit": "Día de la Unidad Alemana", "Reformationstag": "Día de la Reforma",
+    "Erster Weihnachtstag": "Navidad", "Zweiter Weihnachtstag": "San Esteban",
+  };
+  function holiday(hoy) {
+    const h = hoy && hoy.holiday;
+    const fx = (((hoy && hoy.markets && hoy.markets.fx) || {}).rows || []).find((r) => r.pair === "EUR/USD");
+    const sub = fx && typeof fx.value === "number" ? `Euro a ${num(fx.value, 4)} $` : "";
+    if (!h || !h.name) return { title: "Sin festivos cerca", sub };
+    const name = HOLIDAYS_ES[h.name] || h.name;
+    const title = h.days === 0 ? `Hoy es festivo: ${name}` : h.days === 1 ? `${name}, mañana` : `${name} en ${h.days} días`;
+    return { title, sub };
+  }
+  const PAIRS = [["DAX", "S&P 500"], ["IBEX 35", "EURO STOXX 50"]];
+  const SHORT = { "DAX": "DAX", "S&P 500": "S&P 500", "IBEX 35": "IBEX", "EURO STOXX 50": "Stoxx" };
+  function markets(hoy, pair) {
+    const rows = (hoy && hoy.markets && hoy.markets.indices && hoy.markets.indices.rows) || [];
+    const row = (name) => rows.find((r) => r && r.name === name);
+    const meters = PAIRS[pair % 2].map((name) => {
+      const r = row(name);
+      return { name, pct: r && typeof r.change_pct === "number" ? r.change_pct : null, date: r ? r.date : null,
+        value: r ? r.value : null };
+    });
+    const others = PAIRS[(pair + 1) % 2].map(row).filter(Boolean);
+    const latest = others.map((r) => r.date).filter(Boolean).sort().pop();
+    return {
+      meters,
+      other: others.length
+        ? { title: others.map((r) => `${SHORT[r.name] || r.name} ${pct(r.change_pct)}`).join(", "),
+            sub: latest ? `Bolsa del ${dayMonth(latest)}` : "Bolsa" }
+        : { title: "Bolsa", sub: "Sin datos" },
+    };
+  }
+
+  function status(tabs, docs, now) {
+    const n = toDate(now) || new Date();
+    const rows = (tabs || []).filter((t) => t.visibility === "public" && (t.kind === "news" || t.kind === "data"))
+      .map((t) => {
+        const doc = docs && docs[t.id];
+        const stamp = doc && (doc.checked || doc.generated);
+        const weekly = t.refresh === "weekly";
+        const d = toDate(stamp);
+        const fresh = !!d && (weekly ? n.getTime() - d.getTime() <= 6 * 86400000 : isToday(d, n));
+        return { id: t.id, title: t.name || t.id, generated: (doc && doc.generated) || null, fresh,
+          ok: !!doc && doc.status === "ok" };
+      });
+    return { allFresh: rows.length > 0 && rows.every((r) => r.fresh && r.ok), rows };
+  }
+
+  const PRESETS = ["rne-radio-nacional", "cadena-ser", "deutschlandfunk", "radioeins"];
+
+  return { berlinDay, isToday, longDate, when, dayMonth, num, pct, needleAngle, listJoin, sourcesLine, ZONES,
+    ZONE_LABELS, ENTRADAS, headlines, weather, roads, alerts, holiday, markets, status, PRESETS };
+})();
+/* </logica> */
+
 // The only network read of the page: tabs.json and data/*.json from this site.
 async function getJSON(path, fresh) {
   const url = fresh ? `${path}?v=${Date.now()}` : path;
