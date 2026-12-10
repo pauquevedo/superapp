@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es">
+<html lang="es" data-acabado="plata">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -19,12 +19,234 @@
   src: url("../assets/fonts/archivo-latin-wdth-wght.woff2") format("woff2");
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
-:root { color-scheme: light; }
-body { margin: 0; background: #E5E4E0; color: #1C1C1E; font-family: "Archivo", system-ui, sans-serif; }
+
+/* SA-5000 tokens (docs/superpowers/specs/2026-12-10-sa5000-design.md). Silver finish by default. */
+:root {
+  color-scheme: light;
+  --pared: #E5E4E0;
+  --alu: #DCDDDF; --alu-luz: #F7F7F8; --alu-sombra: #A3A5A9;
+  --cepillado: repeating-linear-gradient(0deg, rgba(255,255,255,.45) 0 1px, rgba(0,0,0,.025) 1px 3px);
+  --rotulo: #3B3D41; --rotulo-fuerte: #111214; --punto: #8F9297;
+  --laca: linear-gradient(90deg, #030304 0%, #1C1C1F 28%, #4A4A50 46%, #141416 60%, #020203 100%);
+  --ventana: #0C0C0E; --ventana-borde: #2A2B2F;
+  --esfera: #EFE9D9; --esfera-luz: #FFF8E6; --esfera-borde: #E2DAC4; --aguja: #111111; --rojo: #B7302A; --tinta: #1E1D1A;
+  --led-blanco: #FFFFFF; --led-ambar: #FFB347; --led-verde: #53D769; --led-off: #9A9CA0;
+  --display: #F7EBD2; --display-2: #CBB98F;
+  --ficha: #FFFFFF; --texto: #1C1C1E; --texto-2: #5C5F66; --linea: #ECECEE; --linea-fuerte: #DADADD;
+  --tecla: linear-gradient(#F4F4F5, #C7C8CB); --tecla-borde: #9A9CA0; --tecla-base: #8A8C91;
+  --barra: linear-gradient(90deg, #B4B6BA, #F6F6F7 45%, #C3C5C8 62%, #9A9DA1);
+  --pomo: radial-gradient(circle at 40% 32%, #FFFFFF, #D5D7DA 55%, #ABAEB2);
+  --moleteado: repeating-conic-gradient(#A9ACB0 0 3deg, #EAEBEC 3deg 6deg);
+  --marca-pomo: #2A2B2E;
+  --sombra: 0 14px 26px rgba(0,0,0,.2), 0 2px 4px rgba(0,0,0,.12);
+  --sombra-ficha: 0 14px 26px rgba(0,0,0,.14);
+  --marca: #1C1C1E;
+  --foco: #2F6FA8;
+}
+/* Night: the black finish of the series. The windows and the white sheet stay as they are. */
+[data-acabado="negro"] {
+  color-scheme: dark;
+  --pared: #161618;
+  --alu: #1D1E21; --alu-luz: #3B3C40; --alu-sombra: #050506;
+  --cepillado: repeating-linear-gradient(0deg, rgba(255,255,255,.04) 0 1px, rgba(0,0,0,.14) 1px 3px);
+  --rotulo: #C3C5C9; --rotulo-fuerte: #FFFFFF; --punto: #5E6066;
+  --tecla: linear-gradient(#3A3B40, #1C1D20); --tecla-borde: #050506; --tecla-base: #000000;
+  --barra: linear-gradient(90deg, #26272A, #8C8E93 45%, #3C3D41 62%, #151618);
+  --pomo: radial-gradient(circle at 40% 32%, #6B6D72, #2F3034 55%, #141416);
+  --moleteado: repeating-conic-gradient(#0D0E0F 0 3deg, #3B3C40 3deg 6deg);
+  --marca-pomo: #E9E9EA;
+  --sombra: 0 14px 26px rgba(0,0,0,.65), 0 2px 4px rgba(0,0,0,.5);
+  --sombra-ficha: 0 14px 26px rgba(0,0,0,.5);
+  --marca: #F2F2F3;
+  --foco: #8DB8E8;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; background: var(--pared); }
+body { margin: 0; background: var(--pared); color: var(--texto); font-family: "Archivo", system-ui, sans-serif; font-variant-numeric: tabular-nums; }
+a { color: inherit; text-decoration: none; }
+a:hover { text-decoration: underline; }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--foco); outline-offset: 2px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
+
+/* page: the rack of units on the left, the white sheet on the right */
+#app { max-width: 1440px; margin: 0 auto; padding: 32px 40px 40px; display: grid; grid-template-columns: 860px minmax(0, 1fr); gap: 32px; align-items: start; }
+.rack, .side { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+[hidden] { display: none !important; }
+
+/* a unit: piano-black cheeks and a brushed aluminium front */
+.unit { display: flex; border-radius: 5px; overflow: hidden; box-shadow: var(--sombra); }
+.cheek { flex: 0 0 30px; background: var(--laca); }
+.front { flex: 1 1 auto; min-width: 0; background-color: var(--alu); background-image: var(--cepillado); box-shadow: inset 0 2px 0 var(--alu-luz), inset 0 -3px 0 var(--alu-sombra); }
+.lb { margin: 0; font-stretch: 112%; font-weight: 500; font-size: 9.5px; letter-spacing: .14em; line-height: 1.25; color: var(--rotulo); text-transform: uppercase; }
+
+/* LEDs */
+.led { flex: 0 0 auto; display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--led-off); }
+.led[data-level="white"] { background: var(--led-blanco); box-shadow: 0 0 6px #FFFFFF, 0 0 2px #6E7177; }
+.led[data-level="amber"], .led[data-level="pulse"] { background: var(--led-ambar); box-shadow: 0 0 7px var(--led-ambar); }
+.led[data-level="green"] { background: var(--led-verde); box-shadow: 0 0 7px var(--led-verde); }
+.led[data-level="pulse"] { animation: pulso 1s ease-in-out infinite alternate; }
+@keyframes pulso { from { opacity: .3; } to { opacity: 1; } }
+.leds { margin: 0; padding: 0 0 0 14px; list-style: none; display: flex; flex-direction: column; gap: 11px; }
+.leds li { display: flex; align-items: center; gap: 9px; }
+
+/* piano keys: the label with its LED sits above the cap, and the whole thing is one button */
+.kc { display: inline-flex; flex-direction: column; align-items: center; gap: 5px; padding: 2px; border: 0; background: none; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.kc .lb { display: flex; align-items: center; gap: 6px; white-space: nowrap; }
+.cap { display: flex; align-items: center; justify-content: center; width: 70px; height: 26px; border-radius: 2px 2px 6px 6px; background: var(--tecla); border: 1px solid var(--tecla-borde); box-shadow: 0 3px 0 var(--tecla-base), 0 5px 6px rgba(0,0,0,.18); font-stretch: 112%; font-weight: 500; font-size: 9px; letter-spacing: .12em; color: var(--rotulo); text-transform: uppercase; white-space: nowrap; transition: transform .08s, box-shadow .08s; }
+.kc:active .cap, .kc[aria-pressed="true"] .cap { transform: translateY(3px); box-shadow: 0 0 0 var(--tecla-base), 0 1px 2px rgba(0,0,0,.2); }
+.kc:focus-visible { outline: none; }
+.kc:focus-visible .cap { outline: 2px solid var(--foco); outline-offset: 3px; }
+.cap.wide { width: auto; min-width: 70px; padding: 0 12px; }
+
+/* bar knob: five positions on an arc, the bar points at the chosen one */
+.selector { position: relative; width: 210px; aspect-ratio: 210 / 158; flex: 0 0 auto; }
+.selector .opt { position: absolute; transform: translate(-50%, -50%); padding: 5px 4px; border: 0; border-radius: 3px; background: none; cursor: pointer; font-stretch: 112%; font-weight: 500; font-size: 9px; letter-spacing: .12em; line-height: 1; color: var(--rotulo); text-transform: uppercase; white-space: nowrap; }
+.selector .opt[aria-checked="true"] { color: var(--rotulo-fuerte); font-weight: 700; }
+.selector .opt.w { transform: translate(-100%, -50%); }
+.selector .opt.e { transform: translate(0, -50%); }
+.selector .dot { position: absolute; width: 5px; height: 5px; margin: -2.5px 0 0 -2.5px; border-radius: 50%; background: var(--punto); pointer-events: none; }
+.selector .dot.on { background: #FFFFFF; box-shadow: 0 0 6px #FFFFFF, 0 0 2px #6E7177; }
+.selector .base { position: absolute; left: 34.76%; top: 43.04%; width: 30.48%; aspect-ratio: 1; border-radius: 50%; background: var(--pomo); box-shadow: 0 4px 8px rgba(0,0,0,.25); pointer-events: none; }
+.selector .bar { position: absolute; left: 46.19%; top: 30.38%; width: 7.62%; height: 65.82%; padding: 0; border: 0; border-radius: 8px; background: var(--barra); box-shadow: 0 3px 6px rgba(0,0,0,.3); cursor: pointer; transition: transform .35s cubic-bezier(.3,.7,.3,1); }
+.selector .bar::before { content: ""; position: absolute; left: 37.5%; top: 6.7%; width: 25%; height: 13.5%; border-radius: 2px; background: var(--marca-pomo); }
+.selector .name { position: absolute; left: 50%; bottom: 0; transform: translateX(-50%); white-space: nowrap; }
+
+/* rotary knobs: knurled ring and a cap that turns */
+.knob { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.rotary { --d: 140px; position: relative; display: flex; align-items: center; justify-content: center; width: var(--d); aspect-ratio: 1; flex: 0 0 auto; border-radius: 50%; background: var(--moleteado); box-shadow: 0 8px 16px rgba(0,0,0,.25); touch-action: none; cursor: grab; }
+.rotary:focus-visible { outline: 2px solid var(--foco); outline-offset: 4px; }
+.rotary .turn { position: relative; display: block; width: 83%; aspect-ratio: 1; border-radius: 50%; background: repeating-radial-gradient(circle, rgba(0,0,0,.04) 0 1px, transparent 1px 3px), var(--pomo); transform: rotate(var(--a, 0deg)); transition: transform .12s; }
+.rotary .turn::after { content: ""; position: absolute; left: 50%; top: 9%; width: 8%; aspect-ratio: 1; margin-left: -4%; border-radius: 50%; background: var(--marca-pomo); }
+.rotary.line .turn::after { width: 6%; height: 19%; aspect-ratio: auto; margin-left: -3%; border-radius: 2px; }
+
+/* PREVIO: inputs, lights, volume and keys */
+.previo .front { padding: 14px 24px 16px; display: grid; grid-template-columns: 236px 210px minmax(0, 1fr) 150px; align-items: center; row-gap: 12px; }
+.previo .selector { justify-self: start; }
+.previo .knob { grid-column: 4; grid-row: 1; }
+.previo .keys { grid-column: 1 / 4; grid-row: 2; display: flex; gap: 14px; align-items: flex-end; }
+.brand { grid-column: 4; grid-row: 2; justify-self: end; align-self: end; margin: 0; display: flex; align-items: baseline; gap: 10px; white-space: nowrap; }
+.brand .w { font-size: 21px; font-weight: 600; letter-spacing: -0.02em; color: var(--marca); }
+
+/* ETAPA: two meters behind glass */
+.stage .front { padding: 16px 20px 14px; display: flex; flex-direction: column; gap: 12px; }
+.window { position: relative; padding: 18px 20px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; border-radius: 4px; background: var(--ventana); box-shadow: inset 0 0 0 2px var(--ventana-borde), inset 0 4px 14px rgba(0,0,0,.8); }
+.window::after { content: ""; position: absolute; inset: 0; border-radius: 4px; pointer-events: none; background: linear-gradient(162deg, rgba(255,255,255,.18) 0%, rgba(255,255,255,.05) 36%, rgba(255,255,255,0) 37%); }
+.dial { position: relative; overflow: hidden; aspect-ratio: 300 / 170; border-radius: 3px; background: radial-gradient(ellipse at 50% 85%, var(--esfera-luz), var(--esfera) 70%, var(--esfera-borde)); }
+.dial svg { display: block; width: 100%; height: 100%; }
+.dial .needle { transform-box: view-box; transform-origin: 150px 175px; transition: transform .9s cubic-bezier(.25,.8,.25,1); filter: drop-shadow(1.5px 1.5px 1px rgba(0,0,0,.28)); }
+.dial .who { position: absolute; left: 4.6%; bottom: 7%; color: var(--tinta); }
+.dial .val { position: absolute; right: 4.6%; bottom: 4.5%; margin: 0; font-size: 16px; font-weight: 600; color: var(--tinta); }
+.stage .row { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+
+/* SINTONIZADOR */
+.tuner .front { padding: 14px 24px; display: flex; align-items: center; gap: 20px; }
+.display { flex: 0 0 270px; min-width: 0; display: flex; flex-direction: column; gap: 4px; padding: 10px 14px; border-radius: 4px; background: var(--ventana); box-shadow: inset 0 0 0 2px var(--ventana-borde), inset 0 3px 10px rgba(0,0,0,.8); }
+.display .top { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+.display .top .lb { flex: none; }
+.display .st { margin: 0; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-stretch: 112%; font-size: 20px; font-weight: 300; color: var(--display); text-shadow: 0 0 8px rgba(255,236,200,.45); }
+.display .lb { color: var(--display-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.presets { display: flex; gap: 8px; }
+.presets .cap { width: 52px; }
+.tuner .knob { margin-left: auto; flex-direction: row; gap: 12px; }
+.tuner .rotary { --d: 64px; }
+
+/* the white sheet */
+.ficha { min-width: 0; padding: 22px 26px 12px; border-radius: 4px; background: var(--ficha); color: var(--texto); box-shadow: var(--sombra-ficha); }
+.ficha .lb { color: var(--texto-2); }
+.ficha .head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.ficha .head h2 { margin: 0; }
+.ficha .date { margin: 0; font-size: 13px; color: var(--texto-2); }
+.sum { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 18px; padding: 14px 0 16px; border-bottom: 1px solid var(--linea-fuerte); }
+.sum p { margin: 0; overflow-wrap: break-word; }
+.sum .t { font-size: 15px; font-weight: 600; }
+.sum .s { font-size: 13px; color: var(--texto-2); }
+.ficha .zone { padding: 14px 0 0; }
+.it { padding: 11px 0; border-bottom: 1px solid var(--linea); break-inside: avoid; }
+.it h3 { margin: 0 0 4px; font-size: 16.5px; line-height: 1.25; font-weight: 600; overflow-wrap: break-word; }
+.it.top { padding-top: 16px; }
+.it.top h3 { margin-bottom: 7px; font-size: 25px; line-height: 1.14; font-weight: 650; letter-spacing: -0.015em; }
+.it .meta { margin: 0; font-size: 12.5px; color: var(--texto-2); }
+.list > .it:last-child { border-bottom: 0; }
+.ficha .sub { padding: 16px 0 2px; }
+.ficha .empty { margin: 0; padding: 16px 0; font-size: 15px; color: var(--texto-2); }
+.ficha .soon p { margin: 10px 0 14px; font-size: 15px; line-height: 1.45; }
+
+/* ESTADO panel */
+dialog#estado { width: min(460px, calc(100vw - 32px)); padding: 22px 26px 18px; border: 0; border-radius: 4px; background: var(--ficha); color: var(--texto); box-shadow: 0 20px 50px rgba(0,0,0,.35); }
+dialog#estado::backdrop { background: rgba(20,20,22,.45); }
+dialog#estado h2 { margin: 0; color: var(--texto-2); }
+.rows { margin: 12px 0 16px; padding: 0; list-style: none; }
+.rows li { display: grid; grid-template-columns: 10px minmax(0, 1fr) auto; gap: 10px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--linea); font-size: 14px; }
+.rows .when { font-size: 13px; color: var(--texto-2); text-align: right; }
+.rows .led[data-level="off"] { background: #C9CBCE; }
+dialog#estado .close { display: flex; justify-content: flex-end; }
+
+/* Fold open and tablets: one column, the stage on top */
+@media (max-width: 1199px) {
+  #app { grid-template-columns: minmax(0, 1fr); max-width: 920px; padding: 24px 24px 32px; gap: 18px; }
+  .rack, .side { display: contents; }
+  .stage { order: 1; } .previo { order: 2; } .side > * { order: 3; } .tuner { order: 4; }
+}
+@media (min-width: 700px) and (max-width: 1199px) {
+  .ficha .list { column-count: 2; column-gap: 28px; }
+  .ficha .list .it.top { column-span: all; }
+  .ficha .list .it { border-bottom: 1px solid var(--linea); }
+}
+/* Fold open and narrower: a compact preamp and tuner */
+@media (max-width: 899px) {
+  .previo .front { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); padding: 12px 14px 14px; column-gap: 8px; }
+  .previo .selector { width: 100%; max-width: 210px; justify-self: center; }
+  .previo .leds { grid-column: 1; grid-row: 2; padding-left: 6px; gap: 9px; }
+  .previo .knob { grid-column: 2; grid-row: 2; }
+  .previo .rotary { --d: 96px; }
+  .previo .keys { grid-column: 1 / -1; grid-row: 3; gap: 14px; }
+  .brand { grid-column: 1 / -1; grid-row: 4; }
+  .tuner .front { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px 12px; padding: 12px 14px; }
+  .display { grid-column: 1; grid-row: 1; flex-basis: auto; }
+  .tuner .knob { grid-column: 2; grid-row: 1; margin-left: 0; flex-direction: column-reverse; gap: 6px; }
+  .presets { grid-column: 1 / -1; grid-row: 2; justify-content: space-between; }
+  .tuner .rotary { --d: 56px; }
+}
+@media (max-width: 599px) {
+  #app { padding: 10px 10px 24px; gap: 12px; }
+  .cheek { flex-basis: 12px; }
+  .stage .front { padding: 10px 10px 10px; gap: 8px; }
+  .window { padding: 8px; gap: 8px; }
+  .dial .val { font-size: 13px; }
+  .dial .who { font-size: 8px; letter-spacing: .1em; }
+  .stage .row .lb { font-size: 8.5px; letter-spacing: .1em; }
+  .cap { width: 60px; }
+  .selector .opt { font-size: 9px; font-stretch: 100%; letter-spacing: .04em; padding: 5px 2px; }
+  .previo .leds { grid-column: 1 / -1; grid-row: 2; display: grid; grid-template-columns: 1fr 1fr; gap: 9px 10px; padding-left: 6px; }
+  /* the two outer labels go under their dot, so two knobs fit side by side */
+  .selector .opt.w { left: 22.7% !important; top: 55% !important; transform: translate(-50%, 0); }
+  .selector .opt.e { left: 77.3% !important; top: 55% !important; transform: translate(-50%, 0); }
+  .tuner .front { grid-template-columns: 1fr 1fr; }
+  .display { grid-column: 1 / -1; }
+  .presets { grid-row: 2; }
+  .tuner .knob { grid-column: 1; grid-row: 3; flex-direction: row-reverse; justify-self: start; gap: 10px; }
+  .tuner .vol { grid-column: 2; grid-row: 3; flex-direction: row-reverse; justify-self: end; }
+  .tuner .rotary, .tuner .vol .rotary { --d: 52px; }
+  .sum .t { font-size: 14px; }
+  .sum .s { font-size: 12.5px; }
+  .previo .keys { justify-content: space-between; gap: 6px; }
+  .presets .cap { width: 48px; }
+  .ficha { padding: 16px 16px 8px; }
+  .it.top h3 { font-size: 22px; }
+  .sum { gap: 10px 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dial .needle, .selector .bar, .rotary .turn, .cap { transition: none; }
+  .led[data-level="pulse"] { animation: none; }
+}
 </style>
 </head>
 <body>
-<main id="app"></main>
+<h1 class="sr">superapp SA-5000</h1>
+<main id="app" data-entrada="hoy" aria-busy="true"></main>
+<p id="aviso" class="sr" aria-live="polite"></p>
 <script>
 "use strict";
 
@@ -91,9 +313,11 @@ const L = (() => {
     if (list.length < 2) return list.join("");
     return `${list.slice(0, -1).join(", ")} y ${list[list.length - 1]}`;
   }
+  // Outlets that tell a story. "rbb24 Politik" is a section of "rbb24", not a second outlet.
+  const sameOutlet = (a, b) => a === b || a.startsWith(`${b} `) || b.startsWith(`${a} `);
   function outlets(item) {
     const seen = [];
-    for (const name of [item.source, ...(item.also || [])]) if (name && !seen.includes(name)) seen.push(name);
+    for (const name of [item.source, ...(item.also || [])]) if (name && !seen.some((s) => sameOutlet(s, name))) seen.push(name);
     return seen;
   }
   function sourcesLine(item, now) {
@@ -109,8 +333,8 @@ const L = (() => {
     trabajo: ["adtech", "gaming-pro", "sdks"],
     ocio: ["deporte", "juegos"],
   };
-  const ZONE_LABELS = [["todo", "TODO"], ["alemania", "ALEMANIA"], ["espana", "ESPAÑA"], ["trabajo", "TRABAJO"], ["ocio", "OCIO"]];
-  const ENTRADAS = [["hoy", "HOY"], ["leer", "LEER"], ["radio", "RADIO"], ["radar", "RADAR"], ["agenda", "AGENDA"]];
+  const ZONE_LABELS = [["todo", "Todo"], ["alemania", "Alemania"], ["espana", "España"], ["trabajo", "Trabajo"], ["ocio", "Ocio"]];
+  const ENTRADAS = [["hoy", "Hoy"], ["leer", "Leer"], ["radio", "Radio"], ["radar", "Radar"], ["agenda", "Agenda"]];
 
   function itemsOf(docs, ref) {
     if (ref.startsWith("hoy:")) {
@@ -121,7 +345,8 @@ const L = (() => {
     if (!doc) return [];
     return [...(doc.highlights || []), ...(doc.items || [])].map((it) => ({ ...it, tab: ref }));
   }
-  function headlines(docs, zone, now, limit) {
+  // perTab: at most that many from one tab first (spread), then fill up with the rest.
+  function headlines(docs, zone, now, limit, perTab = Infinity) {
     const byKey = new Map();
     for (const ref of ZONES[zone] || []) {
       for (const it of itemsOf(docs || {}, ref)) {
@@ -129,7 +354,7 @@ const L = (() => {
         const key = it.url || it.title;
         const known = byKey.get(key);
         if (!known) { byKey.set(key, { ...it, also: outlets(it).slice(1) }); continue; }
-        for (const name of outlets(it)) if (name !== known.source && !known.also.includes(name)) known.also.push(name);
+        known.also = outlets({ source: known.source, also: [...known.also, ...outlets(it)] }).slice(1);
       }
     }
     const all = [...byKey.values()];
@@ -138,7 +363,16 @@ const L = (() => {
     const pool = recent.length ? recent : all;
     const time = (it) => { const d = toDate(it.published); return d ? d.getTime() : 0; };
     pool.sort((a, b) => (b.also.length - a.also.length) || (time(b) - time(a)));
-    return pool.slice(0, limit).map((it) => ({ title: it.title, url: it.url, source: it.source, also: it.also,
+    const picked = [], perTabCount = {};
+    for (const it of pool) {
+      if (picked.length >= limit) break;
+      if ((perTabCount[it.tab] || 0) >= perTab) continue;
+      perTabCount[it.tab] = (perTabCount[it.tab] || 0) + 1;
+      picked.push(it);
+    }
+    for (const it of pool) if (picked.length < limit && !picked.includes(it)) picked.push(it);
+    picked.sort((a, b) => (b.also.length - a.also.length) || (time(b) - time(a)));
+    return picked.map((it) => ({ title: it.title, url: it.url, source: it.source, also: it.also,
       published: it.published, tab: it.tab }));
   }
 
@@ -159,11 +393,10 @@ const L = (() => {
     if (!Array.isArray(list)) return { title: "Autobahn", sub: "Sin datos", led: "off" };
     const warned = list.filter((r) => (r.warnings || []).length).map((r) => r.road);
     const works = list.filter((r) => (r.closures_total || (r.closures || []).length) > 0).map((r) => r.road);
-    return {
-      title: warned.length ? `Autobahn: incidencias en ${listJoin(warned)}` : "Autobahn despejada",
-      sub: works.length ? `Obras en ${listJoin(works)}` : "Sin obras con cortes",
-      led: warned.length ? "amber" : "green",
-    };
+    const where = warned.length ? `En ${listJoin(warned)}` : "";
+    const workText = works.length ? `obras en ${listJoin(works)}` : "sin obras con cortes";
+    const sub = where ? `${where}, ${workText}` : workText[0].toUpperCase() + workText.slice(1);
+    return { title: warned.length ? "Autobahn con incidencias" : "Autobahn despejada", sub, led: warned.length ? "amber" : "green" };
   }
   function alerts(hoy) {
     const list = hoy && hoy.weather && hoy.weather.alerts;
@@ -203,7 +436,7 @@ const L = (() => {
     return {
       meters,
       other: others.length
-        ? { title: others.map((r) => `${SHORT[r.name] || r.name} ${pct(r.change_pct)}`).join(", "),
+        ? { title: others.map((r) => `${SHORT[r.name] || r.name}${NBSP}${pct(r.change_pct)}`).join(", "),
             sub: latest ? `Bolsa del ${dayMonth(latest)}` : "Bolsa" }
         : { title: "Bolsa", sub: "Sin datos" },
     };
@@ -238,6 +471,681 @@ async function getJSON(path, fresh) {
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   return res.json();
 }
+
+(() => {
+  const PREFIX = "sa5000:";
+  const store = {
+    get(key) { try { const v = localStorage.getItem(PREFIX + key); return v ? JSON.parse(v) : null; } catch { return null; } },
+    set(key, value) { try { localStorage.setItem(PREFIX + key, JSON.stringify(value)); } catch { /* private mode or full */ } },
+  };
+
+  // DOM building only through textContent and attributes: feed text never becomes markup.
+  function el(tag, props = {}, ...children) {
+    const node = document.createElement(tag);
+    for (const [key, value] of Object.entries(props)) {
+      if (value === null || value === undefined || value === false) continue;
+      if (key === "class") node.className = value;
+      else if (key === "text") node.textContent = value;
+      else if (key.startsWith("on")) node.addEventListener(key.slice(2), value);
+      else node.setAttribute(key, value === true ? "" : String(value));
+    }
+    for (const child of children.flat()) {
+      if (child === null || child === undefined || child === false) continue;
+      node.append(child instanceof Node ? child : document.createTextNode(String(child)));
+    }
+    return node;
+  }
+  const SVGNS = "http://www.w3.org/2000/svg";
+  function svgEl(tag, attrs = {}, ...children) {
+    const node = document.createElementNS(SVGNS, tag);
+    for (const [key, value] of Object.entries(attrs)) node.setAttribute(key, String(value));
+    for (const child of children.flat()) if (child !== null && child !== undefined) node.append(child instanceof Node ? child : document.createTextNode(String(child)));
+    return node;
+  }
+  const safeHref = (url) => (typeof url === "string" && /^https?:\/\//i.test(url) ? url : null);
+  const LOGO_DATA = /^data:image\/(png|jpeg|webp|gif);base64,[A-Za-z0-9+/=]+$/;
+  const safeLogo = (value) => (typeof value === "string" && LOGO_DATA.test(value) ? value : null);
+  const cap1 = (text) => (text ? text[0].toUpperCase() + text.slice(1) : "");
+
+  const app = document.getElementById("app");
+  const aviso = document.getElementById("aviso");
+  const announce = (text) => { aviso.textContent = ""; setTimeout(() => { aviso.textContent = text; }, 30); };
+
+  // If tabs.json cannot be read, the public data tabs are still known.
+  const FALLBACK_TABS = [["hoy", "Hoy", "data"], ["radio", "Radio", "data", "weekly"], ["politica-es", "Política ES", "news"],
+    ["politica-de", "Política DE", "news"], ["juegos", "Juegos", "news"], ["deporte", "Deporte", "news"], ["madrid", "Madrid", "news"],
+    ["espana", "España", "news"], ["adtech", "AdTech", "news"], ["gaming-pro", "Gaming pro", "news"], ["sdks", "SDKs", "news"]]
+    .map(([id, name, kind, refresh]) => ({ id, name, kind, refresh, visibility: "public" }));
+  const ENTRADA_IDS = L.ENTRADAS.map(([id]) => id);
+  const fromHash = () => { const h = location.hash.slice(1); return ENTRADA_IDS.includes(h) ? h : "hoy"; };
+
+  const state = { entrada: fromHash(), zona: "todo", pair: 0, tabs: FALLBACK_TABS, docs: {}, now: new Date(), loading: false };
+
+  // --- small parts ---
+  function setLed(name, level) {
+    for (const node of document.querySelectorAll(`.led[data-led="${name}"]`)) node.dataset.level = level;
+  }
+  function led(name, level = "off") {
+    return el("span", { class: "led", "data-led": name, "data-level": level, "aria-hidden": "true" });
+  }
+  function key({ name, label, ledName, capText, toggle = false, aria, onPress, capClass }) {
+    return el("button", { type: "button", class: "kc", "data-key": name, "aria-pressed": toggle ? "false" : null,
+      "aria-label": aria || null, onclick: onPress },
+      el("span", { class: "lb" }, ledName ? led(ledName) : null, label),
+      el("span", { class: capClass ? `cap ${capClass}` : "cap", "aria-hidden": "true", text: capText || "" }));
+  }
+  function unit(cls, label, ...children) {
+    return el("section", { class: `unit ${cls}`, "aria-label": label },
+      el("div", { class: "cheek", "aria-hidden": "true" }), el("div", { class: "front" }, ...children),
+      el("div", { class: "cheek", "aria-hidden": "true" }));
+  }
+
+  // Bar knob: a radio group of five labels on an arc; the bar steps to the next one; arrows turn it.
+  const ARC = [-70, -35, 0, 35, 70];
+  const onArc = (deg, r) => { const t = deg * Math.PI / 180; return [105 + r * Math.sin(t), 100 - r * Math.cos(t)]; };
+  const pctX = (x) => `${(x / 210 * 100).toFixed(2)}%`;
+  const pctY = (y) => `${(y / 158 * 100).toFixed(2)}%`;
+  function selector({ name, label, options, value, onChange }) {
+    const group = el("div", { role: "radiogroup", "aria-label": label });
+    const dots = [];
+    const opts = options.map(([val, text], i) => {
+      const side = i === 0 ? "w" : i === options.length - 1 ? "e" : "";
+      const [lx, ly] = onArc(ARC[i], side ? 66 : 80);
+      const [dx, dy] = onArc(ARC[i], 61);
+      dots.push(el("span", { class: "dot", "aria-hidden": "true", style: `left:${pctX(dx)};top:${pctY(dy)}` }));
+      return el("button", { type: "button", class: side ? `opt ${side}` : "opt", role: "radio", "data-value": val, "aria-checked": "false",
+        tabindex: "-1", style: `left:${pctX(lx)};top:${pctY(ly)}`, text, onclick: () => choose(val, true) });
+    });
+    group.append(...opts);
+    const bar = el("button", { type: "button", class: "bar", "aria-label": `${label}: siguiente posición`,
+      onclick: () => { const i = options.findIndex(([v]) => v === current); choose(options[(i + 1) % options.length][0], false); } });
+    const box = el("div", { class: "selector", "data-knob": name }, ...dots, el("span", { class: "base", "aria-hidden": "true" }),
+      bar, group, el("p", { class: "lb name", "aria-hidden": "true", text: label }));
+    let current = null;
+    function paint(val) {
+      current = val;
+      options.forEach(([v], i) => {
+        const on = v === val;
+        opts[i].setAttribute("aria-checked", on ? "true" : "false");
+        opts[i].tabIndex = on ? 0 : -1;
+        dots[i].classList.toggle("on", on);
+        if (on) bar.style.transform = `rotate(${ARC[i]}deg)`;
+      });
+    }
+    function choose(val, focus) {
+      if (val === current) return;
+      paint(val);
+      if (focus) opts[options.findIndex(([v]) => v === val)].focus();
+      onChange(val);
+    }
+    group.addEventListener("keydown", (e) => {
+      const i = options.findIndex(([v]) => v === current);
+      const moves = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 };
+      let next = null;
+      if (e.key in moves) next = (i + moves[e.key] + options.length) % options.length;
+      else if (e.key === "Home") next = 0;
+      else if (e.key === "End") next = options.length - 1;
+      if (next === null) return;
+      e.preventDefault();
+      choose(options[next][0], true);
+    });
+    paint(value);
+    return { node: box, set: (val) => paint(val), get: () => current };
+  }
+
+  // Rotary knob: a slider you turn with arrows, the wheel or a vertical drag; a tap can do something else.
+  function rotary({ name, label, min, max, step, value, text, onChange, onTap, cls = "" }) {
+    const turn = el("span", { class: "turn", "aria-hidden": "true" });
+    const node = el("div", { class: `rotary ${cls}`.trim(), role: "slider", tabindex: "0", "data-knob": name, "aria-label": label,
+      "aria-valuemin": String(min), "aria-valuemax": String(max) }, turn);
+    let v = value, top = max;
+    const clamp = (n) => Math.round(Math.min(top, Math.max(min, Math.round(n / step) * step)) * 100) / 100;
+    function paint() {
+      const f = top > min ? (v - min) / (top - min) : 0;
+      turn.style.setProperty("--a", `${-135 + f * 270}deg`);
+      node.setAttribute("aria-valuenow", String(v));
+      node.setAttribute("aria-valuemax", String(top));
+      node.setAttribute("aria-valuetext", text(v));
+    }
+    function set(n, fire) {
+      const c = clamp(n);
+      if (c === v) return;
+      v = c;
+      paint();
+      if (fire) onChange(v);
+    }
+    node.addEventListener("keydown", (e) => {
+      const keys = { ArrowUp: step, ArrowRight: step, ArrowDown: -step, ArrowLeft: -step, PageUp: step * 5, PageDown: -step * 5 };
+      if (e.key in keys) { e.preventDefault(); set(v + keys[e.key], true); }
+      else if (e.key === "Home") { e.preventDefault(); set(min, true); }
+      else if (e.key === "End") { e.preventDefault(); set(top, true); }
+      else if ((e.key === "Enter" || e.key === " ") && onTap) { e.preventDefault(); onTap(); }
+    });
+    node.addEventListener("wheel", (e) => { e.preventDefault(); set(v + (e.deltaY < 0 ? step : -step), true); }, { passive: false });
+    let drag = null;
+    node.addEventListener("pointerdown", (e) => {
+      drag = { y: e.clientY, v, moved: false };
+      try { node.setPointerCapture(e.pointerId); } catch { /* old browser */ }
+    });
+    node.addEventListener("pointermove", (e) => {
+      if (!drag) return;
+      const dy = drag.y - e.clientY;
+      if (Math.abs(dy) > 4) drag.moved = true;
+      if (drag.moved) set(drag.v + dy / 160 * (top - min), true);
+    });
+    const end = () => { if (drag && !drag.moved && onTap) onTap(); drag = null; };
+    node.addEventListener("pointerup", end);
+    node.addEventListener("pointercancel", () => { drag = null; });
+    paint();
+    return {
+      node,
+      set: (n) => set(n, false),
+      get: () => v,
+      setMax: (n) => { top = Math.max(min, n); v = clamp(v); paint(); },
+    };
+  }
+
+  // Meter: the scale runs from −2 % to +2 % on ±45°, with the red zone from −2 % to −1 %.
+  let dialCount = 0;
+  function dial() {
+    const gid = `eje-${++dialCount}`;
+    const at = (deg, r) => { const t = deg * Math.PI / 180; return [150 + r * Math.sin(t), 175 - r * Math.cos(t)]; };
+    const f = (n) => n.toFixed(1);
+    const [ax, ay] = at(-45, 140), [bx, by] = at(45, 140), [rx, ry] = at(-22.5, 140);
+    const ticks = [];
+    for (let v = -2; v <= 2.001; v += 0.5) {
+      const deg = v * 22.5, major = Math.abs(v - Math.round(v)) < 0.01;
+      const [x1, y1] = at(deg, 140), [x2, y2] = at(deg, major ? 126 : 131);
+      ticks.push(svgEl("line", { x1: f(x1), y1: f(y1), x2: f(x2), y2: f(y2) }));
+    }
+    const labels = [[-2, "−2"], [-1, "−1"], [0, "0"], [1, "+1"], [2, "+2"]].map(([v, t]) => {
+      const [x, y] = at(v * 22.5, 157);
+      return svgEl("text", { x: f(x), y: f(y + 4) }, t);
+    });
+    const needle = svgEl("line", { class: "needle", x1: 150, y1: 175, x2: 150, y2: 40, stroke: "var(--aguja)", "stroke-width": 2 });
+    const svg = svgEl("svg", { viewBox: "0 0 300 170", preserveAspectRatio: "xMidYMid meet", "aria-hidden": "true" },
+      svgEl("path", { d: `M${f(ax)} ${f(ay)} A140 140 0 0 1 ${f(bx)} ${f(by)}`, fill: "none", stroke: "var(--tinta)", "stroke-width": 1.4 }),
+      svgEl("path", { d: `M${f(ax)} ${f(ay)} A140 140 0 0 1 ${f(rx)} ${f(ry)}`, fill: "none", stroke: "var(--rojo)", "stroke-width": 5 }),
+      svgEl("g", { stroke: "var(--tinta)", "stroke-width": 1.4 }, ticks),
+      svgEl("g", { "font-family": "Archivo, sans-serif", "font-size": 11, fill: "var(--tinta)", "text-anchor": "middle" }, labels),
+      svgEl("defs", {}, svgEl("radialGradient", { id: gid, cx: "40%", cy: "30%", r: "70%" },
+        svgEl("stop", { offset: "0%", "stop-color": "#5A5853" }), svgEl("stop", { offset: "60%", "stop-color": "#1E1D1A" }))),
+      needle, svgEl("circle", { cx: 150, cy: 175, r: 18, fill: `url(#${gid})` }));
+    const who = el("p", { class: "lb who", "aria-hidden": "true" });
+    const val = el("p", { class: "val", "aria-hidden": "true" });
+    const node = el("div", { class: "dial", "data-meter": "", role: "img" }, svg, who, val);
+    return {
+      node,
+      update({ name, pct }) {
+        const reading = typeof pct === "number" ? L.pct(pct) : "sin dato";
+        node.dataset.name = name;
+        node.setAttribute("aria-label", `${name}: ${reading}`);
+        who.textContent = name;
+        val.textContent = typeof pct === "number" ? L.pct(pct) : "—";
+        needle.style.transform = `rotate(${L.needleAngle(typeof pct === "number" ? pct : NaN)}deg)`;
+      },
+    };
+  }
+
+  // --- the radio, as in the current app: a fresh <audio> per station, hls.js only where the browser needs it ---
+  const LOAD_TIMEOUT_MS = 15000;       // no sound after this: the station is not available right now
+  const RECONNECT_AFTER_MS = 30000;    // after a longer pause, start again at the live point
+  const STALL_MS = 15000;              // stuck loading this long after a hiccup: reconnect
+  const MAX_RETRIES = 3;               // reconnections after a station that was playing drops
+  const RETRY_RESET_MS = 60000;        // playing this long again counts as a fresh start
+  const COUNTRY = { ES: "España", DE: "Alemania" };
+  const savedVolume = store.get("volumen");
+  const radio = { list: [], station: null, state: "idle", seq: 0, audio: null, hls: null, active: false,
+    volume: typeof savedVolume === "number" ? Math.min(1, Math.max(0, savedVolume)) : 0.8,
+    timer: 0, stallTimer: 0, retryTimer: 0, tuneTimer: 0, retries: 0, wasLive: false, liveSince: 0, pausedAt: 0 };
+  let hlsLoading = null;
+  const playable = (st) => Boolean(st && st.status === "ok" && st.https && safeHref(st.url));
+  const stationIndex = () => (radio.station ? radio.list.findIndex((s) => s.id === radio.station.id) : -1);
+
+  function radioLoaded(doc) {
+    const list = doc && Array.isArray(doc.stations) ? doc.stations.filter(playable) : [];
+    radio.list = list;
+    if (radio.station && !list.some((s) => s.id === radio.station.id) && !radio.active) radio.station = null;
+    if (!radio.station) {
+      const last = store.get("radio:last");
+      radio.station = list.find((s) => s.id === last) || list.find((s) => s.id === L.PRESETS[0]) || list[0] || null;
+      if (radio.state === "idle" && radio.station) radio.state = "ready";
+    }
+    sintonia.setMax(Math.max(1, list.length));
+    sintonia.set(stationIndex() + 1);
+  }
+
+  function paintTuner() {
+    const st = radio.station;
+    const s = radio.state;
+    show.st.textContent = st ? st.name : "Radio";
+    show.band.textContent = st ? st.country || "" : "";
+    const where = st && st.city ? `En directo desde ${st.city}` : "En directo";
+    show.line.textContent = !radio.list.length ? "Sin emisoras ahora mismo"
+      : { idle: "Elige una presintonía", ready: "Pulsa directo para escuchar", loading: "Sintonizando…", live: where,
+        paused: "En pausa", error: "No disponible, prueba otra" }[s] || "";
+    const playing = s === "live" || s === "loading";
+    directo.setAttribute("aria-pressed", playing ? "true" : "false");
+    setLed("directo", s === "live" ? "amber" : s === "loading" ? "pulse" : "off");
+    for (const id of L.PRESETS) {
+      const mine = st && st.id === id;
+      setLed(`p-${id}`, !mine ? "off" : s === "live" ? "amber" : s === "loading" ? "pulse" : "white");
+    }
+    const i = stationIndex();
+    if (i >= 0) sintonia.set(i + 1);
+  }
+
+  function setState(next) {
+    const before = radio.state;
+    radio.state = next;
+    paintTuner();
+    if ("mediaSession" in navigator) {
+      try { navigator.mediaSession.playbackState = next === "live" || next === "loading" ? "playing" : radio.active ? "paused" : "none"; } catch { /* old browser */ }
+    }
+    if (next !== before && radio.station && next === "live") announce(`En directo: ${radio.station.name}`);
+    else if (next !== before && radio.station && next === "error") announce(`${radio.station.name}: no disponible`);
+  }
+
+  function setMediaSession(st) {
+    if (!("mediaSession" in navigator) || typeof MediaMetadata !== "function") return;
+    try {
+      const logo = safeLogo(st.logo);
+      navigator.mediaSession.metadata = new MediaMetadata({ title: st.name,
+        artist: [st.city, COUNTRY[st.country] || st.country].filter(Boolean).join(", "), album: "superapp SA-5000",
+        artwork: logo ? [{ src: logo, sizes: "128x128", type: logo.slice(5, logo.indexOf(";")) }] : [] });
+    } catch { /* metadata is a nice-to-have */ }
+  }
+  function mediaHandlers() {
+    if (!("mediaSession" in navigator)) return;
+    const actions = { play: () => resumeRadio(), pause: () => pauseRadio(), stop: () => stopRadio(),
+      previoustrack: () => step(-1), nexttrack: () => step(1) };
+    for (const [action, handler] of Object.entries(actions)) {
+      try { navigator.mediaSession.setActionHandler(action, handler); } catch { /* action not supported here */ }
+    }
+  }
+
+  function loadHls() {
+    if (window.Hls) return Promise.resolve();
+    if (!hlsLoading) {
+      hlsLoading = new Promise((resolve, reject) => {
+        const script = el("script", { src: "../assets/vendor/hls.light.min.js", async: true });
+        script.addEventListener("load", () => resolve());
+        script.addEventListener("error", () => { hlsLoading = null; reject(new Error("hls.js")); });
+        document.head.append(script);
+      });
+    }
+    return hlsLoading;
+  }
+
+  function teardown() {
+    clearTimeout(radio.timer);
+    clearTimeout(radio.stallTimer);
+    clearTimeout(radio.retryTimer);
+    if (radio.hls) { try { radio.hls.destroy(); } catch { /* already gone */ } radio.hls = null; }
+    const audio = radio.audio;
+    radio.audio = null;
+    if (audio) {
+      audio.pause();
+      audio.removeAttribute("src");
+      try { audio.load(); } catch { /* stops the download */ }
+    }
+  }
+
+  // A fresh <audio> for every station: events from the one we just left can never touch the new one.
+  function newAudio(seq) {
+    const audio = new Audio();
+    audio.preload = "none";
+    audio.volume = radio.volume;
+    const mine = () => seq === radio.seq && audio === radio.audio;
+    audio.addEventListener("playing", () => {
+      if (!mine()) return;
+      clearTimeout(radio.timer);
+      clearTimeout(radio.stallTimer);
+      if (!radio.wasLive || radio.state !== "live") radio.liveSince = Date.now();
+      radio.wasLive = true;
+      setState("live");
+    });
+    const hiccup = () => {
+      if (!mine() || audio.paused) return;
+      setState("loading");
+      clearTimeout(radio.stallTimer);
+      radio.stallTimer = setTimeout(() => { if (mine() && radio.state === "loading") dropped(); }, STALL_MS);
+    };
+    audio.addEventListener("waiting", hiccup);
+    audio.addEventListener("stalled", hiccup);
+    audio.addEventListener("pause", () => {
+      if (mine() && (radio.state === "live" || radio.state === "loading")) { radio.pausedAt = Date.now(); setState("paused"); }
+    });
+    audio.addEventListener("error", () => { if (mine()) dropped(); });
+    audio.addEventListener("ended", () => { if (mine()) dropped(); });
+    return audio;
+  }
+
+  function failRadio() {
+    radio.seq += 1;
+    teardown();
+    setState("error");
+  }
+  // A station that was playing and drops is reconnected a few times before giving up; one that never started fails at once.
+  function dropped() {
+    const st = radio.station;
+    if (!st || !radio.wasLive) { failRadio(); return; }
+    if (Date.now() - radio.liveSince > RETRY_RESET_MS) radio.retries = 0;
+    if (radio.retries >= MAX_RETRIES) { failRadio(); return; }
+    radio.retries += 1;
+    const seq = ++radio.seq;
+    teardown();
+    setState("loading");
+    radio.retryTimer = setTimeout(() => { if (seq === radio.seq) playStation(st, { retry: true }); }, 1500 * radio.retries);
+  }
+  function startAudio(audio, seq) {
+    audio.play().catch((err) => {
+      if (err && err.name === "AbortError") return;  // a pause or a station change got there first
+      if (seq === radio.seq && audio === radio.audio) dropped();
+    });
+  }
+
+  function playStation(st, { retry = false } = {}) {
+    if (!st) return;
+    const seq = ++radio.seq;
+    teardown();
+    if (!retry) { radio.retries = 0; radio.wasLive = false; }
+    radio.station = st;
+    radio.active = true;
+    store.set("radio:last", st.id);
+    const url = safeHref(st.url);
+    if (!url || !url.startsWith("https://")) { setState("error"); return; }
+    setMediaSession(st);
+    setState("loading");
+    const audio = newAudio(seq);
+    radio.audio = audio;
+    radio.timer = setTimeout(() => { if (seq === radio.seq && radio.state === "loading") dropped(); }, LOAD_TIMEOUT_MS);
+    const fail = () => { if (seq === radio.seq) dropped(); };
+    if (st.type === "hls" && !audio.canPlayType("application/vnd.apple.mpegurl")) {
+      if (st.cors === false) { failRadio(); return; }  // its server does not let hls.js read it: only Safari/Android can
+      loadHls().then(() => {
+        if (seq !== radio.seq) return;
+        if (!window.Hls || !window.Hls.isSupported()) { failRadio(); return; }
+        const hls = new window.Hls({ enableWorker: false, enableID3MetadataCues: false, enableEmsgMetadataCues: false });
+        radio.hls = hls;
+        hls.on(window.Hls.Events.ERROR, (_event, data) => { if (data && data.fatal) fail(); });
+        hls.on(window.Hls.Events.MANIFEST_PARSED, () => { if (seq === radio.seq) startAudio(audio, seq); });
+        hls.loadSource(url);
+        hls.attachMedia(audio);
+      }, () => { if (seq === radio.seq) failRadio(); });
+      return;
+    }
+    audio.src = url;  // mp3, aac, ogg, or HLS where the browser plays it itself (Safari, Android)
+    startAudio(audio, seq);
+  }
+
+  function pauseRadio() {
+    if (radio.state === "loading") {  // not playing yet: cancel the connection instead of breaking it
+      radio.seq += 1;
+      teardown();
+      radio.pausedAt = 0;
+      setState("paused");
+      return;
+    }
+    if (radio.audio && radio.state === "live") radio.audio.pause();
+  }
+  function resumeRadio() {
+    const st = radio.station || radio.list[0];
+    if (!st) return;
+    const audio = radio.audio;
+    const seq = radio.seq;
+    if (radio.state === "paused" && audio && Date.now() - radio.pausedAt < RECONNECT_AFTER_MS) {
+      audio.play().catch((err) => {
+        if (err && err.name === "AbortError") return;
+        if (seq === radio.seq && audio === radio.audio) playStation(st);
+      });
+    } else {
+      playStation(st);
+    }
+  }
+  function togglePlay() {
+    if (radio.state === "live" || radio.state === "loading") pauseRadio(); else resumeRadio();
+  }
+  function stopRadio() {
+    radio.seq += 1;
+    teardown();
+    radio.active = false;
+    setState(radio.station ? "ready" : "idle");
+    if ("mediaSession" in navigator) { try { navigator.mediaSession.metadata = null; } catch { /* old browser */ } }
+  }
+  function step(direction) {
+    const list = radio.list;
+    if (!list.length) return;
+    const i = stationIndex();
+    tuneTo(((i < 0 ? 0 : i + direction) % list.length + list.length) % list.length);
+  }
+  // Turning SINTONÍA changes the station; it only plays if the radio was already on (a short wait while turning).
+  function tuneTo(index) {
+    const st = radio.list[index];
+    if (!st || (radio.station && radio.station.id === st.id)) return;
+    const wasOn = radio.state === "live" || radio.state === "loading";
+    clearTimeout(radio.tuneTimer);
+    if (!wasOn) {
+      radio.seq += 1;
+      teardown();
+      radio.station = st;
+      store.set("radio:last", st.id);
+      setState("ready");
+      return;
+    }
+    radio.station = st;
+    paintTuner();
+    radio.tuneTimer = setTimeout(() => playStation(st), 450);
+  }
+  function setVolume(value) {
+    radio.volume = Math.min(1, Math.max(0, Number.isFinite(value) ? value : 1));
+    if (radio.audio) radio.audio.volume = radio.volume;
+    store.set("volumen", radio.volume);
+  }
+  function tapStation(id) {
+    const st = radio.list.find((s) => s.id === id);
+    if (!st) { announce("Esa emisora no está disponible ahora"); return; }
+    if (radio.station && radio.station.id === id && (radio.state === "live" || radio.state === "loading")) return;
+    clearTimeout(radio.tuneTimer);
+    playStation(st);
+  }
+
+
+  // --- the units ---
+  const entrada = selector({ name: "entrada", label: "Entrada", options: L.ENTRADAS, value: state.entrada, onChange: go });
+  const titulares = selector({ name: "titulares", label: "Titulares", options: L.ZONE_LABELS, value: state.zona,
+    onChange: (zona) => {
+      state.zona = zona;
+      if (state.entrada !== "hoy" && state.entrada !== "leer") go("hoy");
+      paintSide();
+      announce(`Titulares: ${L.ZONE_LABELS.find(([z]) => z === zona)[1]}`);
+    } });
+  const ledRow = (name, label) => el("li", {}, led(name), el("span", { class: "lb", text: label }), el("span", { class: "sr", "data-sr": name }));
+  const volumen = rotary({ name: "volumen", label: "Volumen", min: 0, max: 1, step: 0.05, value: radio.volume,
+    text: (v) => `${Math.round(v * 100)} %`, onChange: (v) => setVolume(v) });
+  const noche = key({ name: "noche", label: "Noche", ledName: "noche", toggle: true, onPress: () => setFinish(document.documentElement.dataset.acabado !== "negro") });
+  const volumenWrap = el("div", { class: "knob vol" }, volumen.node, el("p", { class: "lb", "aria-hidden": "true", text: "Volumen" }));
+  const previo = unit("previo", "Previo",
+    entrada.node, titulares.node,
+    el("ul", { class: "leds", "aria-label": "Luces" }, ledRow("lluvia", "Lluvia"), ledRow("autobahn", "Autobahn"),
+      ledRow("dwd", "Avisos DWD"), ledRow("datos", "Datos de hoy")),
+    volumenWrap,
+    el("div", { class: "keys" },
+      key({ name: "estado", label: "Estado", ledName: "estado", onPress: openEstado }),
+      noche,
+      key({ name: "actualizar", label: "Actualizar", ledName: "actualizar", onPress: () => load(true) })),
+    el("p", { class: "brand" }, el("span", { class: "w", text: "superapp" }), el("span", { class: "lb", text: "SA-5000" })));
+
+  const dials = [dial(), dial()];
+  const stageCaption = el("p", { class: "lb" });
+  const medidor = key({ name: "medidor", label: "Medidor", capClass: "wide", onPress: () => {
+    state.pair = (state.pair + 1) % 2;
+    paintStage();
+    paintSide();
+    const m = L.markets(state.docs.hoy, state.pair);
+    announce(`Medidores: ${m.meters.map((x) => x.name).join(" y ")}`);
+  } });
+  const stage = unit("stage", "Etapa: bolsa", el("div", { class: "window" }, dials[0].node, dials[1].node),
+    el("div", { class: "row" }, stageCaption, medidor));
+
+  const show = { st: el("p", { class: "st", text: "Radio" }), band: el("p", { class: "lb" }), line: el("p", { class: "lb" }) };
+  const PRESET_LABELS = ["RNE", "SER", "DLF", "Eins"];
+  const presets = L.PRESETS.map((id, i) => key({ name: `p-${id}`, label: PRESET_LABELS[i], ledName: `p-${id}`,
+    aria: `Presintonía ${PRESET_LABELS[i]}`, onPress: () => tapStation(id) }));
+  const directo = key({ name: "directo", label: "Directo", ledName: "directo", toggle: true, capClass: "wide", onPress: () => togglePlay() });
+  const sintonia = rotary({ name: "sintonia", label: "Sintonía", min: 1, max: 1, step: 1, value: 1, cls: "line",
+    text: (v) => (radio.list[v - 1] ? radio.list[v - 1].name : "Sin emisoras"), onChange: (v) => tuneTo(v - 1),
+    onTap: () => tuneTo((stationIndex() + 1) % Math.max(1, radio.list.length)) });
+  const tuner = unit("tuner", "Sintonizador",
+    el("div", { class: "display", role: "status" }, el("div", { class: "top" }, show.st, show.band), show.line),
+    el("div", { class: "presets" }, ...presets, directo),
+    el("div", { class: "knob" }, el("p", { class: "lb", "aria-hidden": "true", text: "Sintonía" }), sintonia.node));
+
+  // On the folded Fold the volume joins the tuner: the radio controls stay together and the headlines come up.
+  const folded = matchMedia("(max-width: 599px)");
+  const placeVolume = () => {
+    if (folded.matches) tuner.querySelector(".front").append(volumenWrap);
+    else previo.querySelector(".keys").before(volumenWrap);
+  };
+  placeVolume();
+  try { folded.addEventListener("change", placeVolume); } catch { folded.addListener(placeVolume); }
+  const side = el("div", { class: "side" });
+  app.append(el("div", { class: "rack" }, previo, stage, tuner), side);
+
+  const dialog = el("dialog", { id: "estado", "aria-labelledby": "estado-t" });
+  dialog.addEventListener("click", (e) => { if (e.target === dialog) dialog.close(); });
+  document.body.append(dialog);
+
+  // --- painting ---
+  function paintLeds() {
+    const hoy = state.docs.hoy;
+    const w = L.weather(hoy), r = L.roads(hoy), a = L.alerts(hoy);
+    const today = !!hoy && L.isToday(hoy.generated, state.now);
+    const sr = { lluvia: w.led === "amber" ? "probable" : "poco probable", autobahn: r.led === "amber" ? "con incidencias" : r.led === "green" ? "despejada" : "sin datos",
+      dwd: a.led === "amber" ? a.text : "ninguno", datos: today ? "al día" : "no son de hoy" };
+    setLed("lluvia", w.led);
+    setLed("autobahn", r.led);
+    setLed("dwd", a.led);
+    setLed("datos", today ? "green" : "amber");
+    for (const [name, text] of Object.entries(sr)) for (const n of document.querySelectorAll(`[data-sr="${name}"]`)) n.textContent = `: ${text}`;
+    const st = L.status(state.tabs, state.docs, state.now);
+    setLed("estado", st.allFresh ? "white" : "amber");
+  }
+  function paintStage() {
+    const m = L.markets(state.docs.hoy, state.pair);
+    m.meters.forEach((meter, i) => dials[i].update(meter));
+    const dates = m.meters.map((x) => x.date).filter(Boolean).sort();
+    const latest = dates.length ? L.dayMonth(dates[dates.length - 1]) : "";
+    stageCaption.textContent = latest ? `Último dato del ${latest}. Escala de −2 % a +2 %` : "Bolsa sin datos";
+    medidor.querySelector(".cap").textContent = state.pair === 0 ? "DAX y S&P" : "IBEX y Stoxx";
+  }
+  function story(h, top) {
+    const href = safeHref(h.url);
+    const title = href ? el("a", { href, target: "_blank", rel: "noopener", text: h.title }) : h.title;
+    return el("article", { class: top ? "it top" : "it", "data-tab": h.tab },
+      el("h3", {}, title), el("p", { class: "meta", text: L.sourcesLine(h, state.now) }));
+  }
+  function fichaHoy() {
+    const hoy = state.docs.hoy;
+    const cells = [L.weather(hoy), L.roads(hoy), L.markets(hoy, state.pair).other, L.holiday(hoy)];
+    const zona = state.zona;
+    const main = L.headlines(state.docs, zona, state.now, zona === "todo" ? 6 : 8);
+    const work = zona === "todo" ? L.headlines(state.docs, "trabajo", state.now, 2) : [];
+    const zoneName = L.ZONE_LABELS.find(([z]) => z === zona)[1];
+    return el("section", { class: "ficha", "aria-labelledby": "ficha-t" },
+      el("div", { class: "head" }, el("h2", { class: "lb", id: "ficha-t", text: "Programa de hoy" }),
+        el("p", { class: "date", text: L.longDate(state.now) })),
+      el("div", { class: "sum" }, cells.map((c) => el("div", {}, el("p", { class: "t", text: c.title }), el("p", { class: "s", text: c.sub || "" })))),
+      zona === "todo" ? null : el("p", { class: "lb zone", text: `Titulares: ${zoneName}` }),
+      main.length ? el("div", { class: "list" }, main.map((h, i) => story(h, i === 0)))
+        : el("p", { class: "empty", text: "No hay titulares de esta zona ahora mismo." }),
+      work.length ? el("h3", { class: "lb sub", text: "Trabajo" }) : null,
+      work.length ? el("div", { class: "list" }, work.map((h) => story(h, false))) : null);
+  }
+  function fichaSoon(name) {
+    return el("section", { class: "ficha soon" }, el("h2", { class: "lb", text: name }),
+      el("p", { text: "Llega en la siguiente fase del SA-5000." }));
+  }
+  function paintSide() {
+    const views = { hoy: fichaHoy, leer: () => fichaSoon("Leer"), radio: () => fichaSoon("Radio"),
+      radar: () => fichaSoon("Radar"), agenda: () => fichaSoon("Agenda") };
+    side.replaceChildren((views[state.entrada] || fichaHoy)());
+  }
+  function paintAll() {
+    paintLeds();
+    paintStage();
+    paintSide();
+    paintTuner();
+  }
+
+  function go(value) {
+    if (!ENTRADA_IDS.includes(value)) value = "hoy";
+    state.entrada = value;
+    app.dataset.entrada = value;
+    entrada.set(value);
+    stage.hidden = !(value === "hoy" || value === "radar");
+    try { history.replaceState(null, "", value === "hoy" ? location.pathname : `#${value}`); } catch { /* file:// */ }
+    paintSide();
+    announce(`Entrada: ${L.ENTRADAS.find(([v]) => v === value)[1]}`);
+  }
+
+  function setFinish(black) {
+    const finish = black ? "negro" : "plata";
+    document.documentElement.dataset.acabado = finish;
+    noche.setAttribute("aria-pressed", black ? "true" : "false");
+    setLed("noche", black ? "white" : "off");
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute("content", black ? "#161618" : "#E5E4E0");
+    store.set("acabado", finish);
+  }
+
+  function openEstado() {
+    const st = L.status(state.tabs, state.docs, state.now);
+    const rows = st.rows.map((r) => {
+      const when = !r.generated ? "Sin datos"
+        : L.isToday(r.generated, state.now) ? `Hoy a las ${L.when(r.generated, state.now)}` : cap1(L.when(r.generated, state.now));
+      return el("li", { "data-row": r.id, "data-fresh": String(r.fresh && r.ok) },
+        el("span", { class: "led", "data-level": r.fresh && r.ok ? "green" : "amber", "aria-hidden": "true" }),
+        el("span", { text: r.title }),
+        el("span", { class: "when", text: r.ok || !r.generated ? when : `${when}, con errores` }));
+    });
+    dialog.replaceChildren(
+      el("h2", { class: "lb", id: "estado-t", text: "Estado de los datos" }),
+      el("ul", { class: "rows" }, rows),
+      el("p", { class: "close" }, el("button", { type: "button", class: "kc", onclick: () => dialog.close() },
+        el("span", { class: "lb", text: "Cerrar" }), el("span", { class: "cap", "aria-hidden": "true" }))));
+    if (!dialog.open) dialog.showModal();
+  }
+
+  async function load(fresh) {
+    if (state.loading) return;
+    state.loading = true;
+    setLed("actualizar", "pulse");
+    try {
+      const reg = await getJSON("../tabs.json", fresh);
+      if (reg && Array.isArray(reg.tabs)) state.tabs = reg.tabs;
+    } catch { /* keep the list we know */ }
+    const ids = state.tabs.filter((t) => t.visibility === "public" && (t.kind === "news" || t.kind === "data")).map((t) => t.id);
+    const got = await Promise.allSettled(ids.map((id) => getJSON(`../data/${id}.json`, fresh)));
+    const docs = {};
+    got.forEach((r, i) => { if (r.status === "fulfilled" && r.value && typeof r.value === "object") docs[ids[i]] = r.value; });
+    state.docs = docs;
+    state.now = new Date();
+    radioLoaded(docs.radio);
+    paintAll();
+    setLed("actualizar", "off");
+    state.loading = false;
+    app.dataset.ready = "true";
+    app.removeAttribute("aria-busy");
+    if (fresh) announce("Datos actualizados");
+  }
+
+  setFinish(store.get("acabado") === "negro");
+  go(state.entrada);
+  window.addEventListener("hashchange", () => go(fromHash()));
+  mediaHandlers();
+  load(false);
+})();
 </script>
 </body>
 </html>

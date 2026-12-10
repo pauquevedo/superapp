@@ -76,7 +76,24 @@ def test_sources_line_joins_outlets():
         "El Mundo, La Vanguardia y Europa Press, ayer a las 14:50", "rbb24, 09:27"]
 
 
+def test_a_section_of_the_same_outlet_is_not_a_second_outlet():
+    a = item("A", "rbb24", "2026-12-10T13:14:00Z", also=["rbb24 Politik"])
+    assert run(f"L.sourcesLine(a, {NOW})", a=a) == "rbb24, 14:14"
+
+
 # --- headlines for the sheet and the TITULARES knob ---
+
+def test_headlines_spread_across_tabs():
+    docs = {"adtech": {"highlights": [], "items": [item(f"A{i}", "AdExchanger", f"2026-12-10T1{i}:00:00Z") for i in range(3)]},
+            "gaming-pro": {"highlights": [], "items": [item("G", "Game Developer", "2026-12-10T08:00:00Z")]}}
+    got = run(f'L.headlines(docs, "trabajo", {NOW}, 2, 1).map(h => h.tab)', docs=docs)
+    assert sorted(got) == ["adtech", "gaming-pro"]
+
+
+def test_headlines_fill_up_when_one_tab_is_all_there_is():
+    docs = {"adtech": {"highlights": [], "items": [item(f"A{i}", "AdExchanger", f"2026-12-10T1{i}:00:00Z") for i in range(3)]}}
+    assert run(f'L.headlines(docs, "trabajo", {NOW}, 2, 1).length', docs=docs) == 2
+
 
 def test_headlines_rank_by_outlets_then_time():
     docs = {"espana": {"highlights": [item("A", "ABC", "2026-12-10T12:00:00Z")],
@@ -133,7 +150,7 @@ def test_weather_line_and_rain_light():
 
 
 def test_roads_amber_with_warnings_green_without():
-    assert run("L.roads(hoy)", hoy=HOY) == {"title": "Autobahn: incidencias en A100", "sub": "Obras en A100 y A111",
+    assert run("L.roads(hoy)", hoy=HOY) == {"title": "Autobahn con incidencias", "sub": "En A100, obras en A100 y A111",
                                            "led": "amber"}
     calm = json.loads(json.dumps(HOY))
     for r in calm["roads"]["list"]:
@@ -161,7 +178,8 @@ def test_markets_pairs():
     assert [m["name"] for m in got[0]["meters"]] == ["DAX", "S&P 500"]
     assert [m["name"] for m in got[1]["meters"]] == ["IBEX 35", "EURO STOXX 50"]
     assert got[0]["meters"][0]["pct"] == -0.79
-    assert got[0]["other"] == {"title": f"IBEX {MINUS}0,47{NBSP}%, Stoxx {MINUS}0,68{NBSP}%", "sub": "Bolsa del 10 de diciembre"}
+    assert got[0]["other"] == {"title": f"IBEX{NBSP}{MINUS}0,47{NBSP}%, Stoxx{NBSP}{MINUS}0,68{NBSP}%",
+                               "sub": "Bolsa del 10 de diciembre"}
 
 
 # --- the ESTADO key ---
