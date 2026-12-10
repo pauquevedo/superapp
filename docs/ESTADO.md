@@ -1,6 +1,15 @@
 # Estado de la Superapp
 
-Actualizado el 10 de diciembre de 2026 a las 18:10: la app es la de antes del Hi-Fi (Calma Nórdica) y el SA-5000 queda retirado.
+Actualizado el 10 de diciembre de 2026 a las 21:15: F3 (Cerca de mí pública; Calendario descartado) en la rama `f3-calendario-cerca`.
+
+## Hecho: F3, Cerca de mí (rama `f3-calendario-cerca`)
+
+| Pieza | Qué |
+|---|---|
+| Cerca de mí | Pasa a **pública** (decidido el 10 dic: solo lleva cultura de Berlín y Potsdam). Pestaña de noticias normal con 6 fuentes (`modules/cerca/sources.yaml`): Mit Vergnügen, rbb24 Kultur, Morgenpost Kultur, Tagesspiegel Kultur, Slow Travel Berlin y MAZ Potsdam filtrada (fuera el parte policial). Mira hasta 4 días atrás |
+| Calendario | **Descartado** por Pau el 10 dic («no quiero Google Calendar, quítalo entero»): se quita la pestaña. No se creó nada en Google Cloud. La sección Personal queda solo con Cerca de mí |
+
+Pruebas: `pytest` en verde y capturas de Cerca de mí en Chrome.
 
 ## Hecho: SA-5000 retirado (10 dic, 18:10)
 
@@ -157,7 +166,6 @@ Cómo elige los destacados sin IA: peso de la fuente × antigüedad (cada 12 h v
 | Mejoras AdTech | Más peso a Smadex, competidores (Moloco, AppLovin, Unity, Liftoff, Mintegral) y CTV | Pendiente de que Pau la use unos días |
 | SDKs | Versiones publicadas de los SDKs de anuncios (releases de GitHub) | Por verificar desde Actions |
 | F2 | Resumen diario de 3 líneas por pestaña con un modelo barato, etiquetado como IA | Antes: coste estimado y tu sí |
-| F3 | Calendario (login de Google en el navegador, sin publicar nada) y Cerca de mí | Necesita crear un ID de cliente OAuth en Google Cloud |
 | F4 | Pulido para el Fold (Hoy ya está hecha) | Incluye un service worker para abrir la app sin ninguna conexión y poder añadirla a la pantalla de inicio. Hoy, si los datos no cargan, enseña lo último guardado y lo avisa |
 
 ## Decisiones tomadas (8 y 9 de diciembre)
@@ -170,7 +178,8 @@ Cómo elige los destacados sin IA: peso de la fuente × antigüedad (cada 12 h v
 | Juegos / Gaming pro | Juegos = ocio; Gaming pro = industria |
 | Deporte | Real Madrid y LaLiga, esports, tenis y MotoGP |
 | Cerca de mí | Berlín y Potsdam, ocio y cultura |
-| Calendario | Login de Google en el navegador; nada publicado |
+| Calendario | Descartado (10 dic) |
+| Cerca de mí | Pública (10 dic) |
 | Estilo | Calma Nórdica, siempre en claro con modo noche opcional (10 de diciembre). Antes: Editorial y luego Modular |
 | Tiempo en Hoy | Berlín (la web es pública) |
 | Autobahn en Hoy | A10, A100 y A111 |
@@ -178,13 +187,13 @@ Cómo elige los destacados sin IA: peso de la fuente × antigüedad (cada 12 h v
 
 ## Decisiones abiertas
 
-1. **Cerca de mí**: con Berlín y Potsdam ya no revela dónde vives. ¿Sigue privada o pasa a pública? Si pasa a pública, puede ser una pestaña de noticias normal en F1.
+1. ~~**Cerca de mí**~~ (resuelto el 10 dic: pública).
 2. **Índices de bolsa en Hoy** (DAX, IBEX, S&P 500): Stooq dejó de servirlos gratis (404 el 9 de diciembre). Opciones: una clave gratuita (Twelve Data o Alpha Vantage, en GitHub Secrets) o dejarlos solo en Finanzas.
 3. **Resultados de LaLiga**: football-data.org pide una clave gratuita. Deporte ya tiene noticias; la tabla y los partidos esperan a esa clave.
 5. **Hora del job**: 04:37 UTC (05:37 en Berlín en invierno, 06:37 en verano). ¿Quieres una segunda pasada por la tarde?
 6. ~~**Europa FM**~~ (resuelto: cambiada por Cadena Dial): su stream oficial está bloqueado fuera de España. Hay copias no oficiales en Radio Browser; no se usan. ¿La cambiamos por otra emisora (por ejemplo Cadena Dial o Melodía FM) o se queda por si suena desde Alemania?
 7. **Logos de RTVE**: RNE, Radio 3 y Radio Clásica usan el favicon de rtve.es, que se ve algo borroso. RTVE no publica un icono mejor; se podría poner uno a mano con `logo`.
-8. **Seguridad antes del Calendario (F3)**: para hls.js la página puede pedir datos a cualquier web https (`connect-src https:`). Hoy no guarda nada privado, así que es aceptable; antes de meter el login de Google conviene cerrarlo (por ejemplo, quitar hls.js si solo hace falta en Firefox).
+8. ~~**Seguridad antes del Calendario (F3)**~~ (ya no aplica: no hay Calendario): para hls.js la página puede pedir datos a cualquier web https (`connect-src https:`). Hoy no guarda nada privado, así que es aceptable; antes de meter el login de Google conviene cerrarlo (por ejemplo, quitar hls.js si solo hace falta en Firefox).
 9. **Gris terciario** (`--ink-3`, `#9A9AA3`, el del brief): sobre blanco da un contraste de 2,8:1, por debajo de lo recomendado para letra pequeña. Solo se usa en horas, fuentes de los titulares y pies de tarjeta (datos y enlaces van en `--ink-2`), y la línea de estado se oscurece si hay un aviso. Si en el Fold cuesta leerlo, se puede oscurecer un punto.
 
 ## A tener en cuenta (de la revisión QA del 9 de diciembre)

@@ -1,0 +1,31 @@
+# Pestaña Cerca de mí: ocio y cultura en Berlín y Potsdam (pública desde F3, 10 dic 2026).
+# Fuentes verificadas el 10 de diciembre de 2026 (ver docs/FUENTES.md).
+# Para añadir una fuente, copia un bloque de "sources" y cambia id, name, url y home.
+# weight: importancia de 0 a 1. filter: true = solo entran sus titulares con alguna palabra de filter_keywords.
+# Las guías de planes (Mit Vergnügen, Slow Travel Berlin) publican poco, así que se mira hasta 7 días atrás.
+
+id: cerca
+title: Cerca de mí
+description: Ocio, cultura y planes en Berlín y Potsdam
+
+max_items: 10
+highlights: 3
+max_per_source: 3
+max_age_hours: 96
+fallback_age_hours: 336
+half_life_hours: 36
+
+boost_keywords: [konzert, ausstellung, festival, museum, theater, kino, oper, weihnachtsmarkt, markt, tipps, wochenende,
+                 eröffnung, premiere, führung, highlights, events, restaurant, café, kultur, christmas market, exhibition]
+
+filter_keywords: [konzert, ausstellung, festival, museum, theater, kino, film, oper, musik, kunst, kultur, buch, lesung,
+                  weihnachtsmarkt, markt, schlösser, schloss, park, sanssouci, barberini, hans otto, nikolaisaal,
+                  freizeit, ausflug, eröffnung, premiere, restaurant, café, bühne, club, tanz, zoo, kinder, familie]
+
+sources:
+  - {id: mitvergnuegen, name: Mit Vergnügen, url: "https://mitvergnuegen.com/feed/", home: "https://mitvergnuegen.com/", weight: 1.0}
+  - {id: rbb24kultur, name: rbb24 Kultur, url: "https://www.rbb24.de/kultur/index.xml/feed=rss.xml", home: "https://www.rbb24.de/kultur/", weight: 1.0}
+  - {id: morgenpost, name: Berliner Morgenpost Kultur, url: "https://www.morgenpost.de/kultur/rss", home: "https://www.morgenpost.de/kultur/", weight: 0.9}
+  - {id: tagesspiegel, name: Tagesspiegel Kultur, url: "https://www.tagesspiegel.de/contentexport/feed/kultur", home: "https://www.tagesspiegel.de/kultur/", weight: 0.8}
+  - {id: slowtravel, name: Slow Travel Berlin, url: "https://www.slowtravelberlin.com/feed/", home: "https://www.slowtravelberlin.com/", weight: 0.8}
+  - {id: mazpotsdam, name: MAZ Potsdam, url: "https://www.maz-online.de/arc/outboundfeeds/rss/category/lokales/potsdam/", home: "https://www.maz-online.de/lokales/potsdam/", weight: 0.9, filter: true}
