@@ -1,7 +1,8 @@
 # Superapp: tests, datos diarios por pestaña y publicación en GitHub Pages. Ningún paso llama a una IA.
 #
-# - Cada día a las 04:37 UTC (05:37 en Berlín en invierno, 06:37 en verano) y con "Run workflow":
-#   tests -> un job por pestaña con datos -> commit de data/*.json -> publicar en Pages.
+# - Cada mañana (varios intentos, ver abajo) y con "Run workflow":
+#   tests -> refrescar el radar de Finanzas (cfo-app-html5) -> un job por pestaña con datos
+#   -> commit de data/*.json -> publicar en Pages.
 #   Las pestañas con "refresh": "weekly" en tabs.json (Radio) se generan los lunes, con "Run workflow"
 #   y cualquier día en que su última comprobación tenga más de 6 días.
 # - En cada pull request: tests y una prueba real de cada pestaña, sin guardar nada.
@@ -13,13 +14,14 @@ name: superapp
 on:
   schedule:
     # GitHub se salta o retrasa a veces una pasada programada (se saltó la primera, el 10 dic 2026), así que la
-    # mañana tiene cuatro intentos. Solo construye el primero que llega: los siguientes ven que los datos ya son
+    # mañana tiene varios intentos. Solo construye el primero que llega: los siguientes ven que los datos ya son
     # de hoy (hora de Berlín) y no hacen nada. Si una pestaña falló, el siguiente intento la repite.
-    # Horas en UTC: en Berlín 04:41, 05:37, 06:23 y 07:13 en invierno (una hora más en verano), y una última red
+    # Pau mira el móvil a las 06:30: los tres primeros intentos acaban antes (cada uno tarda unos 20 min).
+    # Horas en UTC: en Berlín 04:41, 05:17, 05:53 y 07:13 en invierno (una hora más en verano), y una última red
     # a las 16:17 por si se perdió toda la mañana.
     - cron: "41 3 * * *"
-    - cron: "37 4 * * *"
-    - cron: "23 5 * * *"
+    - cron: "17 4 * * *"
+    - cron: "53 4 * * *"
     - cron: "13 6 * * *"
     - cron: "17 15 * * *"
   workflow_dispatch:
@@ -73,10 +75,46 @@ jobs:
             echo "Pestañas a generar: $TABS" >> "$GITHUB_STEP_SUMMARY"
           fi
 
+  radar:
+    name: refrescar el radar
+    needs: tests
+    # Primero Finanzas: pide al radar (pauquevedo/cfo-app-html5) que lance su daily-refresh y espera a que acabe.
+    # Solo le pide que se ejecute: nunca escribe en ese repo. Si falla o no hay clave, la superapp sigue igual.
+    if: (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && needs.tests.outputs.tabs != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    continue-on-error: true
+    permissions: {}
+    steps:
+      - name: Lanzar daily-refresh del radar y esperar
+        env:
+          GH_TOKEN: ${{ secrets.RADAR_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::warning::Falta el secreto RADAR_TOKEN: el radar no se refresca desde aquí"
+            exit 0
+          fi
+          API=repos/pauquevedo/cfo-app-html5/actions/workflows/daily-refresh.yml
+          SINCE=$(date -u -d '-1 minute' +%Y-%m-%dT%H:%M:%SZ)
+          if ! gh api -X POST "$API/dispatches" -f ref=main; then
+            echo "::warning::No se ha podido lanzar el radar (¿clave caducada?)"
+            exit 0
+          fi
+          for i in $(seq 1 80); do
+            sleep 15
+            RUN=$(gh api "$API/runs?event=workflow_dispatch&created=%3E%3D$SINCE&per_page=1" --jq '.workflow_runs[0] | "\(.status) \(.conclusion)"' || true)
+            case "$RUN" in
+              "completed "*) echo "Radar: $RUN" >> "$GITHUB_STEP_SUMMARY"; exit 0 ;;
+            esac
+          done
+          echo "::warning::El radar sigue en marcha tras 20 min: la superapp sigue sin esperarle"
+          exit 0
+
   tab:
     name: pestaña ${{ matrix.tab }}
-    needs: tests
-    if: github.event_name != 'push' && needs.tests.outputs.tabs != '[]'
+    needs: [tests, radar]
+    # !cancelled(): el radar nunca frena a la superapp, aunque falle o se salte (en PR y en push no corre)
+    if: "!cancelled() && needs.tests.result == 'success' && github.event_name != 'push' && needs.tests.outputs.tabs != '[]'"
     runs-on: ubuntu-latest
     timeout-minutes: 10
     strategy:
