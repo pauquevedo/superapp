@@ -163,13 +163,15 @@ class Provider:
 def parse_json(text: str) -> dict:
     t = (text or "").strip()
     t = re.sub(r"^```(?:json)?\s*|\s*```$", "", t)
-    start = t.find("{")
-    if start < 0:
+    starts = [i for i in (t.find("{"), t.find("[")) if i >= 0]
+    if not starts:
         raise AIError("la respuesta no trae JSON")
     try:
-        data, _ = json.JSONDecoder().raw_decode(t[start:])  # the first object; anything after it is ignored
+        data, _ = json.JSONDecoder().raw_decode(t[min(starts):])  # the first value; anything after it is ignored
     except ValueError as exc:
         raise AIError(f"JSON roto: {exc}") from exc
+    if isinstance(data, list):  # a bare list instead of {"picks": [...]}: keep it under "_list"
+        return {"_list": data}
     if not isinstance(data, dict):
         raise AIError("el JSON no es un objeto")
     return data
@@ -227,7 +229,7 @@ def summary(doc: dict, writer: Provider, checker: Provider) -> dict | None:
         "que no estén). Para cada línea, di qué titulares la sostienen.\n"
         'Formato: {"lines": [{"text": "...", "ids": ["id1"]}, ...]}')
     lines = []
-    for ln in (draft.get("lines") or [])[:3]:
+    for ln in (draft.get("lines") or draft.get("_list") or [])[:3]:
         if isinstance(ln, dict) and clean(ln.get("text"), LINE_MAX):  # ids are a hint; the checker decides
             lines.append({"text": clean(ln["text"], LINE_MAX), "ids": valid_ids(ln["ids"], known)})
     if not lines:
@@ -241,7 +243,7 @@ def summary(doc: dict, writer: Provider, checker: Provider) -> dict | None:
         "mucho 160 caracteres); \"drop\" si no se sostiene.\n"
         'Formato: {"lines": [{"n": 1, "verdict": "ok|fixed|drop", "text": "línea final"}, ...]}')
     verdicts = {}
-    for v in review.get("lines") or []:
+    for v in review.get("lines") or review.get("_list") or []:
         try:
             verdicts[int(v.get("n"))] = v
         except (TypeError, ValueError, AttributeError):
@@ -286,7 +288,7 @@ def consensus(doc: dict, providers: list[Provider], audience: str) -> dict | Non
             continue
         asked.append(p.name)
         before = sum(p.name in e["by"] for e in picks.values())
-        for pk in (got.get("picks") or [])[:3]:
+        for pk in (got.get("picks") or got.get("_list") or ([got] if "id" in got else []))[:3]:
             iid = valid_ids([pk.get("id")] if isinstance(pk, dict) else [pk], set(by_id))
             if not iid:
                 continue
@@ -323,7 +325,7 @@ def versus(docs: list[dict], claude: Provider, gemini: Provider, question: str, 
     answers = {}
     for p in (claude, gemini):
         got = p.ask_json(f"Eres un analista de la industria de la publicidad digital. {NEUTRAL}", ask, 600)
-        pts = [clean(x, LINE_MAX) for x in (got.get("points") or []) if clean(x, LINE_MAX)][:3]
+        pts = [clean(x, LINE_MAX) for x in (got.get("points") or got.get("_list") or []) if clean(x, LINE_MAX)][:3]
         if not pts:
             raise AIError(f"{p.label} no dio puntos")
         answers[p.name] = pts

@@ -92,6 +92,13 @@ def test_consensus_marks_what_both_picked_first():
     assert r["picks"][0]["url"] == "https://example.com/adtech/1"
 
 
+def test_consensus_reads_a_bare_list_of_picks():
+    c, g, _, _ = providers({"Elige los 3": {"picks": [{"id": "adtech1", "why": "a"}]}},
+                           {"Elige los 3": [{"id": "adtech1", "why": "b"}, {"id": "adtech2", "why": "c"}]})
+    r = ai.consensus(news_doc("adtech"), [c, g], "alguien")
+    assert r["picks"][0]["by"] == ["claude", "gemini"] and len(r["picks"]) == 2
+
+
 def test_consensus_needs_both_models():
     c, g, _, _ = providers({"Elige los 3": {"picks": [{"id": "adtech1"}]}}, {}, fail=("gemini",))
     assert ai.consensus(news_doc("adtech"), [c, g], "alguien") is None
@@ -142,6 +149,7 @@ def test_budget_stops_calls():
 def test_json_is_read_even_inside_code_fences_and_broken_json_fails():
     assert ai.parse_json('```json\n{"a": 1}\n```') == {"a": 1}
     assert ai.parse_json('{"a": 1}\n{"b": 2}') == {"a": 1}
+    assert ai.parse_json('[{"id": "x"}, {"id": "y"}]') == {"_list": [{"id": "x"}, {"id": "y"}]}
     with pytest.raises(ai.AIError):
         ai.parse_json("no hay json aquí")
 
