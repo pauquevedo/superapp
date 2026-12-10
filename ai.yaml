@@ -1,0 +1,49 @@
+# Capa de IA de la Superapp: Claude y Gemini se contrastan entre sí.
+#
+# Corre solo en el job diario de GitHub (05:37 en Berlín), nunca en la página: pulsar refresh no gasta nada.
+# Las claves están en GitHub → Settings → Secrets and variables → Actions:
+#   ANTHROPIC_API_KEY y GEMINI_API_KEY
+# Los modelos solo leen titulares (título y medio), nunca artículos.
+# Todo lo que escriben sale en la web con la etiqueta "IA".
+#
+# Coste estimado: menos de 1 € al mes (unas 30 llamadas al día con modelos baratos). Cada ejecución
+# apunta en el resumen del job de GitHub las llamadas, los tokens y el coste estimado.
+
+models:
+  claude:
+    label: Claude
+    model: claude-haiku-5-5
+    price_in: 0.10      # USD por millón de tokens de entrada
+    price_out: 0.50     # USD por millón de tokens de salida
+  gemini:
+    label: Gemini
+    model: gemini-3.5-flash-lite
+    thinking_level: low
+    price_in: 0.25
+    price_out: 1.50
+
+# Freno de seguridad: como mucho estas llamadas por ejecución (un día normal usa unas 30).
+max_calls_per_run: 45
+
+# 1. Resumen verificado: Gemini escribe 3 líneas y Claude comprueba cada una contra los titulares.
+summary:
+  tabs: [politica-es, politica-de, juegos, deporte, madrid, espana, adtech, gaming-pro, sdks]
+  writer: gemini
+  checker: claude
+
+# 2. Destacados por consenso: cada modelo elige los 3 titulares clave sin ver lo que elige el otro.
+consensus:
+  tabs: [adtech, gaming-pro, sdks]
+  audience: alguien que dirige estrategia en una DSP de publicidad programática móvil y de CTV
+
+# 3. Claude vs Gemini: la misma pregunta a los dos, una vez por semana (los lunes), en AdTech.
+versus:
+  tab: adtech
+  inputs: [adtech, gaming-pro, sdks]
+  every_days: 7
+  question: ¿Qué significan los titulares de esta semana para una DSP de publicidad móvil y de CTV?
+
+# 4. Cómo lo cuenta cada país: una noticia que sale en España y en Alemania, leída por los dos modelos.
+framing:
+  es: politica-es
+  de: politica-de

@@ -1,10 +1,12 @@
-# Superapp: tests, datos diarios por pestaña y publicación en GitHub Pages. Ningún paso llama a una IA.
+# Superapp: tests, datos diarios por pestaña, capa de IA y publicación en GitHub Pages.
 #
 # - Cada día a las 04:37 UTC (05:37 en Berlín en invierno, 06:37 en verano) y con "Run workflow":
-#   tests -> un job por pestaña con datos -> commit de data/*.json -> publicar en Pages.
+#   tests -> un job por pestaña con datos -> IA (Claude y Gemini, ai.yaml) -> commit de data/*.json -> Pages.
+#   La IA solo corre aquí, una vez al día: la página nunca llama a una IA. Si la IA falla, los datos se
+#   guardan igual, sin la parte de IA.
 #   Las pestañas con "refresh": "weekly" en tabs.json (Radio) se generan los lunes, con "Run workflow"
 #   y cualquier día en que su última comprobación tenga más de 6 días.
-# - En cada pull request: tests y una prueba real de cada pestaña, sin guardar nada.
+# - En cada pull request: tests, una prueba real de cada pestaña y de la IA (comprueba las claves), sin guardar nada.
 # - En cada push a main (por ejemplo, al aprobar un PR): tests y publicar en Pages.
 #
 # La lista de pestañas sale de tabs.json, así que añadir una pestaña no obliga a tocar este archivo.
@@ -81,9 +83,43 @@ jobs:
           if-no-files-found: error
           retention-days: 7
 
+  ia:
+    name: IA (Claude y Gemini)
+    needs: [tests, tab]
+    if: "!cancelled() && needs.tests.result == 'success' && github.event_name != 'push' && needs.tests.outputs.tabs != '[]'"
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v8
+        continue-on-error: true
+        with:
+          pattern: tab-*
+          path: out
+          merge-multiple: true
+      - name: Añadir la IA a las pestañas
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python -m pipeline.ai --dir out
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: ia
+          path: out/*.json
+          if-no-files-found: ignore
+          retention-days: 7
+
   commit:
     name: guardar datos
-    needs: [tests, tab]
+    needs: [tests, tab, ia]
     # !cancelled(): runs even if one tab failed (the others still get saved), but not if the run was cancelled
     if: "!cancelled() && needs.tests.result == 'success' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')"
     runs-on: ubuntu-latest
@@ -100,9 +136,16 @@ jobs:
           pattern: tab-*
           path: out
           merge-multiple: true
+      - uses: actions/download-artifact@v8
+        continue-on-error: true
+        with:
+          name: ia
+          path: out-ia
       - name: Commit de data/*.json
         run: |
           shopt -s nullglob
+          ia=(out-ia/*.json)
+          if [ ${#ia[@]} -gt 0 ]; then cp out-ia/*.json out/; else echo "::warning::Hoy sin la parte de IA"; fi
           files=(out/*.json)
           if [ ${#files[@]} -eq 0 ]; then
             echo "::warning::Ninguna pestaña ha generado datos hoy"
