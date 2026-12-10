@@ -3,8 +3,8 @@
  "tab": "politica-es",
  "title": "Política de España",
  "description": "Gobierno, Congreso y partidos",
- "generated": "2026-12-10T13:17:04Z",
- "checked": "2026-12-10T13:17:04Z",
+ "generated": "2026-12-10T18:21:02Z",
+ "checked": "2026-12-10T18:21:02Z",
  "status": "ok",
  "sources": [
   {
@@ -13,7 +13,7 @@
    "home": "https://elpais.com/espana/",
    "status": "ok",
    "items": 19,
-   "newest": "2026-12-10T12:53:53Z",
+   "newest": "2026-12-10T17:28:50Z",
    "error": null
   },
   {
@@ -21,8 +21,8 @@
    "name": "El Mundo",
    "home": "https://www.elmundo.es/espana.html",
    "status": "ok",
-   "items": 56,
-   "newest": "2026-12-10T13:09:06Z",
+   "items": 57,
+   "newest": "2026-12-10T17:18:17Z",
    "error": null
   },
   {
@@ -31,7 +31,7 @@
    "home": "https://www.abc.es/espana/",
    "status": "ok",
    "items": 25,
-   "newest": "2026-12-10T13:06:51Z",
+   "newest": "2026-12-10T17:56:07Z",
    "error": null
   },
   {
@@ -49,29 +49,83 @@
    "home": "https://www.elconfidencial.com/espana/",
    "status": "ok",
    "items": 15,
-   "newest": "2026-12-10T13:06:00Z",
+   "newest": "2026-12-10T15:12:00Z",
    "error": null
   }
  ],
  "highlights": [
   {
+   "id": "294e6fde386c",
+   "title": "Sánchez logra aplazar a enero la negociación del presupuesto europeo",
+   "url": "https://elpais.com/espana/elecciones-generales/2026-12-10/sanchez-logra-aplazar-a-enero-la-negociacion-del-presupuesto-europeo.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-10T17:28:50Z",
+   "also": []
+  },
+  {
+   "id": "00f43a7930d2",
+   "title": "PP y Vox confirman las primeras reuniones presenciales una semana después del arranque de la negociación: \"El ánimo de entendimiento es total\"",
+   "url": "https://www.elmundo.es/espana/2026/12/10/6b1addfffc6c8379328b45a9.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-10T17:18:17Z",
+   "also": []
+  },
+  {
+   "id": "91ab71835c61",
+   "title": "Sánchez logra aplazar el Consejo Europeo sin consensuarlo con Feijóo",
+   "url": "https://www.abc.es/espana/sanchez-pide-bruselas-retrasar-consejo-europeo-interferir-20261210132351-nt.html",
+   "source": "ABC",
+   "source_id": "abc",
+   "published": "2026-12-10T17:42:11Z",
+   "also": []
+  }
+ ],
+ "items": [
+  {
+   "id": "2a5958d8d39e",
+   "title": "Rosario Sánchez renuncia a ser la candidata del PSOE a la presidencia de Baleares",
+   "url": "https://www.abc.es/espana/baleares/rosario-sanchez-renuncia-candidata-psoe-presidencia-baleares-20261210183952-nt.html",
+   "source": "ABC",
+   "source_id": "abc",
+   "published": "2026-12-10T17:39:53Z",
+   "also": []
+  },
+  {
+   "id": "cdd7cce3ab83",
+   "title": "PP y Vox aseguran que las negociaciones avanzan en la «línea correcta»",
+   "url": "https://www.abc.es/espana/pp-vox-desvelan-negociaciones-avanzan-linea-correcta-20261210180746-nt.html",
+   "source": "ABC",
+   "source_id": "abc",
+   "published": "2026-12-10T17:38:00Z",
+   "also": []
+  },
+  {
+   "id": "0c1d991ac3ab",
+   "title": "La Junta Electoral pide a la Fiscalía investigar a Ester Muñoz por un posible delito por hacer propaganda del PP el día de las elecciones",
+   "url": "https://www.elmundo.es/espana/2026/12/10/6b1acf0dfc6c83871b8b4594.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-10T16:46:56Z",
+   "also": []
+  },
+  {
    "id": "cd009767d34d",
-   "title": "El juez cita a Santos Cerdán, Leire Díez y Javier Pérez Dolset para que declaren en enero",
+   "title": "Pedraz respalda a la UCO en el 'caso Cloacas' y recuerda que tenía la \"obligación\" de informar de los indicios contra Pedro Sánchez",
    "url": "https://www.elmundo.es/espana/2026/12/10/6b1a9c02fc6c8333088b459d.html",
    "source": "El Mundo",
    "source_id": "elmundo",
-   "published": "2026-12-10T12:39:58Z",
-   "also": [
-    "El País"
-   ]
+   "published": "2026-12-10T16:28:52Z",
+   "also": []
   },
   {
-   "id": "8ef69b74b538",
-   "title": "Última hora de la actualidad política, en directo: noticias sobre el sucesor de Pedro Sánchez y negociaciones entre PP y Vox para formar Gobierno hoy",
-   "url": "https://www.abc.es/espana/ultima-hora-primera-reunion-gestora-psoe-presidida-20261209094421-di.html",
-   "source": "ABC",
-   "source_id": "abc",
-   "published": "2026-12-10T12:59:31Z",
+   "id": "e71cc92663db",
+   "title": "El PP confirma que derogará la ley de memoria democrática y la de amnistía",
+   "url": "https://elpais.com/espana/2026-12-10/el-pp-apuesta-a-que-el-23-de-diciembre-ya-habra-acuerdo-con-vox.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-10T12:41:18Z",
    "also": []
   },
   {
@@ -82,44 +136,6 @@
    "source_id": "eldiario",
    "published": "2026-12-10T12:12:55Z",
    "also": []
-  }
- ],
- "items": [
-  {
-   "id": "edd2ed6e4d76",
-   "title": "Page exige que el nuevo Gobierno mantenga el Pacto de Estado contra la violencia machista",
-   "url": "https://www.abc.es/espana/castilla-la-mancha/page-exige-nuevo-gobierno-mantenga-pacto-estado-20261210135715-nt.html",
-   "source": "ABC",
-   "source_id": "abc",
-   "published": "2026-12-10T12:57:16Z",
-   "also": []
-  },
-  {
-   "id": "91ab71835c61",
-   "title": "Costa aplaza el Consejo Europeo a petición de Sánchez y tras hablarlo con Feijóo",
-   "url": "https://www.abc.es/espana/sanchez-pide-bruselas-retrasar-consejo-europeo-interferir-20261210132351-nt.html",
-   "source": "ABC",
-   "source_id": "abc",
-   "published": "2026-12-10T12:56:28Z",
-   "also": []
-  },
-  {
-   "id": "8978b7b6685e",
-   "title": "El Frente Amplio constata que Compromís irá por libre en el Congreso y anuncia un grupo parlamentario de 10 diputados",
-   "url": "https://www.elmundo.es/espana/2026/12/10/6b1a9abae85ece15618b458a.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-10T12:48:35Z",
-   "also": []
-  },
-  {
-   "id": "924b26f6f5dc",
-   "title": "Costa acepta la petición de Sánchez y retrasa a enero el Consejo Europeo que decide el presupuesto de la UE para que pueda acudir Feijóo ya como presidente",
-   "url": "https://www.elmundo.es/espana/2026/12/10/6b1a95f021efa09b5c8b457e.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-10T12:37:35Z",
-   "also": []
   },
   {
    "id": "b01a5a64db92",
@@ -128,24 +144,6 @@
    "source": "elDiario.es",
    "source_id": "eldiario",
    "published": "2026-12-10T11:49:39Z",
-   "also": []
-  },
-  {
-   "id": "a16c6117c7ad",
-   "title": "El juez Pedraz cita a declarar en enero a Cerdán, Díez y Dolset antes de resolver sobre Sánchez",
-   "url": "https://www.elconfidencial.com/espana/2026-12-10/pedraz-cita-declarar-cerdan-diez-dolset-sanchez_4481358/",
-   "source": "El Confidencial",
-   "source_id": "elconfidencial",
-   "published": "2026-12-10T11:21:00Z",
-   "also": []
-  },
-  {
-   "id": "9684a4ed56b2",
-   "title": "Armengol descarta optar al liderazgo del PSOE y pide tiempo para decidir al sucesor de Sánchez",
-   "url": "https://elpais.com/espana/elecciones-generales/2026-12-10/armengol-descarta-optar-al-liderazgo-del-psoe-y-pide-tiempo-para-decidir-al-sucesor-de-sanchez.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-10T09:36:25Z",
    "also": []
   }
  ],

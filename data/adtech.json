@@ -3,8 +3,8 @@
  "tab": "adtech",
  "title": "AdTech",
  "description": "Programática, móvil, CTV y medición",
- "generated": "2026-12-10T13:17:10Z",
- "checked": "2026-12-10T13:17:10Z",
+ "generated": "2026-12-10T18:21:00Z",
+ "checked": "2026-12-10T18:21:00Z",
  "status": "ok",
  "sources": [
   {
@@ -13,7 +13,7 @@
    "home": "https://www.adexchanger.com/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-10T13:00:49Z",
+   "newest": "2026-12-10T14:00:16Z",
    "error": null
   },
   {
@@ -22,7 +22,7 @@
    "home": "https://www.exchangewire.com/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-10T13:00:00Z",
+   "newest": "2026-12-10T15:16:03Z",
    "error": null
   },
   {
@@ -31,7 +31,7 @@
    "home": "https://digiday.com/",
    "status": "ok",
    "items": 15,
-   "newest": "2026-12-10T05:01:00Z",
+   "newest": "2026-12-10T17:12:31Z",
    "error": null
   },
   {
@@ -67,7 +67,7 @@
    "home": "https://adage.com/",
    "status": "ok",
    "items": 100,
-   "newest": "2026-12-10T13:10:00Z",
+   "newest": "2026-12-10T18:05:12Z",
    "error": null
   },
   {
@@ -76,7 +76,7 @@
    "home": "https://www.adweek.com/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-10T06:00:00Z",
+   "newest": "2026-12-10T12:33:38Z",
    "error": null
   },
   {
@@ -85,11 +85,20 @@
    "home": "https://www.tvtechnology.com/",
    "status": "ok",
    "items": 50,
-   "newest": "2026-12-09T23:46:16Z",
+   "newest": "2026-12-10T17:23:35Z",
    "error": null
   }
  ],
  "highlights": [
+  {
+   "id": "98168ac55b85",
+   "title": "AI is not a strategy, but making good choices can be",
+   "url": "https://digiday.com/sponsored/ai-strategy-2027-planning/",
+   "source": "Digiday",
+   "source_id": "digiday",
+   "published": "2026-12-10T17:12:31Z",
+   "also": []
+  },
   {
    "id": "6e626d638db0",
    "title": "Adelaide & MediaScience Partner to Train AU on Lab-Grade Advertising Experiments",
@@ -97,6 +106,44 @@
    "source": "ExchangeWire",
    "source_id": "exchangewire",
    "published": "2026-12-10T13:00:00Z",
+   "also": []
+  },
+  {
+   "id": "4a81704b4938",
+   "title": "Profound Wants Software Companies To Market To Coding Agents, Not Just Humans",
+   "url": "https://www.adexchanger.com/ai/profound-wants-software-companies-to-market-to-coding-agents-not-just-humans/",
+   "source": "AdExchanger",
+   "source_id": "adexchanger",
+   "published": "2026-12-10T14:00:16Z",
+   "also": []
+  }
+ ],
+ "items": [
+  {
+   "id": "ea723fcb0859",
+   "title": "Why more creative isn’t the same as smarter creative",
+   "url": "https://digiday.com/sponsored/ai-creative-testing-evolution/",
+   "source": "Digiday",
+   "source_id": "digiday",
+   "published": "2026-12-10T17:00:31Z",
+   "also": []
+  },
+  {
+   "id": "912069fe7203",
+   "title": "Agentic AI is the new ad agency, bringing opportunities and risks",
+   "url": "https://digiday.com/sponsored/how-agentic-ai-is-changing-the-future-of-ad-agencies/",
+   "source": "Digiday",
+   "source_id": "digiday",
+   "published": "2026-12-10T15:56:53Z",
+   "also": []
+  },
+  {
+   "id": "d252039fdda6",
+   "title": "AI Shapes UK Shoppers’ Choices Before Brands See the Sale",
+   "url": "https://www.exchangewire.com/blog/2026/12/10/ai-shapes-uk-shoppers-choices-before-brands-see-the-sale/",
+   "source": "ExchangeWire",
+   "source_id": "exchangewire",
+   "published": "2026-12-10T15:16:03Z",
    "also": []
   },
   {
@@ -109,17 +156,6 @@
    "also": []
   },
   {
-   "id": "22f6845d62ca",
-   "title": "More Streams, Less Local?",
-   "url": "https://www.tvrev.com/news/more-streams-less-local",
-   "source": "TVREV",
-   "source_id": "tvrev",
-   "published": "2026-12-10T10:23:31Z",
-   "also": []
-  }
- ],
- "items": [
-  {
    "id": "7c07389f60f7",
    "title": "Happydemics Announces Brand Lift Partnership with WPP Media Across APAC Region",
    "url": "https://www.exchangewire.com/blog/2026/12/10/happydemics-announces-brand-lift-partnership-with-wpp-media-across-apac-region/",
@@ -129,21 +165,12 @@
    "also": []
   },
   {
-   "id": "8c2ac1348a28",
-   "title": "AdPlayer.Pro, proveedor de tecnología de publicidad en vídeo SaaS, resume los resultados de 2026",
-   "url": "https://www.exchangewire.com/blog/2026/12/10/adplayer-pro-proveedor-de-tecnologia-de-publicidad-en-video-saas-resume-los-resultados-de-2026/",
-   "source": "ExchangeWire",
-   "source_id": "exchangewire",
-   "published": "2026-12-10T12:00:00Z",
-   "also": []
-  },
-  {
-   "id": "08565267b8b6",
-   "title": "TF1 Announces M6 Merger in Latest Acquisition Attempt",
-   "url": "https://videoweek.com/2026/12/10/tf1-announces-m6-merger-in-latest-acquisition-attempt/",
-   "source": "VideoWeek",
-   "source_id": "videoweek",
-   "published": "2026-12-10T10:15:07Z",
+   "id": "22f6845d62ca",
+   "title": "More Streams, Less Local?",
+   "url": "https://www.tvrev.com/news/more-streams-less-local",
+   "source": "TVREV",
+   "source_id": "tvrev",
+   "published": "2026-12-10T10:23:31Z",
    "also": []
   },
   {
@@ -153,33 +180,6 @@
    "source": "AdExchanger",
    "source_id": "adexchanger",
    "published": "2026-12-10T10:00:28Z",
-   "also": []
-  },
-  {
-   "id": "3ec926d4ced5",
-   "title": "The Growth-Driving Man Gets Beat By The Machine; OpenAI’s Incentives For Bigger Ad Budgets",
-   "url": "https://www.adexchanger.com/daily-news-roundup/thursday-10122026/",
-   "source": "AdExchanger",
-   "source_id": "adexchanger",
-   "published": "2026-12-10T05:03:04Z",
-   "also": []
-  },
-  {
-   "id": "a97b9bbce6a4",
-   "title": "Watch every session from the Digiday Programmatic Marketing Summit, December 2026",
-   "url": "https://digiday.com/media-buying/watch-every-session-from-the-digiday-programmatic-marketing-summit-december-2026/",
-   "source": "Digiday",
-   "source_id": "digiday",
-   "published": "2026-12-10T05:01:00Z",
-   "also": []
-  },
-  {
-   "id": "253eed17e827",
-   "title": "Confessions: AI drove my SEO agency out of business, now I’m a pharmacist",
-   "url": "https://digiday.com/marketing/confessions-ai-drove-my-seo-agency-out-of-business-now-im-a-pharmacist/",
-   "source": "Digiday",
-   "source_id": "digiday",
-   "published": "2026-12-10T05:01:00Z",
    "also": []
   }
  ],

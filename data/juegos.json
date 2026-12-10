@@ -3,8 +3,8 @@
  "tab": "juegos",
  "title": "Juegos",
  "description": "Lanzamientos y noticias de Switch 2, PS5, PC y Xbox",
- "generated": "2026-12-10T13:17:05Z",
- "checked": "2026-12-10T13:17:05Z",
+ "generated": "2026-12-10T18:21:01Z",
+ "checked": "2026-12-10T18:21:01Z",
  "status": "ok",
  "sources": [
   {
@@ -13,7 +13,7 @@
    "home": "https://vandal.elespanol.com/",
    "status": "ok",
    "items": 30,
-   "newest": "2026-12-10T13:00:00Z",
+   "newest": "2026-12-10T18:09:00Z",
    "error": null
   },
   {
@@ -22,7 +22,7 @@
    "home": "https://www.3djuegos.com/",
    "status": "ok",
    "items": 27,
-   "newest": "2026-12-10T12:31:26Z",
+   "newest": "2026-12-10T17:45:28Z",
    "error": null
   },
   {
@@ -31,7 +31,7 @@
    "home": "https://www.eurogamer.es/",
    "status": "ok",
    "items": 100,
-   "newest": "2026-12-10T11:20:50Z",
+   "newest": "2026-12-10T16:26:40Z",
    "error": null
   },
   {
@@ -40,7 +40,7 @@
    "home": "https://www.nintenderos.com/",
    "status": "ok",
    "items": 9,
-   "newest": "2026-12-10T12:15:00Z",
+   "newest": "2026-12-10T18:10:16Z",
    "error": null
   },
   {
@@ -49,7 +49,7 @@
    "home": "https://www.eurogamer.net/",
    "status": "ok",
    "items": 100,
-   "newest": "2026-12-10T12:55:00Z",
+   "newest": "2026-12-10T15:18:20Z",
    "error": null
   },
   {
@@ -58,7 +58,7 @@
    "home": "https://www.nintendolife.com/",
    "status": "ok",
    "items": 25,
-   "newest": "2026-12-10T13:00:00Z",
+   "newest": "2026-12-10T16:30:00Z",
    "error": null
   },
   {
@@ -67,7 +67,7 @@
    "home": "https://www.pcgamer.com/",
    "status": "ok",
    "items": 50,
-   "newest": "2026-12-10T13:00:25Z",
+   "newest": "2026-12-10T17:31:50Z",
    "error": null
   },
   {
@@ -76,7 +76,7 @@
    "home": "https://www.rockpapershotgun.com/",
    "status": "ok",
    "items": 100,
-   "newest": "2026-12-10T13:02:50Z",
+   "newest": "2026-12-10T18:08:40Z",
    "error": null
   },
   {
@@ -85,7 +85,7 @@
    "home": "https://www.polygon.com/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-10T13:01:18Z",
+   "newest": "2026-12-10T17:58:01Z",
    "error": null
   },
   {
@@ -103,101 +103,101 @@
    "home": "https://news.xbox.com/en-us/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-09T20:00:00Z",
+   "newest": "2026-12-10T16:00:00Z",
    "error": null
   }
  ],
  "highlights": [
   {
-   "id": "099981891255",
-   "title": "Control Resonant se verá mejor que nunca en tu PS5 de hace 6 años. El RPG hoy estrena su mayor actualización con una demo gratis",
-   "url": "https://www.3djuegos.com/juegos/control-resonant/noticias/control-resonant-se-vera-mejor-que-nunca-tu-ps5-hace-6-anos-rpg-hoy-estrena-su-mayor-actualizacion-demo-gratis",
-   "source": "3DJuegos",
-   "source_id": "3djuegos",
-   "published": "2026-12-10T12:01:20Z",
-   "also": []
-  },
-  {
-   "id": "e4630676d955",
-   "title": "The Witcher 4 abrirá páginas en la distribución digital tras The Game Awards 2026, filtró XBOX por accidente",
-   "url": "https://vandal.elespanol.com/noticia/2026344029/the-witcher-4-abrira-paginas-en-la-distribucion-digital-tras-the-game-awards-2026-filtro-xbox-por-accidente/",
+   "id": "c5a5d11fd073",
+   "title": "La nueva PlayStation Portal llega a Japón con 128 GB y Sony aún no ha explicado para qué",
+   "url": "https://vandal.elespanol.com/noticia/2026344042/la-nueva-playstation-portal-llega-a-japon-con-128-gb-y-sony-aun-no-ha-explicado-para-que/",
    "source": "Vandal",
    "source_id": "vandal",
-   "published": "2026-12-10T11:28:00Z",
+   "published": "2026-12-10T18:09:00Z",
    "also": []
   },
   {
-   "id": "00f705364859",
-   "title": "After its demo was cancelled to avoid AI vibe coders, Drunken Goddess Reflux scores a spot on Steam's most played list with 128,399 concurrent players in just 2 days",
-   "url": "https://www.pcgamer.com/games/roguelike/after-its-demo-was-cancelled-to-avoid-ai-vibe-coders-drunken-goddess-reflux-scores-a-spot-on-steams-most-played-list-with-128-399-concurrent-players-in-just-2-days/",
+   "id": "411d1b071619",
+   "title": "Tienes buenas razones para volver a controlar a James Bond. Te esperan más contenidos con el nuevo DLC gratis de 007 First Light",
+   "url": "https://www.3djuegos.com/juegos/007-first-light/noticias/tienes-buenas-razones-para-volver-a-controlar-a-james-bond-te-esperan-contenidos-nuevo-dlc-gratis-007-first-light",
+   "source": "3DJuegos",
+   "source_id": "3djuegos",
+   "published": "2026-12-10T17:45:28Z",
+   "also": []
+  },
+  {
+   "id": "9f23d999a267",
+   "title": "Control Resonant gets a free demo on Steam, plus a major update that adds photo mode and 'Story mode' difficulty",
+   "url": "https://www.pcgamer.com/games/action/control-resonant-gets-a-free-demo-on-steam-plus-a-major-update-that-adds-photo-mode-and-story-mode-difficulty/",
    "source": "PC Gamer",
    "source_id": "pcgamer",
-   "published": "2026-12-10T13:00:25Z",
+   "published": "2026-12-10T17:31:50Z",
    "also": []
   }
  ],
  "items": [
   {
-   "id": "eedf970fa4ba",
-   "title": "The Duskbloods, el exclusivo de Switch 2 de FromSoftware, da señales de vida: ¿Se anunciará su fecha esta noche?",
-   "url": "https://vandal.elespanol.com/noticia/2026344026/the-duskbloods-el-exclusivo-de-switch-2-de-fromsoftware-da-senales-de-vida-se-anunciara-su-fecha-esta-noche/",
-   "source": "Vandal",
-   "source_id": "vandal",
-   "published": "2026-12-10T10:36:00Z",
-   "also": []
-  },
-  {
-   "id": "9459ed93ac89",
-   "title": "Confirmado el remake de The Simpsons: Hit & Run en un registro de Disney",
-   "url": "https://www.eurogamer.es/confirmado-el-remake-de-the-simpsons-hit-run-en-un-registro-de-disney",
-   "source": "Eurogamer.es",
-   "source_id": "eurogamer-es",
-   "published": "2026-12-10T10:34:50Z",
-   "also": []
-  },
-  {
-   "id": "73fe8ab11bbc",
-   "title": "Un nuevo tráiler de Star Wars: Knights of the Old Republic aparece en la Microsoft Store",
-   "url": "https://www.eurogamer.es/un-nuevo-trailer-de-star-wars-knights-of-the-old-republic-aparece-en-la-microsoft-store",
-   "source": "Eurogamer.es",
-   "source_id": "eurogamer-es",
-   "published": "2026-12-10T10:18:30Z",
-   "also": []
-  },
-  {
-   "id": "94c3ca52af4c",
-   "title": "Digital Foundry Delivers Its Tech Review For Xenoblade Chronicles 3 On Switch 2",
-   "url": "https://www.nintendolife.com/news/2026/12/digital-foundry-delivers-its-tech-review-for-xenoblade-chronicles-3-on-switch-2",
-   "source": "Nintendo Life",
-   "source_id": "nintendolife",
-   "published": "2026-12-10T09:45:00Z",
-   "also": []
-  },
-  {
-   "id": "c2116b6aeed6",
-   "title": "Review: Attack On Titan 3 (Switch 2) - Uniquely Engaging, But This Version Needs Some Serious Work",
-   "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/attack-on-titan-3",
-   "source": "Nintendo Life",
-   "source_id": "nintendolife",
-   "published": "2026-12-10T09:20:00Z",
-   "also": []
-  },
-  {
-   "id": "13b47f874168",
-   "title": "Últimos días para canjear los Cupones de juegos de Nintendo Switch antes de que dejen de funcionar para siempre",
-   "url": "https://www.nintenderos.com/2026/12/ultimos-dias-para-canjear-los-cupones-de-juegos-de-nintendo-switch-antes-de-que-dejen-de-funcionar-para-siempre/",
+   "id": "5134b9af6ac9",
+   "title": "Castlevania: Belmont’s Curse recibirá próximamente esta actualización en Nintendo Switch",
+   "url": "https://www.nintenderos.com/2026/12/castlevania-belmonts-curse-recibira-proximamente-esta-actualizacion-en-nintendo-switch/",
    "source": "Nintenderos",
    "source_id": "nintenderos",
-   "published": "2026-12-10T08:45:21Z",
+   "published": "2026-12-10T18:09:37Z",
    "also": []
   },
   {
-   "id": "4e3326c97000",
-   "title": "Es casi imposible comprarla, pero aquí hemos encontrado stock de Nintendo Switch 2 en la edición especial The Legend of Zelda",
-   "url": "https://www.3djuegos.com/seleccion/noticias/casi-imposible-comprarla-aqui-hemos-encontrado-stock-nintendo-switch-2-edicion-especial-the-legend-of-zelda",
+   "id": "ab5aa3e4f593",
+   "title": "Pokémon Pokopia ya tiene disponible su evento navideño de Delibird y esto es todo lo que debes saber",
+   "url": "https://www.nintenderos.com/nintendo-switch-2/pokemon-pokopia-ya-tiene-disponible-su-evento-navideno-de-delibird-y-esto-es-todo-lo-que-debes-saber/",
+   "source": "Nintenderos",
+   "source_id": "nintenderos",
+   "published": "2026-12-10T17:24:46Z",
+   "also": []
+  },
+  {
+   "id": "42eacebe725a",
+   "title": "El juego que Ubisoft definió como un \"Cuádruple A\" ahora puede ser tuyo gratis y para siempre. El primer regalo misterioso de Epic Games es Skull & Bones",
+   "url": "https://www.3djuegos.com/juegos/skull-bones/noticias/juego-que-ubisoft-definio-como-cuadruple-a-ahora-puede-ser-tuyo-gratis-para-siempre-primer-regalo-misterioso-epic-games-skull-bones",
    "source": "3DJuegos",
    "source_id": "3djuegos",
-   "published": "2026-12-10T07:45:25Z",
+   "published": "2026-12-10T16:35:28Z",
+   "also": []
+  },
+  {
+   "id": "dfd8df506ba0",
+   "title": "Esta canción de GTA 6 está volviendo locos a los jugadores: ¿Es la sucesora del Monte Chiliad de GTA 5?",
+   "url": "https://vandal.elespanol.com/noticia/2026344038/esta-cancion-de-gta-6-esta-volviendo-locos-a-los-jugadores-es-la-sucesora-del-monte-chiliad-de-gta-5/",
+   "source": "Vandal",
+   "source_id": "vandal",
+   "published": "2026-12-10T16:30:00Z",
+   "also": []
+  },
+  {
+   "id": "2bf7f5653fb5",
+   "title": "Here Are All The Games Coming To The eShop This Week (10th December)",
+   "url": "https://www.nintendolife.com/news/2026/12/here-are-all-the-games-coming-to-the-eshop-this-week-10th-december",
+   "source": "Nintendo Life",
+   "source_id": "nintendolife",
+   "published": "2026-12-10T16:30:00Z",
+   "also": []
+  },
+  {
+   "id": "bcb551e8ddeb",
+   "title": "Control Resonant gets Steam demo alongside major update, adding a new difficulty, QSSR support on PS5, Photo Mode, and more",
+   "url": "https://www.eurogamer.net/control-resonant-update-1-5-steam-demo-ps5-qssr",
+   "source": "Eurogamer",
+   "source_id": "eurogamer",
+   "published": "2026-12-10T15:18:20Z",
+   "also": []
+  },
+  {
+   "id": "8fbd43f32aec",
+   "title": "Japanese Charts: Dragon Quest Monsters Destroys GTA 6 And Legend Of Zelda: Ocarina Of Time",
+   "url": "https://www.nintendolife.com/news/2026/12/japanese-charts-dragon-quest-monsters-destroys-gta-6-and-legend-of-zelda-ocarina-of-time",
+   "source": "Nintendo Life",
+   "source_id": "nintendolife",
+   "published": "2026-12-10T15:15:00Z",
    "also": []
   }
  ],

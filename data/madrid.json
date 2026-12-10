@@ -3,8 +3,8 @@
  "tab": "madrid",
  "title": "Noticias de Madrid",
  "description": "Ciudad y Comunidad de Madrid",
- "generated": "2026-12-10T13:17:03Z",
- "checked": "2026-12-10T13:17:03Z",
+ "generated": "2026-12-10T18:21:00Z",
+ "checked": "2026-12-10T18:21:00Z",
  "status": "ok",
  "sources": [
   {
@@ -12,8 +12,8 @@
    "name": "Telemadrid",
    "home": "https://www.telemadrid.es/",
    "status": "ok",
-   "items": 31,
-   "newest": "2026-12-10T12:38:17Z",
+   "items": 30,
+   "newest": "2026-12-10T18:06:41Z",
    "error": null
   },
   {
@@ -22,7 +22,7 @@
    "home": "https://elpais.com/espana/madrid/",
    "status": "ok",
    "items": 33,
-   "newest": "2026-12-10T12:59:38Z",
+   "newest": "2026-12-10T18:10:23Z",
    "error": null
   },
   {
@@ -31,7 +31,7 @@
    "home": "https://www.elmundo.es/madrid.html",
    "status": "ok",
    "items": 47,
-   "newest": "2026-12-10T09:46:41Z",
+   "newest": "2026-12-10T17:35:40Z",
    "error": null
   },
   {
@@ -40,7 +40,7 @@
    "home": "https://www.abc.es/espana/madrid/",
    "status": "ok",
    "items": 25,
-   "newest": "2026-12-10T13:03:17Z",
+   "newest": "2026-12-10T18:00:46Z",
    "error": null
   },
   {
@@ -49,7 +49,7 @@
    "home": "https://www.eldiario.es/madrid/",
    "status": "ok",
    "items": 64,
-   "newest": "2026-12-10T12:30:51Z",
+   "newest": "2026-12-10T15:05:27Z",
    "error": null
   },
   {
@@ -58,7 +58,7 @@
    "home": "https://www.europapress.es/madrid/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-10T11:19:28Z",
+   "newest": "2026-12-10T17:08:13Z",
    "error": null
   },
   {
@@ -66,12 +66,95 @@
    "name": "20minutos Madrid",
    "home": "https://www.20minutos.es/madrid/",
    "status": "ok",
-   "items": 50,
-   "newest": "2026-12-10T13:00:53Z",
+   "items": 48,
+   "newest": "2026-12-10T18:09:17Z",
    "error": null
   }
  ],
  "highlights": [
+  {
+   "id": "685b67da2362",
+   "title": "El autobús de la Navidad de la EMT vuelve a Cibeles para recoger las cartas a los Reyes Magos",
+   "url": "https://www.abc.es/espana/madrid/autobus-navidad-emt-vuelve-cibeles-recoger-cartas-20261210142228-nt.html",
+   "source": "ABC Madrid",
+   "source_id": "abc",
+   "published": "2026-12-10T17:40:38Z",
+   "also": []
+  },
+  {
+   "id": "c402cc8a9daf",
+   "title": "El Ayuntamiento de Madrid insiste en que no hay novedades sobre los conciertos en el Bernabéu: “Nadie nos ha comunicado nada”",
+   "url": "https://elpais.com/espana/madrid/2026-12-10/el-ayuntamiento-de-madrid-insiste-en-que-no-hay-novedades-sobre-los-conciertos-en-el-bernabeu-nadie-nos-ha-comunicado-nada.html",
+   "source": "El País Madrid",
+   "source_id": "elpais",
+   "published": "2026-12-10T18:10:23Z",
+   "also": []
+  },
+  {
+   "id": "ef8f87713d86",
+   "title": "El Eurogrupo reclama a España que presente los Presupuestos de 2027 y cumpla las reglas fiscales",
+   "url": "https://www.telemadrid.es/noticias/internacional/eurogrupo-reclama-espana-presente-presupuestos-2027_1_2868285.html",
+   "source": "Telemadrid",
+   "source_id": "telemadrid",
+   "published": "2026-12-10T18:06:41Z",
+   "also": []
+  }
+ ],
+ "items": [
+  {
+   "id": "e9e6e4fa786a",
+   "title": "Madrid aprueba la ley de Digitalización que prohíbe usar datos públicos para las 'apps' privadas y garantiza la atención presencial",
+   "url": "https://www.20minutos.es/madrid/madrid-prohibe-las-empresas-colaboradoras-usar-datos-publicos-para-entrenar-sus-apps-se-obliga-garantizar-asistencia-presencial_7071890_0.html",
+   "source": "20minutos Madrid",
+   "source_id": "20minutos",
+   "published": "2026-12-10T18:09:17Z",
+   "also": []
+  },
+  {
+   "id": "ba6d8d86a2af",
+   "title": "Madrid crea un registro obligatorio para controlar el fenómeno de los tuk-tuk",
+   "url": "https://www.abc.es/espana/madrid/madrid-crea-registro-obligatorio-controlar-fenomeno-tuktuk-20261210131304-nt.html",
+   "source": "ABC Madrid",
+   "source_id": "abc",
+   "published": "2026-12-10T18:00:46Z",
+   "also": []
+  },
+  {
+   "id": "772adb78a529",
+   "title": "Vuelve a operar el servicio de la L9 entre Arganda y Rivas Futura tras más de 8 horas de interrupción",
+   "url": "https://www.telemadrid.es/noticias/madrid/vuelve-operar-servicio-l9-arganda_1_2868272.html",
+   "source": "Telemadrid",
+   "source_id": "telemadrid",
+   "published": "2026-12-10T17:48:56Z",
+   "also": []
+  },
+  {
+   "id": "5c424a293bef",
+   "title": "Un hombre, acuchillado mientras tendía la ropa en la azotea en el distrito de Chamartín (Madrid)",
+   "url": "https://elpais.com/espana/madrid/2026-12-10/un-hombre-acuchillado-mientras-tendia-la-ropa-en-la-azotea-en-el-distrito-de-chamartin-madrid.html",
+   "source": "El País Madrid",
+   "source_id": "elpais",
+   "published": "2026-12-10T17:41:17Z",
+   "also": []
+  },
+  {
+   "id": "da8bc30fffaf",
+   "title": "El Mercado de Vallehermoso y Madrid Secreto revelan sus secretos gastronómicos del 12 al 19 de diciembre",
+   "url": "https://www.elmundo.es/madrid/2026/12/10/6b1ae217e85ece15618b459a.html",
+   "source": "El Mundo Madrid",
+   "source_id": "elmundo",
+   "published": "2026-12-10T17:35:40Z",
+   "also": []
+  },
+  {
+   "id": "5c0c928ed9bc",
+   "title": "Conocer la historia de Madrid a bordo de un autobús municipal: el viaje literario que propone Carmen Santamaría",
+   "url": "https://www.eldiario.es/madrid/somos/conocer-historia-madrid-bordo-autobus-municipal-viaje-literario-propone-carmen-santamaria_1_13588894.html",
+   "source": "elDiario.es Madrid",
+   "source_id": "eldiario",
+   "published": "2026-12-10T15:05:27Z",
+   "also": []
+  },
   {
    "id": "10a3c69b3151",
    "title": "El Ayuntamiento de Madrid exigirá a las agencias de viajes una comunicación previa para la circulación de tuk tuks",
@@ -79,89 +162,6 @@
    "source": "elDiario.es Madrid",
    "source_id": "eldiario",
    "published": "2026-12-10T11:46:26Z",
-   "also": []
-  },
-  {
-   "id": "f55d1ada483d",
-   "title": "Madrid obligará a las empresas turísticas a comunicar si utilizan tuk-tuks en la ciudad: “No podemos regular cuántos hay”",
-   "url": "https://elpais.com/espana/madrid/2026-12-10/madrid-obligara-a-las-empresas-turisticas-a-comunicar-si-utilizan-tuk-tuks-en-la-ciudad-no-podemos-regular-cuantos-hay.html",
-   "source": "El País Madrid",
-   "source_id": "elpais",
-   "published": "2026-12-10T12:59:38Z",
-   "also": []
-  },
-  {
-   "id": "8be4f7d44cf9",
-   "title": "La vuelta de los conciertos al Bernabéu dependerá de una autorización municipal",
-   "url": "https://www.abc.es/espana/madrid/vuelta-conciertos-bernabeu-dependera-autorizacion-municipal-20261210135648-nt.html",
-   "source": "ABC Madrid",
-   "source_id": "abc",
-   "published": "2026-12-10T13:03:17Z",
-   "also": []
-  }
- ],
- "items": [
-  {
-   "id": "ba6d8d86a2af",
-   "title": "Madrid crea un registro obligatorio para controlar el fenómeno de los tuk-tuk",
-   "url": "https://www.abc.es/espana/madrid/madrid-crea-registro-obligatorio-controlar-fenomeno-tuktuk-20261210131304-nt.html",
-   "source": "ABC Madrid",
-   "source_id": "abc",
-   "published": "2026-12-10T12:58:12Z",
-   "also": []
-  },
-  {
-   "id": "32da1943b1d7",
-   "title": "Feliz Madrid Navidad: planes para estas navidades en la capital",
-   "url": "https://www.telemadrid.es/ocio-planes-madrid/feliz-madrid-navidad-planes-navidades_1_2866710.html",
-   "source": "Telemadrid",
-   "source_id": "telemadrid",
-   "published": "2026-12-10T12:38:17Z",
-   "also": []
-  },
-  {
-   "id": "69e18fa29972",
-   "title": "El Gobierno de Almeida aprueba la urbanización del \"pelotazo\" de la Ermita del Santo tras la sentencia que lo avala",
-   "url": "https://www.eldiario.es/madrid/somos/gobierno-almeida-aprueba-definitivamente-pelotazo-ermita-santo-sentencia-avala_1_13727036.html",
-   "source": "elDiario.es Madrid",
-   "source_id": "eldiario",
-   "published": "2026-12-10T12:30:51Z",
-   "also": []
-  },
-  {
-   "id": "506febacf836",
-   "title": "La justicia obliga al Gobierno de Ayuso a que comunique al Estado la llegada de menores extranjeros por la crisis migratoria",
-   "url": "https://elpais.com/espana/madrid/2026-12-10/la-justicia-obliga-al-gobierno-de-ayuso-a-que-comunique-al-estado-la-llegada-de-menores-extranjeros-por-la-crisis-migratoria.html",
-   "source": "El País Madrid",
-   "source_id": "elpais",
-   "published": "2026-12-10T11:23:07Z",
-   "also": []
-  },
-  {
-   "id": "523985da5794",
-   "title": "Los 'tuk tuk' de Madrid deberán comunicar en un registro del Ayuntamiento el servicio que prestan para poder circular",
-   "url": "https://www.20minutos.es/madrid/los-tuk-tuk-madrid-deberan-comunicar-un-registro-ayuntamiento-servicio-turistico-que-prestan-para-poder-circular_7071667_0.html",
-   "source": "20minutos Madrid",
-   "source_id": "20minutos",
-   "published": "2026-12-10T11:08:28Z",
-   "also": []
-  },
-  {
-   "id": "6421036c7a69",
-   "title": "La prioridad nacional tensa las costuras de la nueva relación entre Ayuso y Vox: \"No deberíamos hacer las cosas de esta manera\"",
-   "url": "https://www.elmundo.es/madrid/2026/12/10/6b1a745bfc6c8390728b457f.html",
-   "source": "El Mundo Madrid",
-   "source_id": "elmundo",
-   "published": "2026-12-10T09:46:41Z",
-   "also": []
-  },
-  {
-   "id": "a8166487109d",
-   "title": "Suspendido el servicio en la L9 de Metro entre Arganda y Rivas Futura",
-   "url": "https://www.telemadrid.es/noticias/madrid/suspendido-servicio-l9-metro-arganda_1_2866480.html",
-   "source": "Telemadrid",
-   "source_id": "telemadrid",
-   "published": "2026-12-10T09:36:32Z",
    "also": []
   }
  ],

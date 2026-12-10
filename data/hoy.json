@@ -4,8 +4,8 @@
  "layout": "brief",
  "title": "Hoy",
  "description": "Berlín: el tiempo, la Autobahn, la bolsa y las noticias",
- "generated": "2026-12-10T13:17:11Z",
- "checked": "2026-12-10T13:17:11Z",
+ "generated": "2026-12-10T18:21:02Z",
+ "checked": "2026-12-10T18:21:02Z",
  "status": "ok",
  "sources": [
   {
@@ -61,8 +61,8 @@
    "name": "tagesschau",
    "home": "https://www.tagesschau.de/",
    "status": "ok",
-   "items": 68,
-   "newest": "2026-12-10T12:56:00Z",
+   "items": 67,
+   "newest": "2026-12-10T17:32:10Z",
    "error": null
   },
   {
@@ -71,7 +71,7 @@
    "home": "https://www.dw.com/en/",
    "status": "ok",
    "items": 21,
-   "newest": "2026-12-10T12:23:00Z",
+   "newest": "2026-12-10T18:08:00Z",
    "error": null
   },
   {
@@ -80,7 +80,7 @@
    "home": "https://www.thelocal.de/",
    "status": "ok",
    "items": 20,
-   "newest": "2026-12-10T12:26:09Z",
+   "newest": "2026-12-10T15:25:21Z",
    "error": null
   },
   {
@@ -89,7 +89,7 @@
    "home": "https://www.rbb24.de/",
    "status": "ok",
    "items": 48,
-   "newest": "2026-12-10T13:14:34Z",
+   "newest": "2026-12-10T18:15:03Z",
    "error": null
   },
   {
@@ -98,7 +98,7 @@
    "home": "https://www.rbb24.de/politik/",
    "status": "ok",
    "items": 131,
-   "newest": "2026-12-10T13:14:34Z",
+   "newest": "2026-12-10T16:15:13Z",
    "error": null
   }
  ],
@@ -110,28 +110,35 @@
     "date": "2026-12-10",
     "label": "Hoy",
     "text": "Lluvia",
-    "tmin": 6.2,
-    "tmax": 7.7,
-    "precip_mm": 9.4,
-    "rain_prob": 80,
-    "gust_max": 42.6
+    "tmin": 6.6,
+    "tmax": 8.1,
+    "precip_mm": 13.4,
+    "rain_prob": 82,
+    "gust_max": 44.5
    },
    {
     "date": "2026-12-11",
     "label": "Mañana",
     "text": "Aguanieve",
-    "tmin": 1.3,
-    "tmax": 5.1,
-    "precip_mm": 4.1,
-    "rain_prob": 72,
-    "gust_max": 44.5
+    "tmin": 1.6,
+    "tmax": 5.5,
+    "precip_mm": 4.3,
+    "rain_prob": 70,
+    "gust_max": 46.3
    }
   ],
-  "alerts": []
+  "alerts": [
+   {
+    "headline": "Amtliche WARNUNG vor WINDBÖEN",
+    "severity": "minor",
+    "onset": "2026-12-10T21:00:00+00:00",
+    "expires": "2026-12-11T00:00:00+00:00"
+   }
+  ]
  },
  "roads": {
   "link": "https://verkehr.autobahn.de/",
-  "checked": "2026-12-10T13:17:11Z",
+  "checked": "2026-12-10T18:21:02Z",
   "list": [
    {
     "road": "A10",
@@ -143,25 +150,7 @@
     "road": "A100",
     "warnings": [
      {
-      "where": "Beusselstraße - Spandauer Damm",
-      "direction": "Wedding -> Wilmersdorf",
-      "event": "Durchschnittsgeschwindigkeit: 20 km/h",
-      "since": "2026-12-10T12:26:00Z"
-     },
-     {
-      "where": "Spandauer Damm - Siemensdamm",
-      "direction": "Wilmersdorf -> Wedding",
-      "event": "Tráfico parado",
-      "since": "2026-12-10T13:10:00Z"
-     },
-     {
-      "where": "Schmargendorf - Halenseestraße",
-      "direction": "Neukölln -> Wedding",
-      "event": "Tráfico parado",
-      "since": "2026-12-10T11:14:00Z"
-     },
-     {
-      "where": "Schmargendorf - Tempelhofer Damm",
+      "where": "Detmolder Straße - Tempelhofer Damm",
       "direction": "Wilmersdorf -> Neukölln",
       "event": "Tráfico parado",
       "since": "2026-12-10T05:41:00Z"
@@ -173,16 +162,16 @@
       "direction": "Wilmersdorf -> Wedding"
      },
      {
-      "where": "Ringbahnbrücke",
-      "direction": "Betroffene Fahrtrichtung: Wedding/Hamburg"
-     },
-     {
       "where": "A100 RiFa Hamburg Neubau Ringbahnbrücke und Westendbrücke",
       "direction": "Avus (aus Richtung Hüttenweg)"
      },
      {
       "where": "A100 RiFa Hamburg Neubau Ringbahnbrücke und Westendbrücke",
       "direction": "Avus (aus Richtung Hüttenweg) nach A115"
+     },
+     {
+      "where": "A100 Rudolf-Wissell-Brücke - Bauwerksarbeiten",
+      "direction": "AS Siemensdamm (aus Richtung Charlottenburg) nach A100"
      }
     ],
     "closures_total": 10
@@ -202,19 +191,19 @@
  },
  "markets": {
   "fx": {
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "rows": [
     {
      "pair": "EUR/USD",
-     "value": 1.088
+     "value": 1.0855
     },
     {
      "pair": "EUR/GBP",
-     "value": 0.8339
+     "value": 0.83418
     },
     {
      "pair": "EUR/CHF",
-     "value": 0.9303
+     "value": 0.9324
     }
    ]
   },
@@ -223,27 +212,27 @@
    "rows": [
     {
      "name": "DAX",
-     "value": 25769.54,
-     "change_pct": -0.79,
+     "value": 25605.05,
+     "change_pct": -1.43,
      "date": "2026-12-10"
     },
     {
      "name": "IBEX 35",
-     "value": 19375.1,
-     "change_pct": -0.47,
+     "value": 19242.7,
+     "change_pct": -1.15,
      "date": "2026-12-10"
     },
     {
      "name": "EURO STOXX 50",
-     "value": 6168.16,
-     "change_pct": -0.68,
+     "value": 6120.96,
+     "change_pct": -1.44,
      "date": "2026-12-10"
     },
     {
      "name": "S&P 500",
-     "value": 7258.07,
-     "change_pct": 0.01,
-     "date": "2026-12-09"
+     "value": 7079.76,
+     "change_pct": -2.46,
+     "date": "2026-12-10"
     }
    ]
   }
@@ -259,48 +248,48 @@
    "title": "Alemania",
    "items": [
     {
-     "id": "64b5fe36cba9",
-     "title": "Schneller Wohnungen planen: Bundestag beschließt neues Baurecht",
-     "url": "https://www.tagesschau.de/inland/bauen-soll-schneller-gehen-100.html",
-     "source": "tagesschau",
-     "source_id": "tagesschau",
-     "published": "2026-12-10T12:42:53Z",
+     "id": "bda03c82912b",
+     "title": "Israel: Knesset votes on new Eisenkot coalition government",
+     "url": "https://www.dw.com/en/israel-knesset-votes-on-new-eisenkot-coalition-government/a-80193422?maca=en-rss-en-top-1022-rdf",
+     "source": "DW",
+     "source_id": "dw",
+     "published": "2026-12-10T18:08:00Z",
      "also": []
     },
     {
-     "id": "25f3fde69841",
-     "title": "German word of the day: Picobello",
-     "url": "https://www.thelocal.de/20261210/german-word-of-the-day-picobello",
+     "id": "c9fc22e6081d",
+     "title": "Bundestag beschließt weiterhin Förderung kleiner Solaranlangen auf Dächern",
+     "url": "https://www.tagesschau.de/video/video-1699036.html",
+     "source": "tagesschau",
+     "source_id": "tagesschau",
+     "published": "2026-12-10T16:31:06Z",
+     "also": []
+    },
+    {
+     "id": "16f64c6ebb03",
+     "title": "Bundestag beschließt neue Regeln für Wind- und Solarstrom",
+     "url": "https://www.tagesschau.de/wirtschaft/energie/bundestag-beschliesst-reform-oekostromfoerderung-100.html",
+     "source": "tagesschau",
+     "source_id": "tagesschau",
+     "published": "2026-12-10T16:09:05Z",
+     "also": []
+    },
+    {
+     "id": "1dbc12b95aeb",
+     "title": "UK bans visas for Eritrean nationals over refused migrant returns",
+     "url": "https://www.dw.com/en/uk-bans-visas-for-eritrean-nationals-over-refused-migrant-returns/a-80190653?maca=en-rss-en-top-1022-rdf",
+     "source": "DW",
+     "source_id": "dw",
+     "published": "2026-12-10T15:46:00Z",
+     "also": []
+    },
+    {
+     "id": "d2b94c3d5d14",
+     "title": "Germany's far-right state govt moves to limit public broadcasting",
+     "url": "https://www.thelocal.de/20261210/germanys-far-right-state-govt-moves-to-limit-public-broadcasting",
      "source": "The Local",
      "source_id": "thelocal",
-     "published": "2026-12-10T12:26:09Z",
-     "also": []
-    },
-    {
-     "id": "4c5b2032bedf",
-     "title": "Women's football: Study finds 1 in 5 players unpaid for country",
-     "url": "https://www.dw.com/en/women-s-football-study-finds-1-in-5-players-unpaid-for-country/a-80188745?maca=en-rss-en-top-1022-rdf",
-     "source": "DW",
-     "source_id": "dw",
-     "published": "2026-12-10T12:23:00Z",
-     "also": []
-    },
-    {
-     "id": "f9cb00adc4f4",
-     "title": "Russia sentences investigative journalist to nearly six years prison",
-     "url": "https://www.dw.com/en/russia-sentences-investigative-journalist-to-nearly-six-years-prison/a-80188880?maca=en-rss-en-top-1022-rdf",
-     "source": "DW",
-     "source_id": "dw",
-     "published": "2026-12-10T11:53:00Z",
-     "also": []
-    },
-    {
-     "id": "216c8d5b0ad3",
-     "title": "Wetter Deutschland: Wolken, Temperaturen, Wind und Aussichten",
-     "url": "https://www.tagesschau.de/wetter/deutschland/wettervorhersage-deutschland-100.html",
-     "source": "tagesschau",
-     "source_id": "tagesschau",
-     "published": "2026-12-10T11:41:04Z",
+     "published": "2026-12-10T15:25:21Z",
      "also": []
     }
    ]
@@ -310,34 +299,30 @@
    "title": "Berlín y Brandemburgo",
    "items": [
     {
+     "id": "87b0fce26a77",
+     "title": "Berlin-Mitte: Verein reicht Petition für Erhalt von NS-Bunker ein",
+     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/bunker-ns-reichskanzlei-mitte-unterwelten-petition.html",
+     "source": "rbb24",
+     "source_id": "rbb24",
+     "published": "2026-12-10T17:13:00Z",
+     "also": []
+    },
+    {
+     "id": "9602092c5e4a",
+     "title": "Union-Trainer Thorup vor Stuttgart: \"Du darfst keine Angst haben\"",
+     "url": "https://www.rbb24.de/sport/beitrag/2026/12/fussball-bundesliga-vfb-stuttgart-union-berlin-thorup-trimmel.html",
+     "source": "rbb24",
+     "source_id": "rbb24",
+     "published": "2026-12-10T16:47:26Z",
+     "also": []
+    },
+    {
      "id": "464ddd61bb80",
      "title": "Katrin Lange (SPD) wird neue Chefin der Staatskanzlei in Brandenburg",
      "url": "https://www.rbb24.de/politik/beitrag/2026/12/katrin-lange-dietmar-woidke-brandenburg.html",
      "source": "rbb24",
      "source_id": "rbb24",
-     "published": "2026-12-10T13:14:34Z",
-     "also": [
-      "rbb24 Politik"
-     ]
-    },
-    {
-     "id": "c0dc739c8b8c",
-     "title": "Auch Brandenburg will AfD-Verbotsverfahren prüfen lassen",
-     "url": "https://www.rbb24.de/politik/beitrag/2026/12/brandenburg-prueft-afd-verbotsverfahren-bundesrat.html",
-     "source": "rbb24",
-     "source_id": "rbb24",
-     "published": "2026-12-10T11:23:44Z",
-     "also": [
-      "rbb24 Politik"
-     ]
-    },
-    {
-     "id": "69cd2fa60ed0",
-     "title": "Organisierte Kriminalität in Berlin: Polizei registriert mehr Fälle",
-     "url": "https://www.rbb24.de/politik/beitrag/2026/12/berlin-lagebild-deutlich-mehr-organisierte-kriminalitaet-2025.html",
-     "source": "rbb24",
-     "source_id": "rbb24",
-     "published": "2026-12-10T11:20:03Z",
+     "published": "2026-12-10T14:02:52Z",
      "also": [
       "rbb24 Politik"
      ]
@@ -352,12 +337,12 @@
      "also": []
     },
     {
-     "id": "c1443ab59788",
-     "title": "Bildergalerie: Grafiken zum BrandenburgTrend",
-     "url": "https://www.rbb24.de/politik/beitrag/2026/12/bildergalerie-brandenburg-trend-landesregierung-zufriedenheit.html",
+     "id": "dd0a843a7bef",
+     "title": "ITDZ-Chefin wirft Senat schlechtes Krisenmanagement vor",
+     "url": "https://www.rbb24.de/politik/beitrag/2026/12/berlin-itdz-senat-angriff-verwaltung-streit-crowdstrike-software.html",
      "source": "rbb24 Politik",
      "source_id": "rbb24-politik",
-     "published": "2026-12-09T17:00:10Z",
+     "published": "2026-12-10T05:35:00Z",
      "also": []
     }
    ]

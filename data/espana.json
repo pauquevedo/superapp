@@ -3,8 +3,8 @@
  "tab": "espana",
  "title": "Noticias de España",
  "description": "Lo más importante del día en España",
- "generated": "2026-12-10T13:17:07Z",
- "checked": "2026-12-10T13:17:07Z",
+ "generated": "2026-12-10T18:21:00Z",
+ "checked": "2026-12-10T18:21:00Z",
  "status": "ok",
  "sources": [
   {
@@ -13,7 +13,7 @@
    "home": "https://elpais.com/",
    "status": "ok",
    "items": 153,
-   "newest": "2026-12-10T13:06:18Z",
+   "newest": "2026-12-10T18:17:12Z",
    "error": null
   },
   {
@@ -21,8 +21,8 @@
    "name": "El Mundo",
    "home": "https://www.elmundo.es/",
    "status": "ok",
-   "items": 24,
-   "newest": "2026-12-10T13:01:16Z",
+   "items": 26,
+   "newest": "2026-12-10T17:37:07Z",
    "error": null
   },
   {
@@ -31,7 +31,7 @@
    "home": "https://www.abc.es/",
    "status": "ok",
    "items": 25,
-   "newest": "2026-12-10T12:53:15Z",
+   "newest": "2026-12-10T18:06:36Z",
    "error": null
   },
   {
@@ -39,8 +39,8 @@
    "name": "elDiario.es",
    "home": "https://www.eldiario.es/",
    "status": "ok",
-   "items": 110,
-   "newest": "2026-12-10T12:55:55Z",
+   "items": 111,
+   "newest": "2026-12-10T17:35:48Z",
    "error": null
   },
   {
@@ -48,8 +48,8 @@
    "name": "La Vanguardia",
    "home": "https://www.lavanguardia.com/",
    "status": "ok",
-   "items": 140,
-   "newest": "2026-12-10T12:44:55Z",
+   "items": 144,
+   "newest": "2026-12-10T17:58:11Z",
    "error": null
   },
   {
@@ -58,7 +58,7 @@
    "home": "https://www.europapress.es/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-10T12:57:52Z",
+   "newest": "2026-12-10T17:21:19Z",
    "error": null
   },
   {
@@ -66,110 +66,102 @@
    "name": "20minutos",
    "home": "https://www.20minutos.es/",
    "status": "ok",
-   "items": 187,
-   "newest": "2026-12-10T13:00:00Z",
+   "items": 192,
+   "newest": "2026-12-10T18:08:20Z",
    "error": null
   }
  ],
  "highlights": [
   {
-   "id": "b01a5a64db92",
-   "title": "Vox critica al PP sobre los acuerdos con los socialdemócratas en Bruselas: \"Van en línea opuesta a la negociación\"",
-   "url": "https://www.eldiario.es/politica/vox-critica-pp-acuerdos-socialdemocratas-bruselas-linea-opuesta-negociacion_1_13727003.html",
-   "source": "elDiario.es",
-   "source_id": "eldiario",
-   "published": "2026-12-10T11:49:39Z",
-   "also": [
-    "Europa Press"
-   ]
-  },
-  {
-   "id": "b1ed865ca06f",
-   "title": "El PP derogará la Ley de Amnistía y la Ley de Memoria Democrática",
-   "url": "https://www.abc.es/espana/pp-derogara-ley-amnistia-ley-memoria-democratica-20261210113521-nt.html",
+   "id": "59847511a115",
+   "title": "Ryanair amplía su presencia en España y lanza una advertencia a Feijóo para que no suba las tasas aeroportuarias",
+   "url": "https://www.abc.es/economia/ryanair-amplia-presencia-espana-lanza-advertencia-feijoo-20261210101912-nt.html",
    "source": "ABC",
    "source_id": "abc",
-   "published": "2026-12-10T12:41:28Z",
+   "published": "2026-12-10T17:09:30Z",
    "also": []
   },
   {
-   "id": "cd009767d34d",
-   "title": "El juez cita a Santos Cerdán, Leire Díez y Javier Pérez Dolset para que declaren en enero",
-   "url": "https://www.elmundo.es/espana/2026/12/10/6b1a9c02fc6c8333088b459d.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-10T12:39:58Z",
-   "also": [
-    "El País"
-   ]
+   "id": "294e6fde386c",
+   "title": "Sánchez logra aplazar a enero la negociación del presupuesto europeo",
+   "url": "https://elpais.com/espana/elecciones-generales/2026-12-10/sanchez-logra-aplazar-a-enero-la-negociacion-del-presupuesto-europeo.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-10T17:28:50Z",
+   "also": []
+  },
+  {
+   "id": "282cbe2583cc",
+   "title": "Barcelona quiere ampliar en 300 millones su presupuesto y paliar \"posibles recortes\" del gobierno de PP y Vox",
+   "url": "https://www.eldiario.es/catalunya/barcelona-plantea-ampliar-300-millones-escudo-social-paliar-posibles-recortes-gobierno-pp-vox_1_13727866.html",
+   "source": "elDiario.es",
+   "source_id": "eldiario",
+   "published": "2026-12-10T15:44:45Z",
+   "also": []
   }
  ],
  "items": [
   {
-   "id": "f3fb529f9cfb",
-   "title": "El Gobierno británico vuelve a recortar las vías para migrar legalmente al Reino Unido con más límites a los visados",
-   "url": "https://www.eldiario.es/desalambre/gobierno-britanico-vuelve-recortar-vias-migrar-legalmente-reino-unido-limites-visados_1_13727280.html",
+   "id": "e4cd2933a223",
+   "title": "El Senado de EE.UU. votará mañana para evitar 'in extremis' el cierre de Gobierno",
+   "url": "https://www.lavanguardia.com/internacional/20261210/11705261/senado-ee-uu-votara-manana-evitar-in-extremis-cierre-gobierno.html",
+   "source": "La Vanguardia",
+   "source_id": "lavanguardia",
+   "published": "2026-12-10T17:56:49Z",
+   "also": []
+  },
+  {
+   "id": "b26450f32c37",
+   "title": "La fiscalía da por buena la sentencia contra los Pujol y no recurrirá ante el Tribunal Supremo",
+   "url": "https://www.lavanguardia.com/politica/20261210/11705236/fiscalia-da-buena-sentencia-pujol-recurrira-tribunal-supremo.html",
+   "source": "La Vanguardia",
+   "source_id": "lavanguardia",
+   "published": "2026-12-10T17:32:31Z",
+   "also": []
+  },
+  {
+   "id": "e1948050a80b",
+   "title": "Page critica a Vox por la prioridad nacional en Sanidad: \"Lo único prioritario son los enfermos\"",
+   "url": "https://www.eldiario.es/castilla-la-mancha/politica/page-critica-vox-prioridad-nacional-sanidad-unico-prioritario-son-enfermos_1_13726983.html",
    "source": "elDiario.es",
    "source_id": "eldiario",
-   "published": "2026-12-10T12:48:11Z",
+   "published": "2026-12-10T17:29:25Z",
    "also": []
   },
   {
-   "id": "d33c5b0be37d",
-   "title": "Sánchez pide aplazar a enero la cumbre europea: “España ya tendrá un nuevo gobierno”",
-   "url": "https://www.lavanguardia.com/politica/20261210/11705026/sanchez-pide-aplazar-enero-cumbre-europea-espana-tendra-nuevo-gobierno.html",
-   "source": "La Vanguardia",
-   "source_id": "lavanguardia",
-   "published": "2026-12-10T12:37:12Z",
+   "id": "0f58be624990",
+   "title": "Jensen Huang testifica en el Congreso para aclarar si conocía el desvío de chips de Nvidia a China",
+   "url": "https://elpais.com/us/2026-12-10/jensen-huang-testifica-en-el-congreso-para-aclarar-si-conocia-el-desvio-de-chips-de-nvidia-a-china.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-10T16:47:34Z",
    "also": []
   },
   {
-   "id": "52974f2fe655",
-   "title": "Juan del Val, convencido sobre quién debe ser el nuevo líder del PSOE tras la dimisión de Pedro Sánchez",
-   "url": "https://www.abc.es/play/television/noticias/juan-val-convencido-sobre-debe-nuevo-lider-20261210085544-nt.html",
-   "source": "ABC",
-   "source_id": "abc",
-   "published": "2026-12-10T12:18:07Z",
-   "also": []
-  },
-  {
-   "id": "bd32571b7c27",
-   "title": "El TSJ catalán amnistía a Jové y Salvadó (ERC), los 'cerebros del procés'",
-   "url": "https://www.elmundo.es/cataluna/2026/12/10/6b1a92e4e9cf4ac23e8b4588.html",
+   "id": "cd009767d34d",
+   "title": "Pedraz respalda a la UCO en el 'caso Cloacas' y recuerda que tenía la \"obligación\" de informar de los indicios contra Pedro Sánchez",
+   "url": "https://www.elmundo.es/espana/2026/12/10/6b1a9c02fc6c8333088b459d.html",
    "source": "El Mundo",
    "source_id": "elmundo",
-   "published": "2026-12-10T12:05:43Z",
-   "also": [
-    "elDiario.es"
-   ]
-  },
-  {
-   "id": "b094c3bd29d1",
-   "title": "Thomas Markle, padre de Meghan Markle, es trasladado a California para ser juzgado por presunta posesión de pornografía infantil",
-   "url": "https://www.lavanguardia.com/gente/20261210/11704960/thomas-markle-padre-meghan-markle-trasladado-california-juzgado-presunta-posesion-pornografia-infantil.html",
-   "source": "La Vanguardia",
-   "source_id": "lavanguardia",
-   "published": "2026-12-10T11:47:02Z",
-   "also": [
-    "20minutos"
-   ]
-  },
-  {
-   "id": "20a40753c97a",
-   "title": "La Policía plantea a la jueza la “hipótesis” de que parte del Gobierno de Marruecos esté detrás de la entrada masiva a Ceuta",
-   "url": "https://elpais.com/espana/2026-12-10/la-policia-plantea-a-la-jueza-la-hipotesis-de-que-parte-del-gobierno-de-marruecos-este-detras-de-la-entrada-masiva-a-ceuta.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-10T11:43:32Z",
+   "published": "2026-12-10T16:28:52Z",
    "also": []
   },
   {
-   "id": "a93c2b1d5840",
-   "title": "La oposición registra en Les Corts la petición de las víctimas de la dana de limitar aforamientos como el de Mazón",
-   "url": "https://elpais.com/espana/comunidad-valenciana/2026-12-10/la-oposicion-eleva-a-les-corts-valencianes-la-peticion-de-las-victimas-de-la-dana-de-limitar-los-aforamientos.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-10T10:05:18Z",
+   "id": "5fd1d1d267ab",
+   "title": "PP y Vox se recelan mutuamente",
+   "url": "https://www.elmundo.es/espana/2026/12/10/6b1ac6e4e9cf4aad118b458b.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-10T15:58:17Z",
+   "also": []
+  },
+  {
+   "id": "aef6557cca73",
+   "title": "Okupa una casa en Estremera y su propietario acumula ya 17.000 euros en deudas tras más de dos años de impago",
+   "url": "https://www.abc.es/espana/madrid/okupa-casa-estremera-propietario-acumula-17000-euros-20261210133816-nt.html",
+   "source": "ABC",
+   "source_id": "abc",
+   "published": "2026-12-10T15:39:06Z",
    "also": []
   }
  ],

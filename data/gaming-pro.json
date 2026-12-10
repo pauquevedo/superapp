@@ -3,9 +3,9 @@
  "tab": "gaming-pro",
  "title": "Gaming profesional",
  "description": "Negocio, móvil, monetización y desarrollo de juegos",
- "generated": "2026-12-10T13:17:06Z",
- "checked": "2026-12-10T13:17:06Z",
- "status": "ok",
+ "generated": "2026-12-10T18:21:09Z",
+ "checked": "2026-12-10T18:21:09Z",
+ "status": "partial",
  "sources": [
   {
    "id": "gamesindustry",
@@ -13,7 +13,7 @@
    "home": "https://www.gamesindustry.biz/",
    "status": "ok",
    "items": 100,
-   "newest": "2026-12-10T12:10:30Z",
+   "newest": "2026-12-10T15:12:10Z",
    "error": null
   },
   {
@@ -22,7 +22,7 @@
    "home": "https://www.pocketgamer.biz/",
    "status": "ok",
    "items": 50,
-   "newest": "2026-12-10T12:20:00Z",
+   "newest": "2026-12-10T18:00:00Z",
    "error": null
   },
   {
@@ -31,7 +31,7 @@
    "home": "https://mobilegamer.biz/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-10T10:47:51Z",
+   "newest": "2026-12-10T15:00:00Z",
    "error": null
   },
   {
@@ -40,7 +40,7 @@
    "home": "https://www.gamedeveloper.com/",
    "status": "ok",
    "items": 50,
-   "newest": "2026-12-09T18:41:15Z",
+   "newest": "2026-12-10T16:07:27Z",
    "error": null
   },
   {
@@ -49,17 +49,17 @@
    "home": "https://gamesbeat.com/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-09T19:40:45Z",
+   "newest": "2026-12-10T13:00:00Z",
    "error": null
   },
   {
    "id": "naavik",
    "name": "Naavik",
    "home": "https://naavik.co/",
-   "status": "ok",
-   "items": 10,
-   "newest": "2026-12-09T05:59:19Z",
-   "error": null
+   "status": "error",
+   "items": 0,
+   "newest": null,
+   "error": "HTTP 415"
   },
   {
    "id": "deconstructor",
@@ -76,83 +76,47 @@
    "home": "https://80.lv/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-10T13:14:00Z",
+   "newest": "2026-12-10T17:26:00Z",
    "error": null
   }
  ],
  "highlights": [
   {
-   "id": "dcb1d5c234d4",
-   "title": "Coin Master maker Moon Active is cutting 200 staff despite record revenue",
-   "url": "https://mobilegamer.biz/coin-master-maker-moon-active-is-cutting-200-staff-despite-record-revenue/",
-   "source": "MobileGamer.biz",
-   "source_id": "mobilegamer",
-   "published": "2026-12-10T10:47:51Z",
-   "also": []
-  },
-  {
-   "id": "b4fca87a0c03",
-   "title": "The Mobile Mavens’ standout games companies of 2026 | Part 1",
-   "url": "https://www.pocketgamer.biz/the-mobile-mavens-standout-games-companies-of-2026-part-1/",
+   "id": "6d4b1432d70c",
+   "title": "Angry Birds' visual identity and the Classic vs Movie universe",
+   "url": "https://www.pocketgamer.biz/angry-birds-visual-identity-and-the-classic-vs-movie-universe/",
    "source": "PocketGamer.biz",
    "source_id": "pocketgamer",
-   "published": "2026-12-10T12:20:00Z",
+   "published": "2026-12-10T15:55:00Z",
    "also": []
   },
   {
-   "id": "47722be76438",
-   "title": "Report: Saudi Arabia's PIF nearing deal to merge EA and Savvy Games",
-   "url": "https://www.gamesindustry.biz/report-saudi-arabias-pif-nearing-deal-to-merge-electronic-arts-and-savvy-games-group",
+   "id": "7cad1ff48bae",
+   "title": "Voting closes in our 2026 community awards TOMORROW",
+   "url": "https://mobilegamer.biz/nominate-your-work-heroes-in-our-2026-community-awards/",
+   "source": "MobileGamer.biz",
+   "source_id": "mobilegamer",
+   "published": "2026-12-10T15:00:00Z",
+   "also": []
+  },
+  {
+   "id": "1b7934f168d5",
+   "title": "\"We can't pretend that games are just toys any more\" – War Fantasy explores the diminishing line between military shooters and real-life war",
+   "url": "https://www.gamesindustry.biz/we-cant-pretend-that-games-are-just-toys-any-more-war-fantasy-explores-the-diminishing-line-between-military-shooters-and-real-life-war",
    "source": "GamesIndustry.biz",
    "source_id": "gamesindustry",
-   "published": "2026-12-10T12:10:30Z",
+   "published": "2026-12-10T15:12:10Z",
    "also": []
   }
  ],
  "items": [
   {
-   "id": "fd139101bd2d",
-   "title": "Building an Overgrown Futuristic City in Unreal Engine 5",
-   "url": "https://80.lv/articles/building-an-overgrown-futuristic-city-in-unreal-engine-5/",
-   "source": "80 Level",
-   "source_id": "80lv",
-   "published": "2026-12-10T13:14:00Z",
-   "also": []
-  },
-  {
-   "id": "4f89def300b8",
-   "title": "This Local Co-Op Game Challenges You To Draw Platforms In Real-Time",
-   "url": "https://80.lv/articles/this-local-co-op-game-challenges-you-to-draw-platforms-in-real-time/",
-   "source": "80 Level",
-   "source_id": "80lv",
-   "published": "2026-12-10T13:08:00Z",
-   "also": []
-  },
-  {
-   "id": "239e17c2c5da",
-   "title": "Star Wars: KOTOR Remake Trailer Has Reportedly Surfaced Online",
-   "url": "https://80.lv/articles/star-wars-kotor-remake-trailer-has-reportedly-surfaced-online/",
-   "source": "80 Level",
-   "source_id": "80lv",
-   "published": "2026-12-10T12:52:00Z",
-   "also": []
-  },
-  {
-   "id": "a12c86e5e37b",
-   "title": "“You don't need to sell a game to everyone in the world. You just need to sell enough to be successful”",
-   "url": "https://www.pocketgamer.biz/you-dont-need-to-sell-a-game-to-everyone-in-the-world-you-just-need-to-sell-enough-to-be-successful/",
-   "source": "PocketGamer.biz",
-   "source_id": "pocketgamer",
-   "published": "2026-12-10T11:50:00Z",
-   "also": []
-  },
-  {
-   "id": "df2d70182e2b",
-   "title": "Tencent invests additional €448m in Ubisoft, of which €350m is in subsidiary Vantage Studios",
-   "url": "https://www.gamesindustry.biz/tencent-invests-additional-448m-in-ubisoft-of-which-350m-is-in-subsidiary-vantage-studios",
-   "source": "GamesIndustry.biz",
-   "source_id": "gamesindustry",
-   "published": "2026-12-10T11:03:10Z",
+   "id": "284bacb84cb4",
+   "title": "Tencent injects Ubisoft with a near-$500 million shot in the arm",
+   "url": "https://www.gamedeveloper.com/business/tencent-infuses-ubisoft-with-nearly-500-million",
+   "source": "Game Developer",
+   "source_id": "gamedeveloper",
+   "published": "2026-12-10T16:07:27Z",
    "also": []
   },
   {
@@ -161,7 +125,43 @@
    "url": "https://www.pocketgamer.biz/bernard-kim-to-take-the-stage-at-pgc-london/",
    "source": "PocketGamer.biz",
    "source_id": "pocketgamer",
-   "published": "2026-12-10T10:45:00Z",
+   "published": "2026-12-10T15:54:00Z",
+   "also": []
+  },
+  {
+   "id": "b4fca87a0c03",
+   "title": "The Mobile Mavens’ standout games companies of 2026 | Part 1",
+   "url": "https://www.pocketgamer.biz/the-mobile-mavens-standout-games-companies-of-2026-part-1/",
+   "source": "PocketGamer.biz",
+   "source_id": "pocketgamer",
+   "published": "2026-12-10T15:52:00Z",
+   "also": []
+  },
+  {
+   "id": "18b75fef27fe",
+   "title": "PlayStation using AI tools in development workflow to improve efficiency, \"not as a tool to replace people\"",
+   "url": "https://www.gamesindustry.biz/playstation-using-ai-tools-in-development-workflow-to-improve-efficiency-not-as-a-tool-to-replace-people",
+   "source": "GamesIndustry.biz",
+   "source_id": "gamesindustry",
+   "published": "2026-12-10T15:00:00Z",
+   "also": []
+  },
+  {
+   "id": "81d972ce0d8b",
+   "title": "Ampere Analysis: Over 350,000 PS4 owners upgraded to PS5 in two weeks following GTA 6 launch",
+   "url": "https://www.gamesindustry.biz/ampere-analysis-over-350000-ps4-owners-upgraded-to-ps5-in-two-weeks-following-gta-6-launch",
+   "source": "GamesIndustry.biz",
+   "source_id": "gamesindustry",
+   "published": "2026-12-10T14:03:00Z",
+   "also": []
+  },
+  {
+   "id": "dcb1d5c234d4",
+   "title": "Coin Master maker Moon Active is cutting 200 staff despite record revenue",
+   "url": "https://mobilegamer.biz/coin-master-maker-moon-active-is-cutting-200-staff-despite-record-revenue/",
+   "source": "MobileGamer.biz",
+   "source_id": "mobilegamer",
+   "published": "2026-12-10T10:47:51Z",
    "also": []
   },
   {

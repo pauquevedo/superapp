@@ -3,8 +3,8 @@
  "tab": "politica-de",
  "title": "Política de Alemania",
  "description": "Bundesregierung, Bundestag y partidos",
- "generated": "2026-12-10T13:17:05Z",
- "checked": "2026-12-10T13:17:05Z",
+ "generated": "2026-12-10T18:21:14Z",
+ "checked": "2026-12-10T18:21:14Z",
  "status": "ok",
  "sources": [
   {
@@ -13,7 +13,7 @@
    "home": "https://www.tagesschau.de/inland/",
    "status": "ok",
    "items": 49,
-   "newest": "2026-12-10T12:42:53Z",
+   "newest": "2026-12-10T18:20:12Z",
    "error": null
   },
   {
@@ -22,7 +22,7 @@
    "home": "https://www.spiegel.de/politik/",
    "status": "ok",
    "items": 20,
-   "newest": "2026-12-10T11:21:00Z",
+   "newest": "2026-12-10T18:11:00Z",
    "error": null
   },
   {
@@ -30,8 +30,8 @@
    "name": "FAZ",
    "home": "https://www.faz.net/aktuell/politik/",
    "status": "ok",
-   "items": 45,
-   "newest": "2026-12-10T13:01:14Z",
+   "items": 46,
+   "newest": "2026-12-10T17:52:42Z",
    "error": null
   },
   {
@@ -40,7 +40,7 @@
    "home": "https://www.zeit.de/politik/",
    "status": "ok",
    "items": 15,
-   "newest": "2026-12-10T13:07:29Z",
+   "newest": "2026-12-10T18:04:11Z",
    "error": null
   },
   {
@@ -49,101 +49,103 @@
    "home": "https://www.dw.com/en/germany/s-1432",
    "status": "ok",
    "items": 9,
-   "newest": "2026-12-10T08:37:00Z",
+   "newest": "2026-12-10T15:11:00Z",
    "error": null
   }
  ],
  "highlights": [
   {
-   "id": "64b5fe36cba9",
-   "title": "Schneller Wohnungen planen: Bundestag beschließt neues Baurecht",
-   "url": "https://www.tagesschau.de/inland/bauen-soll-schneller-gehen-100.html",
+   "id": "a9f875694340",
+   "title": "Neue AfD-Regierung: Sachsen-Anhalts Finanzminister erlässt Haushaltssperre",
+   "url": "https://www.tagesschau.de/inland/innenpolitik/kurth-haushaltssperre-100.html",
    "source": "tagesschau",
    "source_id": "tagesschau",
-   "published": "2026-12-10T12:42:53Z",
-   "also": []
+   "published": "2026-12-10T15:24:56Z",
+   "also": [
+    "Zeit"
+   ]
   },
   {
-   "id": "dbcdeb7de1cc",
-   "title": "Manuela Schwesig: Sie weiß, wie man ein linkes Bündnis schmiedet",
-   "url": "https://www.faz.net/aktuell/politik/inland/manuela-schwesig-die-frau-die-weiss-wie-man-ein-linkes-buendnis-schmiedet-201762305.html",
-   "source": "FAZ",
-   "source_id": "faz",
-   "published": "2026-12-10T12:52:36Z",
-   "also": []
-  },
-  {
-   "id": "568af768e545",
-   "title": "Manuela Schwesig will SPD-Vorsitz: CDU-Kanzler Friedrich Merz kann sich warm anziehen",
-   "url": "https://www.spiegel.de/politik/deutschland/manuela-schwesig-will-spd-vorsitz-cdu-kanzler-friedrich-merz-kann-sich-warm-anziehen-a-cb1b8a42-a4dc-46df-a688-31ecd15f7cc3",
+   "id": "ffb1f867d7ee",
+   "title": "Friedrich Merz: Ministerpräsidentenkonferenz mit Ulrich Siegmund war »normal und unnormal«",
+   "url": "https://www.spiegel.de/politik/deutschland/friedrich-merz-ministerpraesidentenkonferenz-mit-ulrich-siegmund-war-normal-und-unnormal-a-360be34e-3378-4dcc-9ec8-f3e6243a756a",
    "source": "Spiegel",
    "source_id": "spiegel",
-   "published": "2026-12-10T11:21:00Z",
+   "published": "2026-12-10T18:11:00Z",
+   "also": []
+  },
+  {
+   "id": "4393c7623f0a",
+   "title": "Treffen in Berlin: Als die Kameras verschwinden, sagt Siegmund kein Wort",
+   "url": "https://www.faz.net/aktuell/politik/inland/siegmund-schweigt-in-der-runde-der-ministerpraesidenten-201762801.html",
+   "source": "FAZ",
+   "source_id": "faz",
+   "published": "2026-12-10T17:11:32Z",
    "also": []
   }
  ],
  "items": [
   {
+   "id": "3acd6ffda094",
+   "title": "Kann die AfD die Medienstaatsverträge kündigen?",
+   "url": "https://www.tagesschau.de/inland/innenpolitik/faq-kuendigung-staatsvertrag-100.html",
+   "source": "tagesschau",
+   "source_id": "tagesschau",
+   "published": "2026-12-10T18:20:12Z",
+   "also": []
+  },
+  {
    "id": "aefba5035fde",
-   "title": "Ministerpräsidentenkonferenz: Bündnisse rufen zu Demo gegen AfD vor Bundeskanzleramt auf",
+   "title": "Ministerpräsidentenkonferenz: »Streitige« Diskussion zwischen Merz und Siegmund über Ukrainehilfen",
    "url": "https://www.zeit.de/politik/deutschland/2026-12/ministerpraesidentenkonferenz-berlin-afd-ulrich-siegmund",
    "source": "Zeit",
    "source_id": "zeit",
-   "published": "2026-12-10T13:07:29Z",
+   "published": "2026-12-10T18:04:11Z",
    "also": []
   },
   {
-   "id": "2e7e1ffe661d",
-   "title": "Manuela Schwesig: Manuela Schwesig verteidigt Kritik am Bundeskanzler",
-   "url": "https://www.zeit.de/politik/deutschland/2026-12/manuela-schwesig-spd-bundesvorsitz-doppelspitze-friedrich-merz",
-   "source": "Zeit",
-   "source_id": "zeit",
-   "published": "2026-12-10T12:48:50Z",
-   "also": []
-  },
-  {
-   "id": "a48bd28f4693",
-   "title": "Manuela Schwesig: Der Wahlkampf hat begonnen",
-   "url": "https://www.zeit.de/politik/deutschland/2026-12/manuela-schwesig-spd-kandidatur",
-   "source": "Zeit",
-   "source_id": "zeit",
-   "published": "2026-12-10T12:00:47Z",
-   "also": []
-  },
-  {
-   "id": "7b313896d12b",
-   "title": "Deutschland Liveblog: Schwesig: Kritik an Merz „nicht mit fehlendem Vertrauen gleichsetzen“",
-   "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-schwesig-kritik-an-merz-nicht-mit-fehlendem-vertrauen-gleichsetzen-faz-110093143.html",
+   "id": "fab7b0752af3",
+   "title": "Deutschland Liveblog: Merz spricht nach MPK von „guter Atmosphäre“",
+   "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-merz-spricht-nach-mpk-von-guter-atmosphaere-faz-110093143.html",
    "source": "FAZ",
    "source_id": "faz",
-   "published": "2026-12-10T11:59:17Z",
+   "published": "2026-12-10T17:07:03Z",
    "also": []
   },
   {
-   "id": "ab82af05e750",
-   "title": "AfD in Sachsen-Anhalt: Was macht der Sieg von Ulrich Siegmund mit SPD und CDU?",
-   "url": "https://www.spiegel.de/politik/afd-in-sachsen-anhalt-was-macht-der-sieg-von-ulrich-siegmund-mit-spd-und-cdu-a-4e0f5767-dae4-48e7-a09f-dbec8e3a911c",
+   "id": "74b002eac6c8",
+   "title": "AfD-Regierung in Sachsen-Anhalt: Felix und Laurens Nothdurft und ihre HdJ-Vergangenheit",
+   "url": "https://www.spiegel.de/politik/afd-regierung-in-sachsen-anhalt-felix-und-laurens-nothdurft-und-ihre-hdj-vergangenheit-a-3d3464f7-a213-4738-a8da-41a816ee8ba0",
    "source": "Spiegel",
    "source_id": "spiegel",
-   "published": "2026-12-10T10:40:00Z",
+   "published": "2026-12-10T16:53:00Z",
    "also": []
   },
   {
-   "id": "65abb16b071d",
-   "title": "Mohring will auch als Teil der AfD-Regierung in CDU bleiben",
-   "url": "https://www.tagesschau.de/inland/innenpolitik/mohring-ausschluss-cdu-102.html",
+   "id": "f28e8f127174",
+   "title": "Sachsen-Anhalt : AfD will Medienstaatsverträge kündigen",
+   "url": "https://www.tagesschau.de/inland/innenpolitik/kuendigung-medienstaatsvertraege-sachsen-anhalt-100.html",
    "source": "tagesschau",
    "source_id": "tagesschau",
-   "published": "2026-12-10T10:33:00Z",
+   "published": "2026-12-10T16:11:44Z",
    "also": []
   },
   {
-   "id": "11395d99a07c",
-   "title": "Ulrich Siegmund bei seiner ersten Ministerpräsidentenkonferenz isoliert",
-   "url": "https://www.spiegel.de/politik/deutschland/ulrich-siegmund-bei-seiner-ersten-ministerpraesidentenkonferenz-isoliert-a-dc315e5c-67e5-47ff-8a02-c18ab2a93aea",
-   "source": "Spiegel",
-   "source_id": "spiegel",
-   "published": "2026-12-10T10:20:00Z",
+   "id": "9e932fd465cc",
+   "title": "Manuela Schwesig: Die Frau gegen Blau will die SPD führen – kann das gelingen?",
+   "url": "https://www.zeit.de/politik/2026-12/manuela-schwesig-spd-parteivorsitz-koalition-nachrichtenpodcast",
+   "source": "Zeit",
+   "source_id": "zeit",
+   "published": "2026-12-10T16:07:42Z",
+   "also": []
+  },
+  {
+   "id": "ae042102c71f",
+   "title": "CDU-Mitgliedschaft: Mohring hat sich zur Geisel der AfD gemacht",
+   "url": "https://www.faz.net/aktuell/politik/inland/mike-mohring-hat-sich-zur-geisel-der-afd-gemacht-201763658.html",
+   "source": "FAZ",
+   "source_id": "faz",
+   "published": "2026-12-10T14:23:25Z",
    "also": []
   }
  ],

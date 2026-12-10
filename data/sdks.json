@@ -3,8 +3,8 @@
  "tab": "sdks",
  "title": "SDKs",
  "description": "Android, Apple, Google Ads, IAB Tech Lab, Unity y Godot",
- "generated": "2026-12-10T13:17:05Z",
- "checked": "2026-12-10T13:17:05Z",
+ "generated": "2026-12-10T18:21:14Z",
+ "checked": "2026-12-10T18:21:14Z",
  "status": "ok",
  "sources": [
   {
@@ -13,7 +13,7 @@
    "home": "https://android-developers.googleblog.com/",
    "status": "ok",
    "items": 20,
-   "newest": "2026-12-09T00:00:00Z",
+   "newest": "2026-12-10T00:00:00Z",
    "error": null
   },
   {
@@ -31,7 +31,7 @@
    "home": "https://blog.google/products/ads-commerce/",
    "status": "ok",
    "items": 20,
-   "newest": "2026-12-08T17:00:00Z",
+   "newest": "2026-12-10T17:00:00Z",
    "error": null
   },
   {
@@ -64,12 +64,21 @@
  ],
  "highlights": [
   {
-   "id": "eae650c5b508",
-   "title": "Migrate your Views UI to Jetpack Compose with Android Studio",
-   "url": "https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose",
+   "id": "6fc5708da58c",
+   "title": "Spark new demand in 2027 with December’s Demand Gen Drop.",
+   "url": "https://blog.google/products/ads-commerce/demand-gen-drop-december-2026/",
+   "source": "Google Ads & Commerce",
+   "source_id": "googleads",
+   "published": "2026-12-10T17:00:00Z",
+   "also": []
+  },
+  {
+   "id": "964d1fe674eb",
+   "title": "Start building audio experiences for intelligent eyewear today",
+   "url": "https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today",
    "source": "Android Developers Blog",
    "source_id": "android",
-   "published": "2026-12-09T00:00:00Z",
+   "published": "2026-12-10T00:00:00Z",
    "also": []
   },
   {
@@ -80,18 +89,27 @@
    "source_id": "unity",
    "published": "2026-12-09T00:00:00Z",
    "also": []
-  },
-  {
-   "id": "28ef97eb43ae",
-   "title": "Hello Developer: December 2026",
-   "url": "https://developer.apple.com/news/?id=z7a901rb",
-   "source": "Apple Developer News",
-   "source_id": "apple",
-   "published": "2026-12-08T17:00:55Z",
-   "also": []
   }
  ],
  "items": [
+  {
+   "id": "1971ece60ad2",
+   "title": "UCP checkout expands across Google and more platforms",
+   "url": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/",
+   "source": "Google Ads & Commerce",
+   "source_id": "googleads",
+   "published": "2026-12-10T17:00:00Z",
+   "also": []
+  },
+  {
+   "id": "eae650c5b508",
+   "title": "Migrate your Views UI to Jetpack Compose with Android Studio",
+   "url": "https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose",
+   "source": "Android Developers Blog",
+   "source_id": "android",
+   "published": "2026-12-09T00:00:00Z",
+   "also": []
+  },
   {
    "id": "97baa3df57c9",
    "title": "Opinionated Build Guidance for Large Projects",
@@ -120,39 +138,21 @@
    "also": []
   },
   {
+   "id": "28ef97eb43ae",
+   "title": "Hello Developer: December 2026",
+   "url": "https://developer.apple.com/news/?id=z7a901rb",
+   "source": "Apple Developer News",
+   "source_id": "apple",
+   "published": "2026-12-08T17:00:55Z",
+   "also": []
+  },
+  {
    "id": "2539737451c2",
    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
    "source": "Google Ads & Commerce",
    "source_id": "googleads",
    "published": "2026-12-08T17:00:00Z",
-   "also": []
-  },
-  {
-   "id": "7cf2bcaf2bc0",
-   "title": "Release candidate: Godot 4.8 RC 3",
-   "url": "https://godotengine.org/article/release-candidate-godot-4-8-rc-3/",
-   "source": "Godot",
-   "source_id": "godot",
-   "published": "2026-12-08T12:00:00Z",
-   "also": []
-  },
-  {
-   "id": "26e087495f96",
-   "title": "Fast, trusted calibrated on-device decisions with the new ML Kit Decisions API",
-   "url": "https://developer.android.com/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api",
-   "source": "Android Developers Blog",
-   "source_id": "android",
-   "published": "2026-12-08T00:00:00Z",
-   "also": []
-  },
-  {
-   "id": "275df1d0887e",
-   "title": "App Store Award winners announced",
-   "url": "https://developer.apple.com/news/?id=asa-winners-2026",
-   "source": "Apple Developer News",
-   "source_id": "apple",
-   "published": "2026-12-03T14:00:05Z",
    "also": []
   }
  ],
