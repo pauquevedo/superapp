@@ -24,6 +24,7 @@
   {"id": "sdks", "group": "trabajo", "name": "SDKs", "title": "SDKs", "icon": "🧩", "order": 14, "visibility": "public", "kind": "news"},
   {"id": "entravision", "group": "trabajo", "name": "Entravision", "title": "Entravision", "icon": "📺", "order": 15, "visibility": "public", "kind": "news"},
   {"id": "moloco", "group": "trabajo", "name": "Moloco", "title": "Moloco", "icon": "🎯", "order": 16, "visibility": "public", "kind": "news"},
-  {"id": "applovin", "group": "trabajo", "name": "AppLovin", "title": "AppLovin", "icon": "📈", "order": 17, "visibility": "public", "kind": "news"}
+  {"id": "applovin", "group": "trabajo", "name": "AppLovin", "title": "AppLovin", "icon": "📈", "order": 17, "visibility": "public", "kind": "news"},
+  {"id": "costes", "group": "finanzas", "name": "Costes", "title": "Cost Monitor: costes de IA", "icon": "💶", "order": 18, "visibility": "private", "kind": "external", "url": "https://claude.ai/artifact/8yBPgzGQmLyz81c3vWuL5U", "note": "Gasto mensual, previsión y alertas, proveedores y créditos, y uso de Claude por modelo.", "link_label": "Abrir Cost Monitor", "link_hint": "Se abre en Claude con tu sesión. Solo tú puedes verlo."}
  ]
 }

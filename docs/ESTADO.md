@@ -2,6 +2,11 @@
 
 Actualizado el 10 de diciembre de 2026 a las 22:45: nueva portada de Hoy (rama `hoy-portada`).
 
+## Hecho: pestaña Costes en Finanzas (rama `pestana-costes`)
+- Nueva subpestaña **Costes** dentro de Finanzas, al lado del radar. Es privada y solo tiene un botón que abre Cost Monitor en claude.ai.
+- No va incrustada: Cost Monitor es un artefacto privado de claude.ai, necesita la sesión de Pau y claude.ai no deja meterlo en otra página. Tampoco se copia aquí, porque esta web es pública.
+- Solo es una línea en `tabs.json` y una prueba en `tests/test_registry.py`.
+
 ## Hecho: portada de Hoy (rama `hoy-portada`)
 
 | Pieza | Qué |
