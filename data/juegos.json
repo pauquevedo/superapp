@@ -3,8 +3,8 @@
  "tab": "juegos",
  "title": "Juegos",
  "description": "Lanzamientos y noticias de Switch 2, PS5, PC y Xbox",
- "generated": "2026-12-09T20:03:27Z",
- "checked": "2026-12-09T20:03:27Z",
+ "generated": "2026-12-10T13:17:05Z",
+ "checked": "2026-12-10T13:17:05Z",
  "status": "ok",
  "sources": [
   {
@@ -13,7 +13,7 @@
    "home": "https://vandal.elespanol.com/",
    "status": "ok",
    "items": 30,
-   "newest": "2026-12-09T18:30:00Z",
+   "newest": "2026-12-10T13:00:00Z",
    "error": null
   },
   {
@@ -22,7 +22,7 @@
    "home": "https://www.3djuegos.com/",
    "status": "ok",
    "items": 27,
-   "newest": "2026-12-09T19:16:55Z",
+   "newest": "2026-12-10T12:31:26Z",
    "error": null
   },
   {
@@ -31,7 +31,7 @@
    "home": "https://www.eurogamer.es/",
    "status": "ok",
    "items": 100,
-   "newest": "2026-12-09T16:00:00Z",
+   "newest": "2026-12-10T11:20:50Z",
    "error": null
   },
   {
@@ -40,7 +40,7 @@
    "home": "https://www.nintenderos.com/",
    "status": "ok",
    "items": 9,
-   "newest": "2026-12-09T17:33:06Z",
+   "newest": "2026-12-10T12:15:00Z",
    "error": null
   },
   {
@@ -49,7 +49,7 @@
    "home": "https://www.eurogamer.net/",
    "status": "ok",
    "items": 100,
-   "newest": "2026-12-09T19:13:00Z",
+   "newest": "2026-12-10T12:55:00Z",
    "error": null
   },
   {
@@ -58,7 +58,7 @@
    "home": "https://www.nintendolife.com/",
    "status": "ok",
    "items": 25,
-   "newest": "2026-12-09T18:45:00Z",
+   "newest": "2026-12-10T13:00:00Z",
    "error": null
   },
   {
@@ -67,7 +67,7 @@
    "home": "https://www.pcgamer.com/",
    "status": "ok",
    "items": 50,
-   "newest": "2026-12-09T19:39:00Z",
+   "newest": "2026-12-10T13:00:25Z",
    "error": null
   },
   {
@@ -76,7 +76,7 @@
    "home": "https://www.rockpapershotgun.com/",
    "status": "ok",
    "items": 100,
-   "newest": "2026-12-09T19:00:00Z",
+   "newest": "2026-12-10T13:02:50Z",
    "error": null
   },
   {
@@ -85,7 +85,7 @@
    "home": "https://www.polygon.com/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-09T19:28:25Z",
+   "newest": "2026-12-10T13:01:18Z",
    "error": null
   },
   {
@@ -94,7 +94,7 @@
    "home": "https://blog.playstation.com/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-09T20:00:32Z",
+   "newest": "2026-12-10T13:00:15Z",
    "error": null
   },
   {
@@ -109,95 +109,95 @@
  ],
  "highlights": [
   {
-   "id": "4353acb230ae",
-   "title": "Ya disponible el PlayStation 2026 Wrap-Up: así puedes ver tu resumen anual de PS5 y PS4 con novedades",
-   "url": "https://vandal.elespanol.com/noticia/2026343011/hoy-podras-ver-tu-resumen-anual-de-playstation-y-este-ano-llega-con-novedades/",
-   "source": "Vandal",
-   "source_id": "vandal",
-   "published": "2026-12-09T17:47:00Z",
-   "also": []
-  },
-  {
-   "id": "31cf3870782e",
-   "title": "PlayStation anuncia los 9 juegos de PS4 y PS5 de diciembre de 2026 para miembros de PS Plus Extra y Premium",
-   "url": "https://www.3djuegos.com/ps5/noticias/playstation-anuncia-9-juegos-ps4-ps5-diciembre-2026-para-miembros-ps-plus-extra-premium",
+   "id": "099981891255",
+   "title": "Control Resonant se verá mejor que nunca en tu PS5 de hace 6 años. El RPG hoy estrena su mayor actualización con una demo gratis",
+   "url": "https://www.3djuegos.com/juegos/control-resonant/noticias/control-resonant-se-vera-mejor-que-nunca-tu-ps5-hace-6-anos-rpg-hoy-estrena-su-mayor-actualizacion-demo-gratis",
    "source": "3DJuegos",
    "source_id": "3djuegos",
-   "published": "2026-12-09T17:00:56Z",
+   "published": "2026-12-10T12:01:20Z",
    "also": []
   },
   {
-   "id": "2e057672a8f2",
-   "title": "Sharing Any New Layton Puzzle Solution Is Strictly \"Prohibited\", Says Level-5",
-   "url": "https://www.nintendolife.com/news/2026/12/sharing-any-new-layton-puzzle-solution-is-strictly-prohibited-says-level-5",
-   "source": "Nintendo Life",
-   "source_id": "nintendolife",
-   "published": "2026-12-09T18:45:00Z",
+   "id": "e4630676d955",
+   "title": "The Witcher 4 abrirá páginas en la distribución digital tras The Game Awards 2026, filtró XBOX por accidente",
+   "url": "https://vandal.elespanol.com/noticia/2026344029/the-witcher-4-abrira-paginas-en-la-distribucion-digital-tras-the-game-awards-2026-filtro-xbox-por-accidente/",
+   "source": "Vandal",
+   "source_id": "vandal",
+   "published": "2026-12-10T11:28:00Z",
+   "also": []
+  },
+  {
+   "id": "00f705364859",
+   "title": "After its demo was cancelled to avoid AI vibe coders, Drunken Goddess Reflux scores a spot on Steam's most played list with 128,399 concurrent players in just 2 days",
+   "url": "https://www.pcgamer.com/games/roguelike/after-its-demo-was-cancelled-to-avoid-ai-vibe-coders-drunken-goddess-reflux-scores-a-spot-on-steams-most-played-list-with-128-399-concurrent-players-in-just-2-days/",
+   "source": "PC Gamer",
+   "source_id": "pcgamer",
+   "published": "2026-12-10T13:00:25Z",
    "also": []
   }
  ],
  "items": [
   {
-   "id": "948a36d80717",
-   "title": "Marathon Officially Resurges on Steam as Fans Rave About New Update",
-   "url": "https://www.polygon.com/marathon-50k-players-symbiosis-update/",
-   "source": "Polygon",
-   "source_id": "polygon",
-   "published": "2026-12-09T19:23:35Z",
-   "also": []
-  },
-  {
-   "id": "9fccbee44923",
-   "title": "Here are our PS Plus Premium and Extra games for December",
-   "url": "https://www.eurogamer.net/playstation-plus-december-2026-games",
-   "source": "Eurogamer",
-   "source_id": "eurogamer",
-   "published": "2026-12-09T17:45:40Z",
-   "also": []
-  },
-  {
-   "id": "46c5e5a713b2",
-   "title": "Twin Peaks confirma su propio videojuego oficial para Nintendo Switch 2",
-   "url": "https://www.nintenderos.com/nintendo-switch-2/twin-peaks-confirma-su-propio-videojuego-para-nintendo-switch-2/",
-   "source": "Nintenderos",
-   "source_id": "nintenderos",
-   "published": "2026-12-09T17:33:06Z",
-   "also": []
-  },
-  {
-   "id": "e4ba9efce24d",
-   "title": "¿GTA 6 para PC en The Game Awards? Un extraño movimiento de Rockstar en Steam dispara los rumores",
-   "url": "https://vandal.elespanol.com/noticia/2026343028/gta-6-para-pc-en-the-game-awards-un-extrano-movimiento-de-rockstar-en-steam-dispara-los-rumores/",
+   "id": "eedf970fa4ba",
+   "title": "The Duskbloods, el exclusivo de Switch 2 de FromSoftware, da señales de vida: ¿Se anunciará su fecha esta noche?",
+   "url": "https://vandal.elespanol.com/noticia/2026344026/the-duskbloods-el-exclusivo-de-switch-2-de-fromsoftware-da-senales-de-vida-se-anunciara-su-fecha-esta-noche/",
    "source": "Vandal",
    "source_id": "vandal",
-   "published": "2026-12-09T17:21:00Z",
+   "published": "2026-12-10T10:36:00Z",
    "also": []
   },
   {
-   "id": "139cc91db340",
-   "title": "Los creadores de Batman Ninja cambian Gotham por Ghost of Tsushima, y en su nuevo anime los mongoles ya no son el mayor peligro",
-   "url": "https://www.3djuegos.com/juegos/ghost-of-tsushima/noticias/creadores-batman-ninja-cambian-gotham-ghost-of-tsushima-su-nuevo-anime-mongoles-no-mayor-peligro",
-   "source": "3DJuegos",
-   "source_id": "3djuegos",
-   "published": "2026-12-09T16:16:53Z",
+   "id": "9459ed93ac89",
+   "title": "Confirmado el remake de The Simpsons: Hit & Run en un registro de Disney",
+   "url": "https://www.eurogamer.es/confirmado-el-remake-de-the-simpsons-hit-run-en-un-registro-de-disney",
+   "source": "Eurogamer.es",
+   "source_id": "eurogamer-es",
+   "published": "2026-12-10T10:34:50Z",
    "also": []
   },
   {
-   "id": "d5e629b7a288",
-   "title": "Mini Review: Well Dweller (Switch 2) - A Snappy, Approachable, Pitch-Perfect Metroidvania",
-   "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/well-dweller",
+   "id": "73fe8ab11bbc",
+   "title": "Un nuevo tráiler de Star Wars: Knights of the Old Republic aparece en la Microsoft Store",
+   "url": "https://www.eurogamer.es/un-nuevo-trailer-de-star-wars-knights-of-the-old-republic-aparece-en-la-microsoft-store",
+   "source": "Eurogamer.es",
+   "source_id": "eurogamer-es",
+   "published": "2026-12-10T10:18:30Z",
+   "also": []
+  },
+  {
+   "id": "94c3ca52af4c",
+   "title": "Digital Foundry Delivers Its Tech Review For Xenoblade Chronicles 3 On Switch 2",
+   "url": "https://www.nintendolife.com/news/2026/12/digital-foundry-delivers-its-tech-review-for-xenoblade-chronicles-3-on-switch-2",
    "source": "Nintendo Life",
    "source_id": "nintendolife",
-   "published": "2026-12-09T16:10:00Z",
+   "published": "2026-12-10T09:45:00Z",
    "also": []
   },
   {
-   "id": "09579d8c835e",
-   "title": "Rumor: Más detalles de Spyro: A Realm Beyond, incluyendo cartucho normal, fecha y más",
-   "url": "https://www.nintenderos.com/nintendo-switch-2/rumor-mas-detalles-de-spyro-a-realm-beyond-incluyendo-cartucho-normal-fecha-y-mas/",
+   "id": "c2116b6aeed6",
+   "title": "Review: Attack On Titan 3 (Switch 2) - Uniquely Engaging, But This Version Needs Some Serious Work",
+   "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/attack-on-titan-3",
+   "source": "Nintendo Life",
+   "source_id": "nintendolife",
+   "published": "2026-12-10T09:20:00Z",
+   "also": []
+  },
+  {
+   "id": "13b47f874168",
+   "title": "Últimos días para canjear los Cupones de juegos de Nintendo Switch antes de que dejen de funcionar para siempre",
+   "url": "https://www.nintenderos.com/2026/12/ultimos-dias-para-canjear-los-cupones-de-juegos-de-nintendo-switch-antes-de-que-dejen-de-funcionar-para-siempre/",
    "source": "Nintenderos",
    "source_id": "nintenderos",
-   "published": "2026-12-09T14:18:26Z",
+   "published": "2026-12-10T08:45:21Z",
+   "also": []
+  },
+  {
+   "id": "4e3326c97000",
+   "title": "Es casi imposible comprarla, pero aquí hemos encontrado stock de Nintendo Switch 2 en la edición especial The Legend of Zelda",
+   "url": "https://www.3djuegos.com/seleccion/noticias/casi-imposible-comprarla-aqui-hemos-encontrado-stock-nintendo-switch-2-edicion-especial-the-legend-of-zelda",
+   "source": "3DJuegos",
+   "source_id": "3djuegos",
+   "published": "2026-12-10T07:45:25Z",
    "also": []
   }
  ],

@@ -3,8 +3,8 @@
  "tab": "madrid",
  "title": "Noticias de Madrid",
  "description": "Ciudad y Comunidad de Madrid",
- "generated": "2026-12-09T20:03:26Z",
- "checked": "2026-12-09T20:03:26Z",
+ "generated": "2026-12-10T13:17:03Z",
+ "checked": "2026-12-10T13:17:03Z",
  "status": "ok",
  "sources": [
   {
@@ -12,8 +12,8 @@
    "name": "Telemadrid",
    "home": "https://www.telemadrid.es/",
    "status": "ok",
-   "items": 30,
-   "newest": "2026-12-09T19:58:42Z",
+   "items": 31,
+   "newest": "2026-12-10T12:38:17Z",
    "error": null
   },
   {
@@ -22,7 +22,7 @@
    "home": "https://elpais.com/espana/madrid/",
    "status": "ok",
    "items": 33,
-   "newest": "2026-12-09T16:42:03Z",
+   "newest": "2026-12-10T12:59:38Z",
    "error": null
   },
   {
@@ -31,7 +31,7 @@
    "home": "https://www.elmundo.es/madrid.html",
    "status": "ok",
    "items": 47,
-   "newest": "2026-12-09T16:01:55Z",
+   "newest": "2026-12-10T09:46:41Z",
    "error": null
   },
   {
@@ -40,7 +40,7 @@
    "home": "https://www.abc.es/espana/madrid/",
    "status": "ok",
    "items": 25,
-   "newest": "2026-12-09T19:20:43Z",
+   "newest": "2026-12-10T13:03:17Z",
    "error": null
   },
   {
@@ -49,7 +49,7 @@
    "home": "https://www.eldiario.es/madrid/",
    "status": "ok",
    "items": 64,
-   "newest": "2026-12-09T18:00:26Z",
+   "newest": "2026-12-10T12:30:51Z",
    "error": null
   },
   {
@@ -58,7 +58,7 @@
    "home": "https://www.europapress.es/madrid/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-09T19:18:45Z",
+   "newest": "2026-12-10T11:19:28Z",
    "error": null
   },
   {
@@ -66,102 +66,102 @@
    "name": "20minutos Madrid",
    "home": "https://www.20minutos.es/madrid/",
    "status": "ok",
-   "items": 49,
-   "newest": "2026-12-09T18:54:44Z",
+   "items": 50,
+   "newest": "2026-12-10T13:00:53Z",
    "error": null
   }
  ],
  "highlights": [
   {
-   "id": "5261afb603f3",
-   "title": "Ayuso denuncia al delegado del Gobierno en Ceuta por los traslados de menores: cuatro ya han llegado a la región",
-   "url": "https://www.abc.es/espana/madrid/madrid-denuncia-delegado-gobierno-ceuta-delito-prevaricacion-20261209111647-nt.html",
-   "source": "ABC Madrid",
-   "source_id": "abc",
-   "published": "2026-12-09T19:20:43Z",
+   "id": "10a3c69b3151",
+   "title": "El Ayuntamiento de Madrid exigirá a las agencias de viajes una comunicación previa para la circulación de tuk tuks",
+   "url": "https://www.eldiario.es/madrid/somos/ayuntamiento-madrid-exigira-agencias-viajes-comunicacion-previa-circulacion-tuk-tuks_1_13726878.html",
+   "source": "elDiario.es Madrid",
+   "source_id": "eldiario",
+   "published": "2026-12-10T11:46:26Z",
    "also": []
   },
   {
-   "id": "26d395585cd4",
-   "title": "El Ayuntamiento de Madrid propone instalar una cruz de casi 700.000 euros frente al Bernabéu en recuerdo a la visita del Papa",
-   "url": "https://elpais.com/espana/madrid/2026-12-09/el-ayuntamiento-de-madrid-propone-instalar-una-cruz-de-casi-700000-euros-frente-al-bernabeu-en-recuerdo-a-la-visita-del-papa.html",
+   "id": "f55d1ada483d",
+   "title": "Madrid obligará a las empresas turísticas a comunicar si utilizan tuk-tuks en la ciudad: “No podemos regular cuántos hay”",
+   "url": "https://elpais.com/espana/madrid/2026-12-10/madrid-obligara-a-las-empresas-turisticas-a-comunicar-si-utilizan-tuk-tuks-en-la-ciudad-no-podemos-regular-cuantos-hay.html",
    "source": "El País Madrid",
    "source_id": "elpais",
-   "published": "2026-12-09T16:31:53Z",
+   "published": "2026-12-10T12:59:38Z",
    "also": []
   },
   {
-   "id": "0636d900460e",
-   "title": "El transporte público mantendrá sus bonificaciones y precios en 2027",
-   "url": "https://www.telemadrid.es/noticias/economia/transporte-publico-mantendra-bonificaciones-precios_1_2865699.html",
-   "source": "Telemadrid",
-   "source_id": "telemadrid",
-   "published": "2026-12-09T18:09:01Z",
+   "id": "8be4f7d44cf9",
+   "title": "La vuelta de los conciertos al Bernabéu dependerá de una autorización municipal",
+   "url": "https://www.abc.es/espana/madrid/vuelta-conciertos-bernabeu-dependera-autorizacion-municipal-20261210135648-nt.html",
+   "source": "ABC Madrid",
+   "source_id": "abc",
+   "published": "2026-12-10T13:03:17Z",
    "also": []
   }
  ],
  "items": [
   {
-   "id": "3fa8a07052f6",
-   "title": "Los audios de Pérez Dolset sitúan a Sánchez, Bolaños y Cerdán en la supuesta operativa de las cloacas del PSOE",
-   "url": "https://www.telemadrid.es/noticias/nacional/audios-perez-dolset-situan-sanchez-cloacas_1_2865910.html",
-   "source": "Telemadrid",
-   "source_id": "telemadrid",
-   "published": "2026-12-09T19:58:42Z",
-   "also": []
-  },
-  {
-   "id": "9bd776ea5972",
-   "title": "Escrivá (Banco de España) pide reforzar la actual senda de deuda y déficit público de España",
-   "url": "https://www.europapress.es/economia/macroeconomia-00338/noticia-escriva-banco-espana-pide-reforzar-actual-senda-deuda-deficit-publico-espana-20261209201845.html",
-   "source": "Europa Press Madrid",
-   "source_id": "europapress",
-   "published": "2026-12-09T19:18:45Z",
-   "also": []
-  },
-  {
-   "id": "c17854fbeaa9",
-   "title": "Vox presenta 301 enmiendas a los Presupuestos de Almeida: devolver la tasa de basuras y retirar la inversión de las ZBE",
-   "url": "https://www.20minutos.es/madrid/vox-presenta-301-enmiendas-los-presupuestos-almeida-devolver-tasa-basuras-retirar-inversion-las-zbe_7071404_0.html",
-   "source": "20minutos Madrid",
-   "source_id": "20minutos",
-   "published": "2026-12-09T18:54:44Z",
-   "also": []
-  },
-  {
-   "id": "be13eed0f876",
-   "title": "Aumenta un 20% el número de personas sin hogar en Madrid: tener ingresos ya no libra a la mayoría de dormir al raso",
-   "url": "https://www.eldiario.es/madrid/somos/aumenta-20-numero-personas-hogar-madrid-ingresos-no-libra-mayoria-dormir-raso_1_13724880.html",
-   "source": "elDiario.es Madrid",
-   "source_id": "eldiario",
-   "published": "2026-12-09T18:00:26Z",
-   "also": []
-  },
-  {
-   "id": "3a4eabce46a9",
-   "title": "El Ejecutivo de Ayuso denuncia los «excesos» del Gobierno en funciones: «Sigue el reparto de menas»",
-   "url": "https://www.abc.es/espana/madrid/ejecutivo-ayuso-denuncia-excesos-gobierno-funciones-sigue-20261209115754-nt.html",
+   "id": "ba6d8d86a2af",
+   "title": "Madrid crea un registro obligatorio para controlar el fenómeno de los tuk-tuk",
+   "url": "https://www.abc.es/espana/madrid/madrid-crea-registro-obligatorio-controlar-fenomeno-tuktuk-20261210131304-nt.html",
    "source": "ABC Madrid",
    "source_id": "abc",
-   "published": "2026-12-09T17:24:56Z",
+   "published": "2026-12-10T12:58:12Z",
    "also": []
   },
   {
-   "id": "6af7c60a7086",
-   "title": "Ayuso denuncia al delegado del Gobierno en Ceuta por el traslado de cuatro menores a Madrid",
-   "url": "https://elpais.com/espana/madrid/2026-12-09/ayuso-denuncia-al-delegado-del-gobierno-en-ceuta-por-el-traslado-de-tres-menores-a-madrid.html",
-   "source": "El País Madrid",
-   "source_id": "elpais",
-   "published": "2026-12-09T16:42:03Z",
+   "id": "32da1943b1d7",
+   "title": "Feliz Madrid Navidad: planes para estas navidades en la capital",
+   "url": "https://www.telemadrid.es/ocio-planes-madrid/feliz-madrid-navidad-planes-navidades_1_2866710.html",
+   "source": "Telemadrid",
+   "source_id": "telemadrid",
+   "published": "2026-12-10T12:38:17Z",
    "also": []
   },
   {
-   "id": "33cea119ecf9",
-   "title": "Almeida quiere instalar una cruz católica gigante en La Castellana, en la que gastará más de 700.000 euros de dinero público",
-   "url": "https://www.eldiario.es/madrid/somos/almeida-quiere-instalar-cruz-catolica-gigante-castellana-gastara-700-000-euros-dinero-publico_1_13724309.html",
+   "id": "69e18fa29972",
+   "title": "El Gobierno de Almeida aprueba la urbanización del \"pelotazo\" de la Ermita del Santo tras la sentencia que lo avala",
+   "url": "https://www.eldiario.es/madrid/somos/gobierno-almeida-aprueba-definitivamente-pelotazo-ermita-santo-sentencia-avala_1_13727036.html",
    "source": "elDiario.es Madrid",
    "source_id": "eldiario",
-   "published": "2026-12-09T16:17:56Z",
+   "published": "2026-12-10T12:30:51Z",
+   "also": []
+  },
+  {
+   "id": "506febacf836",
+   "title": "La justicia obliga al Gobierno de Ayuso a que comunique al Estado la llegada de menores extranjeros por la crisis migratoria",
+   "url": "https://elpais.com/espana/madrid/2026-12-10/la-justicia-obliga-al-gobierno-de-ayuso-a-que-comunique-al-estado-la-llegada-de-menores-extranjeros-por-la-crisis-migratoria.html",
+   "source": "El País Madrid",
+   "source_id": "elpais",
+   "published": "2026-12-10T11:23:07Z",
+   "also": []
+  },
+  {
+   "id": "523985da5794",
+   "title": "Los 'tuk tuk' de Madrid deberán comunicar en un registro del Ayuntamiento el servicio que prestan para poder circular",
+   "url": "https://www.20minutos.es/madrid/los-tuk-tuk-madrid-deberan-comunicar-un-registro-ayuntamiento-servicio-turistico-que-prestan-para-poder-circular_7071667_0.html",
+   "source": "20minutos Madrid",
+   "source_id": "20minutos",
+   "published": "2026-12-10T11:08:28Z",
+   "also": []
+  },
+  {
+   "id": "6421036c7a69",
+   "title": "La prioridad nacional tensa las costuras de la nueva relación entre Ayuso y Vox: \"No deberíamos hacer las cosas de esta manera\"",
+   "url": "https://www.elmundo.es/madrid/2026/12/10/6b1a745bfc6c8390728b457f.html",
+   "source": "El Mundo Madrid",
+   "source_id": "elmundo",
+   "published": "2026-12-10T09:46:41Z",
+   "also": []
+  },
+  {
+   "id": "a8166487109d",
+   "title": "Suspendido el servicio en la L9 de Metro entre Arganda y Rivas Futura",
+   "url": "https://www.telemadrid.es/noticias/madrid/suspendido-servicio-l9-metro-arganda_1_2866480.html",
+   "source": "Telemadrid",
+   "source_id": "telemadrid",
+   "published": "2026-12-10T09:36:32Z",
    "also": []
   }
  ],

@@ -3,8 +3,8 @@
  "tab": "gaming-pro",
  "title": "Gaming profesional",
  "description": "Negocio, móvil, monetización y desarrollo de juegos",
- "generated": "2026-12-09T20:03:26Z",
- "checked": "2026-12-09T20:03:26Z",
+ "generated": "2026-12-10T13:17:06Z",
+ "checked": "2026-12-10T13:17:06Z",
  "status": "ok",
  "sources": [
   {
@@ -13,7 +13,7 @@
    "home": "https://www.gamesindustry.biz/",
    "status": "ok",
    "items": 100,
-   "newest": "2026-12-09T14:20:20Z",
+   "newest": "2026-12-10T12:10:30Z",
    "error": null
   },
   {
@@ -22,7 +22,7 @@
    "home": "https://www.pocketgamer.biz/",
    "status": "ok",
    "items": 50,
-   "newest": "2026-12-09T15:50:00Z",
+   "newest": "2026-12-10T12:20:00Z",
    "error": null
   },
   {
@@ -31,7 +31,7 @@
    "home": "https://mobilegamer.biz/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-09T14:45:15Z",
+   "newest": "2026-12-10T10:47:51Z",
    "error": null
   },
   {
@@ -58,7 +58,7 @@
    "home": "https://naavik.co/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-08T13:14:49Z",
+   "newest": "2026-12-09T05:59:19Z",
    "error": null
   },
   {
@@ -76,101 +76,101 @@
    "home": "https://80.lv/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-09T19:11:00Z",
+   "newest": "2026-12-10T13:14:00Z",
    "error": null
   }
  ],
  "highlights": [
   {
-   "id": "6336659e6df5",
-   "title": "Dressmaker Is a Glass of Water in Hell",
-   "url": "https://www.deconstructoroffun.com/blog/dressmaker-is-a-glass-of-water-in-hell",
-   "source": "Deconstructor of Fun",
-   "source_id": "deconstructor",
-   "published": "2026-12-09T15:17:29Z",
-   "also": []
-  },
-  {
-   "id": "c35760092097",
-   "title": "December 2026's Collabs Corner: Drake in Fortnite, Zynga's conservation, Angry Birds prepares for movie, and more",
-   "url": "https://www.pocketgamer.biz/december-2026-collabs-corner/",
-   "source": "PocketGamer.biz",
-   "source_id": "pocketgamer",
-   "published": "2026-12-09T14:55:00Z",
-   "also": []
-  },
-  {
-   "id": "81c7f22b776f",
-   "title": "Data digest: Drake’s Fortnite gig, Hoyoverse and hybridcasual stats, Meta’s ad window, more",
-   "url": "https://mobilegamer.biz/data-digest-drakes-fortnite-gig-hoyoverse-and-hybridcasual-stats-metas-ad-window-more/",
+   "id": "dcb1d5c234d4",
+   "title": "Coin Master maker Moon Active is cutting 200 staff despite record revenue",
+   "url": "https://mobilegamer.biz/coin-master-maker-moon-active-is-cutting-200-staff-despite-record-revenue/",
    "source": "MobileGamer.biz",
    "source_id": "mobilegamer",
-   "published": "2026-12-09T10:51:59Z",
+   "published": "2026-12-10T10:47:51Z",
+   "also": []
+  },
+  {
+   "id": "b4fca87a0c03",
+   "title": "The Mobile Mavens’ standout games companies of 2026 | Part 1",
+   "url": "https://www.pocketgamer.biz/the-mobile-mavens-standout-games-companies-of-2026-part-1/",
+   "source": "PocketGamer.biz",
+   "source_id": "pocketgamer",
+   "published": "2026-12-10T12:20:00Z",
+   "also": []
+  },
+  {
+   "id": "47722be76438",
+   "title": "Report: Saudi Arabia's PIF nearing deal to merge EA and Savvy Games",
+   "url": "https://www.gamesindustry.biz/report-saudi-arabias-pif-nearing-deal-to-merge-electronic-arts-and-savvy-games-group",
+   "source": "GamesIndustry.biz",
+   "source_id": "gamesindustry",
+   "published": "2026-12-10T12:10:30Z",
    "also": []
   }
  ],
  "items": [
   {
-   "id": "a50233ff026b",
-   "title": "Report: Saudi Private Investment Fund seeks to merge Electronic Arts with Savvy Games Group",
-   "url": "https://www.gamedeveloper.com/business/report-saudi-private-investment-fund-seeks-to-merge-electronic-arts-with-savvy-games-group",
-   "source": "Game Developer",
-   "source_id": "gamedeveloper",
-   "published": "2026-12-09T18:41:15Z",
+   "id": "fd139101bd2d",
+   "title": "Building an Overgrown Futuristic City in Unreal Engine 5",
+   "url": "https://80.lv/articles/building-an-overgrown-futuristic-city-in-unreal-engine-5/",
+   "source": "80 Level",
+   "source_id": "80lv",
+   "published": "2026-12-10T13:14:00Z",
    "also": []
   },
   {
-   "id": "2f68c643d1af",
-   "title": "Epic Games draws creator criticism over monetization restrictions for custom Fortnite characters",
-   "url": "https://gamesbeat.com/epic-games-draws-creator-criticism-over-monetization-restrictions-for-custom-fortnite-characters/",
-   "source": "GamesBeat",
-   "source_id": "gamesbeat",
-   "published": "2026-12-09T16:47:25Z",
+   "id": "4f89def300b8",
+   "title": "This Local Co-Op Game Challenges You To Draw Platforms In Real-Time",
+   "url": "https://80.lv/articles/this-local-co-op-game-challenges-you-to-draw-platforms-in-real-time/",
+   "source": "80 Level",
+   "source_id": "80lv",
+   "published": "2026-12-10T13:08:00Z",
    "also": []
   },
   {
-   "id": "42d2c920e5fb",
-   "title": "Unity 6.7 LTS update completes Unity 6 and bridges to Unity 7",
-   "url": "https://gamesbeat.com/unity-6-7-lts-update-completes-unity-6-and-bridges-to-unity-7/",
-   "source": "GamesBeat",
-   "source_id": "gamesbeat",
-   "published": "2026-12-09T16:00:00Z",
+   "id": "239e17c2c5da",
+   "title": "Star Wars: KOTOR Remake Trailer Has Reportedly Surfaced Online",
+   "url": "https://80.lv/articles/star-wars-kotor-remake-trailer-has-reportedly-surfaced-online/",
+   "source": "80 Level",
+   "source_id": "80lv",
+   "published": "2026-12-10T12:52:00Z",
    "also": []
   },
   {
-   "id": "d0634332b7ac",
-   "title": "Roblox delays rollout of advertising revenue share policy to March 2027",
-   "url": "https://gamesbeat.com/roblox-delays-rollout-of-advertising-revenue-share-policy-to-march-2027/",
-   "source": "GamesBeat",
-   "source_id": "gamesbeat",
-   "published": "2026-12-09T15:55:48Z",
-   "also": []
-  },
-  {
-   "id": "cacc8fce773f",
-   "title": "From screen time to play time: How BBC Studios, StoryToys and Nex get families playing together",
-   "url": "https://www.pocketgamer.biz/screen-time-to-play-time-bbc-studios-storytoys-nex-family-play/",
+   "id": "a12c86e5e37b",
+   "title": "“You don't need to sell a game to everyone in the world. You just need to sell enough to be successful”",
+   "url": "https://www.pocketgamer.biz/you-dont-need-to-sell-a-game-to-everyone-in-the-world-you-just-need-to-sell-enough-to-be-successful/",
    "source": "PocketGamer.biz",
    "source_id": "pocketgamer",
-   "published": "2026-12-09T15:50:00Z",
+   "published": "2026-12-10T11:50:00Z",
    "also": []
   },
   {
-   "id": "1544641533c2",
-   "title": "Report: Saudi Arabia’s PIF may announce deal to merge EA and Savvy Games Group in coming weeks",
-   "url": "https://www.pocketgamer.biz/report-saudi-arabias-pif-may-announce-deal-to-merge-ea-and-savvy-games-group-in-coming-weeks/",
+   "id": "df2d70182e2b",
+   "title": "Tencent invests additional €448m in Ubisoft, of which €350m is in subsidiary Vantage Studios",
+   "url": "https://www.gamesindustry.biz/tencent-invests-additional-448m-in-ubisoft-of-which-350m-is-in-subsidiary-vantage-studios",
+   "source": "GamesIndustry.biz",
+   "source_id": "gamesindustry",
+   "published": "2026-12-10T11:03:10Z",
+   "also": []
+  },
+  {
+   "id": "8c3c5c4f6a7d",
+   "title": "Bernard Kim to take the stage at PGC London",
+   "url": "https://www.pocketgamer.biz/bernard-kim-to-take-the-stage-at-pgc-london/",
    "source": "PocketGamer.biz",
    "source_id": "pocketgamer",
-   "published": "2026-12-09T15:49:00Z",
+   "published": "2026-12-10T10:45:00Z",
    "also": []
   },
   {
-   "id": "7cad1ff48bae",
-   "title": "Voting closes in our 2026 community awards THIS FRIDAY",
-   "url": "https://mobilegamer.biz/nominate-your-work-heroes-in-our-2026-community-awards/",
+   "id": "a87891fc2805",
+   "title": "On the podcast: Playrix and Playtika cuts, Monopoly Go ads, Amazon’s dodgy handhelds, November’s top games, more",
+   "url": "https://mobilegamer.biz/subscribe-to-the-mobilegamer-biz-podcast-now/",
    "source": "MobileGamer.biz",
    "source_id": "mobilegamer",
-   "published": "2026-12-09T13:00:00Z",
+   "published": "2026-12-10T09:10:00Z",
    "also": []
   }
  ],

@@ -3,8 +3,8 @@
  "tab": "politica-es",
  "title": "Política de España",
  "description": "Gobierno, Congreso y partidos",
- "generated": "2026-12-09T20:03:32Z",
- "checked": "2026-12-09T20:03:32Z",
+ "generated": "2026-12-10T13:17:04Z",
+ "checked": "2026-12-10T13:17:04Z",
  "status": "ok",
  "sources": [
   {
@@ -13,7 +13,7 @@
    "home": "https://elpais.com/espana/",
    "status": "ok",
    "items": 19,
-   "newest": "2026-12-09T19:00:42Z",
+   "newest": "2026-12-10T12:53:53Z",
    "error": null
   },
   {
@@ -21,8 +21,8 @@
    "name": "El Mundo",
    "home": "https://www.elmundo.es/espana.html",
    "status": "ok",
-   "items": 54,
-   "newest": "2026-12-09T19:33:17Z",
+   "items": 56,
+   "newest": "2026-12-10T13:09:06Z",
    "error": null
   },
   {
@@ -31,7 +31,7 @@
    "home": "https://www.abc.es/espana/",
    "status": "ok",
    "items": 25,
-   "newest": "2026-12-09T19:39:26Z",
+   "newest": "2026-12-10T13:06:51Z",
    "error": null
   },
   {
@@ -40,7 +40,7 @@
    "home": "https://www.eldiario.es/politica/",
    "status": "ok",
    "items": 20,
-   "newest": "2026-12-09T18:00:43Z",
+   "newest": "2026-12-10T12:26:24Z",
    "error": null
   },
   {
@@ -48,102 +48,104 @@
    "name": "El Confidencial",
    "home": "https://www.elconfidencial.com/espana/",
    "status": "ok",
-   "items": 6,
-   "newest": "2026-11-24T04:00:00Z",
+   "items": 15,
+   "newest": "2026-12-10T13:06:00Z",
    "error": null
   }
  ],
  "highlights": [
   {
-   "id": "1b5039f4a7cd",
-   "title": "El ministro Urtasun renuncia a ser diputado para dejar que otras personas lideren la nueva etapa que se abre en la izquierda",
-   "url": "https://www.elmundo.es/espana/2026/12/09/6b1998d4e4d4d804758b45a2.html",
+   "id": "cd009767d34d",
+   "title": "El juez cita a Santos Cerdán, Leire Díez y Javier Pérez Dolset para que declaren en enero",
+   "url": "https://www.elmundo.es/espana/2026/12/10/6b1a9c02fc6c8333088b459d.html",
    "source": "El Mundo",
    "source_id": "elmundo",
-   "published": "2026-12-09T18:34:36Z",
-   "also": []
+   "published": "2026-12-10T12:39:58Z",
+   "also": [
+    "El País"
+   ]
   },
   {
-   "id": "824616ab2b91",
-   "title": "Vox recurre el voto CERA en todas las provincias tras el aumento «desproporcionado» a favor del PSOE",
-   "url": "https://www.abc.es/espana/vox-recurre-actas-voto-cera-provincias-junta-20261209115647-nt.html",
+   "id": "8ef69b74b538",
+   "title": "Última hora de la actualidad política, en directo: noticias sobre el sucesor de Pedro Sánchez y negociaciones entre PP y Vox para formar Gobierno hoy",
+   "url": "https://www.abc.es/espana/ultima-hora-primera-reunion-gestora-psoe-presidida-20261209094421-di.html",
    "source": "ABC",
    "source_id": "abc",
-   "published": "2026-12-09T19:20:52Z",
+   "published": "2026-12-10T12:59:31Z",
    "also": []
   },
   {
-   "id": "05c2cab958b3",
-   "title": "Urtasun renuncia a recoger su acta de diputado en el Congreso aunque seguirá en la dirección de los Comuns",
-   "url": "https://www.eldiario.es/politica/urtasun-renuncia-recoger-acta-diputado-congreso-seguira-direccion-comuns_1_13725023.html",
+   "id": "a0a0835dfab5",
+   "title": "El presidente del Consejo Europeo acuerda posponer la cumbre a enero para que acuda Feijóo como presidente",
+   "url": "https://www.eldiario.es/politica/sanchez-pide-posponer-consejo-europeo-diciembre-finales-enero-acuda-feijoo-presidente_1_13727093.html",
    "source": "elDiario.es",
    "source_id": "eldiario",
-   "published": "2026-12-09T18:00:43Z",
+   "published": "2026-12-10T12:12:55Z",
    "also": []
   }
  ],
  "items": [
   {
-   "id": "c76e019c12b1",
-   "title": "El PSOE activa el 'modo oposición' acusando a PP y Vox de «enfangar» cuestionando el sistema",
-   "url": "https://www.abc.es/espana/psoe-pone-modo-oposicion-acusando-pp-vox-20261209145948-nt.html",
+   "id": "edd2ed6e4d76",
+   "title": "Page exige que el nuevo Gobierno mantenga el Pacto de Estado contra la violencia machista",
+   "url": "https://www.abc.es/espana/castilla-la-mancha/page-exige-nuevo-gobierno-mantenga-pacto-estado-20261210135715-nt.html",
    "source": "ABC",
    "source_id": "abc",
-   "published": "2026-12-09T19:19:33Z",
+   "published": "2026-12-10T12:57:16Z",
    "also": []
   },
   {
-   "id": "11a24f05575e",
-   "title": "El Parlamento Europeo pospone la votación sobre el Tratado de Gibraltar: el Gobierno PP-Vox será quien decida",
-   "url": "https://www.abc.es/espana/parlamento-europeo-pospone-votacion-sobre-tratado-gibraltar-20261209201024-nt.html",
+   "id": "91ab71835c61",
+   "title": "Costa aplaza el Consejo Europeo a petición de Sánchez y tras hablarlo con Feijóo",
+   "url": "https://www.abc.es/espana/sanchez-pide-bruselas-retrasar-consejo-europeo-interferir-20261210132351-nt.html",
    "source": "ABC",
    "source_id": "abc",
-   "published": "2026-12-09T19:16:28Z",
+   "published": "2026-12-10T12:56:28Z",
    "also": []
   },
   {
-   "id": "55b0b040dc27",
-   "title": "El PSOE exige a Feijóo que deje de cuestionar el sistema democrático: “No supieron perder las elecciones y no saben ganarlas”",
-   "url": "https://elpais.com/espana/elecciones-generales/2026-12-09/el-psoe-exige-a-feijoo-que-deje-de-cuestionar-el-sistema-democratico-no-supieron-perder-las-elecciones-y-no-saben-ganarlas.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-09T15:58:46Z",
+   "id": "8978b7b6685e",
+   "title": "El Frente Amplio constata que Compromís irá por libre en el Congreso y anuncia un grupo parlamentario de 10 diputados",
+   "url": "https://www.elmundo.es/espana/2026/12/10/6b1a9abae85ece15618b458a.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-10T12:48:35Z",
    "also": []
   },
   {
-   "id": "9d9d1020751c",
-   "title": "La Fundación Disenso, financiada por Vox, pide que el partido de Abascal entre en el Gobierno",
-   "url": "https://www.eldiario.es/politica/fundacion-disenso-financiada-vox-pide-partido-abascal-gobierno_1_13724848.html",
+   "id": "924b26f6f5dc",
+   "title": "Costa acepta la petición de Sánchez y retrasa a enero el Consejo Europeo que decide el presupuesto de la UE para que pueda acudir Feijóo ya como presidente",
+   "url": "https://www.elmundo.es/espana/2026/12/10/6b1a95f021efa09b5c8b457e.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-10T12:37:35Z",
+   "also": []
+  },
+  {
+   "id": "b01a5a64db92",
+   "title": "Vox critica al PP sobre los acuerdos con los socialdemócratas en Bruselas: \"Van en línea opuesta a la negociación\"",
+   "url": "https://www.eldiario.es/politica/vox-critica-pp-acuerdos-socialdemocratas-bruselas-linea-opuesta-negociacion_1_13727003.html",
    "source": "elDiario.es",
    "source_id": "eldiario",
-   "published": "2026-12-09T15:48:14Z",
+   "published": "2026-12-10T11:49:39Z",
    "also": []
   },
   {
-   "id": "e7bfe21777e3",
-   "title": "Moreno suprime tres impuestos verdes y la Oficina de Cambio Climático, que Vox considera que forman parte del “fanatismo climático”",
-   "url": "https://elpais.com/espana/andalucia/2026-12-09/moreno-suprime-tres-impuestos-verdes-y-la-oficina-de-cambio-climatico-que-vox-considera-que-forman-parte-del-fanatismo-climatico.html",
+   "id": "a16c6117c7ad",
+   "title": "El juez Pedraz cita a declarar en enero a Cerdán, Díez y Dolset antes de resolver sobre Sánchez",
+   "url": "https://www.elconfidencial.com/espana/2026-12-10/pedraz-cita-declarar-cerdan-diez-dolset-sanchez_4481358/",
+   "source": "El Confidencial",
+   "source_id": "elconfidencial",
+   "published": "2026-12-10T11:21:00Z",
+   "also": []
+  },
+  {
+   "id": "9684a4ed56b2",
+   "title": "Armengol descarta optar al liderazgo del PSOE y pide tiempo para decidir al sucesor de Sánchez",
+   "url": "https://elpais.com/espana/elecciones-generales/2026-12-10/armengol-descarta-optar-al-liderazgo-del-psoe-y-pide-tiempo-para-decidir-al-sucesor-de-sanchez.html",
    "source": "El País",
    "source_id": "elpais",
-   "published": "2026-12-09T15:24:18Z",
-   "also": []
-  },
-  {
-   "id": "4306557e53f9",
-   "title": "Óscar López insiste en que el relevo de Sánchez debe ser \"cuanto antes\" y Armengol le replica: \"Pido que las posiciones que tomemos mayoritariamente sean las que defendamos\"",
-   "url": "https://www.elmundo.es/espana/2026/12/09/6b194cf1fc6c83926e8b4595.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-09T14:21:47Z",
-   "also": []
-  },
-  {
-   "id": "4dbd22397e20",
-   "title": "Sánchez y Feijóo se reunirán el lunes 14 en La Moncloa para \"empezar a trabajar\" en el traspaso de poderes",
-   "url": "https://www.elmundo.es/espana/2026/12/09/6b194af6e85ece10308b457b.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-09T13:50:46Z",
+   "published": "2026-12-10T09:36:25Z",
    "also": []
   }
  ],

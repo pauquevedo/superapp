@@ -3,8 +3,8 @@
  "tab": "adtech",
  "title": "AdTech",
  "description": "Programática, móvil, CTV y medición",
- "generated": "2026-12-09T20:03:25Z",
- "checked": "2026-12-09T20:03:25Z",
+ "generated": "2026-12-10T13:17:10Z",
+ "checked": "2026-12-10T13:17:10Z",
  "status": "ok",
  "sources": [
   {
@@ -13,7 +13,7 @@
    "home": "https://www.adexchanger.com/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-09T15:45:18Z",
+   "newest": "2026-12-10T13:00:49Z",
    "error": null
   },
   {
@@ -22,7 +22,7 @@
    "home": "https://www.exchangewire.com/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-09T11:00:00Z",
+   "newest": "2026-12-10T13:00:00Z",
    "error": null
   },
   {
@@ -31,7 +31,7 @@
    "home": "https://digiday.com/",
    "status": "ok",
    "items": 15,
-   "newest": "2026-12-09T18:24:55Z",
+   "newest": "2026-12-10T05:01:00Z",
    "error": null
   },
   {
@@ -40,7 +40,7 @@
    "home": "https://videoweek.com/",
    "status": "ok",
    "items": 12,
-   "newest": "2026-12-09T16:12:38Z",
+   "newest": "2026-12-10T10:15:07Z",
    "error": null
   },
   {
@@ -49,7 +49,7 @@
    "home": "https://www.tvrev.com/",
    "status": "ok",
    "items": 20,
-   "newest": "2026-12-08T16:00:39Z",
+   "newest": "2026-12-10T10:23:31Z",
    "error": null
   },
   {
@@ -58,7 +58,7 @@
    "home": "https://ppc.land/",
    "status": "ok",
    "items": 100,
-   "newest": "2026-12-09T20:01:50Z",
+   "newest": "2026-12-10T06:56:38Z",
    "error": null
   },
   {
@@ -67,7 +67,7 @@
    "home": "https://adage.com/",
    "status": "ok",
    "items": 100,
-   "newest": "2026-12-09T19:00:00Z",
+   "newest": "2026-12-10T13:10:00Z",
    "error": null
   },
   {
@@ -76,7 +76,7 @@
    "home": "https://www.adweek.com/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-09T13:25:35Z",
+   "newest": "2026-12-10T06:00:00Z",
    "error": null
   },
   {
@@ -85,101 +85,101 @@
    "home": "https://www.tvtechnology.com/",
    "status": "ok",
    "items": 50,
-   "newest": "2026-12-09T19:51:09Z",
+   "newest": "2026-12-09T23:46:16Z",
    "error": null
   }
  ],
  "highlights": [
   {
-   "id": "1fe0c4f8a4e7",
-   "title": "What agencies should look for when buying AVOD streaming",
-   "url": "https://digiday.com/sponsored/what-agencies-should-look-for-when-buying-avod-streaming/",
-   "source": "Digiday",
-   "source_id": "digiday",
-   "published": "2026-12-09T18:24:55Z",
+   "id": "6e626d638db0",
+   "title": "Adelaide & MediaScience Partner to Train AU on Lab-Grade Advertising Experiments",
+   "url": "https://www.exchangewire.com/blog/2026/12/10/adelaide-mediascience-partner-to-train-au-on-lab-grade-advertising-experiments/",
+   "source": "ExchangeWire",
+   "source_id": "exchangewire",
+   "published": "2026-12-10T13:00:00Z",
    "also": []
   },
   {
-   "id": "e2bc207587e1",
-   "title": "How Monique Priestley Won An Unlikely Vermont State Senate Race As A Privacy Lawmaker",
-   "url": "https://www.adexchanger.com/privacy/how-monique-priestley-won-an-unlikely-vermont-state-senate-race-as-a-privacy-lawmaker/",
+   "id": "e76a90d59a6a",
+   "title": "Why The Old Rules Of Media Optimization No Longer Work",
+   "url": "https://www.adexchanger.com/content-studio/why-the-old-rules-of-media-optimization-no-longer-work/",
    "source": "AdExchanger",
    "source_id": "adexchanger",
-   "published": "2026-12-09T15:45:18Z",
+   "published": "2026-12-10T13:00:49Z",
    "also": []
   },
   {
-   "id": "a9821bbaa9d0",
-   "title": "How AI is Helping Balance Media and Marketing KPIs",
-   "url": "https://videoweek.com/2026/12/09/how-ai-is-helping-balance-media-and-marketing-kpis/",
-   "source": "VideoWeek",
-   "source_id": "videoweek",
-   "published": "2026-12-09T16:12:38Z",
+   "id": "22f6845d62ca",
+   "title": "More Streams, Less Local?",
+   "url": "https://www.tvrev.com/news/more-streams-less-local",
+   "source": "TVREV",
+   "source_id": "tvrev",
+   "published": "2026-12-10T10:23:31Z",
    "also": []
   }
  ],
  "items": [
   {
-   "id": "24c1429da194",
-   "title": "Magnite wins Zee 5 ad mediation deal, six months after JioHotstar",
-   "url": "https://ppc.land/magnite-wins-zee-5-ad-mediation-deal-six-months-after-jiohotstar/",
-   "source": "PPC Land",
-   "source_id": "ppcland",
-   "published": "2026-12-09T13:52:28Z",
+   "id": "7c07389f60f7",
+   "title": "Happydemics Announces Brand Lift Partnership with WPP Media Across APAC Region",
+   "url": "https://www.exchangewire.com/blog/2026/12/10/happydemics-announces-brand-lift-partnership-with-wpp-media-across-apac-region/",
+   "source": "ExchangeWire",
+   "source_id": "exchangewire",
+   "published": "2026-12-10T12:28:41Z",
    "also": []
   },
   {
-   "id": "8899d6d3060d",
-   "title": "Is Your Measurement Model Undervaluing Commerce Media?",
-   "url": "https://www.adexchanger.com/content-studio/is-your-measurement-model-undervaluing-commerce-media/",
-   "source": "AdExchanger",
-   "source_id": "adexchanger",
-   "published": "2026-12-09T13:00:40Z",
+   "id": "8c2ac1348a28",
+   "title": "AdPlayer.Pro, proveedor de tecnología de publicidad en vídeo SaaS, resume los resultados de 2026",
+   "url": "https://www.exchangewire.com/blog/2026/12/10/adplayer-pro-proveedor-de-tecnologia-de-publicidad-en-video-saas-resume-los-resultados-de-2026/",
+   "source": "ExchangeWire",
+   "source_id": "exchangewire",
+   "published": "2026-12-10T12:00:00Z",
    "also": []
   },
   {
-   "id": "51aa4857712e",
-   "title": "Vevo to Shut Down Operations Next Year",
-   "url": "https://videoweek.com/2026/12/09/vevo-to-shut-down-operations-next-year/",
+   "id": "08565267b8b6",
+   "title": "TF1 Announces M6 Merger in Latest Acquisition Attempt",
+   "url": "https://videoweek.com/2026/12/10/tf1-announces-m6-merger-in-latest-acquisition-attempt/",
    "source": "VideoWeek",
    "source_id": "videoweek",
-   "published": "2026-12-09T11:45:16Z",
+   "published": "2026-12-10T10:15:07Z",
    "also": []
   },
   {
-   "id": "dffdba256a03",
-   "title": "Programmatic Trends and Predictions for 2027",
-   "url": "https://www.exchangewire.com/blog/2026/12/09/programmatic-trends-and-predictions-for-2027/",
-   "source": "ExchangeWire",
-   "source_id": "exchangewire",
-   "published": "2026-12-09T09:35:23Z",
-   "also": []
-  },
-  {
-   "id": "66043893e3c7",
-   "title": "Broadsign, Lassoo, & QMS NZ Deliver First Guaranteed OOH Ad Campaign Booked Directly from a DSP in ANZ",
-   "url": "https://www.exchangewire.com/blog/2026/12/09/broadsign-lassoo-qms-nz-deliver-first-guaranteed-ooh-ad-campaign-booked-directly-from-a-dsp-in-anz/",
-   "source": "ExchangeWire",
-   "source_id": "exchangewire",
-   "published": "2026-12-09T09:24:55Z",
-   "also": []
-  },
-  {
-   "id": "36134317d777",
-   "title": "Why More Demand Doesn’t Always Mean Better Publisher Revenue",
-   "url": "https://www.exchangewire.com/blog/2026/12/09/why-more-demand-doesnt-always-mean-better-publisher-revenue/",
-   "source": "ExchangeWire",
-   "source_id": "exchangewire",
-   "published": "2026-12-09T09:12:14Z",
-   "also": []
-  },
-  {
-   "id": "af4e87e0e9e9",
-   "title": "To Get The Most Out Of Agentic Shopping, Content Must Be Part Of Your Media Budget",
-   "url": "https://www.adexchanger.com/data-driven-thinking/to-get-the-most-out-of-agentic-shopping-content-must-be-part-of-your-media-budget/",
+   "id": "978f1a31b292",
+   "title": "2027 Will Be Full Of Curveballs",
+   "url": "https://www.adexchanger.com/the-big-story/2027-will-be-full-of-curveballs/",
    "source": "AdExchanger",
    "source_id": "adexchanger",
-   "published": "2026-12-09T05:35:42Z",
+   "published": "2026-12-10T10:00:28Z",
+   "also": []
+  },
+  {
+   "id": "3ec926d4ced5",
+   "title": "The Growth-Driving Man Gets Beat By The Machine; OpenAI’s Incentives For Bigger Ad Budgets",
+   "url": "https://www.adexchanger.com/daily-news-roundup/thursday-10122026/",
+   "source": "AdExchanger",
+   "source_id": "adexchanger",
+   "published": "2026-12-10T05:03:04Z",
+   "also": []
+  },
+  {
+   "id": "a97b9bbce6a4",
+   "title": "Watch every session from the Digiday Programmatic Marketing Summit, December 2026",
+   "url": "https://digiday.com/media-buying/watch-every-session-from-the-digiday-programmatic-marketing-summit-december-2026/",
+   "source": "Digiday",
+   "source_id": "digiday",
+   "published": "2026-12-10T05:01:00Z",
+   "also": []
+  },
+  {
+   "id": "253eed17e827",
+   "title": "Confessions: AI drove my SEO agency out of business, now I’m a pharmacist",
+   "url": "https://digiday.com/marketing/confessions-ai-drove-my-seo-agency-out-of-business-now-im-a-pharmacist/",
+   "source": "Digiday",
+   "source_id": "digiday",
+   "published": "2026-12-10T05:01:00Z",
    "also": []
   }
  ],
