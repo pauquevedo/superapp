@@ -2,8 +2,9 @@
 
     python -m pipeline.site --out _site
 
-It copies index.html, tabs.json and assets/, and from data/ only the files of tabs that are public and
-build data today. A data file left behind by a tab that later became private is never published.
+It copies index.html, tabs.json, assets/ and the SA-5000 page (sa5000/, published at /superapp/sa5000/ while it is
+on trial), and from data/ only the files of tabs that are public and build data today. A data file left behind by a
+tab that later became private is never published.
 """
 from __future__ import annotations
 
@@ -26,6 +27,8 @@ def build_site(root: Path, out: Path) -> Path:
             shutil.copy2(root / name, out / name)
     if (root / "assets").is_dir():
         shutil.copytree(root / "assets", out / "assets")
+    if (root / "sa5000").is_dir():
+        shutil.copytree(root / "sa5000", out / "sa5000")
     for tab_id in build_list(load_tabs(root / "tabs.json")):
         src = root / "data" / f"{tab_id}.json"
         if src.is_file():

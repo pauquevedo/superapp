@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self' https: blob:; connect-src 'self' https:; frame-src https:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="theme-color" content="#E5E4E0">
+<title>superapp SA-5000</title>
+<link rel="icon" href="../assets/icons/icon-192.png">
+<style>
+/* Archivo (SIL Open Font License, assets/fonts/OFL-Archivo.txt), variable in weight and width, served from this site */
+@font-face {
+  font-family: "Archivo"; font-style: normal; font-weight: 100 900; font-stretch: 62% 125%; font-display: swap;
+  src: url("../assets/fonts/archivo-latin-ext-wdth-wght.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Archivo"; font-style: normal; font-weight: 100 900; font-stretch: 62% 125%; font-display: swap;
+  src: url("../assets/fonts/archivo-latin-wdth-wght.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+:root { color-scheme: light; }
+body { margin: 0; background: #E5E4E0; color: #1C1C1E; font-family: "Archivo", system-ui, sans-serif; }
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script>
+"use strict";
+
+// The only network read of the page: tabs.json and data/*.json from this site.
+async function getJSON(path, fresh) {
+  const url = fresh ? `${path}?v=${Date.now()}` : path;
+  const res = await fetch(url, { cache: "no-cache" });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  return res.json();
+}
+</script>
+</body>
+</html>

@@ -46,3 +46,15 @@ def test_the_site_ships_the_manifest_and_the_service_worker(tmp_path):
     out = build_site(root, tmp_path / "_site")
     assert (out / "manifest.webmanifest").is_file() and (out / "sw.js").is_file()
     assert (out / "assets" / "icons" / "icon-192.png").is_file()
+
+
+def test_site_ships_the_sa5000_page(tmp_path):
+    root = make_root(tmp_path)
+    (root / "sa5000").mkdir()
+    (root / "sa5000" / "index.html").write_text("<!doctype html>", encoding="utf-8")
+    out = build_site(root, tmp_path / "_site")
+    assert (out / "sa5000" / "index.html").is_file()
+
+
+def test_the_real_sa5000_page_is_in_the_repo():
+    assert (Path(__file__).resolve().parents[1] / "sa5000" / "index.html").is_file()
