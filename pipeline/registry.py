@@ -32,7 +32,7 @@ from zoneinfo import ZoneInfo
 
 from .news import load_module_config
 
-KINDS = {"news", "data", "external", "soon"}
+KINDS = {"news", "data", "external", "soon", "calendar"}
 REFRESH = {"daily", "weekly"}
 WEEKLY_MAX_AGE = timedelta(days=6)
 PUBLISHED_KINDS = {"news", "data"}
@@ -104,6 +104,12 @@ def validate(tabs: list[dict], root: Path) -> list[str]:
             errors.append(f"{tid}: 'group' tiene que ser una de las secciones ({', '.join(map(str, group_ids))})")
         if t.get("refresh", "daily") not in REFRESH:
             errors.append(f"{tid}: 'refresh' tiene que ser daily o weekly")
+        if kind == "calendar":
+            if t.get("visibility") != "private":
+                errors.append(f"{tid}: el calendario tiene que ser privado")
+            cid = str(t.get("client_id", ""))
+            if cid and not re.fullmatch(r"[0-9]+-[a-z0-9]+\.apps\.googleusercontent\.com", cid):
+                errors.append(f"{tid}: 'client_id' no parece un ID de cliente de Google (…apps.googleusercontent.com)")
         if kind == "soon" and not t.get("phase"):
             errors.append(f"{tid}: falta 'phase' (en qué fase llega)")
     return errors

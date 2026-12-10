@@ -151,17 +151,24 @@ Catálogo y logos: Radio Browser (de1, nl1, at1), sin clave. Bloqueada fuera de 
 En uso: tagesschau, DW, The Local, rbb24, Bright Sky, Autobahn, BCE y Nager.Date. Sin usar: Frankfurter (el BCE basta) y Open-Meteo (Bright Sky basta).
 Descartada: Stooq para índices de bolsa (el 9 de diciembre la descarga da 404 o corta la conexión).
 
-## Cerca de mí (F3): Berlín y Potsdam, ocio y cultura
+## Cerca de mí (en uso desde F3, `modules/cerca/`): Berlín y Potsdam, ocio y cultura
 
-| Fuente | Feed |
-|---|---|
-| rbb24 Kultur | https://www.rbb24.de/kultur/index.xml/feed=rss.xml |
-| Tagesspiegel Kultur | https://www.tagesspiegel.de/contentexport/feed/kultur |
-| Tagesspiegel Berlin | https://www.tagesspiegel.de/contentexport/feed/berlin |
-| MAZ Potsdam | https://www.maz-online.de/arc/outboundfeeds/rss/category/lokales/potsdam/ |
-| Berliner Zeitung | https://www.berliner-zeitung.de/feed.xml |
+Pública desde el 10 de diciembre de 2026 (solo lleva cultura y planes de Berlín y Potsdam, nada personal).
 
-Floja para agenda de planes: berlin.de (410), visitBerlin (404), tip Berlin (403), Exberliner (vacío), potsdam.de (404) y Ticketmaster (pide clave) no sirven. Se reforzará en F3.
+| Fuente | Feed | Nota |
+|---|---|---|
+| Mit Vergnügen | https://mitvergnuegen.com/feed/ | Planes y listas del mes; publica poco |
+| rbb24 Kultur | https://www.rbb24.de/kultur/index.xml/feed=rss.xml | |
+| Berliner Morgenpost Kultur | https://www.morgenpost.de/kultur/rss | |
+| Tagesspiegel Kultur | https://www.tagesspiegel.de/contentexport/feed/kultur | |
+| Slow Travel Berlin | https://www.slowtravelberlin.com/feed/ | En inglés; publica poco |
+| MAZ Potsdam | https://www.maz-online.de/arc/outboundfeeds/rss/category/lokales/potsdam/ | Filtrada: solo titulares de cultura y ocio (fuera el parte policial) |
+
+Descartadas (10 dic): berlin.de (410), visitBerlin y potsdam.de (404), tip Berlin y Museumsportal (403), Exberliner, SMB y Kulturprojekte (feed vacío), Berlin Loves You (startups, no planes), Berliner Zeitung (feed general).
+
+## Calendario (F3): Google Calendar en vivo, en el navegador
+
+No hay job ni JSON: la página pide permiso de solo lectura (`calendar.readonly`) con el acceso de Google (Google Identity Services) y lee la API de Google Calendar desde el navegador. El permiso dura una hora y solo vive en memoria. El ID de cliente va en `tabs.json` (`client_id`); no es secreto.
 
 ## Bolsa (pestaña Hoy)
 

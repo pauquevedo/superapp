@@ -1,0 +1,160 @@
+{
+ "schema_version": "1.0",
+ "tab": "cerca",
+ "title": "Cerca de mí",
+ "description": "Ocio, cultura y planes en Berlín y Potsdam",
+ "generated": "2026-12-10T19:43:22Z",
+ "checked": "2026-12-10T19:43:22Z",
+ "status": "ok",
+ "sources": [
+  {
+   "id": "mitvergnuegen",
+   "name": "Mit Vergnügen",
+   "home": "https://mitvergnuegen.com/",
+   "status": "ok",
+   "items": 12,
+   "newest": "2026-11-26T09:00:35Z",
+   "error": null
+  },
+  {
+   "id": "rbb24kultur",
+   "name": "rbb24 Kultur",
+   "home": "https://www.rbb24.de/kultur/",
+   "status": "ok",
+   "items": 112,
+   "newest": "2026-12-10T12:09:43Z",
+   "error": null
+  },
+  {
+   "id": "morgenpost",
+   "name": "Berliner Morgenpost Kultur",
+   "home": "https://www.morgenpost.de/kultur/",
+   "status": "ok",
+   "items": 100,
+   "newest": "2026-12-10T16:00:00Z",
+   "error": null
+  },
+  {
+   "id": "tagesspiegel",
+   "name": "Tagesspiegel Kultur",
+   "home": "https://www.tagesspiegel.de/kultur/",
+   "status": "ok",
+   "items": 100,
+   "newest": "2026-12-10T15:18:30Z",
+   "error": null
+  },
+  {
+   "id": "slowtravel",
+   "name": "Slow Travel Berlin",
+   "home": "https://www.slowtravelberlin.com/",
+   "status": "ok",
+   "items": 10,
+   "newest": "2026-11-20T07:54:25Z",
+   "error": null
+  },
+  {
+   "id": "mazpotsdam",
+   "name": "MAZ Potsdam",
+   "home": "https://www.maz-online.de/lokales/potsdam/",
+   "status": "ok",
+   "items": 23,
+   "newest": "2026-12-10T17:21:39Z",
+   "error": null
+  }
+ ],
+ "highlights": [
+  {
+   "id": "93833515ab41",
+   "title": "Dritte Staffel Maxton Hall: Drehorte in Potsdam und Brandenburg",
+   "url": "https://www.maz-online.de/lokales/potsdam/dritte-staffel-maxton-hall-drehorte-in-potsdam-und-brandenburg-ICFM5CNC4BEURI3BELM23W6D6E.html",
+   "source": "MAZ Potsdam",
+   "source_id": "mazpotsdam",
+   "published": "2026-12-10T17:10:03Z",
+   "also": []
+  },
+  {
+   "id": "135300e7500b",
+   "title": "Filme als XXL-Erlebnis: Neues Imax-Kino in Tegel",
+   "url": "https://www.morgenpost.de/kultur/article413914703/filme-als-xxl-erlebnis-neues-imax-kino-in-tegel.html",
+   "source": "Berliner Morgenpost Kultur",
+   "source_id": "morgenpost",
+   "published": "2026-12-10T15:11:44Z",
+   "also": []
+  },
+  {
+   "id": "cc064cef3a18",
+   "title": "Marie Jacquot und die Staatskapelle Berlin: Bilder einer ukrainischen Ausstellung",
+   "url": "https://www.tagesspiegel.de/kultur/marie-jacquot-und-die-staatskapelle-berlin-bilder-einer-ukrainischen-ausstellung-16391537.html",
+   "source": "Tagesspiegel Kultur",
+   "source_id": "tagesspiegel",
+   "published": "2026-12-10T12:18:32Z",
+   "also": []
+  }
+ ],
+ "items": [
+  {
+   "id": "a8ba30fb33d2",
+   "title": "Potsdam: Club18 erhält nach anderthalb Jahren Stillstand neuen Träger",
+   "url": "https://www.maz-online.de/lokales/potsdam/potsdam-club18-erhaelt-nach-anderthalb-jahren-stillstand-neuen-traeger-NWYZBI6OJRDTFCTMLGCNGSJWOI.html",
+   "source": "MAZ Potsdam",
+   "source_id": "mazpotsdam",
+   "published": "2026-12-10T17:21:39Z",
+   "also": []
+  },
+  {
+   "id": "397fc33dc7db",
+   "title": "Advent mit Kind: Winterliche Ausgehtipps für Berliner Familien – Sternchenaugen inklusive",
+   "url": "https://www.tagesspiegel.de/kultur/advent-mit-kind-winterliche-ausgehtipps-fur-berliner-familien--sternchenaugen-inklusive-16388593.html",
+   "source": "Tagesspiegel Kultur",
+   "source_id": "tagesspiegel",
+   "published": "2026-12-10T15:18:30Z",
+   "also": []
+  },
+  {
+   "id": "b406a88a26e7",
+   "title": "„Museum der Indizien“: Berlin im Jahr 1999 – Roman lädt zur besonderen Zeitreise ein",
+   "url": "https://www.morgenpost.de/kultur/article413886205/das-leben-in-den-zeiten-des-anrufbeantworters-museum-der-indizien.html",
+   "source": "Berliner Morgenpost Kultur",
+   "source_id": "morgenpost",
+   "published": "2026-12-10T14:06:20Z",
+   "also": []
+  },
+  {
+   "id": "5bac5f67466a",
+   "title": "Niedecken ändert BAP-Konzert in Berlin: „Mit diesem Trick kommen Populisten an die Macht“",
+   "url": "https://www.morgenpost.de/kultur/article413885333/bap-in-berlin-was-niedecken-nach-der-magdeburg-wahl-in-der-uber-arena-sagt.html",
+   "source": "Berliner Morgenpost Kultur",
+   "source_id": "morgenpost",
+   "published": "2026-12-10T13:26:01Z",
+   "also": []
+  },
+  {
+   "id": "2a53709ae033",
+   "title": "Ausstellung im Archäologie-Lab Petri Berlin: Warum Schinkels Bauakademie so sensationell war",
+   "url": "https://www.tagesspiegel.de/kultur/ausstellung-im-archaologie-lab-petri-berlin-warum-schinkels-bauakademie-so-sensationell-war-16391164.html",
+   "source": "Tagesspiegel Kultur",
+   "source_id": "tagesspiegel",
+   "published": "2026-12-10T12:09:43Z",
+   "also": []
+  },
+  {
+   "id": "94de686776ea",
+   "title": "Berlinale 2027 zeigt Filme mit Cate Blanchett und Anthony Hopkins",
+   "url": "https://www.rbb24.de/kultur/beitrag/2026/12/berlinale-2027-filme-stars-cate-blanchett-anthony-hopkins.html",
+   "source": "rbb24 Kultur",
+   "source_id": "rbb24kultur",
+   "published": "2026-12-10T12:09:43Z",
+   "also": []
+  },
+  {
+   "id": "3e200f2b0b39",
+   "title": "Potsdam: Hier gilt an Silvester Böllerverbot – Luisenplatz und Alter Markt betroffen",
+   "url": "https://www.maz-online.de/lokales/potsdam/potsdam-hier-gilt-an-silvester-boellerverbot-luisenplatz-und-alter-markt-betroffen-VZDWQY3RANAWREHTPZOVHM5ZEQ.html",
+   "source": "MAZ Potsdam",
+   "source_id": "mazpotsdam",
+   "published": "2026-12-10T07:32:00Z",
+   "also": []
+  }
+ ],
+ "summary": null
+}

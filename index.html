@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self' https: blob:; connect-src 'self' https:; frame-src https:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/client; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self' https: blob:; connect-src 'self' https:; frame-src https:; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="robots" content="noindex, nofollow">
 <meta name="color-scheme" content="only light">
@@ -441,6 +441,25 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
 .button { display: inline-block; padding: .65rem 1.15rem; border: 0; border-radius: 999px; background: var(--ink); color: var(--card); font-weight: 600; font-size: .9375rem; cursor: pointer; }
 .button:hover { text-decoration: none; opacity: .88; }
 .hint { margin: .6rem 0 0; color: var(--ink-2); font-size: .8125rem; }
+
+/* Calendario */
+.cal-days { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); }
+.cal-day h3 { margin: 0 0 .75rem; font-family: var(--serif); font-size: 1.25rem; font-weight: 600; }
+.cal-day h3 span { color: var(--ink-2); font-family: inherit; font-size: .875rem; font-weight: 400; margin-left: .4rem; }
+.cal-list { list-style: none; margin: 0; padding: 0; }
+.cal-ev { display: grid; grid-template-columns: 5.6rem 1fr; gap: .75rem; padding: .7rem 0; border-top: 1px solid var(--rule); }
+.cal-ev:first-child { border-top: 0; padding-top: 0; }
+.cal-ev.is-past { opacity: .55; }
+.cal-time { color: var(--ink-2); font-size: .875rem; font-variant-numeric: tabular-nums; line-height: 1.45; }
+.cal-title { display: flex; gap: .5rem; align-items: baseline; font-weight: 600; line-height: 1.35; }
+.cal-title a { color: var(--ink); text-decoration: none; }
+.cal-title a:hover, .cal-title a:focus-visible { text-decoration: underline; }
+.cal-dot { flex: none; width: .55rem; height: .55rem; border-radius: 50%; background: var(--ink-3); transform: translateY(-.05rem); }
+.cal-meta { margin: .15rem 0 0 1.05rem; color: var(--ink-2); font-size: .8125rem; overflow-wrap: anywhere; }
+.cal-empty { margin: 0; color: var(--ink-2); }
+.cal-foot { display: flex; flex-wrap: wrap; gap: .5rem 1rem; align-items: center; margin-top: 1rem; color: var(--ink-2); font-size: .8125rem; }
+.button--quiet { padding: .4rem .9rem; background: transparent; color: var(--ink); border: 1px solid var(--rule); font-size: .8125rem; }
+.cal-login .button[disabled] { opacity: .5; cursor: wait; }
 .hint a { text-decoration: underline; text-underline-offset: .18em; }
 .embed { display: block; width: 100%; height: calc(100dvh - 4.5rem - var(--player-h, 0px)); min-height: 26rem; margin-top: .5rem; border: 0; border-radius: var(--r); background: var(--card); }
 .message.card { max-width: 40rem; color: var(--ink-2); }
@@ -721,6 +740,7 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
   function renderPanel(tab, fresh) {
     if (tab.kind === "news" || tab.kind === "data") return renderNews(tab, fresh);
     if (tab.kind === "external") return renderExternal(tab);
+    if (tab.kind === "calendar") return renderCalendar(tab, fresh);
     return renderSoon(tab);
   }
 
@@ -1098,6 +1118,197 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
       el("span", { class: "badge", text: tab.phase ? `Llega en ${tab.phase}` : "Próximamente" }),
       tab.note ? el("p", { class: "note", text: tab.note }) : null,
       privateNote(tab)));
+  }
+
+  // --- Calendario: se lee en vivo con tu cuenta de Google, en este navegador. El permiso (una hora) solo vive en
+  // memoria: no se guarda en el navegador ni se publica nada. Solo lectura (calendar.readonly). ---
+  const GIS_URL = "https://accounts.google.com/gsi/client";
+  const CAL_SCOPE = "https://www.googleapis.com/auth/calendar.readonly";
+  const CAL_API = "https://www.googleapis.com/calendar/v3";
+  const CAL_STALE_MS = 5 * 60 * 1000;
+  const cal = { token: null, expires: 0, client: null, clientId: "", days: null, loadedAt: 0, calendars: 0, failed: 0,
+    busy: false, error: "" };
+  let gisLoading = null;
+
+  function loadGis() {
+    if (window.google && window.google.accounts && window.google.accounts.oauth2) return Promise.resolve();
+    if (!gisLoading) {
+      gisLoading = new Promise((resolve, reject) => {
+        const script = el("script", { src: GIS_URL, async: true });
+        script.addEventListener("load", () => resolve());
+        script.addEventListener("error", () => { gisLoading = null; script.remove(); reject(new Error("gis")); });
+        document.head.append(script);
+      });
+    }
+    return gisLoading;
+  }
+  const calSignedIn = () => !!cal.token && Date.now() < cal.expires;
+
+  function calClient(tab) {
+    if (cal.client && cal.clientId === tab.client_id) return cal.client;
+    cal.clientId = tab.client_id;
+    cal.client = window.google.accounts.oauth2.initTokenClient({
+      client_id: tab.client_id,
+      scope: CAL_SCOPE,
+      callback: (resp) => {
+        if (!resp || resp.error || !resp.access_token) { cal.error = "Google no ha dado permiso. Vuelve a probar."; return paintCalendar(tab); }
+        if (!window.google.accounts.oauth2.hasGrantedAllScopes(resp, CAL_SCOPE)) {
+          cal.error = "Hace falta marcar el permiso de ver tus calendarios. Vuelve a entrar y acéptalo.";
+          return paintCalendar(tab);
+        }
+        cal.token = resp.access_token;
+        cal.expires = Date.now() + (Number(resp.expires_in) || 3600) * 1000 - 60000;
+        cal.error = "";
+        loadCalendar(tab);
+      },
+      error_callback: (err) => {
+        cal.error = err && err.type === "popup_closed" ? "Se cerró la ventana de Google antes de terminar."
+          : "No se pudo abrir la ventana de Google. Mira si el navegador bloquea las ventanas emergentes.";
+        paintCalendar(tab);
+      },
+    });
+    return cal.client;
+  }
+
+  async function calGet(path, params) {
+    const url = new URL(CAL_API + path);
+    for (const [k, v] of Object.entries(params)) url.searchParams.set(k, v);
+    const res = await fetch(url, { headers: { Authorization: `Bearer ${cal.token}` }, cache: "no-store",
+      credentials: "omit", referrerPolicy: "no-referrer" });
+    if (res.status === 401) { cal.token = null; throw new Error("auth"); }
+    if (!res.ok) throw new Error(`http ${res.status}`);
+    return res.json();
+  }
+
+  function calDate(part, allDay) {
+    if (!part) return null;
+    if (allDay && part.date) { const [y, m, d] = part.date.split("-").map(Number); return new Date(y, m - 1, d); }
+    const d = new Date(part.dateTime);
+    return isNaN(d) ? null : d;
+  }
+  const CAL_COLOR = /^#[0-9a-f]{6}$/i;
+
+  async function loadCalendar(tab) {
+    if (cal.busy) return;
+    cal.busy = true;
+    if (current === tab.id) paintCalendar(tab);
+    try {
+      const list = await calGet("/users/me/calendarList", { minAccessRole: "reader", maxResults: "250" });
+      const cals = (list.items || []).filter((c) => c && c.id && c.selected !== false && !c.hidden && !c.deleted);
+      const start = new Date(); start.setHours(0, 0, 0, 0);
+      const end = new Date(start); end.setDate(end.getDate() + 2);
+      const results = await Promise.allSettled(cals.map((c) => calGet(`/calendars/${encodeURIComponent(c.id)}/events`,
+        { timeMin: start.toISOString(), timeMax: end.toISOString(), singleEvents: "true", orderBy: "startTime", maxResults: "100" })));
+      const events = [];
+      let failed = 0;
+      results.forEach((r, i) => {
+        if (r.status !== "fulfilled") { failed += 1; return; }
+        const c = cals[i];
+        for (const ev of r.value.items || []) {
+          if (!ev || ev.status === "cancelled") continue;
+          const me = (ev.attendees || []).find((a) => a && a.self);
+          if (me && me.responseStatus === "declined") continue;
+          const allDay = !!(ev.start && ev.start.date);
+          const s = calDate(ev.start, allDay), e = calDate(ev.end, allDay) || s;
+          if (!s) continue;
+          events.push({ title: ev.summary || "(Sin título)", start: s, end: e, allDay, location: ev.location || "",
+            link: ev.htmlLink, calendar: c.summaryOverride || c.summary || "", color: CAL_COLOR.test(c.backgroundColor || "") ? c.backgroundColor : null });
+        }
+      });
+      cal.days = [0, 1].map((n) => {
+        const from = new Date(start); from.setDate(from.getDate() + n);
+        const to = new Date(from); to.setDate(to.getDate() + 1);
+        const evs = events.filter((ev) => ev.start < to && (ev.end > from || +ev.end === +ev.start && ev.start >= from))
+          .sort((a, b) => (b.allDay - a.allDay) || (a.start - b.start) || a.title.localeCompare(b.title, "es"));
+        return { date: from, events: evs };
+      });
+      cal.calendars = cals.length;
+      cal.failed = failed;
+      cal.loadedAt = Date.now();
+      cal.error = cals.length && failed === cals.length ? "No se pudo leer ningún calendario. Pulsa Actualizar." : "";
+    } catch (err) {
+      cal.error = err && err.message === "auth" ? "El permiso de Google ha caducado. Vuelve a entrar."
+        : "No se pudo leer el calendario. Comprueba la conexión y pulsa Actualizar.";
+    }
+    cal.busy = false;
+    if (current === tab.id) paintCalendar(tab);
+  }
+
+  function renderCalendar(tab, fresh) {
+    paintCalendar(tab);
+    if (calSignedIn() && !cal.busy && (fresh || !cal.days || Date.now() - cal.loadedAt > CAL_STALE_MS)) loadCalendar(tab);
+    return true;
+  }
+
+  function calSignOut(tab) {
+    const token = cal.token;
+    Object.assign(cal, { token: null, expires: 0, days: null, loadedAt: 0, error: "" });
+    try { if (token) window.google.accounts.oauth2.revoke(token, () => {}); } catch { /* already gone */ }
+    paintCalendar(tab);
+  }
+
+  function calTime(ev, day) {
+    if (ev.allDay) return "Todo el día";
+    const next = new Date(day); next.setDate(next.getDate() + 1);
+    const from = ev.start < day ? "antes" : timeFmt.format(ev.start);
+    const to = ev.end > next ? "después" : timeFmt.format(ev.end);
+    return +ev.end === +ev.start ? from : `${from}–${to}`;
+  }
+
+  function calDay(day, index) {
+    const now = new Date();
+    const label = index === 0 ? "Hoy" : "Mañana";
+    const date = `${weekdayLongFmt.format(day.date)} ${dayLongFmt.format(day.date)}`;
+    return el("section", { class: "card cal-day", "aria-label": `${label}, ${date}` },
+      el("h3", {}, label, el("span", { text: date })),
+      day.events.length
+        ? el("ul", { class: "cal-list" }, day.events.map((ev) => {
+          const dot = el("span", { class: "cal-dot", "aria-hidden": "true" });
+          if (ev.color) dot.style.background = ev.color;
+          const past = index === 0 && !ev.allDay && ev.end < now;
+          return el("li", { class: past ? "cal-ev is-past" : "cal-ev" },
+            el("div", { class: "cal-time", text: calTime(ev, day.date) }),
+            el("div", {},
+              el("div", { class: "cal-title" }, dot, outLink(ev.link, ev.title)),
+              el("p", { class: "cal-meta", text: [ev.calendar, ev.location].filter(Boolean).join(" · ") })));
+        }))
+        : el("p", { class: "cal-empty", text: "Nada en el calendario." }));
+  }
+
+  function paintCalendar(tab) {
+    if (current !== tab.id) return;
+    const head = sectionHead(tab.title || tab.name, "Hoy y mañana, de todos los calendarios que ves en Google Calendar.");
+    const error = cal.error ? el("p", { class: "status", role: "alert", text: cal.error }) : null;
+    if (!tab.client_id) {
+      panel.replaceChildren(head, el("div", { class: "card panel-copy" },
+        el("span", { class: "badge", text: "Falta un paso" }),
+        el("p", { class: "note", text: "El calendario está listo, pero falta conectarlo con Google (el ID de cliente de Google Cloud)." }),
+        privateNote(tab)));
+      return;
+    }
+    if (!calSignedIn()) {
+      const btn = el("button", { type: "button", class: "button", disabled: true, onclick: () => {
+        try { calClient(tab).requestAccessToken({ prompt: "" }); }
+        catch { cal.error = "No se pudo abrir la ventana de Google."; paintCalendar(tab); }
+      } }, "Entrar con Google");
+      panel.replaceChildren(head, el("div", { class: "card panel-copy cal-login" },
+        el("p", { class: "note", text: "Entra con tu cuenta de Google para ver tu agenda de hoy y mañana." }),
+        btn, error,
+        el("p", { class: "hint", text: "Solo lectura. Se lee en este navegador: no se guarda nada y nada se publica. El permiso dura una hora." }),
+        privateNote(tab)));
+      loadGis().then(() => { btn.disabled = false; })
+        .catch(() => { btn.replaceWith(el("p", { class: "status", role: "alert", text: "No se pudo cargar el acceso de Google. Comprueba la conexión y pulsa Actualizar." })); });
+      return;
+    }
+    if (!cal.days) {
+      panel.replaceChildren(head, error || el("p", { class: "status", text: "Leyendo tu calendario…" }));
+      return;
+    }
+    const foot = el("div", { class: "cal-foot" },
+      el("span", { text: `Leído a las ${timeFmt.format(new Date(cal.loadedAt))} · ${cal.calendars} calendario${cal.calendars === 1 ? "" : "s"}` +
+        (cal.failed ? ` (${cal.failed} sin leer)` : "") }),
+      el("button", { type: "button", class: "button button--quiet", onclick: () => calSignOut(tab) }, "Salir"));
+    panel.replaceChildren(...[head, error, el("div", { class: "cal-days" }, cal.days.map(calDay)), foot, privateNote(tab)].filter(Boolean));
   }
 
   // --- Radio: one player for the whole app, so the audio keeps going when you change tab ---
