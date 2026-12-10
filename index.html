@@ -1,486 +1,634 @@
 <!doctype html>
-<html lang="es">
+<html lang="es" data-acabado="plata">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self' https: blob:; connect-src 'self' https:; frame-src https:; base-uri 'none'; form-action 'none'; object-src 'none'">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="robots" content="noindex, nofollow">
-<meta name="color-scheme" content="only light">
-<meta name="theme-color" id="theme-color" content="#F6F6F4">
-<script>try { if (JSON.parse(localStorage.getItem("superapp:v1:tema")) === "noche") { document.documentElement.dataset.theme = "dark"; document.getElementById("theme-color").setAttribute("content", "#1B2026"); } } catch (e) { /* light */ }</script>
+<meta name="theme-color" content="#E5E4E0">
+<title>superapp SA-5000</title>
+<link rel="icon" href="./assets/icons/icon-192.png" type="image/png">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="assets/icons/icon-180.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<title>Superapp</title>
-<link rel="icon" href="assets/icons/icon-192.png" type="image/png">
+<meta name="robots" content="noindex, nofollow">
+<script>try { if (JSON.parse(localStorage.getItem("sa5000:acabado")) === "negro") document.documentElement.dataset.acabado = "negro"; } catch (e) { /* first visit or private mode */ }</script>
 <style>
+/* Archivo (SIL Open Font License, assets/fonts/OFL-Archivo.txt), variable in weight and width, served from this site */
 @font-face {
-  font-family: "Newsreader"; font-style: normal; font-weight: 200 800; font-display: swap;
-  src: url("assets/fonts/newsreader-latin-opsz-normal.woff2") format("woff2");
+  font-family: "Archivo"; font-style: normal; font-weight: 100 900; font-stretch: 62% 125%; font-display: swap;
+  src: url("./assets/fonts/archivo-latin-ext-wdth-wght.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Archivo"; font-style: normal; font-weight: 100 900; font-stretch: 62% 125%; font-display: swap;
+  src: url("./assets/fonts/archivo-latin-wdth-wght.woff2") format("woff2");
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
-@font-face {
-  font-family: "Newsreader"; font-style: normal; font-weight: 200 800; font-display: swap;
-  src: url("assets/fonts/newsreader-latin-ext-opsz-normal.woff2") format("woff2");
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* Calma Nórdica: light paper, white cards, hairlines. Colour only when it says something.
-   Always light; the night palette applies only when chosen with the moon button. */
+
+/* SA-5000 tokens (docs/superpowers/specs/2026-12-10-sa5000-design.md). Silver finish by default. */
 :root {
   color-scheme: light;
-  --bg: #F6F6F4; --card: #FFFFFF; --card-subtle: #F0F0EC;
-  --ink: #18181B; --ink-2: #686870; --ink-3: #9A9AA3;
-  --rule: rgba(24, 24, 27, 0.08);
-  --shadow: 0 1px 2px rgba(16, 24, 40, 0.04), 0 6px 18px rgba(16, 24, 40, 0.045);
-  --ok: #15803D; --ok-bg: rgba(21, 128, 61, 0.10);
-  --warn: #B45309; --warn-bg: rgba(180, 83, 9, 0.10);
-  --bad: #B91C1C; --bad-bg: rgba(185, 28, 28, 0.10);
-  --focus: #2563EB;
-  --sec: #2F6FA8; --sec-text: #2F6FA8;           /* the colour of the open section, set from tabs.json */
-  --shield: #1D4ED8;                              /* German Autobahn sign blue */
-  --glass: rgba(246, 246, 244, 0.78);             /* sticky nav */
-  --glass-card: rgba(255, 255, 255, 0.84);        /* floating player */
-  --float: 0 1px 2px rgba(0, 0, 0, 0.04), 0 10px 30px rgba(0, 0, 0, 0.08);
-  --serif: "Newsreader", "Iowan Old Style", Georgia, "Times New Roman", serif;
-  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --measure: 72rem; --gutter: clamp(.9rem, 4vw, 2.5rem); --r: 16px; --gap: 14px;
+  --pared: #E5E4E0;
+  --alu: #DCDDDF; --alu-luz: #F7F7F8; --alu-sombra: #A3A5A9;
+  --cepillado: repeating-linear-gradient(0deg, rgba(255,255,255,.45) 0 1px, rgba(0,0,0,.025) 1px 3px);
+  --rotulo: #3B3D41; --rotulo-fuerte: #111214; --punto: #8F9297;
+  --laca: linear-gradient(90deg, #030304 0%, #1C1C1F 28%, #4A4A50 46%, #141416 60%, #020203 100%);
+  --ventana: #0C0C0E; --ventana-borde: #2A2B2F;
+  --esfera: #EFE9D9; --esfera-luz: #FFF8E6; --esfera-borde: #E2DAC4; --aguja: #111111; --rojo: #B7302A; --tinta: #1E1D1A;
+  --led-blanco: #FFFFFF; --led-ambar: #FFB347; --led-verde: #53D769; --led-off: #9A9CA0;
+  --display: #F7EBD2; --display-2: #CBB98F;
+  --ficha: #FFFFFF; --texto: #1C1C1E; --texto-2: #5C5F66; --linea: #ECECEE; --linea-fuerte: #DADADD;
+  --tecla: linear-gradient(#F4F4F5, #C7C8CB); --tecla-borde: #9A9CA0; --tecla-base: #8A8C91;
+  --barra: linear-gradient(90deg, #B4B6BA, #F6F6F7 45%, #C3C5C8 62%, #9A9DA1);
+  --pomo: radial-gradient(circle at 40% 32%, #FFFFFF, #D5D7DA 55%, #ABAEB2);
+  --moleteado: repeating-conic-gradient(#A9ACB0 0 3deg, #EAEBEC 3deg 6deg);
+  --marca-pomo: #2A2B2E;
+  --sombra: 0 14px 26px rgba(0,0,0,.2), 0 2px 4px rgba(0,0,0,.12);
+  --sombra-ficha: 0 14px 26px rgba(0,0,0,.14);
+  --marca: #1C1C1E;
+  --foco: #2F6FA8;
 }
-:root[data-theme="dark"] {   /* modo noche: polar slate, soft on the eyes */
+/* Night: the black finish of the series. The windows and the white sheet stay as they are. */
+[data-acabado="negro"] {
   color-scheme: dark;
-  --bg: #1B2026; --card: #242A31; --card-subtle: #2D343C;
-  --ink: #ECEFF3; --ink-2: #AEB6C1; --ink-3: #828C99;
-  --rule: rgba(255, 255, 255, 0.08);
-  --shadow: 0 1px 2px rgba(0, 0, 0, 0.25), 0 6px 18px rgba(0, 0, 0, 0.16);
-  --ok: #4ADE80; --ok-bg: rgba(74, 222, 128, 0.14);
-  --warn: #FBBF24; --warn-bg: rgba(251, 191, 36, 0.14);
-  --bad: #F87171; --bad-bg: rgba(248, 113, 113, 0.14);
-  --focus: #7DB4F5;
-  --glass: rgba(27, 32, 38, 0.8);
-  --glass-card: rgba(36, 42, 49, 0.88);
-  --float: 0 1px 2px rgba(0, 0, 0, 0.3), 0 12px 32px rgba(0, 0, 0, 0.35);
+  --pared: #161618;
+  --alu: #1D1E21; --alu-luz: #3B3C40; --alu-sombra: #050506;
+  --cepillado: repeating-linear-gradient(0deg, rgba(255,255,255,.04) 0 1px, rgba(0,0,0,.14) 1px 3px);
+  --rotulo: #C3C5C9; --rotulo-fuerte: #FFFFFF; --punto: #5E6066;
+  --tecla: linear-gradient(#3A3B40, #1C1D20); --tecla-borde: #050506; --tecla-base: #000000;
+  --barra: linear-gradient(90deg, #26272A, #8C8E93 45%, #3C3D41 62%, #151618);
+  --pomo: radial-gradient(circle at 40% 32%, #6B6D72, #2F3034 55%, #141416);
+  --moleteado: repeating-conic-gradient(#0D0E0F 0 3deg, #3B3C40 3deg 6deg);
+  --marca-pomo: #E9E9EA;
+  --sombra: 0 14px 26px rgba(0,0,0,.65), 0 2px 4px rgba(0,0,0,.5);
+  --sombra-ficha: 0 14px 26px rgba(0,0,0,.5);
+  --marca: #F2F2F3;
+  --foco: #8DB8E8;
 }
+
 * { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-padding-bottom: var(--player-h, 0px); scroll-padding-top: 7rem; }
-body { margin: 0; background: var(--bg); color: var(--ink); font: 400 1rem/1.5 var(--sans); -webkit-font-smoothing: antialiased; }
+html { -webkit-text-size-adjust: 100%; background: var(--pared); }
+body { margin: 0; background: var(--pared); color: var(--texto); font-family: "Archivo", system-ui, sans-serif; font-variant-numeric: tabular-nums; }
 a { color: inherit; text-decoration: none; }
-a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .18em; }
-:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 6px; }
+a:hover { text-decoration: underline; }
 button { font: inherit; color: inherit; }
-button:active { transform: scale(.97); }
-@media (prefers-reduced-motion: no-preference) {
-  button { transition: transform 120ms ease, background-color 120ms ease, color 120ms ease, border-color 120ms ease; }
-  .chev { transition: transform 160ms ease; }
-}
-.wrap { max-width: var(--measure); margin: 0 auto; padding: 0 var(--gutter); }
-.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
-.dot { flex: none; width: .5rem; height: .5rem; border-radius: 50%; background: var(--ok); }
-.dot--warn { background: var(--warn); }
-.dot--bad { background: var(--bad); }
-.chev { flex: none; width: 1rem; height: 1rem; color: var(--ink-3); }
-details[open] > summary .chev { transform: rotate(90deg); }
-summary { list-style: none; }
-summary::-webkit-details-marker { display: none; }
+:focus-visible { outline: 2px solid var(--foco); outline-offset: 2px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
 
-/* header: one quiet line */
-.masthead { display: flex; align-items: center; gap: .75rem; padding-top: calc(env(safe-area-inset-top) + .85rem); padding-bottom: .65rem; }
-.brand { margin: 0; font-family: var(--serif); font-weight: 600; font-size: 1.5rem; line-height: 1; letter-spacing: -.01em; }
-.dateline { margin: 0 0 0 auto; color: var(--ink-2); font-size: .875rem; white-space: nowrap; }
-.dateline::first-letter { text-transform: uppercase; }
-.refresh, .theme { position: relative; flex: none; display: inline-grid; place-items: center; width: 2.25rem; height: 2.25rem; padding: 0;
-  border: 1px solid var(--rule); border-radius: 50%; background: var(--card); color: var(--ink); box-shadow: var(--shadow); cursor: pointer; }
-.refresh::before, .theme::before { content: ""; position: absolute; inset: -.3rem; border-radius: 50%; }  /* 44 px to the finger */
-.refresh:hover, .theme:hover { border-color: color-mix(in srgb, var(--ink) 22%, transparent); }
-.refresh svg, .theme svg { width: 1rem; height: 1rem; }
-.theme { margin-right: -.2rem; }
-.theme .sun, :root[data-theme="dark"] .theme .moon { display: none; }
-:root[data-theme="dark"] .theme .sun { display: block; }
-.refresh.is-busy svg { animation: spin 1s linear infinite; }
-@keyframes spin { to { transform: rotate(360deg); } }
-@media (prefers-reduced-motion: reduce) { .refresh.is-busy svg { animation: none; } }
+/* page: the rack of units on the left, the white sheet on the right */
+#app { max-width: 1440px; margin: 0 auto; padding: 32px 40px 40px; display: grid; grid-template-columns: 860px minmax(0, 1fr); gap: 32px; align-items: start; }
+.rack, .side { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+[hidden] { display: none !important; }
 
-/* sections and their tabs: frosted, stuck to the top */
-.nav { position: sticky; top: 0; z-index: 5; padding: .3rem 0; background: var(--glass);
-  -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); border-bottom: 1px solid var(--rule); }
-@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) { .nav { background: var(--bg); } }
-.groups, .subtabs { display: flex; gap: .2rem; overflow-x: auto; scrollbar-width: none; scroll-snap-type: x proximity;
-  padding: 4px; margin: 0 -4px; scroll-padding-inline: 4px; }  /* room for focus ring and shadow; snaps to 0, not to 4 px */
-.groups::-webkit-scrollbar, .subtabs::-webkit-scrollbar { display: none; }
-.group { flex: none; display: inline-flex; align-items: center; gap: .5rem; min-height: 2.25rem; padding: 0 .85rem;
-  border: 1px solid transparent; border-radius: 999px; background: transparent; color: var(--ink-2); font-size: .9375rem; cursor: pointer; scroll-snap-align: start; }
-.group::before { content: ""; flex: none; width: 6px; height: 6px; border-radius: 50%; background: var(--gc, var(--ink-3)); }
-:root[data-theme="dark"] .group::before { background: var(--gc-d, var(--gc, var(--ink-3))); }
-.group:hover { color: var(--ink); }
-.group[aria-current="true"] { background: var(--card); border-color: var(--rule); box-shadow: var(--shadow); color: var(--ink); font-weight: 600; }
-/* labels keep the width of their bold version, so the row does not jump when one becomes active */
-.label { display: inline-flex; flex-direction: column; }
-.label::after { content: attr(data-text); content: attr(data-text) / ""; height: 0; overflow: hidden; visibility: hidden; font-weight: 600; pointer-events: none; user-select: none; }
-.subtabs { margin-top: -2px; }
-.subtabs[hidden] { display: none; }
-.tab { flex: none; display: inline-flex; align-items: center; gap: .35rem; min-height: 2rem; padding: 0 .75rem; border: 0; border-radius: 999px;
-  background: transparent; color: var(--ink-2); font-size: .875rem; white-space: nowrap; cursor: pointer; scroll-snap-align: start; }
-.tab:hover { color: var(--ink); }
-.tab[aria-selected="true"] { background: color-mix(in srgb, var(--sec) 12%, transparent); color: color-mix(in srgb, var(--sec-text) 80%, var(--ink)); font-weight: 600; }
-:root[data-theme="dark"] .tab[aria-selected="true"] { background: color-mix(in srgb, var(--sec-text) 16%, transparent); }
-.tab__lock { width: .85em; height: .85em; }
-.groups.fade-right, .subtabs.fade-right { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 2.5rem), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 2.5rem), transparent); }
-.groups.fade-left, .subtabs.fade-left { -webkit-mask-image: linear-gradient(to left, #000 calc(100% - 2.5rem), transparent); mask-image: linear-gradient(to left, #000 calc(100% - 2.5rem), transparent); }
-.groups.fade-left.fade-right, .subtabs.fade-left.fade-right { -webkit-mask-image: linear-gradient(to right, transparent, #000 2.5rem, #000 calc(100% - 2.5rem), transparent); mask-image: linear-gradient(to right, transparent, #000 2.5rem, #000 calc(100% - 2.5rem), transparent); }
+/* a unit: piano-black cheeks and a brushed aluminium front */
+.unit { display: flex; border-radius: 5px; overflow: hidden; box-shadow: var(--sombra); }
+.cheek { flex: 0 0 30px; background: var(--laca); }
+.front { flex: 1 1 auto; min-width: 0; background-color: var(--alu); background-image: var(--cepillado); box-shadow: inset 0 2px 0 var(--alu-luz), inset 0 -3px 0 var(--alu-sombra); }
+.lb { margin: 0; font-stretch: 112%; font-weight: 500; font-size: 9.5px; letter-spacing: .14em; line-height: 1.25; color: var(--rotulo); text-transform: uppercase; }
 
-/* section head and status */
-main { min-height: 60vh; padding-bottom: 2.75rem; }
-main:focus { outline: none; }
-.section-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .1rem .9rem; margin: 1.4rem 0 .3rem; }
-.section-head h2 { margin: 0; font-family: var(--serif); font-weight: 600; font-size: clamp(1.5rem, 1.2rem + 1.1vw, 2rem); line-height: 1.15; letter-spacing: -.012em; }
-.section-head p { margin: 0; color: var(--ink-2); font-size: .9375rem; }
-.status { display: flex; align-items: flex-start; gap: .45rem; margin: 0 0 1.1rem; color: var(--ink-3); font-size: .78rem; line-height: 1.45; }
-.status .dot { width: .375rem; height: .375rem; margin-top: calc((1.45em - .375rem) / 2); }
-.status--warn, .status--bad { color: var(--ink-2); }   /* quiet when all is well, readable when it is not */
-@media (max-width: 639px) {
-  .section-head { margin-top: .95rem; }
-  .section-head p { font-size: .875rem; }
-  .status { margin-bottom: .8rem; }
-}
-.section-head, .status, .story__title, .story__also, .headline, .headline__src, .note, .hint, .sources li > *, .road__body, .holiday__name { overflow-wrap: anywhere; }
+/* LEDs */
+.led { flex: 0 0 auto; display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--led-off); }
+.led[data-level="white"] { background: var(--led-blanco); box-shadow: 0 0 7px #FFFFFF, 0 0 2px #6E7177; }
+.led[data-level="amber"], .led[data-level="pulse"] { background: var(--led-ambar); box-shadow: 0 0 9px var(--led-ambar), 0 0 2px var(--led-ambar); }
+.led[data-level="green"] { background: var(--led-verde); box-shadow: 0 0 9px var(--led-verde), 0 0 2px var(--led-verde); }
+.led[data-level="pulse"] { animation: pulso 1s ease-in-out infinite alternate; }
+@keyframes pulso { from { opacity: .3; } to { opacity: 1; } }
+.leds { margin: 0; padding: 0 0 0 14px; list-style: none; display: flex; flex-direction: column; gap: 11px; }
+.leds li { display: flex; align-items: center; gap: 9px; }
 
-/* the card: white, a hairline, a breath of shadow */
-.card { min-width: 0; background: var(--card); border: 1px solid var(--rule); border-radius: var(--r); box-shadow: var(--shadow); padding: 1.25rem; }
-.card__head { display: flex; align-items: baseline; justify-content: space-between; gap: .75rem; margin: 0 0 .95rem; }
-.card__title { margin: 0; display: inline-flex; align-items: center; gap: .5rem; min-width: 0; font-size: .9375rem; font-weight: 600; line-height: 1.3; }
-.card__link, .card__aside { flex: none; color: var(--ink-2); font-size: .8125rem; white-space: nowrap; }
-.card__link { margin: -.4rem -.3rem; padding: .4rem .3rem; border-radius: 6px; }
-.card__link:hover { color: var(--ink); text-decoration: none; }
-.card__foot { margin: 0; padding-top: .95rem; color: var(--ink-3); font-size: .78rem; }
-.card__empty { margin: 0; color: var(--ink-2); font-size: .9375rem; }
-.sec-dot { flex: none; width: 6px; height: 6px; border-radius: 50%; background: var(--sec-text); }
+/* piano keys: the label with its LED sits above the cap, and the whole thing is one button */
+.kc { display: inline-flex; flex-direction: column; align-items: center; gap: 5px; padding: 2px; border: 0; background: none; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.kc .lb { display: flex; align-items: center; gap: 6px; white-space: nowrap; }
+.cap { display: flex; align-items: center; justify-content: center; width: 70px; height: 26px; border-radius: 2px 2px 6px 6px; background: var(--tecla); border: 1px solid var(--tecla-borde); box-shadow: 0 3px 0 var(--tecla-base), 0 5px 6px rgba(0,0,0,.18); font-stretch: 112%; font-weight: 500; font-size: 9px; letter-spacing: .12em; color: var(--rotulo); text-transform: uppercase; white-space: nowrap; transition: transform .08s, box-shadow .08s; }
+.kc:active .cap, .kc[aria-pressed="true"] .cap { transform: translateY(3px); box-shadow: 0 0 0 var(--tecla-base), 0 1px 2px rgba(0,0,0,.2); }
+.kc:focus-visible { outline: none; }
+.kc:focus-visible .cap { outline: 2px solid var(--foco); outline-offset: 3px; }
+.cap.wide { width: auto; min-width: 70px; padding: 0 12px; }
 
-/* Hoy: a twelve-column bento */
-.bento { display: grid; gap: var(--gap); grid-template-columns: minmax(0, 1fr); }
-.bento > section.card { display: flex; flex-direction: column; }
-.bento > section.card > .card__foot { margin-top: auto; }
-@media (min-width: 640px) {
-  .bento { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .bento > .card--stocks, .bento > .card--full { grid-column: 1 / -1; }
-}
-@media (min-width: 900px) {
-  .bento { grid-template-columns: repeat(12, minmax(0, 1fr)); }
-  .bento > * { grid-column: span 6; }
-  .bento > .card--wx { grid-column: span 5; }
-  .bento > .card--roads { grid-column: span 7; }
-  .bento > .card--stocks { grid-column: span 6; }
-  .bento > .card--fx, .bento > .card--holiday { grid-column: span 3; }
-  .bento > .card--full { grid-column: 1 / -1; }
-}
+/* bar knob: five positions on an arc, the bar points at the chosen one */
+.selector { position: relative; width: 210px; aspect-ratio: 210 / 158; flex: 0 0 auto; }
+.selector .opt { position: absolute; transform: translate(-50%, -50%); padding: 5px 4px; border: 0; border-radius: 3px; background: none; cursor: pointer; font-stretch: 112%; font-weight: 500; font-size: 9px; letter-spacing: .12em; line-height: 1; color: var(--rotulo); text-transform: uppercase; white-space: nowrap; }
+.selector .opt[aria-checked="true"] { color: var(--rotulo-fuerte); font-weight: 700; }
+.selector .opt.w { transform: translate(-100%, -50%); }
+.selector .opt.e { transform: translate(0, -50%); }
+.selector .dot { position: absolute; width: 5px; height: 5px; margin: -2.5px 0 0 -2.5px; border-radius: 50%; background: var(--punto); pointer-events: none; }
+.selector .dot.on { background: #FFFFFF; box-shadow: 0 0 6px #FFFFFF, 0 0 2px #6E7177; }
+.selector .base { position: absolute; left: 34.76%; top: 43.04%; width: 30.48%; aspect-ratio: 1; border-radius: 50%; background: var(--pomo); box-shadow: 0 4px 8px rgba(0,0,0,.25); pointer-events: none; }
+.selector .bar { position: absolute; left: 46.19%; top: 30.38%; width: 7.62%; height: 65.82%; padding: 0; border: 0; border-radius: 8px; background: var(--barra); box-shadow: 0 3px 6px rgba(0,0,0,.3); cursor: pointer; transition: transform .35s cubic-bezier(.3,.7,.3,1); }
+.selector .bar::before { content: ""; position: absolute; left: 37.5%; top: 6.7%; width: 25%; height: 13.5%; border-radius: 2px; background: var(--marca-pomo); }
+.selector { margin-bottom: 16px; }
+.selector .name { position: absolute; left: 50%; top: 100%; transform: translateX(-50%); white-space: nowrap; }
 
-/* El tiempo: the one card with atmosphere */
-.card--wx { container-type: inline-size; --tint: #9AA3AE; --tint-amt: 13%;
-  background: linear-gradient(172deg, color-mix(in srgb, var(--tint) var(--tint-amt), var(--card)) 0%, color-mix(in srgb, var(--tint) 4%, var(--card)) 55%, var(--card) 92%); }
-.wx--rain { --tint: #4F6F94; }
-.wx--sun { --tint: #F2A93B; --tint-amt: 14%; }
-.wx--snow { --tint: #7FC4EA; --tint-amt: 15%; }
-.wx--storm { --tint: #5B55A8; }
-.wx--cloud { --tint: #9AA3AE; }
-:root[data-theme="dark"] .card--wx { --tint-amt: 18%; }
-.wxi { flex: none; color: var(--ink-2); overflow: visible; }
-.wxi__cloud { fill: var(--card); }
-.wx__hero { display: flex; align-items: center; gap: 1rem; }
-.wx__now { min-width: 0; }
-.wx__temps { margin: 0; display: flex; align-items: baseline; gap: .55rem; font-family: var(--serif); font-variant-numeric: tabular-nums; line-height: 1; }
-.wx__max { font-size: 2.75rem; font-weight: 500; letter-spacing: -.02em; }
-.wx__min { font-size: 1.4rem; color: var(--ink-2); }
-.wx__min::before { content: "/ "; content: "/ " / ""; color: var(--ink-3); }
-.wx__text { margin: .35rem 0 0; color: var(--ink-2); font-size: .9375rem; line-height: 1.3; }
-.range { position: relative; height: 6px; border-radius: 3px; background: color-mix(in srgb, var(--ink) 7%, transparent); }
-.range__fill { position: absolute; inset: 0; border-radius: 3px; background: linear-gradient(90deg, #60A5FA, #FBBF24);
-  clip-path: inset(0 calc(100% - var(--to)) 0 var(--from) round 3px); }
-.card--wx > .range { margin-top: 1.15rem; }
-.wx__metrics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 1rem 0 0; padding: .6rem 0; border-radius: 10px; background: var(--card-subtle); }
-.wx__metrics div { display: flex; flex-direction: column; gap: .05rem; min-width: 0; padding: 0 .7rem; }
-.wx__metrics div + div { border-left: 1px solid var(--rule); }
-.wx__metrics dt { color: var(--ink-2); font-size: .72rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.wx__metrics dd { margin: 0; font-size: .9375rem; font-weight: 600; font-variant-numeric: tabular-nums; }
-.dt-short { display: none; }
-@container (max-width: 310px) {
-  .wx__metrics div { padding: 0 .55rem; }
-  .dt-short { display: inline; }
-  .has-short .dt-long { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-}
-.wx__next { display: grid; grid-template-columns: 24px minmax(0, 1fr) auto; grid-template-areas: "icon day temps" "icon text rain";
-  align-items: baseline; column-gap: .75rem; row-gap: .05rem; margin-top: 1rem; padding-top: .9rem; border-top: 1px solid var(--rule); font-size: .875rem; }
-.wx__next > .wxi { grid-area: icon; align-self: center; }
-.wx__next p { margin: 0; min-width: 0; }
-.wx__next-day { grid-area: day; font-weight: 600; }
-.wx__next-text { grid-area: text; color: var(--ink-2); }
-.wx__next-temps { grid-area: temps; justify-self: end; display: flex; align-items: center; gap: .45rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
-.wx__next-temps .range { width: 4.25rem; }
-.wx__sep { display: none; color: var(--ink-3); }
-.wx__next-rain { grid-area: rain; justify-self: end; color: var(--ink-2); font-size: .8125rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
-@container (max-width: 310px) {
-  .wx__next-temps .range { display: none; }
-  .wx__sep { display: inline; }
-}
-.alert { display: flex; align-items: flex-start; gap: .55rem; margin: .9rem 0 0; padding: .6rem .75rem; border: 1px solid color-mix(in srgb, var(--warn) 30%, transparent);
-  border-radius: 10px; background: var(--warn-bg); color: var(--warn); font-size: .8125rem; line-height: 1.4; }
-.alert svg { flex: none; width: 1rem; height: 1rem; margin-top: .05rem; }
-.alert--bad { border-color: color-mix(in srgb, var(--bad) 30%, transparent); background: var(--bad-bg); color: var(--bad); }
+/* rotary knobs: knurled ring and a cap that turns */
+.knob { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.rotary { --d: 140px; position: relative; display: flex; align-items: center; justify-content: center; width: var(--d); aspect-ratio: 1; flex: 0 0 auto; border-radius: 50%; background: var(--moleteado); box-shadow: 0 8px 16px rgba(0,0,0,.25); touch-action: none; cursor: grab; }
+.rotary:focus-visible { outline: 2px solid var(--foco); outline-offset: 4px; }
+.rotary .turn { position: relative; display: block; width: 83%; aspect-ratio: 1; border-radius: 50%; background: repeating-radial-gradient(circle, rgba(0,0,0,.04) 0 1px, transparent 1px 3px), var(--pomo); transform: rotate(var(--a, 0deg)); transition: transform .12s; }
+.rotary .turn::after { content: ""; position: absolute; left: 50%; top: 9%; width: 8%; aspect-ratio: 1; margin-left: -4%; border-radius: 50%; background: var(--marca-pomo); }
+.rotary.line .turn::after { width: 6%; height: 19%; aspect-ratio: auto; margin-left: -3%; border-radius: 2px; }
 
-/* Autobahn: blue shields, one row per road */
-.roads { list-style: none; margin: 0; padding: 0; }
-.road { display: grid; grid-template-columns: 3.2rem minmax(0, 1fr); gap: .9rem; align-items: start; padding: .75rem 0; border-top: 1px solid var(--rule); }
-.road:first-child { border-top: 0; padding-top: 0; }
-.shield { display: inline-grid; place-items: center; width: 3.2rem; height: 1.65rem; border-radius: 6px; background: var(--shield); color: #fff;
-  font-size: .8125rem; font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: .01em;
-  box-shadow: inset 0 0 0 2px var(--shield), inset 0 0 0 3px rgba(255, 255, 255, .8); }
-.road__body { min-width: 0; padding-top: .1rem; }
-.road__state, .road__warn { margin: 0; display: flex; align-items: baseline; gap: .55rem; font-size: .9375rem; line-height: 1.4; }
-.road__state { color: var(--ink-2); }
-.road__state .dot, .road__warn .dot { transform: translateY(-.1rem); }
-.road__warn + .road__warn { margin-top: .5rem; }
-.road__warn strong { font-weight: 650; }
-.road__dir { display: block; color: var(--ink-2); font-size: .8125rem; }
-.road__closures { margin-top: .3rem; }
-.road__closures summary { display: inline-flex; align-items: center; gap: .3rem; min-height: 2rem; margin-left: -.2rem; padding: 0 .4rem 0 .2rem; border-radius: 8px;
-  color: var(--ink-2); font-size: .8125rem; cursor: pointer; }
-.road__closures summary:hover { color: var(--ink); }
-.road__closures ul { list-style: none; margin: .2rem 0 0; padding: 0; }
-.road__closures li { padding: .45rem 0; border-top: 1px solid var(--rule); font-size: .8125rem; line-height: 1.4; }
-.closure__dir { display: block; color: var(--ink-3); }
-.closure__more { color: var(--ink-2); }
-.closure__more a { text-decoration: underline; text-underline-offset: .18em; text-decoration-color: var(--rule); }
+/* PREVIO: inputs, lights, volume and keys */
+.previo .front { padding: 14px 24px 16px; display: grid; grid-template-columns: 236px 210px minmax(0, 1fr) 150px; align-items: center; row-gap: 12px; }
+.previo .selector { justify-self: start; }
+.previo .knob { grid-column: 4; grid-row: 1; }
+.previo .keys { grid-column: 1 / 4; grid-row: 2; display: flex; gap: 14px; align-items: flex-end; }
+.brand { grid-column: 4; grid-row: 2; justify-self: end; align-self: end; margin: 0; display: flex; align-items: baseline; gap: 10px; white-space: nowrap; }
+.brand .w { font-size: 21px; font-weight: 600; letter-spacing: -0.02em; color: var(--marca); }
 
-/* Bolsa: list on narrow cards, four columns on wide ones */
-.card--stocks { container-type: inline-size; }
-.quotes { margin: 0; }
-.quote { display: grid; grid-template-columns: minmax(0, 1fr) auto 5.1rem; align-items: center; gap: .75rem; padding: .6rem 0; border-top: 1px solid var(--rule); }
-.quote:first-child { border-top: 0; padding-top: 0; }
-.quote:last-child { padding-bottom: 0; }
-.quote dt { font-size: .9375rem; font-weight: 500; }
-.quote dd { margin: 0; }
-.quote__value { font-family: var(--serif); font-size: 1.2rem; font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
-.chg { justify-self: end; display: inline-flex; justify-content: center; min-width: 5.1rem; padding: .2rem .5rem; border-radius: 999px;
-  font-size: .8125rem; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
-.chg--up { background: var(--ok-bg); color: var(--ok); }
-.chg--down { background: var(--bad-bg); color: var(--bad); }
-.chg--flat { background: var(--card-subtle); color: var(--ink-2); }
-@container (max-width: 300px) {   /* the folded Fold: a 2 x 2 grid, so long names keep one line */
-  .quotes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .quote, .quote:first-child, .quote:last-child { grid-template-columns: minmax(0, 1fr); justify-items: start; align-content: start; gap: .25rem;
-    padding: .8rem 0 0 .9rem; border-top: 1px solid var(--rule); border-left: 1px solid var(--rule); }
-  .quote:nth-child(odd) { padding-left: 0; border-left: 0; }
-  .quote:nth-child(-n+2) { padding-top: 0; padding-bottom: .8rem; border-top: 0; }
-  .quote dt { color: var(--ink-2); font-size: .8125rem; white-space: nowrap; }
-  .quote__value { font-size: 1.3rem; text-align: left; }
-  .chg { justify-self: start; min-width: 0; }
-}
-@container (min-width: 600px) {
-  .quotes { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  .quote, .quote:first-child, .quote:last-child { grid-template-columns: minmax(0, 1fr); justify-items: start; align-content: start; gap: .3rem;
-    padding: 0 1rem; border-top: 0; border-left: 1px solid var(--rule); }
-  .quote:first-child { padding-left: 0; border-left: 0; }
-  .quote dt { color: var(--ink-2); font-size: .875rem; }
-  .quote__value { font-size: 1.6rem; text-align: left; }
-  .chg { justify-self: start; }
+/* ETAPA: two meters behind glass */
+.stage .front { padding: 16px 20px 14px; display: flex; flex-direction: column; gap: 12px; }
+.window { position: relative; padding: 18px 20px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; border-radius: 4px; background: var(--ventana); box-shadow: inset 0 0 0 2px var(--ventana-borde), inset 0 4px 14px rgba(0,0,0,.8); }
+.window::after { content: ""; position: absolute; inset: 0; border-radius: 4px; pointer-events: none; background: linear-gradient(162deg, rgba(255,255,255,.18) 0%, rgba(255,255,255,.05) 36%, rgba(255,255,255,0) 37%); }
+.dial { position: relative; overflow: hidden; aspect-ratio: 300 / 170; border-radius: 3px; background: radial-gradient(ellipse at 50% 85%, var(--esfera-luz), var(--esfera) 70%, var(--esfera-borde)); }
+.dial svg { display: block; width: 100%; height: 100%; }
+.dial .needle { transform-box: view-box; transform-origin: 150px 175px; transition: transform .9s cubic-bezier(.25,.8,.25,1); filter: drop-shadow(1.5px 1.5px 1px rgba(0,0,0,.28)); }
+.dial .who { position: absolute; left: 4.6%; bottom: 7%; color: var(--tinta); }
+.dial .val { position: absolute; right: 4.6%; bottom: 4.5%; margin: 0; font-size: 16px; font-weight: 600; color: var(--tinta); }
+.stage .row { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.stage .row > .lb { font-weight: 600; }
+
+/* SINTONIZADOR */
+.tuner .front { padding: 14px 24px; display: flex; flex-direction: column; gap: 16px; }
+.tuner .ctrls { display: flex; align-items: center; gap: 20px; }
+/* the long dial of the tuner, only in RADIO */
+.dialwin { display: none; position: relative; height: 78px; border-radius: 4px; background: radial-gradient(ellipse 70% 90% at 50% 115%, rgba(255,186,110,.13), rgba(255,186,110,0) 70%), var(--ventana); box-shadow: inset 0 0 0 2px var(--ventana-borde), inset 0 4px 12px rgba(0,0,0,.8); cursor: pointer; overflow: hidden; }
+#app[data-entrada="radio"] .dialwin { display: block; }
+.dialwin::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(170deg, rgba(255,255,255,.14) 0%, rgba(255,255,255,.04) 40%, rgba(255,255,255,0) 41%); }
+.dialwin .ticks { position: absolute; left: 16px; right: 16px; top: 0; bottom: 0; }
+.dialwin .rule { position: absolute; left: 0; right: 0; top: 30px; border-top: 1px solid rgba(247,235,210,.32); }
+.dialwin .band { position: absolute; top: 10px; color: var(--display-2); }
+.dialwin .tick { position: absolute; top: 30px; width: 1px; height: 12px; background: var(--display-2); transform: translateX(-50%); }
+.dialwin .tick.preset { height: 20px; background: var(--display); }
+.dialwin .tick.preset::after { content: attr(data-label); position: absolute; top: 24px; left: 50%; transform: translateX(-50%); font-stretch: 112%; font-size: 8.5px; letter-spacing: .12em; color: var(--display-2); text-transform: uppercase; }
+.dialwin .pointer { position: absolute; top: 5px; bottom: 5px; width: 3px; margin-left: -1.5px; border-radius: 1px; background: #FF5A3C; box-shadow: 0 0 6px #FF5A3C, 0 0 14px rgba(255,90,60,.55); transition: left .35s cubic-bezier(.3,.7,.3,1); }
+.display { flex: 0 0 270px; min-width: 0; display: flex; flex-direction: column; gap: 4px; padding: 10px 14px; border-radius: 4px; background: var(--ventana); box-shadow: inset 0 0 0 2px var(--ventana-borde), inset 0 3px 10px rgba(0,0,0,.8); }
+.display .top { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+.display .top .lb { flex: none; }
+.display .st { margin: 0; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-stretch: 112%; font-size: 20px; font-weight: 300; color: var(--display); text-shadow: 0 0 8px rgba(255,236,200,.45); }
+.display .lb { color: var(--display-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.presets { display: flex; gap: 8px; }
+.presets .cap { width: 52px; }
+.tuner .knob { margin-left: auto; flex-direction: row; gap: 12px; }
+.tuner .rotary { --d: 64px; }
+
+/* the white sheet */
+.ficha { min-width: 0; padding: 22px 26px 12px; border-radius: 4px; background: var(--ficha); color: var(--texto); box-shadow: var(--sombra-ficha); }
+.ficha .lb { color: var(--texto-2); }
+.ficha .head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.ficha .head h2 { margin: 0; }
+.ficha .date { margin: 0; font-size: 13px; color: var(--texto-2); }
+.sum { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 18px; padding: 14px 0 16px; border-bottom: 1px solid var(--linea-fuerte); }
+.sum p { margin: 0; overflow-wrap: break-word; }
+.sum .t { font-size: 15px; font-weight: 600; }
+.sum .s { font-size: 13px; color: var(--texto-2); }
+.ficha .zone { padding: 14px 0 0; }
+.ficha .aviso { margin: 12px 0 0; padding: 8px 10px; border-radius: 3px; background: #FFF3E0; color: #7A4A00; font-size: 13.5px; }
+.it { padding: 11px 0; border-bottom: 1px solid var(--linea); break-inside: avoid; }
+.it h3 { margin: 0 0 4px; font-size: 16.5px; line-height: 1.25; font-weight: 600; overflow-wrap: break-word; }
+.it.top { padding-top: 16px; }
+.it.top h3 { margin-bottom: 7px; font-size: 25px; line-height: 1.14; font-weight: 650; letter-spacing: -0.015em; }
+.it .meta { margin: 0; font-size: 12.5px; color: var(--texto-2); }
+.list > .it:last-child { border-bottom: 0; }
+.ficha .sub { padding: 16px 0 2px; }
+.ficha .empty { margin: 0; padding: 16px 0; font-size: 15px; color: var(--texto-2); }
+.ficha .soon p { margin: 10px 0 14px; font-size: 15px; line-height: 1.45; }
+
+/* LEER and RADIO sheets */
+.indice ol { margin: 10px 0 6px; padding: 0; list-style: none; columns: 2; column-gap: 24px; }
+.indice li { break-inside: avoid; }
+.indice button { display: flex; width: 100%; justify-content: space-between; gap: 10px; padding: 7px 0; border: 0; border-bottom: 1px solid var(--linea); background: none; color: var(--texto); font-size: 14px; text-align: left; cursor: pointer; }
+.indice button:hover .n { text-decoration: underline; }
+.indice .c { color: var(--texto-2); font-variant-numeric: tabular-nums; }
+.it.dest h3 { font-size: 19px; line-height: 1.2; font-weight: 650; letter-spacing: -0.01em; }
+.lectura .list > .it:first-child { padding-top: 14px; }
+.emisoras .grupo h3 { margin: 16px 0 8px; }
+.stations { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; padding-bottom: 12px; }
+.station { display: grid; grid-template-columns: 32px minmax(0, 1fr) 8px; align-items: center; gap: 10px; padding: 8px; border: 1px solid var(--linea); border-radius: 4px; background: #FFFFFF; color: var(--texto); text-align: left; cursor: pointer; }
+.station:hover { border-color: var(--linea-fuerte); }
+.station[aria-current="true"] { border-color: var(--linea-fuerte); background: #F4F3EF; }
+.station img, .station .ini { width: 32px; height: 32px; border-radius: 4px; object-fit: contain; background: #F4F4F5; }
+.station .ini { display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700; color: var(--texto-2); }
+.station .n { display: block; font-size: 14px; font-weight: 600; line-height: 1.2; overflow-wrap: break-word; }
+.station .c { display: block; font-size: 12px; color: var(--texto-2); }
+.station .led[data-level="off"] { background: #C9CBCE; }
+@media (min-width: 1200px) {
+  #app[data-entrada="radio"] .rack { position: sticky; top: 32px; }
+  /* LEER on a wide screen: the rack takes two of three columns and the sheets fill the rest, three abreast */
+  #app[data-entrada="leer"] { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  #app[data-entrada="leer"] .rack { grid-column: 1 / span 2; }
+  #app[data-entrada="leer"] .side { display: contents; }
 }
 
-/* Euro */
-.fx { margin: 0; }
-.fx div { display: flex; justify-content: space-between; align-items: baseline; gap: .75rem; padding: .5rem 0; border-top: 1px solid var(--rule); }
-.fx div:first-child { border-top: 0; padding-top: 0; }
-.fx dt { color: var(--ink-2); font-size: .875rem; white-space: nowrap; }
-.fx dd { margin: 0; font-family: var(--serif); font-size: 1.25rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+/* RADAR: the monitor and the market sheet */
+.monitor .front { padding: 16px 20px 14px; display: flex; flex-direction: column; gap: 12px; }
+.screen { padding: 10px; border-radius: 4px; background: var(--ventana); box-shadow: inset 0 0 0 2px var(--ventana-borde), inset 0 4px 14px rgba(0,0,0,.8); }
+.screen iframe { display: block; width: 100%; height: min(72vh, 660px); border: 0; border-radius: 2px; background: #FFFFFF; }
+.monitor .row { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+a.kc, a.kc:hover { text-decoration: none; }
+.mercados table { width: 100%; margin: 12px 0 4px; border-collapse: collapse; font-size: 14px; }
+.mercados th { padding: 0 0 6px; font-size: 12px; font-weight: 500; color: var(--texto-2); text-align: left; }
+.mercados tbody th { padding: 9px 0; font-size: 14px; font-weight: 600; color: var(--texto); border-top: 1px solid var(--linea); }
+.mercados td { padding: 9px 0 9px 12px; border-top: 1px solid var(--linea); white-space: nowrap; }
+.mercados .num { text-align: right; }
+.mercados .fx { margin: 8px 0 0; padding: 0; list-style: none; font-size: 14px; }
+.mercados .fx li { display: flex; justify-content: space-between; padding: 7px 0; border-top: 1px solid var(--linea); }
+.mercados .more { margin: 12px 0 8px; font-size: 13px; }
+.mercados .more a { text-decoration: underline; }
+/* AGENDA: the clock and the sheet */
+.reloj .front { padding: 16px 24px; display: flex; align-items: center; gap: 28px; }
+.reloj .display { flex: 0 0 auto; min-width: 250px; padding: 12px 18px; }
+.reloj .hora { margin: 0; font-stretch: 112%; font-size: 44px; font-weight: 300; line-height: 1; color: var(--display); text-shadow: 0 0 10px rgba(255,236,200,.5); }
+.reloj .next .t { margin: 6px 0 0; font-size: 17px; font-weight: 600; color: var(--rotulo-fuerte); }
+.agenda .dia, .agenda .fest, .agenda .privado { padding: 14px 0; border-bottom: 1px solid var(--linea); }
+.agenda .privado:last-child { border-bottom: 0; }
+.agenda h3 { margin: 4px 0; font-size: 17px; font-weight: 600; }
+.agenda .s { margin: 2px 0 0; font-size: 13.5px; line-height: 1.4; color: var(--texto-2); }
 
-/* Próximo festivo */
-.holiday__count { margin: 0; display: flex; align-items: baseline; gap: .45rem; line-height: 1; }
-.holiday__num { font-family: var(--serif); font-size: 2.75rem; font-weight: 500; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
-.holiday__unit { color: var(--ink-2); font-size: .9375rem; }
-.holiday__name { margin: .8rem 0 0; font-family: var(--serif); font-size: 1.12rem; line-height: 1.3; }
-.holiday__date { margin: .15rem 0 0; color: var(--ink-2); font-size: .875rem; }
-.holiday__date::first-letter { text-transform: uppercase; }
+/* ESTADO panel */
+dialog#estado { width: min(460px, calc(100vw - 32px)); padding: 22px 26px 18px; border: 0; border-radius: 4px; background: var(--ficha); color: var(--texto); box-shadow: 0 20px 50px rgba(0,0,0,.35); }
+dialog#estado::backdrop { background: rgba(20,20,22,.45); }
+dialog#estado h2 { margin: 0; color: var(--texto-2); }
+.rows { margin: 12px 0 16px; padding: 0; list-style: none; }
+.rows li { display: grid; grid-template-columns: 10px minmax(0, 1fr) auto; gap: 10px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--linea); font-size: 14px; }
+.rows .when { font-size: 13px; color: var(--texto-2); text-align: right; }
+.rows .led[data-level="off"] { background: #C9CBCE; }
+dialog#estado .close { display: flex; justify-content: flex-end; }
 
-/* headlines: time, title, source */
-.headlines { list-style: none; margin: 0; padding: 0; }
-.headlines li { display: grid; grid-template-columns: 3.3rem minmax(0, 1fr); gap: .8rem; padding: .75rem 0; border-top: 1px solid var(--rule); }
-.headlines li:first-child { border-top: 0; padding-top: 0; }
-.headlines li:last-child { padding-bottom: 0; }
-.headlines time { padding-top: .25rem; color: var(--ink-3); font-size: .78rem; line-height: 1.3; font-variant-numeric: tabular-nums; }
-.headline { display: block; font-family: var(--serif); font-size: 1.06rem; line-height: 1.32; font-weight: 500; text-wrap: pretty; }
-.headline:visited, .story__title a:visited { color: var(--ink-2); }
-.headline__src { display: block; margin-top: .2rem; color: var(--ink-3); font-size: .78rem; }
-
-/* sources: one discreet line, open only when something failed */
-.sources.card { padding: 0; }
-.sources summary { display: flex; align-items: center; gap: .6rem; min-height: 2.9rem; padding: 0 1rem 0 1.25rem; border-radius: var(--r);
-  color: var(--ink-2); font-size: .8125rem; cursor: pointer; }
-.sources summary:hover { color: var(--ink); }
-.sources summary .dot { width: .375rem; height: .375rem; }
-.sources summary .chev { margin-left: auto; }
-.sources ul { list-style: none; margin: 0; padding: .3rem 1.25rem 1rem; border-top: 1px solid var(--rule);
-  display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15.5rem), 1fr)); column-gap: 2rem; }
-.sources li { display: grid; grid-template-columns: .375rem minmax(0, 1fr) auto; align-items: baseline; gap: .55rem; padding: .5rem 0;
-  border-bottom: 1px solid var(--rule); color: var(--ink-3); font-size: .8125rem; }
-.sources li .dot { width: .375rem; height: .375rem; transform: translateY(-.08rem); }
-.sources li > span:last-child { text-align: right; }
-.sources li.is-down { grid-template-columns: .375rem minmax(0, 1fr); row-gap: .1rem; }
-.sources li.is-down > span:last-child { grid-column: 2; text-align: left; color: var(--ink-2); }
-.sources a { color: var(--ink); }
-
-/* news tabs: three highlights, then the rest */
-.front { display: grid; gap: var(--gap); }
-.story { display: flex; flex-direction: column; }
-.story__meta { margin: 0 0 .55rem; display: flex; flex-wrap: wrap; align-items: baseline; gap: .1rem .65rem; font-size: .8125rem; }
-.story__src { color: var(--sec-text); font-weight: 600; }
-.story__meta time { color: var(--ink-3); font-variant-numeric: tabular-nums; }
-.story__title { margin: 0; font-family: var(--serif); font-weight: 500; text-wrap: balance; }
-.story--lead { padding: 1.5rem; }
-.story--lead .story__title { font-size: clamp(1.5rem, 1.15rem + 1.5vw, 2.25rem); line-height: 1.12; letter-spacing: -.012em; }
-.story--side .story__title { font-size: 1.2rem; line-height: 1.26; }
-.story__also { margin: auto 0 0; padding-top: .7rem; color: var(--ink-3); font-size: .8125rem; }
-.front__side { display: grid; gap: var(--gap); }
-@media (min-width: 640px) {
-  .front { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .story--lead, .front__side > :only-child { grid-column: 1 / -1; }
-  .front__side { display: contents; }
+/* Fold open and tablets: one column, the stage on top */
+@media (max-width: 1199px) {
+  #app { grid-template-columns: minmax(0, 1fr); max-width: 920px; padding: 24px 24px 32px; gap: 18px; }
+  .rack, .side { display: contents; }
+  .stage { order: 1; } .monitor { order: 1; } .reloj { order: 1; } .previo { order: 2; } .side > * { order: 3; } .tuner { order: 4; }
+  #app[data-entrada="radio"] .tuner { order: 3; }
+  #app[data-entrada="radio"] .side > * { order: 4; }
 }
-@media (min-width: 900px) {
-  .front { grid-template-columns: repeat(12, minmax(0, 1fr)); }
-  .story--lead { grid-column: span 7; }
-  .story--lead:only-child { grid-column: 1 / -1; }
-  .front__side { display: grid; grid-column: span 5; grid-auto-rows: 1fr; gap: var(--gap); }
-  .story--lead { padding: 1.75rem; }
-  /* the lead headline sits at the foot of its card, like a cover */
-  .story--lead:not(:only-child) .story__meta { margin-top: auto; padding-top: 1.5rem; }
-  .story--lead:not(:only-child) .story__also { margin-top: 0; }
+@media (min-width: 700px) and (max-width: 1199px) {
+  .ficha .list { column-count: 2; column-gap: 28px; }
+  .ficha .list .it.top { column-span: all; }
+  .ficha .list .it { border-bottom: 1px solid var(--linea); }
 }
-.below { display: grid; gap: var(--gap); margin-top: var(--gap); }
-.wire.card { padding: 1.1rem 1.25rem; }
-.wire .headlines li { grid-template-columns: 4.1rem minmax(0, 1fr); }
-@media (max-width: 459px) { .wire .headlines li { grid-template-columns: 3.3rem minmax(0, 1fr); gap: .7rem; } }
-
-/* Radio */
-.country { margin-top: 1.5rem; }
-.country:first-of-type { margin-top: .3rem; }
-.country__head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin: 0 0 .75rem; }
-.country__head h3 { display: inline-flex; align-items: center; gap: .55rem; margin: 0; font-family: var(--serif); font-weight: 600; font-size: 1.25rem; }
-.country__head span { color: var(--ink-3); font-size: .8125rem; }
-.flag { flex: none; display: inline-flex; flex-direction: column; width: 1.35rem; height: .92rem; border-radius: 3px; overflow: hidden; box-shadow: 0 0 0 1px var(--rule); }
-.flag i { flex: 1; }
-.flag--es i:nth-child(odd) { background: #AA151B; }
-.flag--es i:nth-child(2) { flex: 2; background: #F1BF00; }
-.flag--de i:nth-child(1) { background: #000; }
-.flag--de i:nth-child(2) { background: #DD0000; }
-.flag--de i:nth-child(3) { background: #FFCE00; }
-.stations { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); }
-.stations > li { display: flex; }   /* every card in a row as tall as the tallest */
-.station { width: 100%; min-height: 4.4rem; display: grid; grid-template-columns: 2.75rem minmax(0, 1fr); align-items: center; gap: .8rem;
-  padding: .7rem .85rem; border: 1px solid var(--rule); border-radius: 14px; background: var(--card); box-shadow: var(--shadow); color: var(--ink); text-align: left; cursor: pointer; }
-.station:hover { border-color: color-mix(in srgb, var(--ink) 22%, transparent); }
-.station[aria-current="true"] { border-color: var(--ink); box-shadow: 0 0 0 1px var(--ink), var(--shadow); }
-.station__name { display: block; font-family: var(--serif); font-weight: 500; font-size: 1.08rem; line-height: 1.2; overflow-wrap: anywhere; }
-.station__city { display: block; margin-top: .15rem; color: var(--ink-3); font-size: .8rem; }
-.station.is-down .station__name { color: var(--ink-3); }
-.station.is-down .station__city { color: var(--warn); }
-.station__city.is-state { display: flex; align-items: center; gap: .4rem; color: var(--ink-2); }
-.station__city .dot { width: .4rem; height: .4rem; background: var(--ok); }
-.logo { flex: none; width: 2.75rem; height: 2.75rem; display: grid; place-items: center; overflow: hidden; border-radius: 10px; background: #fff; box-shadow: 0 0 0 1px var(--rule); }
-.logo img { width: 100%; height: 100%; object-fit: contain; }
-.logo--text { background: var(--card-subtle); color: var(--ink-2); font-size: .78rem; font-weight: 650; }
-
-/* the player: a frosted card floating over the page */
-.player { position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; padding: 0 0 calc(env(safe-area-inset-bottom) + .75rem); pointer-events: none; }
-.player[hidden] { display: none; }
-.player__in { pointer-events: auto; width: calc(100% - 2 * var(--gutter)); max-width: calc(var(--measure) - 2 * var(--gutter)); margin: 0 auto;
-  display: grid; align-items: center; gap: .5rem 1rem; padding: .65rem .8rem .65rem .9rem; border: 1px solid var(--rule); border-radius: 20px;
-  background: var(--glass-card); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); box-shadow: var(--float); color: var(--ink);
-  grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "info info" "ctrls vol"; }
-@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) { .player__in { background: var(--card); } }
-@media (min-width: 760px) { .player__in { grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); grid-template-areas: "info ctrls vol"; } }
-.player__info { grid-area: info; display: flex; align-items: center; gap: .8rem; min-width: 0; padding: 0; border: 0; border-radius: 12px; background: none; color: inherit; text-align: left; cursor: pointer; }
-.player__info .logo { width: 2.6rem; height: 2.6rem; }
-.player__text { min-width: 0; }
-.player__name { display: block; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.player__state { display: flex; align-items: center; gap: .4rem; font-size: .8125rem; color: var(--ink-2); }
-.live-dot { flex: none; width: .45rem; height: .45rem; border-radius: 50%; background: var(--ok); }
-.live-dot[hidden] { display: none; }
-.player__ctrls { grid-area: ctrls; display: flex; align-items: center; gap: .3rem; }
-.pbtn { display: inline-grid; place-items: center; width: 2.75rem; height: 2.75rem; padding: 0; border: 0; border-radius: 50%; background: transparent; color: inherit; cursor: pointer; }
-.pbtn svg { width: 1.25rem; height: 1.25rem; }
-.pbtn:hover { background: var(--card-subtle); }
-.pbtn--main, .pbtn--main:hover { width: 3.1rem; height: 3.1rem; background: var(--ink); color: var(--card); }
-.pbtn--main svg { width: 1.35rem; height: 1.35rem; }
-.player__vol { grid-area: vol; justify-self: end; display: flex; align-items: center; gap: .55rem; color: var(--ink-2); }
-.player__vol svg { width: 1.2rem; height: 1.2rem; flex: none; }
-.player__vol input { width: min(9rem, 34vw); accent-color: var(--ink); }
-.pbtn--close { display: none; color: var(--ink-2); }
-.player[data-mode="mini"] .player__in { grid-template-columns: minmax(0, 1fr) auto auto; grid-template-areas: "info ctrls close"; padding: .4rem .45rem .4rem .5rem; border-radius: 999px; }
-.player[data-mode="mini"] .player__info .logo { width: 2.3rem; height: 2.3rem; border-radius: 50%; }
-.player[data-mode="mini"] .pbtn--step, .player[data-mode="mini"] .player__vol { display: none; }
-.player[data-mode="mini"] .pbtn--main { width: 2.6rem; height: 2.6rem; }
-.player[data-mode="mini"] .pbtn--close { display: inline-grid; grid-area: close; }
-body.has-player { padding-bottom: var(--player-h, 0px); }
-
-/* other panels */
-.panel-copy.card { max-width: 42rem; padding: 1.5rem; }
-.panel-copy .note { margin: 0 0 1rem; font-family: var(--serif); font-size: 1.2rem; line-height: 1.5; }
-.badge { display: inline-block; margin-bottom: .9rem; padding: .2rem .7rem; border-radius: 999px; background: color-mix(in srgb, var(--sec) 12%, transparent);
-  color: color-mix(in srgb, var(--sec-text) 80%, var(--ink)); font-size: .8125rem; font-weight: 600; }
-.private { display: flex; gap: .5rem; align-items: center; margin: 0; color: var(--ink-2); font-size: .875rem; }
-.private svg { width: 1rem; height: 1rem; flex: none; }
-.button { display: inline-block; padding: .65rem 1.15rem; border: 0; border-radius: 999px; background: var(--ink); color: var(--card); font-weight: 600; font-size: .9375rem; cursor: pointer; }
-.button:hover { text-decoration: none; opacity: .88; }
-.hint { margin: .6rem 0 0; color: var(--ink-2); font-size: .8125rem; }
-.hint a { text-decoration: underline; text-underline-offset: .18em; }
-.embed { display: block; width: 100%; height: calc(100dvh - 4.5rem - var(--player-h, 0px)); min-height: 26rem; margin-top: .5rem; border: 0; border-radius: var(--r); background: var(--card); }
-.message.card { max-width: 40rem; color: var(--ink-2); }
-.message p { margin: 0 0 .9rem; }
-
-.colophon { color: var(--ink-3); font-size: .78rem; padding: 1.25rem 0 calc(env(safe-area-inset-bottom) + 2rem); border-top: 1px solid var(--rule); }
-.colophon p { margin: 0 0 .35rem; max-width: 46rem; }
-.colophon a { text-decoration: underline; text-underline-offset: .18em; }
+/* Fold open and narrower: a compact preamp and tuner */
+@media (max-width: 899px) {
+  .previo .front { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); padding: 12px 14px 14px; column-gap: 8px; }
+  .previo .selector { width: 100%; max-width: 210px; justify-self: center; }
+  .previo .leds { grid-column: 1; grid-row: 2; padding-left: 6px; gap: 9px; }
+  .previo .knob { grid-column: 2; grid-row: 2; }
+  .previo .rotary { --d: 96px; }
+  .previo .keys { grid-column: 1 / -1; grid-row: 3; gap: 14px; }
+  .brand { grid-column: 1 / -1; grid-row: 4; }
+  .tuner .front { padding: 12px 14px; gap: 12px; }
+  .tuner .ctrls { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px 12px; }
+  .display { grid-column: 1; grid-row: 1; flex-basis: auto; }
+  .tuner .knob { grid-column: 2; grid-row: 1; margin-left: 0; flex-direction: column-reverse; gap: 6px; }
+  .presets { grid-column: 1 / -1; grid-row: 2; justify-content: space-between; }
+  .tuner .rotary { --d: 56px; }
+}
+@media (max-width: 599px) {
+  #app { padding: 10px 10px 24px; gap: 12px; }
+  .cheek { flex-basis: 12px; }
+  .stage .front { padding: 10px 10px 10px; gap: 8px; }
+  .window { padding: 8px; gap: 8px; }
+  .dial .val { font-size: 13px; }
+  .dial .who { font-size: 8px; letter-spacing: .1em; }
+  .stage .row .lb { font-size: 8.5px; letter-spacing: .1em; }
+  .cap { width: 60px; }
+  .selector .opt { font-size: 9px; font-stretch: 100%; letter-spacing: .04em; padding: 5px 2px; }
+  .previo .leds { grid-column: 1 / -1; grid-row: 2; display: grid; grid-template-columns: 1fr 1fr; gap: 9px 10px; padding-left: 6px; }
+  /* the two outer labels go under their dot, so two knobs fit side by side */
+  .selector .opt.w { left: 22.7% !important; top: 55% !important; transform: translate(-50%, 0); }
+  .selector .opt.e { left: 77.3% !important; top: 55% !important; transform: translate(-50%, 0); }
+  .tuner .ctrls { grid-template-columns: 1fr 1fr; }
+  .display { grid-column: 1 / -1; }
+  .presets { grid-row: 2; }
+  .tuner .knob { grid-column: 1; grid-row: 3; flex-direction: row-reverse; justify-self: start; gap: 10px; }
+  .tuner .vol { grid-column: 2; grid-row: 3; flex-direction: row-reverse; justify-self: end; }
+  .tuner .rotary, .tuner .vol .rotary { --d: 52px; }
+  .sum .t { font-size: 14px; }
+  .dialwin .tick.preset::after { display: none; }
+  .reloj .front { flex-direction: column; align-items: stretch; gap: 12px; padding: 12px 14px; }
+  .reloj .display { min-width: 0; }
+  .monitor .front { padding: 10px; }
+  .screen { padding: 6px; }
+  .station { grid-template-columns: 28px minmax(0, 1fr) 6px; gap: 8px; padding: 7px 6px; }
+  .station img, .station .ini { width: 28px; height: 28px; }
+  .station .n { font-size: 13px; overflow-wrap: normal; hyphens: auto; }
+  .sum .s { font-size: 12.5px; }
+  .previo .keys { justify-content: space-between; gap: 6px; }
+  .presets .cap { width: 48px; }
+  .ficha { padding: 16px 18px 8px; }
+  .it.top h3 { font-size: 22px; }
+  .sum { gap: 10px 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dial .needle, .selector .bar, .rotary .turn, .cap { transition: none; }
+  .led[data-level="pulse"] { animation: none; }
+}
 </style>
 </head>
 <body>
-<header class="masthead wrap">
-  <h1 class="brand">superapp</h1>
-  <p class="dateline" id="dateline"></p>
-  <button class="theme" id="theme" type="button" aria-pressed="false" aria-label="Modo noche" title="Modo noche">
-    <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
-    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg>
-  </button>
-  <button class="refresh" id="refresh" type="button" title="Vuelve a leer los datos publicados. No usa IA." aria-label="Actualizar">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg>
-  </button>
-</header>
-<nav class="nav" aria-label="Secciones">
-  <div class="wrap">
-    <div class="groups" id="groups"></div>
-    <div class="subtabs" id="tablist" role="tablist" aria-label="Pestañas de la sección"></div>
-  </div>
-</nav>
-<main class="wrap" id="panel" role="tabpanel" tabindex="-1"></main>
-<footer class="colophon">
-  <div class="wrap">
-    <p>Cada titular enlaza a su medio, que es donde está el texto completo. Esta página no usa IA: solo lee los datos que prepara cada mañana un job de GitHub.</p>
-    <p><a href="https://github.com/pauquevedo/superapp" target="_blank" rel="noopener noreferrer">Código en GitHub</a></p>
-  </div>
-</footer>
-<p class="sr-only" id="announce" aria-live="polite"></p>
-<noscript><p class="wrap">Esta página necesita JavaScript para leer las noticias.</p></noscript>
+<h1 class="sr">superapp SA-5000</h1>
+<main id="app" data-entrada="hoy" aria-busy="true"></main>
+<p id="aviso" class="sr" aria-live="polite"></p>
 <script>
-(() => {
-  "use strict";
-  const PREFIX = "superapp:v1:";
-  const FRESH_HOURS = 30;
-  const SCHEMA_MAJOR = "1";
-  const tablist = document.getElementById("tablist");
-  const groupbar = document.getElementById("groups");
-  const isDark = () => document.documentElement.dataset.theme === "dark";
-  const panel = document.getElementById("panel");
-  const announce = document.getElementById("announce");
-  const refreshBtn = document.getElementById("refresh");
-  let tabs = [];
-  let groups = [];
-  let current = null;
+"use strict";
 
+/* <logica> */
+// Pure functions, no DOM and no network: tests/test_sa5000_logic.py runs this block in Node.
+const L = (() => {
+  const TZ = "Europe/Berlin";
+  const NBSP = " ", MINUS = "−";
+  const MONTHS = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre",
+    "noviembre", "diciembre"];
+  const dayFmt = new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit" });
+  const timeFmt = new Intl.DateTimeFormat("en-GB", { timeZone: TZ, hour: "2-digit", minute: "2-digit", hourCycle: "h23" });
+  const weekdayFmt = new Intl.DateTimeFormat("es-ES", { timeZone: TZ, weekday: "long" });
+
+  const toDate = (v) => {
+    if (v instanceof Date) return isNaN(v) ? null : v;
+    if (!v) return null;
+    const d = new Date(v);
+    return isNaN(d) ? null : d;
+  };
+  const berlinDay = (v) => { const d = toDate(v); return d ? dayFmt.format(d) : ""; };   // "2026-12-10"
+  const isToday = (v, now) => { const d = berlinDay(v); return d !== "" && d === berlinDay(now || new Date()); };
+  const daysBetween = (v, now) => Math.round((Date.parse(berlinDay(now)) - Date.parse(berlinDay(v))) / 86400000);
+  const dayMonth = (ymd) => {               // "2026-12-10" -> "10 de diciembre", read as a calendar date
+    const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(ymd || ""));
+    return m ? `${Number(m[3])} de ${MONTHS[Number(m[2]) - 1]}` : "";
+  };
+  function longDate(now) {
+    const d = toDate(now) || new Date();
+    const day = berlinDay(d);
+    const weekday = weekdayFmt.format(d);
+    return `${weekday[0].toUpperCase()}${weekday.slice(1)} ${dayMonth(day)}`;
+  }
+  function when(v, now) {
+    const d = toDate(v);
+    if (!d) return "";
+    const n = toDate(now) || new Date();
+    const time = timeFmt.format(d);
+    const diff = daysBetween(d, n);
+    if (diff <= 0) return time;
+    if (diff === 1) return `ayer a las ${time}`;
+    if (diff < 7) return `${weekdayFmt.format(d)} ${Number(berlinDay(d).slice(8))} a las ${time}`;
+    return dayMonth(berlinDay(d));
+  }
+
+  const numFmts = {};
+  function num(n, decimals) {
+    const key = String(decimals);
+    numFmts[key] = numFmts[key] || new Intl.NumberFormat("es-ES", { minimumFractionDigits: decimals, maximumFractionDigits: decimals, useGrouping: "always" });
+    return numFmts[key].format(n).replace("-", MINUS);
+  }
+  function pct(n) {
+    if (typeof n !== "number" || !isFinite(n)) return "";
+    const r = Math.round(n * 100) / 100;
+    const sign = r > 0 ? "+" : r < 0 ? MINUS : "";
+    return `${sign}${num(Math.abs(r), 2)}${NBSP}%`;
+  }
+  function needleAngle(p) {                 // degrees from vertical: ±45 at ±2 %, pinned just past the end
+    if (typeof p !== "number" || !isFinite(p)) return 0;
+    return Math.round(Math.max(-2.2, Math.min(2.2, p)) * 2250) / 100;
+  }
+  function listJoin(names) {
+    const list = names.filter(Boolean);
+    if (list.length < 2) return list.join("");
+    return `${list.slice(0, -1).join(", ")} y ${list[list.length - 1]}`;
+  }
+  // Outlets that tell a story. "rbb24 Politik" is a section of "rbb24", not a second outlet.
+  const sameOutlet = (a, b) => a === b || a.startsWith(`${b} `) || b.startsWith(`${a} `);
+  function outlets(item) {
+    const seen = [];
+    for (const name of [item.source, ...(item.also || [])]) if (name && !seen.some((s) => sameOutlet(s, name))) seen.push(name);
+    return seen;
+  }
+  function sourcesLine(item, now) {
+    const time = when(item.published, now);
+    return [listJoin(outlets(item)), time].filter(Boolean).join(", ");
+  }
+
+  // The TITULARES knob. "hoy:<section>" reads a news section of hoy.json; the rest are news tabs.
+  const ZONES = {
+    todo: ["hoy:alemania", "hoy:berlin", "politica-de", "espana", "politica-es", "madrid", "deporte", "juegos"],
+    alemania: ["hoy:alemania", "hoy:berlin", "politica-de"],
+    espana: ["espana", "politica-es", "madrid"],
+    trabajo: ["adtech", "gaming-pro", "sdks"],
+    ocio: ["deporte", "juegos"],
+  };
+  const ZONE_LABELS = [["todo", "Todo"], ["alemania", "Alemania"], ["espana", "España"], ["trabajo", "Trabajo"], ["ocio", "Ocio"]];
+  const ENTRADAS = [["hoy", "Hoy"], ["leer", "Leer"], ["radio", "Radio"], ["radar", "Radar"], ["agenda", "Agenda"]];
+
+  function itemsOf(docs, ref) {
+    if (ref.startsWith("hoy:")) {
+      const section = ((docs.hoy && docs.hoy.news) || []).find((s) => s && s.id === ref.slice(4));
+      return ((section && section.items) || []).map((it) => ({ ...it, tab: "hoy" }));
+    }
+    const doc = docs[ref];
+    if (!doc) return [];
+    return [...(doc.highlights || []), ...(doc.items || [])].map((it) => ({ ...it, tab: ref }));
+  }
+  // perTab: at most that many from one tab first (spread), then fill up with the rest.
+  function headlines(docs, zone, now, limit, perTab = Infinity) {
+    const byKey = new Map();
+    for (const ref of ZONES[zone] || []) {
+      for (const it of itemsOf(docs || {}, ref)) {
+        if (!it || !it.title) continue;
+        const key = it.url || it.title;
+        const known = byKey.get(key);
+        if (!known) { byKey.set(key, { ...it, also: outlets(it).slice(1) }); continue; }
+        known.also = outlets({ source: known.source, also: [...known.also, ...outlets(it)] }).slice(1);
+      }
+    }
+    const all = [...byKey.values()];
+    const n = (toDate(now) || new Date()).getTime();
+    const recent = all.filter((it) => { const d = toDate(it.published); return d && n - d.getTime() <= 36 * 3600000; });
+    const pool = recent.length ? recent : all;
+    const time = (it) => { const d = toDate(it.published); return d ? d.getTime() : 0; };
+    pool.sort((a, b) => (b.also.length - a.also.length) || (time(b) - time(a)));
+    const picked = [], perTabCount = {};
+    for (const it of pool) {
+      if (picked.length >= limit) break;
+      if ((perTabCount[it.tab] || 0) >= perTab) continue;
+      perTabCount[it.tab] = (perTabCount[it.tab] || 0) + 1;
+      picked.push(it);
+    }
+    for (const it of pool) if (picked.length < limit && !picked.includes(it)) picked.push(it);
+    picked.sort((a, b) => (b.also.length - a.also.length) || (time(b) - time(a)));
+    return picked.map((it) => ({ title: it.title, url: it.url, source: it.source, also: it.also,
+      published: it.published, tab: it.tab }));
+  }
+
+  function weather(hoy) {
+    const w = hoy && hoy.weather;
+    const d = w && w.days && w.days[0];
+    if (!d) return { title: "Berlín", sub: "Sin datos del tiempo", led: "off" };
+    const parts = [];
+    if (typeof d.rain_prob === "number") parts.push(`${Math.round(d.rain_prob)}${NBSP}% de lluvia`);
+    if (typeof d.gust_max === "number") parts.push(`rachas de ${Math.round(d.gust_max)}${NBSP}km/h`);
+    const temp = typeof d.tmax === "number" ? `${Math.round(d.tmax)}°` : "";
+    const title = [w.place || "Berlín", temp, String(d.text || "").toLowerCase()].filter(Boolean).join(", ");
+    const wet = (d.rain_prob || 0) >= 50 || (d.precip_mm || 0) >= 1;
+    return { title, sub: parts.join(", "), led: wet ? "amber" : "off" };
+  }
+  function roads(hoy) {
+    const list = hoy && hoy.roads && hoy.roads.list;
+    if (!Array.isArray(list)) return { title: "Autobahn", sub: "Sin datos", led: "off" };
+    const warned = list.filter((r) => (r.warnings || []).length).map((r) => r.road);
+    const works = list.filter((r) => (r.closures_total || (r.closures || []).length) > 0).map((r) => r.road);
+    const where = warned.length ? `En ${listJoin(warned)}` : "";
+    const workText = works.length ? `obras en ${listJoin(works)}` : "sin obras con cortes";
+    const sub = where ? `${where}, ${workText}` : workText[0].toUpperCase() + workText.slice(1);
+    return { title: warned.length ? "Autobahn con incidencias" : "Autobahn despejada", sub, led: warned.length ? "amber" : "green" };
+  }
+  function alerts(hoy) {
+    const list = hoy && hoy.weather && hoy.weather.alerts;
+    if (!Array.isArray(list)) return { text: "Sin datos de avisos", led: "off" };
+    if (!list.length) return { text: "Sin avisos del DWD", led: "off" };
+    const first = list[0] || {};
+    return { text: first.headline || first.event || "Aviso del DWD", led: "amber" };
+  }
+  const HOLIDAYS_ES = {
+    "Neujahr": "Año Nuevo", "Internationaler Frauentag": "Día de la Mujer", "Karfreitag": "Viernes Santo",
+    "Ostersonntag": "Domingo de Pascua", "Ostermontag": "Lunes de Pascua", "Tag der Arbeit": "Día del Trabajo",
+    "Christi Himmelfahrt": "Ascensión", "Pfingstsonntag": "Domingo de Pentecostés", "Pfingstmontag": "Lunes de Pentecostés",
+    "Tag der Deutschen Einheit": "Día de la Unidad Alemana", "Reformationstag": "Día de la Reforma",
+    "Erster Weihnachtstag": "Navidad", "Zweiter Weihnachtstag": "San Esteban",
+  };
+  function holiday(hoy) {
+    const h = hoy && hoy.holiday;
+    const fx = (((hoy && hoy.markets && hoy.markets.fx) || {}).rows || []).find((r) => r.pair === "EUR/USD");
+    const sub = fx && typeof fx.value === "number" ? `Euro a ${num(fx.value, 4)} $` : "";
+    if (!h || !h.name) return { title: "Sin festivos cerca", sub };
+    const name = HOLIDAYS_ES[h.name] || h.name;
+    const title = h.days === 0 ? `Hoy es festivo: ${name}` : h.days === 1 ? `${name}, mañana` : `${name} en ${h.days} días`;
+    return { title, sub };
+  }
+  const PAIRS = [["DAX", "S&P 500"], ["IBEX 35", "EURO STOXX 50"]];
+  const SHORT = { "DAX": "DAX", "S&P 500": "S&P 500", "IBEX 35": "IBEX", "EURO STOXX 50": "Stoxx" };
+  function markets(hoy, pair) {
+    const rows = (hoy && hoy.markets && hoy.markets.indices && hoy.markets.indices.rows) || [];
+    const row = (name) => rows.find((r) => r && r.name === name);
+    const meters = PAIRS[pair % 2].map((name) => {
+      const r = row(name);
+      return { name, pct: r && typeof r.change_pct === "number" ? r.change_pct : null, date: r ? r.date : null,
+        value: r ? r.value : null };
+    });
+    const others = PAIRS[(pair + 1) % 2].map(row).filter(Boolean);
+    const latest = others.map((r) => r.date).filter(Boolean).sort().pop();
+    return {
+      meters,
+      other: others.length
+        ? { title: others.map((r) => `${SHORT[r.name] || r.name}${NBSP}${pct(r.change_pct)}`).join(", "),
+            sub: latest ? `Bolsa del ${dayMonth(latest)}` : "Bolsa" }
+        : { title: "Bolsa", sub: "Sin datos" },
+    };
+  }
+
+  function status(tabs, docs, now) {
+    const n = toDate(now) || new Date();
+    const rows = (tabs || []).filter((t) => t.visibility === "public" && (t.kind === "news" || t.kind === "data"))
+      .map((t) => {
+        const doc = docs && docs[t.id];
+        const stamp = doc && (doc.checked || doc.generated);
+        const weekly = t.refresh === "weekly";
+        const d = toDate(stamp);
+        const fresh = !!d && (weekly ? n.getTime() - d.getTime() <= 6 * 86400000 : isToday(d, n));
+        return { id: t.id, title: t.name || t.id, generated: (doc && doc.generated) || null, fresh,
+          ok: !!doc && doc.status === "ok" };
+      });
+    return { allFresh: rows.length > 0 && rows.every((r) => r.fresh && r.ok), rows };
+  }
+
+  const PRESETS = ["rne-radio-nacional", "cadena-ser", "deutschlandfunk", "radioeins"];
+
+  // LEER: one sheet per tab of the zone, at most 10 headlines each with up to 3 highlights on top.
+  // "Todo" reads everything, work last.
+  function readingList(docs, zone, tabs) {
+    const refs = zone === "todo" ? [...ZONES.todo, ...ZONES.trabajo] : ZONES[zone] || [];
+    docs = docs || {};
+    return refs.map((ref) => {
+      if (ref.startsWith("hoy:")) {
+        const id = ref.slice(4);
+        const section = ((docs.hoy && docs.hoy.news) || []).find((x) => x && x.id === id);
+        return { id: `hoy-${id}`, tab: "hoy", title: (section && section.title) || cap(id), generated: (docs.hoy && docs.hoy.generated) || null,
+          missing: !section, highlights: [], items: ((section && section.items) || []).slice(0, 10) };
+      }
+      const doc = docs[ref];
+      const tab = (tabs || []).find((t) => t.id === ref) || {};
+      const highlights = ((doc && doc.highlights) || []).slice(0, 3);
+      return { id: ref, tab: ref, title: tab.title || (doc && doc.title) || tab.name || ref, generated: (doc && doc.generated) || null,
+        missing: !doc, highlights, items: ((doc && doc.items) || []).slice(0, 10 - highlights.length) };
+    });
+  }
+  const cap = (text) => (text ? text[0].toUpperCase() + text.slice(1) : "");
+
+  // The line under the meters: one date if both share it, each date otherwise.
+  function stageCaption(meters) {
+    const dated = (meters || []).filter((m) => m && m.date);
+    if (!dated.length) return "Bolsa sin datos";
+    const scale = `Escala de ${MINUS}2${NBSP}% a +2${NBSP}%`;
+    const days = [...new Set(dated.map((m) => m.date))];
+    if (days.length === 1) return `Último dato del ${dayMonth(days[0])}. ${scale}`;
+    return `${dated.map((m) => `${m.name}, ${dayMonth(m.date)}`).join("; ")}. ${scale}`;
+  }
+
+  // RADAR: every index and the euro, formatted for a table.
+  function marketTable(hoy) {
+    const m = (hoy && hoy.markets) || {};
+    const rows = ((m.indices && m.indices.rows) || []).filter(Boolean).map((r) => ({
+      name: r.name, value: typeof r.value === "number" ? num(r.value, 2) : "—", pct: pct(r.change_pct), date: dayMonth(r.date),
+      up: typeof r.change_pct === "number" && r.change_pct > 0 }));
+    const fx = ((m.fx && m.fx.rows) || []).filter(Boolean).map((r) => ({ pair: r.pair, value: typeof r.value === "number" ? num(r.value, 4) : "—" }));
+    return { rows, fx, fxDate: dayMonth(m.fx && m.fx.date), link: (m.indices && m.indices.link) || null };
+  }
+
+  // AGENDA: today and tomorrow, the next public holiday and the private tabs (only their note, never data).
+  const dateLong = (ymd) => (/^\d{4}-\d{2}-\d{2}$/.test(String(ymd || "")) ? longDate(new Date(`${ymd}T12:00:00Z`)) : "");
+  function agenda(hoy, tabs, now) {
+    const today = berlinDay(now || new Date());
+    const days = ((hoy && hoy.weather && hoy.weather.days) || []).filter(Boolean).slice(0, 2).map((d) => {
+      const diff = Math.round((Date.parse(d.date) - Date.parse(today)) / 86400000);
+      const parts = [];
+      if (typeof d.rain_prob === "number") parts.push(`${Math.round(d.rain_prob)}${NBSP}% de lluvia`);
+      if (typeof d.gust_max === "number") parts.push(`rachas de ${Math.round(d.gust_max)}${NBSP}km/h`);
+      const range = typeof d.tmin === "number" && typeof d.tmax === "number" ? `de ${Math.round(d.tmin)}° a ${Math.round(d.tmax)}°` : "";
+      return { label: diff === 0 ? "Hoy" : diff === 1 ? "Mañana" : cap(weekdayFmt.format(new Date(`${d.date}T12:00:00Z`))),
+        date: dateLong(d.date), title: [d.text, range].filter(Boolean).join(", "), sub: parts.join(", ") };
+    });
+    const h = hoy && hoy.holiday;
+    const holidayInfo = h && h.name ? { title: HOLIDAYS_ES[h.name] || h.name,
+      sub: [dateLong(h.date), h.days === 0 ? "hoy" : h.days === 1 ? "mañana" : `en ${h.days} días`].filter(Boolean).join(", ") } : null;
+    const priv = (tabs || []).filter((t) => t && t.visibility === "private").map((t) => ({ id: t.id, title: t.name || t.id, note: t.note || "" }));
+    return { days, holiday: holidayInfo, private: priv };
+  }
+
+  // RADIO: where each station sits on the dial, España on the left half and Alemania on the right.
+  function dial(stations) {
+    const bands = { ES: [2, 48], DE: [52, 98] };
+    const out = [];
+    for (const [country, [from, to]] of Object.entries(bands)) {
+      const group = (stations || []).filter((st) => st && st.country === country);
+      group.forEach((st, i) => out.push({ id: st.id, name: st.name, country, x: Math.round((from + (to - from) * (i + 0.5) / group.length) * 100) / 100 }));
+    }
+    return out;
+  }
+
+  return { berlinDay, isToday, longDate, when, dayMonth, num, pct, needleAngle, listJoin, sourcesLine, ZONES,
+    ZONE_LABELS, ENTRADAS, headlines, weather, roads, alerts, holiday, markets, status, PRESETS, readingList, dial,
+    marketTable, agenda, stageCaption };
+})();
+/* </logica> */
+
+// The only network read of the page: tabs.json and data/*.json from this site.
+async function getJSON(path, fresh) {
+  const url = fresh ? `${path}?v=${Date.now()}` : path;
+  const res = await fetch(url, { cache: "no-cache" });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  return res.json();
+}
+
+(() => {
+  const PREFIX = "sa5000:";
   const store = {
     get(key) { try { const v = localStorage.getItem(PREFIX + key); return v ? JSON.parse(v) : null; } catch { return null; } },
     set(key, value) { try { localStorage.setItem(PREFIX + key, JSON.stringify(value)); } catch { /* private mode or full */ } },
@@ -502,736 +650,277 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
     }
     return node;
   }
-  function icon(paths) {
-    const NS = "http://www.w3.org/2000/svg";
-    const svg = document.createElementNS(NS, "svg");
-    svg.setAttribute("viewBox", "0 0 24 24"); svg.setAttribute("fill", "none"); svg.setAttribute("stroke", "currentColor");
-    svg.setAttribute("stroke-width", "2"); svg.setAttribute("stroke-linecap", "round"); svg.setAttribute("aria-hidden", "true");
-    for (const d of paths) { const p = document.createElementNS(NS, "path"); p.setAttribute("d", d); svg.append(p); }
-    return svg;
-  }
-  const lockIcon = () => icon(["M6 11h12v9H6z", "M8.5 11V8a3.5 3.5 0 0 1 7 0v3"]);
-  const chevron = () => withClass(icon(["M9 6l6 6-6 6"]), "chev");
-  function withClass(node, cls) { node.setAttribute("class", cls); return node; }
-  const safeHref = (url) => (typeof url === "string" && /^https?:\/\//i.test(url) ? url : null);
-  function outLink(url, text, cls) {
-    const href = safeHref(url);
-    return href ? el("a", { href, target: "_blank", rel: "noopener noreferrer", class: cls, text }) : el("span", { class: cls, text });
-  }
-
-  // --- time, in Spanish and in the reader's own time zone ---
-  const timeFmt = new Intl.DateTimeFormat("es-ES", { hour: "2-digit", minute: "2-digit" });
-  const weekdayFmt = new Intl.DateTimeFormat("es-ES", { weekday: "short" });
-  const weekdayLongFmt = new Intl.DateTimeFormat("es-ES", { weekday: "long" });
-  const dayFmt = new Intl.DateTimeFormat("es-ES", { day: "numeric", month: "short" });
-  const dayLongFmt = new Intl.DateTimeFormat("es-ES", { day: "numeric", month: "long" });
-  function daysAgo(date) {
-    const a = new Date(); a.setHours(0, 0, 0, 0);
-    const b = new Date(date); b.setHours(0, 0, 0, 0);
-    return Math.round((a - b) / 86400000);
-  }
-  function whenShort(iso) {
-    const d = new Date(iso);
-    if (isNaN(d)) return "";
-    const n = daysAgo(d);
-    if (n <= 0) return timeFmt.format(d);
-    if (n === 1) return `ayer ${timeFmt.format(d)}`;
-    if (n < 7) return `${weekdayFmt.format(d).replace(".", "")} ${timeFmt.format(d)}`;
-    return dayFmt.format(d).replace(".", "");
-  }
-  function whenLong(iso) {
-    const d = new Date(iso);
-    if (isNaN(d)) return "en fecha desconocida";
-    const n = daysAgo(d);
-    if (n <= 0) return `hoy a las ${timeFmt.format(d)}`;
-    if (n === 1) return `ayer a las ${timeFmt.format(d)}`;
-    if (n < 7) return `el ${weekdayLongFmt.format(d)} a las ${timeFmt.format(d)}`;
-    return `el ${dayLongFmt.format(d)}`;
-  }
-  // "hasta las 14:00", "hasta mañana a las 02:00", "hasta el viernes a las 18:00": for warnings that end later
-  function untilWhen(iso) {
-    const d = new Date(iso);
-    if (!iso || isNaN(d)) return "";
-    const ahead = -daysAgo(d);
-    if (ahead <= 0) return `hasta las ${timeFmt.format(d)}`;
-    if (ahead === 1) return `hasta mañana a las ${timeFmt.format(d)}`;
-    if (ahead < 7) return `hasta el ${weekdayLongFmt.format(d)} a las ${timeFmt.format(d)}`;
-    return `hasta el ${dayLongFmt.format(d)}`;
-  }
-  // "de hoy a las 06:41", "de ayer a las 06:41", "del lunes a las 06:41", "del 2 de diciembre"
-  function fromWhen(iso) {
-    const long = whenLong(iso);
-    return long.startsWith("el ") ? `d${long}` : `de ${long}`;
-  }
-  function listJoin(names) {
-    return names.length < 2 ? names.join("") : `${names.slice(0, -1).join(", ")} y ${names[names.length - 1]}`;
-  }
-
-  // --- data ---
-  async function getJSON(path, fresh) {
-    const url = fresh ? `${path}?v=${Date.now()}` : path;
-    const res = await fetch(url, { cache: "no-cache" });
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    return res.json();
-  }
-  async function loadTabs(fresh) {
-    try {
-      const registry = await getJSON("tabs.json", fresh);
-      store.set("tabs", registry);
-      return registry;
-    } catch (err) {
-      const cached = store.get("tabs");
-      if (cached) return cached;
-      throw err;
-    }
-  }
-
-  // --- navigation: six sections, and the tabs of the current section (built only when they change) ---
-  const HEX = /^#[0-9a-f]{6}$/i;
-  function groupOf(tab) {
-    return groups.find((g) => g.id === (tab && tab.group)) || { id: tab ? tab.id : "", name: tab ? tab.name : "", color: "#22201C" };
-  }
-  function tabsOf(gid) { return tabs.filter((t) => groupOf(t).id === gid); }
-  let builtFor = "";
-  let builtGroup = null;
-  function buildTabs() {
-    const key = JSON.stringify([groups.map((g) => [g.id, g.name, g.color]), tabs.map((t) => [t.id, t.name, t.group, t.visibility])]);
-    if (key === builtFor) return;
-    builtFor = key;
-    builtGroup = null;
-    groupbar.replaceChildren(...groups.filter((g) => tabsOf(g.id).length).map((g) => el("button", {
-      type: "button", class: "group", id: `group-${g.id}`, "data-group": g.id, "aria-current": "false",
-      style: HEX.test(g.color || "") ? `--gc: ${g.color}; --gc-d: ${HEX.test(g.color_dark || "") ? g.color_dark : g.color}` : null, onclick: () => openGroup(g.id),
-    }, el("span", { class: "label", "data-text": g.name, text: g.name }))));
-  }
-  function buildSubtabs(gid) {
-    if (builtGroup === gid) return;
-    builtGroup = gid;
-    const list = tabsOf(gid);
-    tablist.hidden = list.length < 2;
-    tablist.replaceChildren(...list.map((t) => el("button", {
-      type: "button", role: "tab", class: "tab", id: `tab-${t.id}`, "aria-controls": "panel",
-      "aria-selected": "false", tabindex: "-1", "data-id": t.id, onclick: () => select(t.id),
-    }, el("span", { class: "label", "data-text": t.name, text: t.name }), t.visibility === "private" ? withClass(lockIcon(), "tab__lock") : null)));
-  }
-  function openGroup(gid) {
-    const list = tabsOf(gid);
-    const last = store.get(`group:${gid}`);
-    const target = list.find((t) => t.id === last) || list[0];
-    if (target) select(target.id);
-  }
-  function paintSection(g) {
-    const root = document.documentElement.style;
-    const base = HEX.test(g.color || "") ? g.color : "#22201C";
-    const text = isDark() && HEX.test(g.color_dark || "") ? g.color_dark : base;
-    root.setProperty("--sec", base);
-    root.setProperty("--sec-text", text);
-  }
-  // Calma Nórdica is light. The moon button switches to night mode on this device and remembers it.
-  const themeBtn = document.getElementById("theme");
-  function applyTheme(dark, remember) {
-    document.documentElement.dataset.theme = dark ? "dark" : "light";
-    document.getElementById("theme-color")?.setAttribute("content", dark ? "#1B2026" : "#F6F6F4");
-    themeBtn.setAttribute("aria-pressed", dark ? "true" : "false");
-    themeBtn.title = dark ? "Volver al modo claro" : "Modo noche";
-    if (remember) store.set("tema", dark ? "noche" : "claro");
-    const t = tabs.find((x) => x.id === current);
-    if (t) paintSection(groupOf(t));
-  }
-  themeBtn.addEventListener("click", () => applyTheme(!isDark(), true));
-  applyTheme(store.get("tema") === "noche", false);
-  function markActive() {
-    const g = groupOf(tabs.find((t) => t.id === current));
-    buildSubtabs(g.id);
-    for (const button of groupbar.children) button.setAttribute("aria-current", button.dataset.group === g.id ? "true" : "false");
-    for (const button of tablist.children) {
-      const on = button.dataset.id === current;
-      button.setAttribute("aria-selected", on ? "true" : "false");
-      button.tabIndex = on ? 0 : -1;
-    }
-    paintSection(g);
-    store.set(`group:${g.id}`, current);
-    centerActiveTab(false);
-    panel.setAttribute("aria-labelledby", tablist.hidden ? `group-${g.id}` : `tab-${current}`);
-  }
-  // Keep the active tab in the middle of the index and fade whichever edge hides more tabs.
-  function centerIn(track, active, smooth) {
-    if (!active) return;
-    const left = active.offsetLeft - track.offsetLeft - (track.clientWidth - active.offsetWidth) / 2;
-    track.scrollTo({ left: Math.max(0, left), behavior: smooth ? "smooth" : "auto" });
-  }
-  function centerActiveTab(smooth) {
-    centerIn(tablist, document.getElementById(`tab-${current}`), smooth);
-    centerIn(groupbar, groupbar.querySelector('[aria-current="true"]'), smooth);
-    updateFades();
-  }
-  function updateFades() {
-    for (const track of [tablist, groupbar]) {
-      const max = track.scrollWidth - track.clientWidth;
-      track.classList.toggle("fade-left", max > 1 && track.scrollLeft > 1);
-      track.classList.toggle("fade-right", max > 1 && track.scrollLeft < max - 1);
-    }
-  }
-  tablist.addEventListener("scroll", updateFades, { passive: true });
-  groupbar.addEventListener("scroll", updateFades, { passive: true });
-  window.addEventListener("resize", () => centerActiveTab(false));
-  tablist.addEventListener("keydown", (ev) => {
-    const list = tabsOf(groupOf(tabs.find((t) => t.id === current)).id);
-    const i = list.findIndex((t) => t.id === current);
-    const moves = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: list.length - 1 };
-    if (!(ev.key in moves)) return;
-    ev.preventDefault();
-    const next = list[(moves[ev.key] + list.length) % list.length];
-    select(next.id, { focusTab: true });
-  });
-
-  function select(id, { focusTab = false, fresh = false } = {}) {
-    if (!tabs.some((t) => t.id === id)) return;
-    current = id;
-    store.set("lastTab", id);
-    if (hashId() !== id) history.replaceState(null, "", `#${id}`);
-    markActive();
-    syncPlayer();
-    if (focusTab) document.getElementById(`tab-${id}`)?.focus();
-    return renderPanel(tabs.find((t) => t.id === id), fresh);
-  }
-
-  // --- panels ---
-  function sectionHead(title, description) {
-    return el("div", { class: "section-head" }, el("h2", { text: title }), description ? el("p", { text: description }) : null);
-  }
-  function renderPanel(tab, fresh) {
-    if (tab.kind === "news" || tab.kind === "data") return renderNews(tab, fresh);
-    if (tab.kind === "external") return renderExternal(tab);
-    return renderSoon(tab);
-  }
-
-  async function renderNews(tab, fresh) {
-    const key = `data:${tab.id}`;
-    const cached = store.get(key);
-    if (cached) paintDoc(tab, cached, { offline: false });
-    else panel.replaceChildren(sectionHead(tab.title || tab.name), el("p", { class: "status", text: "Cargando…" }));
-    try {
-      const doc = await getJSON(`data/${tab.id}.json`, fresh);
-      store.set(key, doc);
-      if (current === tab.id) paintDoc(tab, doc, { offline: false });
-      return true;
-    } catch (err) {
-      if (current !== tab.id) return false;
-      if (cached) paintDoc(tab, cached, { offline: true });
-      else paintMessage(tab, `Todavía no hay ${tab.id === RADIO_TAB ? "emisoras" : "titulares"} para esta pestaña, o no se han podido leer. Comprueba la conexión y pulsa Actualizar.`);
-      return false;
-    }
-  }
-
-  function statusOf(doc, offline) {
-    const sources = Array.isArray(doc.sources) ? doc.sources : [];
-    const ok = sources.filter((s) => s.status === "ok").length;
-    const checked = doc.checked || doc.generated;
-    const ageHours = (Date.now() - new Date(checked)) / 3600000;
-    let level = "ok";
-    // one short line when all is well; the source count only when some did not answer
-    let text = `Actualizado ${whenLong(doc.generated)}.`;
-    if (sources.length && ok < sources.length) text += ` Respondieron ${ok} de ${sources.length} fuentes.`;
-    if (doc.status === "partial") level = "warn";
-    if (doc.status === "stale") {
-      level = "warn";
-      const why = ok ? "no había titulares recientes" : "no respondió ninguna fuente";
-      text = `Sin titulares nuevos en la última actualización (${whenLong(checked)}): ${why}. Se muestran los ${fromWhen(doc.generated)}.`;
-    }
-    if (doc.status === "error") { level = "bad"; text = `No respondió ninguna fuente (${whenLong(checked)}).`; }
-    if (ageHours > FRESH_HOURS) { level = level === "bad" ? "bad" : "warn"; text += " El job diario no ha vuelto a pasar desde entonces."; }
-    if (offline) { level = level === "bad" ? "bad" : "warn"; text += " Sin conexión: son los datos guardados en este dispositivo."; }
-    if (String(doc.schema_version || SCHEMA_MAJOR).split(".")[0] !== SCHEMA_MAJOR) text += " Hay una versión nueva de los datos: recarga la página.";
-    return statusLine(level, text);
-  }
-  function statusLine(level, text) {
-    const label = { ok: "Estado correcto", warn: "Aviso", bad: "Error" }[level];
-    return el("p", { class: `status status--${level}` }, el("span", { class: `dot dot--${level}`, "aria-hidden": "true" }),
-      el("span", { class: "sr-only", text: `${label}: ` }), el("span", { text }));
-  }
-
-  function story(item, size) {
-    const also = Array.isArray(item.also) && item.also.length ? el("p", { class: "story__also", text: `También en ${listJoin(item.also)}` }) : null;
-    return el("article", { class: `card story story--${size}` },
-      el("p", { class: "story__meta" }, el("span", { class: "story__src", text: item.source || "" }),
-        el("time", { datetime: item.published || "", text: whenShort(item.published) })),
-      el(size === "lead" ? "h3" : "h4", { class: "story__title" }, outLink(item.url, item.title || "(sin título)")),
-      also);
-  }
-
-  function sourcesBox(doc) {
-    const sources = Array.isArray(doc.sources) ? doc.sources : [];
-    if (!sources.length) return null;
-    const ok = sources.filter((s) => s.status === "ok").length;
-    const level = (s) => (s.status === "ok" ? "ok" : s.status === "empty" ? "warn" : "bad");
-    const state = (s) => s.status === "ok" ? (s.newest ? `último: ${whenShort(s.newest)}` : "")
-      : s.status === "empty" ? "sin titulares" : `sin respuesta${s.error ? ` (${s.error})` : ""}`;
-    const all = ok === sources.length ? "ok" : ok ? "warn" : "bad";
-    // one discreet line; it opens by itself only when a source did not answer
-    const box = el("details", { class: "card card--full sources" },
-      el("summary", {}, el("span", { class: `dot dot--${all}`, "aria-hidden": "true" }),
-        el("span", { text: `Fuentes: respondieron ${ok} de ${sources.length}` }), chevron()),
-      el("ul", {}, sources.map((s) => el("li", { class: s.status === "ok" ? null : "is-down" },
-        el("span", { class: `dot dot--${level(s)}`, "aria-hidden": "true" }),
-        outLink(s.home, s.name || s.id),
-        el("span", { text: state(s) })))));
-    if (ok < sources.length) box.open = true;
-    return box;
-  }
-
-  // time, title and source: the same list in Hoy and in the news tabs
-  function headlineList(items, withAlso) {
-    return el("ul", { class: "headlines" }, items.map((i) => el("li", {},
-      el("time", { datetime: i.published || "", text: whenShort(i.published) }),
-      el("div", {}, outLink(i.url, i.title || "(sin título)", "headline"),
-        el("span", { class: "headline__src", text: withAlso && Array.isArray(i.also) && i.also.length
-          ? `${i.source || ""}, también en ${listJoin(i.also)}` : i.source || "" })))));
-  }
-
-  function paintNews(tab, doc, { offline }) {
-    const highlights = Array.isArray(doc.highlights) ? doc.highlights.filter(Boolean) : [];
-    const items = Array.isArray(doc.items) ? doc.items.filter(Boolean) : [];
-    const [lead, ...side] = highlights;
-    const nodes = [sectionHead(tab.title || doc.title || tab.name, doc.description), statusOf(doc, offline)];
-    if (!lead && !items.length) {
-      nodes.push(el("p", { class: "card message", text: "No hay titulares recientes en esta pestaña." }));
-    } else if (lead) {
-      nodes.push(el("section", { class: "front", "aria-label": "Destacados" },
-        story(lead, "lead"),
-        side.length ? el("div", { class: "front__side" }, side.map((i) => story(i, "side"))) : null));
-    }
-    nodes.push(el("div", { class: "below" },
-      items.length ? el("section", { class: "card wire", "aria-label": "Más titulares" }, headlineList(items, true)) : null,
-      sourcesBox(doc)));
-    panel.replaceChildren(...nodes);
-  }
-
-  function paintDoc(tab, doc, opts) {
-    if (doc && doc.layout === "radio") return paintRadio(tab, doc, opts);
-    return doc && doc.layout === "brief" ? paintBrief(tab, doc, opts) : paintNews(tab, doc, opts);
-  }
-
-  // --- Hoy: a bento of white cards ---
-  const MINUS = "−";
-  const isNum = (value) => typeof value === "number" && isFinite(value);
-  const numFormats = new Map();
-  function num(value, digits, always) {
-    if (!isNum(value)) return "–";
-    const key = `${digits}:${always ? 1 : 0}`;
-    if (!numFormats.has(key)) {
-      let fmt;
-      try { fmt = new Intl.NumberFormat("es-ES", { minimumFractionDigits: digits, maximumFractionDigits: digits, useGrouping: always ? "always" : "auto" }); }
-      catch { fmt = new Intl.NumberFormat("es-ES", { minimumFractionDigits: digits, maximumFractionDigits: digits }); }
-      numFormats.set(key, fmt);
-    }
-    return numFormats.get(key).format(value).replace("-", MINUS);
-  }
-  const deg = (value) => (isNum(value) ? `${Math.round(value) === 0 ? 0 : Math.round(value)}°`.replace("-", MINUS) : "–");
-  const arrow = (text) => String(text || "").replace(/\s*->\s*/g, " → ");
-  function dayFrom(isoDate) { const [y, m, d] = String(isoDate).split("-").map(Number); return new Date(y, (m || 1) - 1, d || 1); }
-
-  // the card header: title on the left, a quiet link (or note) on the right
-  function cardHead(title, link, linkText, aside) {
-    const href = safeHref(link);
-    return el("header", { class: "card__head" }, el("h3", { class: "card__title" }, title),
-      href ? el("a", { href, target: "_blank", rel: "noopener noreferrer", class: "card__link" }, linkText, el("span", { "aria-hidden": "true", text: " ↗" }))
-        : aside ? el("span", { class: "card__aside", text: aside }) : null);
-  }
-  function emptyCard(cls, label, title, text) {
-    return el("section", { class: `card ${cls}`, "aria-label": label }, cardHead(title), el("p", { class: "card__empty", text }));
-  }
-
-  // --- the sky, from the DWD text ("Lluvia", "Intervalos de sol", "Nieve"…) ---
-  const SVG_NS = "http://www.w3.org/2000/svg";
-  const SUN = "#F59E0B", RAIN = "#3B82F6", ICE = "#38BDF8";
-  const CLOUD_PATH = "M7 18h10.5a3.5 3.5 0 0 0 .3-6.99A5.5 5.5 0 0 0 7.2 10.6 3.75 3.75 0 0 0 7 18z";
-  const plain = (text) => String(text || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
-  function skyOf(text) {
-    const t = plain(text);
-    if (/torment/.test(t)) return { kind: "storm", tint: "storm" };
-    if (/graniz/.test(t)) return { kind: "hail", tint: "storm" };
-    if (/nieve|nevad/.test(t)) return { kind: "snow", tint: "snow" };          // also "aguanieve"
-    if (/lluv|chubasc|llovizn/.test(t)) return { kind: "rain", tint: "rain" };
-    if (/niebla|neblina|bruma/.test(t)) return { kind: "fog", tint: "cloud" };
-    if (/interval|parcial|nubes y claros|poco nubos/.test(t)) return { kind: "partly", tint: /\bsol\b/.test(t) ? "sun" : "cloud" };
-    if (/despejad|soleado|\bsol\b/.test(t)) return { kind: "sun", tint: "sun" };
-    if (/viento/.test(t)) return { kind: "wind", tint: "cloud" };
-    return { kind: "cloud", tint: "cloud" };                                       // "Nublado", "Seco", anything new
-  }
-  function svgNode(tag, attrs) {
-    const node = document.createElementNS(SVG_NS, tag);
+  const SVGNS = "http://www.w3.org/2000/svg";
+  function svgEl(tag, attrs = {}, ...children) {
+    const node = document.createElementNS(SVGNS, tag);
     for (const [key, value] of Object.entries(attrs)) node.setAttribute(key, String(value));
+    for (const child of children.flat()) if (child !== null && child !== undefined) node.append(child instanceof Node ? child : document.createTextNode(String(child)));
     return node;
   }
-  // Line icons on a 24-unit grid: 1.75 px at 24 px, a touch finer (relative to size) at 56 px.
-  function weatherIcon(text, size) {
-    const { kind } = skyOf(text);
-    const svg = svgNode("svg", { viewBox: "0 0 24 24", width: size, height: size, fill: "none", stroke: "currentColor",
-      "stroke-width": (1.75 * Math.sqrt(24 / size)).toFixed(2), "stroke-linecap": "round", "stroke-linejoin": "round",
-      "aria-hidden": "true", focusable: "false", class: `wxi wxi--${kind}` });
-    const draw = (tag, attrs) => svg.append(svgNode(tag, attrs));
-    const line = (d, stroke) => draw("path", stroke ? { d, stroke } : { d });
-    const cloud = (dx, dy) => draw("path", { d: CLOUD_PATH, class: "wxi__cloud", transform: `translate(${dx} ${dy})` });
-    const sun = (cx, cy, r, r1, r2, angles) => {
-      draw("circle", { cx, cy, r, stroke: SUN, fill: SUN, "fill-opacity": "0.16" });
-      for (const a of angles) {
-        const t = (a * Math.PI) / 180;
-        const at = (k) => `${(cx + k * Math.cos(t)).toFixed(2)} ${(cy + k * Math.sin(t)).toFixed(2)}`;
-        line(`M${at(r1)}L${at(r2)}`, SUN);
-      }
-    };
-    const fall = (points, node) => points.forEach(([x, y]) => node(x, y));
-    if (kind === "sun") {
-      sun(12, 12, 4.2, 7, 9.4, [0, 45, 90, 135, 180, 225, 270, 315]);
-    } else if (kind === "partly") {
-      sun(8.5, 8.5, 3.1, 5, 6.8, [135, 180, 225, 270, 315]);
-      cloud(2.5, 2.5);
-    } else if (kind === "fog") {
-      ["M4 8h12", "M7 12h13", "M4 16h14", "M8 20h9"].forEach((d) => line(d));
-    } else if (kind === "wind") {
-      ["M3 9.5h11a2.5 2.5 0 1 0-2.5-2.5", "M3 13.5h15a2.5 2.5 0 1 1-2.5 2.5", "M3 17.5h7"].forEach((d) => line(d));
-    } else if (kind === "cloud") {
-      cloud(-0.3, 0.4);
-    } else {
-      cloud(-0.3, -3);
-      const drops = [[8.5, 18.4], [12.5, 20.4], [16.5, 18.4]];
-      if (kind === "rain") fall([[8.8, 17.4], [12.8, 18.6], [16.8, 17.4]], (x, y) => line(`M${x} ${y}l-1 2.6`, RAIN));
-      if (kind === "snow") fall(drops, (cx, cy) => draw("circle", { cx, cy, r: 1.15, fill: ICE, stroke: "none" }));
-      if (kind === "hail") fall(drops, (cx, cy) => draw("circle", { cx, cy, r: 1.05, stroke: ICE }));
-      if (kind === "storm") line("M12.8 15.6l-2.4 3.7h3.2l-2.3 3.7", SUN);
-    }
-    return svg;
-  }
-  // A thin bar: this day's low to high, on the scale of today and tomorrow together.
-  function rangeBar(day, lo, hi, cls) {
-    if (!day || !isNum(day.tmin) || !isNum(day.tmax) || !isNum(lo) || !isNum(hi)) return null;
-    const span = hi - lo > 0.5 ? hi - lo : 1;
-    let from = ((Math.min(day.tmin, day.tmax) - lo) / span) * 100;
-    let to = ((Math.max(day.tmin, day.tmax) - lo) / span) * 100;
-    if (to - from < 6) { const mid = (from + to) / 2; from = Math.min(Math.max(0, mid - 3), 94); to = from + 6; }  // never vanishes
-    return el("span", { class: cls, "aria-hidden": "true" },
-      el("span", { class: "range__fill", style: `--from: ${from.toFixed(1)}%; --to: ${to.toFixed(1)}%` }));
-  }
-  const mm = (value) => (isNum(value) ? (value === 0 ? "0 mm" : `${num(value, 1)} mm`) : "–");
-  const pct = (value) => (isNum(value) ? `${Math.round(value)} %` : "–");
-  const kmh = (value) => (isNum(value) ? `${Math.round(value)} km/h` : "–");
-  const ALERT_ICON = ["M10.3 4.7a2 2 0 0 1 3.4 0l7.3 12.6a2 2 0 0 1-1.7 3H4.7a2 2 0 0 1-1.7-3z", "M12 9.5v4", "M12 16.9v.1"];
+  const safeHref = (url) => (typeof url === "string" && /^https?:\/\//i.test(url) ? url : null);
+  const LOGO_DATA = /^data:image\/(png|jpeg|webp|gif);base64,[A-Za-z0-9+/=]+$/;
+  const safeLogo = (value) => (typeof value === "string" && LOGO_DATA.test(value) ? value : null);
+  const cap1 = (text) => (text ? text[0].toUpperCase() + text.slice(1) : "");
 
-  function weatherBlock(w) {
-    const days = w && Array.isArray(w.days) ? w.days.filter(Boolean) : [];
-    if (!days.length) return emptyCard("card--wx wx--cloud", "El tiempo", "El tiempo", "Sin previsión en esta actualización.");
-    const [today, tomorrow] = days;
-    const temps = days.slice(0, 2).flatMap((d) => [d.tmin, d.tmax]).filter(isNum);
-    const lo = temps.length ? Math.min(...temps) : NaN;
-    const hi = temps.length ? Math.max(...temps) : NaN;
-    const place = w.place || "Berlín";
-    // on the narrowest cards a long label gives way to its short form (the long one stays for screen readers)
-    const metric = (label, value, short) => el("div", {},
-      el("dt", { class: short ? "has-short" : null }, el("span", { class: "dt-long", text: label }), short ? el("span", { class: "dt-short", "aria-hidden": "true", text: short }) : null),
-      el("dd", { text: value }));
-    const alerts = (Array.isArray(w.alerts) ? w.alerts : []).filter(Boolean).map((a) => el("p", {
-      class: `alert${/severe|extreme/i.test(String(a.severity || "")) ? " alert--bad" : ""}` }, icon(ALERT_ICON),
-      el("span", { text: `${a.headline || "Aviso del DWD"}${untilWhen(a.expires) ? ` (${untilWhen(a.expires)})` : ""}` })));
-    return el("section", { class: `card card--wx wx--${skyOf(today.text).tint}`, "aria-label": `El tiempo en ${place}` },
-      cardHead(place, w.link, "DWD"),
-      el("div", { class: "wx__hero" }, weatherIcon(today.text, 56),
-        el("div", { class: "wx__now" },
-          el("p", { class: "wx__temps" },
-            el("span", { class: "sr-only", text: "Máxima " }), el("span", { class: "wx__max", text: deg(today.tmax) }),
-            el("span", { class: "sr-only", text: ", mínima " }), el("span", { class: "wx__min", text: deg(today.tmin) })),
-          el("p", { class: "wx__text", text: !today.label || today.label === "Hoy" ? today.text || "" : `${today.label}: ${today.text || ""}` }))),
-      rangeBar(today, lo, hi, "range"),
-      el("dl", { class: "wx__metrics" }, metric("Lluvia", mm(today.precip_mm)), metric("Probabilidad", pct(today.rain_prob), "Prob."),metric("Rachas", kmh(today.gust_max))),
-      tomorrow ? el("div", { class: "wx__next" }, weatherIcon(tomorrow.text, 24),
-        el("p", { class: "wx__next-day", text: tomorrow.label || "Mañana" }),
-        el("p", { class: "wx__next-text", text: tomorrow.text || "" }),
-        el("p", { class: "wx__next-temps" },
-          el("span", { class: "sr-only", text: "Mínima " }), el("span", { text: deg(tomorrow.tmin) }),
-          rangeBar(tomorrow, lo, hi, "range"), el("span", { class: "wx__sep", "aria-hidden": "true", text: "/" }),
-          el("span", { class: "sr-only", text: ", máxima " }), el("span", { text: deg(tomorrow.tmax) })),
-        el("p", { class: "wx__next-rain" },
-          el("span", { class: "sr-only", text: "Lluvia: " }), mm(tomorrow.precip_mm),
-          el("span", { "aria-hidden": "true", text: " / " }), el("span", { class: "sr-only", text: ", probabilidad " }), pct(tomorrow.rain_prob))) : null,
-      alerts);
+  const app = document.getElementById("app");
+  const aviso = document.getElementById("aviso");
+  const announce = (text) => { aviso.textContent = ""; setTimeout(() => { aviso.textContent = text; }, 30); };
+
+  // If tabs.json cannot be read, the public data tabs are still known.
+  const FALLBACK_TABS = [["hoy", "Hoy", "data"], ["radio", "Radio", "data", "weekly"], ["politica-es", "Política ES", "news"],
+    ["politica-de", "Política DE", "news"], ["juegos", "Juegos", "news"], ["deporte", "Deporte", "news"], ["madrid", "Madrid", "news"],
+    ["espana", "España", "news"], ["adtech", "AdTech", "news"], ["gaming-pro", "Gaming pro", "news"], ["sdks", "SDKs", "news"]]
+    .map(([id, name, kind, refresh]) => ({ id, name, kind, refresh, visibility: "public" }));
+  const ENTRADA_IDS = L.ENTRADAS.map(([id]) => id);
+  const fromHash = () => { const h = location.hash.slice(1); return ENTRADA_IDS.includes(h) ? h : "hoy"; };
+
+  const state = { entrada: fromHash(), zona: "todo", pair: 0, tabs: FALLBACK_TABS, docs: {}, now: new Date(), loading: false };
+
+  // --- small parts ---
+  function setLed(name, level) {
+    for (const node of document.querySelectorAll(`.led[data-led="${name}"]`)) node.dataset.level = level;
+  }
+  function led(name, level = "off") {
+    return el("span", { class: "led", "data-led": name, "data-level": level, "aria-hidden": "true" });
+  }
+  function key({ name, label, ledName, capText, toggle = false, aria, onPress, capClass }) {
+    return el("button", { type: "button", class: "kc", "data-key": name, "aria-pressed": toggle ? "false" : null,
+      "aria-label": aria || null, onclick: onPress },
+      el("span", { class: "lb" }, ledName ? led(ledName) : null, label),
+      el("span", { class: capClass ? `cap ${capClass}` : "cap", "aria-hidden": "true", text: capText || "" }));
+  }
+  function unit(cls, label, ...children) {
+    return el("section", { class: `unit ${cls}`, "aria-label": label },
+      el("div", { class: "cheek", "aria-hidden": "true" }), el("div", { class: "front" }, ...children),
+      el("div", { class: "cheek", "aria-hidden": "true" }));
   }
 
-  // Autobahn: what goes on now first; roadworks folded away.
-  const SEVERE = /accidente|parado|peligro|cortada|corte total|kamikaze/i;
-  function roadsBlock(r, generated) {
-    const list = r && Array.isArray(r.list) ? r.list.filter(Boolean) : [];
-    const live = (r && safeHref(r.link)) || "https://verkehr.autobahn.de/";
-    const items = list.map((road) => {
-      const warnings = Array.isArray(road.warnings) ? road.warnings.filter(Boolean) : [];
-      const closures = Array.isArray(road.closures) ? road.closures.filter(Boolean) : [];
-      const total = Math.max(Number(road.closures_total) || 0, closures.length);
-      const state = warnings.length
-        ? warnings.map((w) => el("p", { class: "road__warn" },
-          el("span", { class: `dot dot--${SEVERE.test(String(w.event || "")) ? "bad" : "warn"}`, "aria-hidden": "true" }),
-          el("span", {}, w.event ? el("strong", { text: `${w.event} ` }) : null, w.where || "",
-            w.direction ? el("span", { class: "road__dir", text: arrow(w.direction) }) : null)))
-        : [el("p", { class: "road__state" }, el("span", { class: "dot", "aria-hidden": "true" }), "Sin incidencias")];
-      const more = total - closures.length;
-      const works = total ? el("details", { class: "road__closures" },
-        el("summary", {}, chevron(), total === 1 ? "1 cierre por obras" : `${total} cierres por obras`),
-        el("ul", {}, closures.map((c) => el("li", {}, el("span", { text: c.where || "" }),
-          c.direction ? el("span", { class: "closure__dir", text: arrow(c.direction) }) : null)),
-          more > 0 ? el("li", { class: "closure__more" }, more === 1 ? "Y 1 más en " : `Y ${more} más en `, outLink(live, "la web de la Autobahn")) : null)) : null;
-      return el("li", { class: "road" }, el("span", { class: "shield", text: road.road || "" }), el("div", { class: "road__body" }, state, works));
+  // Bar knob: a radio group of five labels on an arc; the bar steps to the next one; arrows turn it.
+  const ARC = [-70, -35, 0, 35, 70];
+  const onArc = (deg, r) => { const t = deg * Math.PI / 180; return [105 + r * Math.sin(t), 100 - r * Math.cos(t)]; };
+  const pctX = (x) => `${(x / 210 * 100).toFixed(2)}%`;
+  const pctY = (y) => `${(y / 158 * 100).toFixed(2)}%`;
+  function selector({ name, label, options, value, onChange }) {
+    const group = el("div", { role: "radiogroup", "aria-label": label });
+    const dots = [];
+    const opts = options.map(([val, text], i) => {
+      const side = i === 0 ? "w" : i === options.length - 1 ? "e" : "";
+      const [lx, ly] = onArc(ARC[i], side ? 66 : 80);
+      const [dx, dy] = onArc(ARC[i], 61);
+      dots.push(el("span", { class: "dot", "aria-hidden": "true", style: `left:${pctX(dx)};top:${pctY(dy)}` }));
+      return el("button", { type: "button", class: side ? `opt ${side}` : "opt", role: "radio", "data-value": val, "aria-checked": "false",
+        tabindex: "-1", style: `left:${pctX(lx)};top:${pctY(ly)}`, text, onclick: () => choose(val, true) });
     });
-    return el("section", { class: "card card--roads", "aria-label": "Autobahn" },
-      cardHead("Autobahn", live, "En directo"),
-      items.length ? el("ul", { class: "roads" }, items) : el("p", { class: "card__empty", text: "Sin datos de la Autobahn en esta actualización." }),
-      el("p", { class: "card__foot", text: `Situación ${fromWhen((r && r.checked) || generated)}` }));
-  }
-
-  function stocksBlock(m) {
-    const ix = m && m.indices;
-    const rows = ix && Array.isArray(ix.rows) ? ix.rows.filter(Boolean) : [];
-    if (!rows.length) return emptyCard("card--stocks", "Bolsa", "Bolsa", "Sin datos de bolsa en esta actualización.");
-    const change = new Intl.NumberFormat("es-ES", { minimumFractionDigits: 2, maximumFractionDigits: 2, signDisplay: "exceptZero" });
-    const last = rows.map((r) => r.date).filter(Boolean).sort().pop();
-    return el("section", { class: "card card--stocks", "aria-label": "Bolsa" },
-      cardHead("Bolsa", ix.link, "Yahoo Finance"),
-      el("dl", { class: "quotes" }, rows.map((r) => {
-        const c = isNum(r.change_pct) ? r.change_pct : NaN;
-        const dir = c > 0 ? "up" : c < 0 ? "down" : "flat";
-        return el("div", { class: "quote" }, el("dt", { text: r.name || "" }), el("dd", { class: "quote__value", text: num(r.value, 2, true) }),
-          el("dd", { class: `chg chg--${dir}`, text: isNum(c) ? `${change.format(c).replace("-", MINUS)} %` : "–" }));
-      })),
-      el("p", { class: "card__foot", text: last ? `Cierre del ${dayLongFmt.format(dayFrom(last))}, respecto al día anterior` : "Datos de Yahoo Finance" }));
-  }
-
-  function moneyBlock(m) {
-    const fx = m && m.fx;
-    const rows = fx && Array.isArray(fx.rows) ? fx.rows.filter(Boolean) : [];
-    if (!rows.length) return emptyCard("card--fx", "Cambio del euro", "Euro", "Sin datos del BCE en esta actualización.");
-    return el("section", { class: "card card--fx", "aria-label": "Cambio del euro" },
-      cardHead("Euro", "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html", "BCE"),
-      el("dl", { class: "fx" }, rows.map((row) => el("div", {}, el("dt", { text: row.pair || "" }), el("dd", { text: num(row.value, 4) })))),
-      fx.date ? el("p", { class: "card__foot", text: `Referencia del ${dayLongFmt.format(dayFrom(fx.date))}` }) : null);
-  }
-
-  function holidayBlock(h) {
-    if (!h || !h.date) return emptyCard("card--holiday", "Próximo festivo", "Próximo festivo", "Sin datos de festivos en esta actualización.");
-    const days = typeof h.days === "number" ? h.days : NaN;
-    const date = dayFrom(h.date);
-    const count = !Number.isInteger(days) || days < 0 ? null
-      : days === 0 ? el("span", { class: "holiday__num", text: "Hoy" })
-      : days === 1 ? el("span", { class: "holiday__num", text: "Mañana" })
-      : [el("span", { class: "sr-only", text: "Dentro de " }), el("span", { class: "holiday__num", text: String(days) }), el("span", { class: "holiday__unit", text: "días" })];
-    return el("section", { class: "card card--holiday", "aria-label": "Próximo festivo en Brandemburgo" },
-      cardHead("Próximo festivo"),
-      count ? el("p", { class: "holiday__count" }, count) : null,
-      el("p", { class: "holiday__name", text: h.name || "" }),
-      el("p", { class: "holiday__date", text: `${weekdayLongFmt.format(date)}, ${dayLongFmt.format(date)}` }),
-      el("p", { class: "card__foot", text: "Calendario de Brandemburgo" }));
-  }
-
-  function newsBlock(b, full) {
-    const items = Array.isArray(b.items) ? b.items.filter(Boolean) : [];
-    return el("section", { class: `card card--news${full ? " card--full" : ""}`, "aria-label": b.title || "Noticias" },
-      cardHead([el("span", { class: "sec-dot", "aria-hidden": "true" }), b.title || "Noticias"]),
-      items.length ? headlineList(items, false) : el("p", { class: "card__empty", text: "Sin titulares recientes." }));
-  }
-
-  function paintBrief(tab, doc, { offline }) {
-    const news = (Array.isArray(doc.news) ? doc.news : []).filter(Boolean);
-    panel.replaceChildren(
-      sectionHead(tab.title || doc.title || tab.name, doc.description),
-      statusOf(doc, offline),
-      el("div", { class: "bento" },
-        weatherBlock(doc.weather), roadsBlock(doc.roads, doc.generated),
-        stocksBlock(doc.markets), moneyBlock(doc.markets), holidayBlock(doc.holiday),
-        news.map((b, i) => newsBlock(b, news.length % 2 === 1 && i === news.length - 1)),
-        sourcesBox(doc)));
-  }
-
-  function paintMessage(tab, text) {
-    panel.replaceChildren(sectionHead(tab.title || tab.name), el("div", { class: "card message" }, el("p", { text }),
-      el("button", { type: "button", class: "button", onclick: () => refresh() }, "Actualizar")));
-  }
-
-  function privateNote(tab) {
-    return tab.visibility === "private"
-      ? el("p", { class: "private" }, lockIcon(), el("span", { text: "Privada: sus datos nunca se publican en esta web." }))
-      : null;
-  }
-
-  function renderExternal(tab) {
-    const embed = safeHref(tab.embed_url);
-    if (embed) {
-      panel.replaceChildren(
-        el("iframe", { class: "embed", src: embed, title: tab.title || tab.name, loading: "lazy", referrerpolicy: "no-referrer",
-          sandbox: "allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox" }),
-        el("p", { class: "hint" }, `${tab.title || tab.name}. `, outLink(tab.url || embed, "Abrir en una pestaña nueva")));
-      return;
+    group.append(...opts);
+    const bar = el("button", { type: "button", class: "bar", "aria-label": `${label}: siguiente posición`,
+      onclick: () => { const i = options.findIndex(([v]) => v === current); choose(options[(i + 1) % options.length][0], false); } });
+    const box = el("div", { class: "selector", "data-knob": name }, ...dots, el("span", { class: "base", "aria-hidden": "true" }),
+      bar, group, el("p", { class: "lb name", "aria-hidden": "true", text: label }));
+    let current = null;
+    function paint(val) {
+      current = val;
+      options.forEach(([v], i) => {
+        const on = v === val;
+        opts[i].setAttribute("aria-checked", on ? "true" : "false");
+        opts[i].tabIndex = on ? 0 : -1;
+        dots[i].classList.toggle("on", on);
+        if (on) bar.style.transform = `rotate(${ARC[i]}deg)`;
+      });
     }
-    panel.replaceChildren(sectionHead(tab.title || tab.name), el("div", { class: "card panel-copy" },
-      tab.status_label ? el("span", { class: "badge", text: tab.status_label }) : null,
-      tab.note ? el("p", { class: "note", text: tab.note }) : null,
-      safeHref(tab.url) ? outLink(tab.url, tab.link_label || "Abrir", "button") : null,
-      tab.link_hint ? el("p", { class: "hint", text: tab.link_hint }) : null,
-      privateNote(tab)));
+    function choose(val, focus) {
+      if (val === current) return;
+      paint(val);
+      if (focus) opts[options.findIndex(([v]) => v === val)].focus();
+      onChange(val);
+    }
+    group.addEventListener("keydown", (e) => {
+      const i = options.findIndex(([v]) => v === current);
+      const moves = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 };
+      let next = null;
+      if (e.key in moves) next = (i + moves[e.key] + options.length) % options.length;
+      else if (e.key === "Home") next = 0;
+      else if (e.key === "End") next = options.length - 1;
+      if (next === null) return;
+      e.preventDefault();
+      choose(options[next][0], true);
+    });
+    paint(value);
+    return { node: box, set: (val) => paint(val), get: () => current };
   }
 
-  function renderSoon(tab) {
-    panel.replaceChildren(sectionHead(tab.title || tab.name), el("div", { class: "card panel-copy" },
-      el("span", { class: "badge", text: tab.phase ? `Llega en ${tab.phase}` : "Próximamente" }),
-      tab.note ? el("p", { class: "note", text: tab.note }) : null,
-      privateNote(tab)));
+  // Rotary knob: a slider you turn with arrows, the wheel or a vertical drag; a tap can do something else.
+  function rotary({ name, label, min, max, step, value, text, onChange, onTap, cls = "" }) {
+    const turn = el("span", { class: "turn", "aria-hidden": "true" });
+    const node = el("div", { class: `rotary ${cls}`.trim(), role: "slider", tabindex: "0", "data-knob": name, "aria-label": label,
+      "aria-valuemin": String(min), "aria-valuemax": String(max) }, turn);
+    let v = value, top = max;
+    const clamp = (n) => Math.round(Math.min(top, Math.max(min, Math.round(n / step) * step)) * 100) / 100;
+    function paint() {
+      const f = top > min ? (v - min) / (top - min) : 0;
+      turn.style.setProperty("--a", `${-135 + f * 270}deg`);
+      node.setAttribute("aria-valuenow", String(v));
+      node.setAttribute("aria-valuemax", String(top));
+      node.setAttribute("aria-valuetext", text(v));
+    }
+    function set(n, fire) {
+      const c = clamp(n);
+      if (c === v) return;
+      v = c;
+      paint();
+      if (fire) onChange(v);
+    }
+    node.addEventListener("keydown", (e) => {
+      const keys = { ArrowUp: step, ArrowRight: step, ArrowDown: -step, ArrowLeft: -step, PageUp: step * 5, PageDown: -step * 5 };
+      if (e.key in keys) { e.preventDefault(); set(v + keys[e.key], true); }
+      else if (e.key === "Home") { e.preventDefault(); set(min, true); }
+      else if (e.key === "End") { e.preventDefault(); set(top, true); }
+      else if ((e.key === "Enter" || e.key === " ") && onTap) { e.preventDefault(); onTap(); }
+    });
+    node.addEventListener("wheel", (e) => { e.preventDefault(); set(v + (e.deltaY < 0 ? step : -step), true); }, { passive: false });
+    let drag = null;
+    node.addEventListener("pointerdown", (e) => {
+      drag = { y: e.clientY, v, moved: false };
+      try { node.setPointerCapture(e.pointerId); } catch { /* old browser */ }
+    });
+    node.addEventListener("pointermove", (e) => {
+      if (!drag) return;
+      const dy = drag.y - e.clientY;
+      if (Math.abs(dy) > 4) drag.moved = true;
+      if (drag.moved) set(drag.v + dy / 160 * (top - min), true);
+    });
+    const end = () => { if (drag && !drag.moved && onTap) onTap(); drag = null; };
+    node.addEventListener("pointerup", end);
+    node.addEventListener("pointercancel", () => { drag = null; });
+    paint();
+    return {
+      node,
+      set: (n) => set(n, false),
+      get: () => v,
+      setMax: (n) => { top = Math.max(min, n); v = clamp(v); paint(); },
+    };
   }
 
-  // --- Radio: one player for the whole app, so the audio keeps going when you change tab ---
-  const RADIO_TAB = "radio";
-  const RADIO_FRESH_DAYS = 8;          // the check runs every Monday
+  // Meter: the scale runs from −2 % to +2 % on ±45°, with the red zone from −2 % to −1 %.
+  let dialCount = 0;
+  function dial() {
+    const gid = `eje-${++dialCount}`;
+    const at = (deg, r) => { const t = deg * Math.PI / 180; return [150 + r * Math.sin(t), 175 - r * Math.cos(t)]; };
+    const f = (n) => n.toFixed(1);
+    const [ax, ay] = at(-45, 140), [bx, by] = at(45, 140), [rx, ry] = at(-22.5, 140);
+    const ticks = [];
+    for (let v = -2; v <= 2.001; v += 0.5) {
+      const deg = v * 22.5, major = Math.abs(v - Math.round(v)) < 0.01;
+      const [x1, y1] = at(deg, 140), [x2, y2] = at(deg, major ? 126 : 131);
+      ticks.push(svgEl("line", { x1: f(x1), y1: f(y1), x2: f(x2), y2: f(y2) }));
+    }
+    const labels = [[-2, "−2"], [-1, "−1"], [0, "0"], [1, "+1"], [2, "+2"]].map(([v, t]) => {
+      const [x, y] = at(v * 22.5, 157);
+      return svgEl("text", { x: f(x), y: f(y + 4) }, t);
+    });
+    const needle = svgEl("line", { class: "needle", x1: 150, y1: 175, x2: 150, y2: 40, stroke: "var(--aguja)", "stroke-width": 2 });
+    const svg = svgEl("svg", { viewBox: "0 0 300 170", preserveAspectRatio: "xMidYMid meet", "aria-hidden": "true" },
+      svgEl("path", { d: `M${f(ax)} ${f(ay)} A140 140 0 0 1 ${f(bx)} ${f(by)}`, fill: "none", stroke: "var(--tinta)", "stroke-width": 1.4 }),
+      svgEl("path", { d: `M${f(ax)} ${f(ay)} A140 140 0 0 1 ${f(rx)} ${f(ry)}`, fill: "none", stroke: "var(--rojo)", "stroke-width": 5 }),
+      svgEl("g", { stroke: "var(--tinta)", "stroke-width": 1.4 }, ticks),
+      svgEl("g", { "font-family": "Archivo, sans-serif", "font-size": 11, fill: "var(--tinta)", "text-anchor": "middle" }, labels),
+      svgEl("defs", {}, svgEl("radialGradient", { id: gid, cx: "40%", cy: "30%", r: "70%" },
+        svgEl("stop", { offset: "0%", "stop-color": "#5A5853" }), svgEl("stop", { offset: "60%", "stop-color": "#1E1D1A" }))),
+      needle, svgEl("circle", { cx: 150, cy: 175, r: 18, fill: `url(#${gid})` }));
+    const who = el("p", { class: "lb who", "aria-hidden": "true" });
+    const val = el("p", { class: "val", "aria-hidden": "true" });
+    const node = el("div", { class: "dial", "data-meter": "", role: "img" }, svg, who, val);
+    return {
+      node,
+      update({ name, pct }) {
+        const reading = typeof pct === "number" ? L.pct(pct) : "sin dato";
+        node.dataset.name = name;
+        node.setAttribute("aria-label", `${name}: ${reading}`);
+        who.textContent = name;
+        val.textContent = typeof pct === "number" ? L.pct(pct) : "—";
+        needle.style.transform = `rotate(${L.needleAngle(typeof pct === "number" ? pct : NaN)}deg)`;
+      },
+    };
+  }
+
+  // --- the radio, as in the current app: a fresh <audio> per station, hls.js only where the browser needs it ---
   const LOAD_TIMEOUT_MS = 15000;       // no sound after this: the station is not available right now
   const RECONNECT_AFTER_MS = 30000;    // after a longer pause, start again at the live point
-  const COUNTRY_NAMES = { ES: "España", DE: "Alemania" };
-  const STATE_TEXT = { idle: "Elige una emisora", ready: "Pulsa ▶︎ para escuchar", loading: "Cargando…",
-    live: "En directo", paused: "En pausa", error: "No disponible, prueba otra" };
-  const PLAY_ICON = ["M8 5v14l11-7z"];
-  const PAUSE_ICON = ["M7 5h4v14H7z", "M13 5h4v14h-4z"];
-  const PREV_ICON = ["M6 5h2v14H6z", "M20 5v14L9 12z"];
-  const NEXT_ICON = ["M16 5h2v14h-2z", "M4 5v14l11-7z"];
-  const VOLUME_ICON = ["M11 5 6 9H3v6h3l5 4z", "M15.5 8.5a5 5 0 0 1 0 7", "M18.5 5.5a9 9 0 0 1 0 13"];
-  const CLOSE_ICON = ["M6 6l12 12", "M18 6 6 18"];
-  const STALL_MS = 15000;              // stuck in "Cargando…" this long after a hiccup: reconnect
+  const STALL_MS = 15000;              // stuck loading this long after a hiccup: reconnect
   const MAX_RETRIES = 3;               // reconnections after a station that was playing drops
   const RETRY_RESET_MS = 60000;        // playing this long again counts as a fresh start
-  const LOGO_DATA = /^data:image\/(?:webp|png);base64,[A-Za-z0-9+/]+=*$/;
-  const CARD_NOTES = { geo: "Bloqueada fuera de su país", http: "Sin https: no suena aquí", down: "No disponible ahora" };
-  const radio = { list: [], station: null, state: "idle", active: false, audio: null, hls: null, seq: 0, timer: 0,
-    stallTimer: 0, retryTimer: 0, retries: 0, wasLive: false, liveSince: 0, announcedSeq: -1, pausedAt: 0, volume: 1 };
-  let player = null;
+  const COUNTRY = { ES: "España", DE: "Alemania" };
+  const savedVolume = store.get("volumen");
+  const radio = { list: [], station: null, state: "idle", seq: 0, audio: null, hls: null, active: false,
+    volume: typeof savedVolume === "number" ? Math.min(1, Math.max(0, savedVolume)) : 0.8,
+    timer: 0, stallTimer: 0, retryTimer: 0, tuneTimer: 0, retries: 0, wasLive: false, liveSince: 0, pausedAt: 0 };
   let hlsLoading = null;
-
-  function solidIcon(paths) {
-    const svg = icon(paths);
-    svg.setAttribute("fill", "currentColor");
-    svg.setAttribute("stroke", "none");
-    return svg;
-  }
-  function initials(name) {
-    const words = String(name || "").split(/\s+/).filter(Boolean);
-    if (words[0] && words[0].length <= 4) return words[0].toUpperCase();
-    return words.slice(0, 2).map((w) => w[0]).join("").toUpperCase();
-  }
-  const safeLogo = (value) => (typeof value === "string" && LOGO_DATA.test(value) ? value : null);
-  function logoNode(station) {
-    const box = el("span", { class: "logo", "aria-hidden": "true" });
-    const fallback = () => { box.className = "logo logo--text"; box.replaceChildren(initials(station && station.name)); };
-    const src = station && safeLogo(station.logo);
-    if (src) {
-      box.append(el("img", { src, alt: "", loading: "lazy", decoding: "async", referrerpolicy: "no-referrer", onerror: fallback }));
-    } else {
-      fallback();
-    }
-    return box;
-  }
-  const flagNode = (code) => (code === "ES" || code === "DE")
-    ? el("span", { class: `flag flag--${code.toLowerCase()}`, "aria-hidden": "true" }, el("i"), el("i"), el("i"))
-    : null;
   const playable = (st) => Boolean(st && st.status === "ok" && st.https && safeHref(st.url));
+  const stationIndex = () => (radio.station ? radio.list.findIndex((s) => s.id === radio.station.id) : -1);
 
-  function buildPlayer() {
-    const logo = el("span", { class: "logo logo--text", "aria-hidden": "true" });
-    const name = el("span", { class: "player__name" });
-    const dot = el("span", { class: "live-dot", "aria-hidden": "true", hidden: true });
-    const stateText = el("span");
-    const info = el("button", { type: "button", class: "player__info", onclick: onPlayerInfo }, logo,
-      el("span", { class: "player__text" }, name, el("span", { class: "player__state" }, dot, stateText)));
-    const main = el("button", { type: "button", class: "pbtn pbtn--main", "aria-label": "Escuchar", onclick: togglePlay }, solidIcon(PLAY_ICON));
-    const vol = el("input", { type: "range", min: "0", max: "1", step: "0.05", "aria-label": "Volumen" });
-    vol.value = String(radio.volume);
-    vol.addEventListener("input", () => setVolume(Number(vol.value)));
-    const root = el("div", { class: "player", role: "region", "aria-label": "Reproductor de radio", hidden: true },
-      el("div", { class: "player__in" }, info,
-        el("div", { class: "player__ctrls" },
-          el("button", { type: "button", class: "pbtn pbtn--step", "aria-label": "Emisora anterior", onclick: () => step(-1) }, solidIcon(PREV_ICON)),
-          main,
-          el("button", { type: "button", class: "pbtn pbtn--step", "aria-label": "Emisora siguiente", onclick: () => step(1) }, solidIcon(NEXT_ICON))),
-        el("label", { class: "player__vol" }, icon(VOLUME_ICON), vol),
-        el("button", { type: "button", class: "pbtn pbtn--close", "aria-label": "Parar la radio", onclick: stopRadio }, icon(CLOSE_ICON))));
-    document.body.append(root);
-    if ("ResizeObserver" in window) new ResizeObserver(() => syncPlayer()).observe(root);
-    return { root, logo, name, dot, stateText, info, main, vol, logoFor: null };
+  function radioLoaded(doc) {
+    const list = doc && Array.isArray(doc.stations) ? doc.stations.filter(playable) : [];
+    radio.list = list;
+    if (radio.station && !list.some((s) => s.id === radio.station.id) && !radio.active) radio.station = null;
+    if (!radio.station) {
+      const last = store.get("radio:last");
+      radio.station = list.find((s) => s.id === last) || list.find((s) => s.id === L.PRESETS[0]) || list[0] || null;
+      if (radio.state === "idle" && radio.station) radio.state = "ready";
+    }
+    sintonia.setMax(Math.max(1, list.length));
+    sintonia.set(stationIndex() + 1);
+    for (const old of dialTicks.querySelectorAll(".tick")) old.remove();
+    for (const mark of L.dial(list)) {
+      const p = L.PRESETS.indexOf(mark.id);
+      dialTicks.insertBefore(el("span", { class: p >= 0 ? "tick preset" : "tick", "data-id": mark.id,
+        "data-label": p >= 0 ? PRESET_LABELS[p] : null, style: `left:${mark.x}%` }), pointer);
+    }
   }
 
-  function onPlayerInfo() {
-    if (current !== RADIO_TAB) { select(RADIO_TAB); return; }
-    const card = radio.station && panel.querySelector(`.station[data-id="${CSS.escape(radio.station.id)}"]`);
-    if (card) { card.scrollIntoView({ block: "center" }); card.focus({ preventScroll: true }); }
-  }
-
-  function syncPlayer() {
-    if (!player) return;
-    const onRadio = current === RADIO_TAB;
-    player.root.dataset.mode = onRadio ? "full" : "mini";
-    const what = `${radio.station ? radio.station.name : "Radio"}: ${STATE_TEXT[radio.state] || ""}`;
-    player.info.setAttribute("aria-label", onRadio ? `${what}. Ir a la emisora en la lista` : `${what}. Abrir la radio`);
-    const show = onRadio || radio.active;
-    player.root.hidden = !show;
-    document.body.classList.toggle("has-player", show);
-    document.documentElement.style.setProperty("--player-h", show ? `${player.root.offsetHeight}px` : "0px");
-  }
-
-  function paintPlayer() {
-    if (!player) return;
+  function paintTuner() {
     const st = radio.station;
-    const busy = radio.state === "live" || radio.state === "loading";
-    player.name.textContent = st ? st.name : "Radio";
-    player.stateText.textContent = STATE_TEXT[radio.state] || "";
-    player.dot.hidden = radio.state !== "live";
-    if (player.logoFor !== (st && st.id)) {
-      player.logoFor = st && st.id;
-      const fresh = st ? logoNode(st) : el("span", { class: "logo logo--text", "aria-hidden": "true" });
-      player.logo.replaceWith(fresh);
-      player.logo = fresh;
+    const s = radio.state;
+    show.st.textContent = st ? st.name : "Radio";
+    show.band.textContent = st ? st.country || "" : "";
+    const where = st && st.city ? `En directo desde ${st.city}` : "En directo";
+    show.line.textContent = !radio.list.length ? "Sin emisoras ahora mismo"
+      : { idle: "Elige una presintonía", ready: "Pulsa directo para escuchar", loading: "Sintonizando…", live: where,
+        paused: "En pausa", error: "No disponible, prueba otra" }[s] || "";
+    const playing = s === "live" || s === "loading";
+    directo.setAttribute("aria-pressed", playing ? "true" : "false");
+    setLed("directo", s === "live" ? "amber" : s === "loading" ? "pulse" : "off");
+    for (const id of L.PRESETS) {
+      const mine = st && st.id === id;
+      setLed(`p-${id}`, !mine ? "off" : s === "live" ? "amber" : s === "loading" ? "pulse" : "white");
     }
-    player.main.replaceChildren(solidIcon(busy ? PAUSE_ICON : PLAY_ICON));
-    player.main.setAttribute("aria-label", busy ? "Pausar" : "Escuchar");
-    markStations();
-    syncPlayer();
+    const i = stationIndex();
+    if (i >= 0) sintonia.set(i + 1);
+    const mark = st ? L.dial(radio.list).find((m) => m.id === st.id) : null;
+    pointer.style.left = `${mark ? mark.x : 0}%`;
+    for (const node of document.querySelectorAll(".emisoras button.station")) {
+      const on = !!st && node.dataset.id === st.id;
+      if (on) node.setAttribute("aria-current", "true"); else node.removeAttribute("aria-current");
+      const l = node.querySelector(".led");
+      if (l) l.dataset.level = !on ? "off" : s === "live" ? "amber" : s === "loading" ? "pulse" : "white";
+    }
   }
 
-  function setState(state) {
+  function setState(next) {
     const before = radio.state;
-    radio.state = state;
-    paintPlayer();
+    radio.state = next;
+    paintTuner();
     if ("mediaSession" in navigator) {
-      try { navigator.mediaSession.playbackState = state === "live" || state === "loading" ? "playing" : radio.active ? "paused" : "none"; } catch { /* old browser */ }
+      try { navigator.mediaSession.playbackState = next === "live" || next === "loading" ? "playing" : radio.active ? "paused" : "none"; } catch { /* old browser */ }
     }
-    if (state !== before && radio.station && state === "live" && radio.announcedSeq !== radio.seq) {
-      radio.announcedSeq = radio.seq;
-      announce.textContent = `En directo: ${radio.station.name}`;
-    } else if (state !== before && radio.station && state === "error") {
-      announce.textContent = `${radio.station.name}: no disponible`;
-    }
-  }
-
-  function markStations() {
-    for (const card of panel.querySelectorAll(".station")) {
-      const on = Boolean(radio.station && card.dataset.id === radio.station.id);
-      if (on) card.setAttribute("aria-current", "true"); else card.removeAttribute("aria-current");
-      // the second line shows the city, or what the current station is doing (so the name keeps its width)
-      const line = card.querySelector(".station__city");
-      if (!line) continue;
-      const showState = on && radio.state !== "idle" && radio.state !== "ready";
-      line.classList.toggle("is-state", showState);
-      line.replaceChildren();
-      if (!showState) { line.textContent = line.dataset.text || ""; continue; }
-      if (radio.state === "live") line.append(el("span", { class: "dot", "aria-hidden": "true" }));
-      line.append({ live: "En directo", loading: "Cargando…", paused: "En pausa", error: "No disponible, prueba otra" }[radio.state] || "");
-    }
+    if (next !== before && radio.station && next === "live") announce(`En directo: ${radio.station.name}`);
+    else if (next !== before && radio.station && next === "error") announce(`${radio.station.name}: no disponible`);
   }
 
   function setMediaSession(st) {
     if (!("mediaSession" in navigator) || typeof MediaMetadata !== "function") return;
     try {
       const logo = safeLogo(st.logo);
-      navigator.mediaSession.metadata = new MediaMetadata({
-        title: st.name, artist: [st.city, COUNTRY_NAMES[st.country] || st.country].filter(Boolean).join(", "), album: "Superapp: Radio",
+      navigator.mediaSession.metadata = new MediaMetadata({ title: st.name,
+        artist: [st.city, COUNTRY[st.country] || st.country].filter(Boolean).join(", "), album: "superapp SA-5000",
         artwork: logo ? [{ src: logo, sizes: "128x128", type: logo.slice(5, logo.indexOf(";")) }] : [] });
     } catch { /* metadata is a nice-to-have */ }
   }
@@ -1248,7 +937,7 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
     if (window.Hls) return Promise.resolve();
     if (!hlsLoading) {
       hlsLoading = new Promise((resolve, reject) => {
-        const script = el("script", { src: "assets/vendor/hls.light.min.js", async: true });
+        const script = el("script", { src: "./assets/vendor/hls.light.min.js", async: true });
         script.addEventListener("load", () => resolve());
         script.addEventListener("error", () => { hlsLoading = null; reject(new Error("hls.js")); });
         document.head.append(script);
@@ -1306,8 +995,7 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
     teardown();
     setState("error");
   }
-  // A station that was playing and drops (network change, server hiccup) is reconnected a few times
-  // before giving up. One that never started fails straight away.
+  // A station that was playing and drops is reconnected a few times before giving up; one that never started fails at once.
   function dropped() {
     const st = radio.station;
     if (!st || !radio.wasLive) { failRadio(); return; }
@@ -1371,7 +1059,7 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
     if (radio.audio && radio.state === "live") radio.audio.pause();
   }
   function resumeRadio() {
-    const st = radio.station || radio.list.find(playable);
+    const st = radio.station || radio.list[0];
     if (!st) return;
     const audio = radio.audio;
     const seq = radio.seq;
@@ -1397,151 +1085,362 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
   function step(direction) {
     const list = radio.list;
     if (!list.length) return;
-    const start = radio.station ? list.findIndex((s) => s.id === radio.station.id) : -1;
-    const base = start >= 0 ? start : (direction > 0 ? -1 : list.length);
-    for (let i = 1; i <= list.length; i += 1) {
-      const next = list[(((base + direction * i) % list.length) + list.length) % list.length];
-      if (playable(next)) { playStation(next); return; }
+    const i = stationIndex();
+    tuneTo(((i < 0 ? 0 : i + direction) % list.length + list.length) % list.length);
+  }
+  // Turning SINTONÍA changes the station; it only plays if the radio was already on (a short wait while turning).
+  function tuneTo(index) {
+    const st = radio.list[index];
+    if (!st || (radio.station && radio.station.id === st.id)) return;
+    const wasOn = radio.state === "live" || radio.state === "loading";
+    clearTimeout(radio.tuneTimer);
+    if (!wasOn) {
+      radio.seq += 1;
+      teardown();
+      radio.station = st;
+      store.set("radio:last", st.id);
+      setState("ready");
+      return;
     }
+    radio.station = st;
+    paintTuner();
+    radio.tuneTimer = setTimeout(() => playStation(st), 450);
   }
   function setVolume(value) {
     radio.volume = Math.min(1, Math.max(0, Number.isFinite(value) ? value : 1));
     if (radio.audio) radio.audio.volume = radio.volume;
-    store.set("radio:volume", radio.volume);
+    store.set("volumen", radio.volume);
   }
   function tapStation(id) {
     const st = radio.list.find((s) => s.id === id);
-    if (!st) return;
+    if (!st) { announce("Esa emisora no está disponible ahora"); return; }
     if (radio.station && radio.station.id === id && (radio.state === "live" || radio.state === "loading")) return;
+    clearTimeout(radio.tuneTimer);
     playStation(st);
   }
 
-  function radioStatus(doc, offline, list) {
-    const ok = list.filter(playable).length;
-    const checked = doc.checked || doc.generated;
-    const ageDays = (Date.now() - new Date(checked)) / 86400000;
-    let level = !list.length ? "bad" : ok === list.length ? "ok" : ok ? "warn" : "bad";
-    let text = list.length ? `Emisoras comprobadas ${whenLong(checked)}: suenan ${ok} de ${list.length}.` : "No hay emisoras en la lista.";
-    if (ageDays > RADIO_FRESH_DAYS) { level = level === "bad" ? "bad" : "warn"; text += " La comprobación semanal no ha vuelto a pasar desde entonces."; }
-    if (offline) { level = level === "bad" ? "bad" : "warn"; text += " Sin conexión: es la lista guardada en este dispositivo."; }
-    return statusLine(level, text);
+
+  // --- the units ---
+  const entrada = selector({ name: "entrada", label: "Entrada", options: L.ENTRADAS, value: state.entrada, onChange: go });
+  const titulares = selector({ name: "titulares", label: "Titulares", options: L.ZONE_LABELS, value: state.zona,
+    onChange: (zona) => {
+      state.zona = zona;
+      if (state.entrada !== "hoy" && state.entrada !== "leer") go("hoy");
+      paintSide();
+      announce(`Titulares: ${L.ZONE_LABELS.find(([z]) => z === zona)[1]}`);
+    } });
+  const ledRow = (name, label) => el("li", {}, led(name), el("span", { class: "lb", text: label }), el("span", { class: "sr", "data-sr": name }));
+  const volumen = rotary({ name: "volumen", label: "Volumen", min: 0, max: 1, step: 0.05, value: radio.volume,
+    text: (v) => `${Math.round(v * 100)} %`, onChange: (v) => setVolume(v) });
+  const noche = key({ name: "noche", label: "Noche", ledName: "noche", toggle: true, onPress: () => setFinish(document.documentElement.dataset.acabado !== "negro") });
+  const volumenWrap = el("div", { class: "knob vol" }, volumen.node, el("p", { class: "lb", "aria-hidden": "true", text: "Volumen" }));
+  const previo = unit("previo", "Previo",
+    entrada.node, titulares.node,
+    el("ul", { class: "leds", "aria-label": "Luces" }, ledRow("lluvia", "Lluvia"), ledRow("autobahn", "Autobahn"),
+      ledRow("dwd", "Avisos DWD"), ledRow("datos", "Datos de hoy")),
+    volumenWrap,
+    el("div", { class: "keys" },
+      key({ name: "estado", label: "Estado", ledName: "estado", onPress: openEstado }),
+      noche,
+      key({ name: "actualizar", label: "Actualizar", ledName: "actualizar", onPress: () => load(true) })),
+    el("p", { class: "brand" }, el("span", { class: "w", text: "superapp" }), el("span", { class: "lb", text: "SA-5000" })));
+
+  const dials = [dial(), dial()];
+  const stageCaption = el("p", { class: "lb" });
+  const medidor = key({ name: "medidor", label: "Medidor", capClass: "wide", onPress: () => {
+    state.pair = (state.pair + 1) % 2;
+    paintStage();
+    paintSide();
+    const m = L.markets(state.docs.hoy, state.pair);
+    announce(`Medidores: ${m.meters.map((x) => x.name).join(" y ")}`);
+  } });
+  const stage = unit("stage", "Etapa: bolsa", el("div", { class: "window" }, dials[0].node, dials[1].node),
+    el("div", { class: "row" }, stageCaption, medidor));
+
+  const show = { st: el("p", { class: "st", text: "Radio" }), band: el("p", { class: "lb" }), line: el("p", { class: "lb" }) };
+  const PRESET_LABELS = ["RNE", "SER", "DLF", "Eins"];
+  const presets = L.PRESETS.map((id, i) => key({ name: `p-${id}`, label: PRESET_LABELS[i], ledName: `p-${id}`,
+    aria: `Presintonía ${PRESET_LABELS[i]}`, onPress: () => tapStation(id) }));
+  const directo = key({ name: "directo", label: "Directo", ledName: "directo", toggle: true, capClass: "wide", onPress: () => togglePlay() });
+  const sintonia = rotary({ name: "sintonia", label: "Sintonía", min: 1, max: 1, step: 1, value: 1, cls: "line",
+    text: (v) => (radio.list[v - 1] ? radio.list[v - 1].name : "Sin emisoras"), onChange: (v) => tuneTo(v - 1),
+    onTap: () => tuneTo((stationIndex() + 1) % Math.max(1, radio.list.length)) });
+  const dialTicks = el("div", { class: "ticks" }, el("span", { class: "rule" }), el("span", { class: "lb band", style: "left:0", text: "España" }),
+    el("span", { class: "lb band", style: "left:52%", text: "Alemania" }));
+  const pointer = el("span", { class: "pointer", style: "left:0" });
+  dialTicks.append(pointer);
+  const dialwin = el("div", { class: "dialwin", "aria-hidden": "true", onclick: (e) => {
+    const box = dialTicks.getBoundingClientRect();
+    const x = (e.clientX - box.left) / box.width * 100;
+    const marks = L.dial(radio.list);
+    if (!marks.length) return;
+    const near = marks.reduce((a, b) => (Math.abs(b.x - x) < Math.abs(a.x - x) ? b : a));
+    tuneTo(radio.list.findIndex((st) => st.id === near.id));
+  } }, dialTicks);
+  const tuner = unit("tuner", "Sintonizador", dialwin, el("div", { class: "ctrls" },
+    el("div", { class: "display", role: "status" }, el("div", { class: "top" }, show.st, show.band), show.line),
+    el("div", { class: "presets" }, ...presets, directo),
+    el("div", { class: "knob" }, el("p", { class: "lb", "aria-hidden": "true", text: "Sintonía" }), sintonia.node)));
+
+  // On the folded Fold the volume joins the tuner: the radio controls stay together and the headlines come up.
+  const folded = matchMedia("(max-width: 599px)");
+  const placeVolume = () => {
+    if (folded.matches) tuner.querySelector(".ctrls").append(volumenWrap);
+    else previo.querySelector(".keys").before(volumenWrap);
+  };
+  placeVolume();
+  try { folded.addEventListener("change", placeVolume); } catch { folded.addListener(placeVolume); }
+  // RADAR: the radar page on a monitor, loaded only the first time you go there.
+  let monitor = null;
+  function ensureMonitor() {
+    if (monitor) return monitor;
+    const fin = state.tabs.find((t) => t.id === "finanzas") || {};
+    const raw = fin.embed_url || fin.url || "https://pauquevedo.github.io/cfo-app-html5/";
+    const src = typeof raw === "string" && raw.startsWith("https://") ? raw : "https://pauquevedo.github.io/cfo-app-html5/";
+    monitor = unit("monitor", "Monitor: radar del ciclo de la IA",
+      el("div", { class: "screen" }, el("iframe", { src, title: "Radar del ciclo de la IA", loading: "lazy", referrerpolicy: "no-referrer" })),
+      el("div", { class: "row" }, el("p", { class: "lb", text: "Radar del ciclo de la IA" }),
+        el("a", { class: "kc", href: src, target: "_blank", rel: "noopener" }, el("span", { class: "lb", text: "Abrir" }),
+          el("span", { class: "cap wide", "aria-hidden": "true", text: "Pantalla completa" }))));
+    stage.after(monitor);
+    return monitor;
   }
 
-  function stationCard(st) {
-    const down = !playable(st);
-    const note = CARD_NOTES[st.reason] || (st.url && !st.https ? CARD_NOTES.http : CARD_NOTES.down);
-    return el("li", {}, el("button", { type: "button", class: `station${down ? " is-down" : ""}`, "data-id": st.id, onclick: () => tapStation(st.id) },
-      logoNode(st),
-      el("span", {}, el("span", { class: "station__name", text: st.name }),
-        el("span", { class: "station__city", "data-text": down ? note : st.city || "", text: down ? note : st.city || "" }))));
+  // AGENDA: a clock with the date and the next public holiday.
+  const clock = { hora: el("p", { class: "hora" }), fecha: el("p", { class: "lb" }), fiesta: el("p", { class: "t" }), timer: 0 };
+  const reloj = unit("reloj", "Reloj",
+    el("div", { class: "display" }, clock.hora, clock.fecha),
+    el("div", { class: "next" }, el("p", { class: "lb", text: "Próximo festivo" }), clock.fiesta));
+  function tick() {
+    const now = new Date();
+    clock.hora.textContent = L.when(now, now);
+    clock.fecha.textContent = L.longDate(now);
+    const a = L.agenda(state.docs.hoy, state.tabs, now);
+    const sub = a.holiday ? a.holiday.sub.charAt(0).toLowerCase() + a.holiday.sub.slice(1) : "";
+    clock.fiesta.textContent = a.holiday ? `${a.holiday.title}, ${sub}` : "Sin festivos cerca";
   }
+  const side = el("div", { class: "side" });
+  app.append(el("div", { class: "rack" }, previo, stage, reloj, tuner), side);
 
-  function paintRadio(tab, doc, { offline }) {
-    const list = (Array.isArray(doc.stations) ? doc.stations : []).filter((s) => s && s.id && s.name);
-    radio.list = list;
-    if (!radio.station) {
-      const last = list.find((s) => s.id === store.get("radio:last"));
-      if (last) { radio.station = last; radio.state = "ready"; }
-    } else if (!radio.active) {
-      radio.station = list.find((s) => s.id === radio.station.id) || radio.station;
-    }
-    const codes = [...new Set(list.map((s) => s.country))];
-    const nodes = [sectionHead(tab.title || doc.title || "Radio", doc.description), radioStatus(doc, offline, list)];
-    if (!list.length) nodes.push(el("p", { class: "card message", text: "Todavía no hay emisoras. Pulsa Actualizar en un momento." }));
-    for (const code of codes) {
-      const group = list.filter((s) => s.country === code);
-      const name = COUNTRY_NAMES[code] || code;
-      nodes.push(el("section", { class: "country", "aria-label": name },
-        el("div", { class: "country__head" }, el("h3", {}, flagNode(code), name), el("span", { text: `${group.length} emisoras` })),
-        el("ul", { class: "stations" }, group.map(stationCard))));
-    }
-    panel.replaceChildren(...nodes);
-    paintPlayer();
-  }
+  const dialog = el("dialog", { id: "estado", "aria-labelledby": "estado-t" });
+  dialog.addEventListener("click", (e) => { if (e.target === dialog) dialog.close(); });
+  document.body.append(dialog);
 
-  function initRadio() {
-    const saved = Number(store.get("radio:volume"));
-    radio.volume = Number.isFinite(saved) && store.get("radio:volume") !== null ? Math.min(1, Math.max(0, saved)) : 1;
-    player = buildPlayer();
-    mediaHandlers();
-    paintPlayer();
+  // --- painting ---
+  function paintLeds() {
+    const hoy = state.docs.hoy;
+    const w = L.weather(hoy), r = L.roads(hoy), a = L.alerts(hoy);
+    const today = !!hoy && L.isToday(hoy.generated, state.now);
+    const sr = { lluvia: w.led === "amber" ? "probable" : "poco probable", autobahn: r.led === "amber" ? "con incidencias" : r.led === "green" ? "despejada" : "sin datos",
+      dwd: a.led === "amber" ? a.text : "ninguno", datos: today ? "al día" : "no son de hoy" };
+    setLed("lluvia", w.led);
+    setLed("autobahn", r.led);
+    setLed("dwd", a.led);
+    setLed("datos", today ? "green" : "amber");
+    for (const [name, text] of Object.entries(sr)) for (const n of document.querySelectorAll(`[data-sr="${name}"]`)) n.textContent = `: ${text}`;
+    const st = L.status(state.tabs, state.docs, state.now);
+    setLed("estado", st.allFresh ? "white" : "amber");
   }
-
-  // --- start and refresh ---
-  function hashId() {
-    try { return decodeURIComponent(location.hash.slice(1)); } catch { return ""; }  // "#%" must not break the app
+  function paintStage() {
+    const m = L.markets(state.docs.hoy, state.pair);
+    m.meters.forEach((meter, i) => dials[i].update(meter));
+    stageCaption.textContent = L.stageCaption(m.meters);
+    medidor.querySelector(".cap").textContent = state.pair === 0 ? "DAX y S&P" : "IBEX y Stoxx";
   }
-  function setDateline() {
-    const narrow = window.matchMedia("(max-width: 520px)").matches;
-    document.getElementById("dateline").textContent = new Intl.DateTimeFormat("es-ES", narrow
-      ? { weekday: "short", day: "numeric", month: "short" } : { weekday: "long", day: "numeric", month: "long" }).format(new Date()).replace(/\./g, "");
+  function story(h, kind) {
+    const href = safeHref(h.url);
+    const title = href ? el("a", { href, target: "_blank", rel: "noopener", text: h.title }) : h.title;
+    return el("article", { class: kind === true || kind === "top" ? "it top" : kind === "dest" ? "it dest" : "it", "data-tab": h.tab },
+      el("h3", {}, title), el("p", { class: "meta", text: L.sourcesLine(h, state.now) }));
   }
-  let loadedAt = Date.now();
-  function pickStart() {
-    const ids = tabs.map((t) => t.id);
-    const fromHash = hashId();
-    if (ids.includes(fromHash)) return fromHash;
-    const last = store.get("lastTab");
-    if (ids.includes(last)) return last;
-    return (tabs.find((t) => t.kind === "news" || t.kind === "data") || tabs[0]).id;
+  function fichaHoy() {
+    const hoy = state.docs.hoy;
+    const cells = [L.weather(hoy), L.roads(hoy), L.markets(hoy, state.pair).other, L.holiday(hoy)];
+    const zona = state.zona;
+    const main = L.headlines(state.docs, zona, state.now, zona === "todo" ? 6 : 8, zona === "todo" ? 2 : 4);
+    const work = zona === "todo" ? L.headlines(state.docs, "trabajo", state.now, 2, 1) : [];
+    const zoneName = L.ZONE_LABELS.find(([z]) => z === zona)[1];
+    return el("section", { class: "ficha", "aria-labelledby": "ficha-t" },
+      el("div", { class: "head" }, el("h2", { class: "lb", id: "ficha-t", text: "Programa de hoy" }),
+        el("p", { class: "date", text: L.longDate(state.now) })),
+      el("div", { class: "sum" }, cells.map((c) => el("div", {}, el("p", { class: "t", text: c.title }), el("p", { class: "s", text: c.sub || "" })))),
+      hoy && L.isToday(hoy.generated, state.now) ? null : el("p", { class: "aviso", role: "status",
+        text: hoy ? `Ojo: estos datos son de ${L.when(hoy.generated, state.now)}. Pulsa ACTUALIZAR o mira ESTADO.` : "Ojo: no he podido leer los datos de hoy. Pulsa ACTUALIZAR." }),
+      zona === "todo" ? null : el("p", { class: "lb zone", text: `Titulares: ${zoneName}` }),
+      main.length ? el("div", { class: "list" }, main.map((h, i) => story(h, i === 0)))
+        : el("p", { class: "empty", text: "No hay titulares de esta zona ahora mismo." }),
+      work.length ? el("h3", { class: "lb sub", text: "Trabajo" }) : null,
+      work.length ? el("div", { class: "list" }, work.map((h) => story(h, false))) : null);
   }
-
-  async function refresh() {
-    if (refreshBtn.classList.contains("is-busy")) return;
-    refreshBtn.classList.add("is-busy");
-    refreshBtn.setAttribute("aria-busy", "true");
-    setDateline();
-    loadedAt = Date.now();
-    let ok = true;
-    try {
-      const registry = await loadTabs(true);
-      applyRegistry(registry);
-      buildTabs();
-      if (!tabs.some((t) => t.id === current)) current = pickStart();
-      ok = (await select(current, { fresh: true })) !== false;
-    } catch { ok = false; }
-    refreshBtn.classList.remove("is-busy");
-    refreshBtn.removeAttribute("aria-busy");
-    announce.textContent = ok ? "Datos actualizados" : "No se ha podido actualizar; se muestran los datos guardados";
+  const whenLong = (iso) => (L.isToday(iso, state.now) ? `hoy a las ${L.when(iso, state.now)}` : L.when(iso, state.now));
+  function lectura() {
+    const zoneName = L.ZONE_LABELS.find(([z]) => z === state.zona)[1];
+    const sections = L.readingList(state.docs, state.zona, state.tabs);
+    const total = sections.reduce((n, sec) => n + sec.highlights.length + sec.items.length, 0);
+    const jump = (id) => {
+      const target = document.getElementById(`s-${id}`);
+      if (!target) return;
+      target.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+      target.setAttribute("tabindex", "-1");
+      target.focus({ preventScroll: true });
+    };
+    const indice = el("nav", { class: "ficha indice", "aria-labelledby": "ind-t" },
+      el("div", { class: "head" }, el("h2", { class: "lb", id: "ind-t", text: `Leer: ${zoneName}` }),
+        el("p", { class: "date", text: `${total} titulares en ${sections.length} ${sections.length === 1 ? "ficha" : "fichas"}` })),
+      el("ol", {}, sections.map((sec) => el("li", {}, el("button", { type: "button", onclick: () => jump(sec.id) },
+        el("span", { class: "n", text: sec.title }),
+        el("span", { class: "c", text: sec.missing ? "sin datos" : String(sec.highlights.length + sec.items.length) }))))));
+    return [indice, ...sections.map((sec) => {
+      const list = [...sec.highlights.map((h) => story({ ...h, tab: sec.tab }, "dest")), ...sec.items.map((h) => story({ ...h, tab: sec.tab }, false))];
+      return el("section", { class: "ficha lectura", "data-tab": sec.tab, "aria-labelledby": `s-${sec.id}` },
+        el("div", { class: "head" }, el("h2", { class: "lb", id: `s-${sec.id}`, text: sec.title }),
+          el("p", { class: "date", text: sec.missing ? "Sin datos ahora mismo" : sec.generated ? `Actualizado ${whenLong(sec.generated)}` : "" })),
+        list.length ? el("div", { class: "list" }, list) : el("p", { class: "empty", text: `No hay titulares de ${zoneName} aquí ahora mismo.` }));
+    })];
   }
-
-  function applyRegistry(registry) {
-    tabs = sortTabs(registry);
-    groups = Array.isArray(registry && registry.groups) ? registry.groups.filter((g) => g && g.id && g.name) : [];
-    if (!groups.length) groups = tabs.map((t) => ({ id: t.id, name: t.name, color: "#22201C" }));  // an old cached registry
-    for (const t of tabs) if (!groups.some((g) => g.id === t.group)) t.group = groups.some((g) => g.id === t.id) ? t.id : groups[0].id;
-  }
-  function sortTabs(registry) {
-    const list = Array.isArray(registry && registry.tabs) ? registry.tabs.filter((t) => t && t.id && t.name) : [];
-    return list.sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
-  }
-
-  async function start() {
-    setDateline();
-    initRadio();
-    if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => { /* works without it, just not offline */ });
-    refreshBtn.addEventListener("click", refresh);
-    window.addEventListener("hashchange", () => {
-      const id = hashId();
-      if (id && id !== current) select(id);
+  const initials = (name) => String(name || "?").split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join("").toUpperCase();
+  function emisoras() {
+    const doc = state.docs.radio;
+    const total = doc && Array.isArray(doc.stations) ? doc.stations.length : 0;
+    const checked = doc && (doc.checked || doc.generated);
+    const groups = [["ES", "España"], ["DE", "Alemania"]].map(([code, name]) => {
+      const list = radio.list.filter((st) => st.country === code);
+      if (!list.length) return null;
+      return el("div", { class: "grupo" }, el("h3", { class: "lb", text: `${name}, ${list.length}` }),
+        el("div", { class: "stations" }, list.map((st) => {
+          const logo = safeLogo(st.logo);
+          return el("button", { type: "button", class: "station", "data-id": st.id, onclick: () => tapStation(st.id) },
+            logo ? el("img", { src: logo, alt: "", width: "32", height: "32" }) : el("span", { class: "ini", "aria-hidden": "true", text: initials(st.name) }),
+            el("span", { class: "nm" }, el("span", { class: "n", lang: st.country === "DE" ? "de" : "es", text: st.name }),
+              el("span", { class: "c", text: st.city || "" })),
+            el("span", { class: "led", "data-level": "off", "aria-hidden": "true" }));
+        })));
     });
-    // Coming back to a tab left open (e.g. overnight on the Fold) re-reads the published data.
-    document.addEventListener("visibilitychange", () => {
-      if (document.visibilityState === "visible" && tabs.length && Date.now() - loadedAt > 30 * 60 * 1000) refresh();
-    });
-    try {
-      applyRegistry(await loadTabs(false));
-    } catch {
-      panel.replaceChildren(el("div", { class: "card message" },
-        el("p", { text: "No se ha podido cargar la lista de pestañas. Comprueba la conexión y pulsa Actualizar." })));
-      return;
-    }
-    if (!tabs.length) return;
-    buildTabs();
-    select(pickStart());
+    return el("section", { class: "ficha emisoras", "aria-labelledby": "em-t" },
+      el("div", { class: "head" }, el("h2", { class: "lb", id: "em-t", text: "Emisoras" }),
+        el("p", { class: "date", text: checked ? `Comprobadas ${whenLong(checked)}: suenan ${radio.list.length} de ${total}` : "" })),
+      radio.list.length ? groups : el("p", { class: "empty", text: "No hay emisoras disponibles ahora mismo." }));
+  }
+  function mercados() {
+    const t = L.marketTable(state.docs.hoy);
+    const head = el("tr", {}, el("th", { scope: "col", text: "Índice" }), el("th", { scope: "col", class: "num", text: "Puntos" }),
+      el("th", { scope: "col", class: "num", text: "Cambio" }), el("th", { scope: "col", class: "num", text: "Fecha" }));
+    const link = safeHref(t.link);
+    return el("section", { class: "ficha mercados", "aria-labelledby": "mk-t" },
+      el("div", { class: "head" }, el("h2", { class: "lb", id: "mk-t", text: "Mercados" }),
+        el("p", { class: "date", text: "Último dato de cada bolsa" })),
+      t.rows.length ? el("table", {}, el("thead", {}, head), el("tbody", {}, t.rows.map((r) => el("tr", {},
+        el("th", { scope: "row", text: r.name }), el("td", { class: "num", text: r.value }), el("td", { class: "num", text: r.pct }),
+        el("td", { class: "num", text: r.date })))))
+        : el("p", { class: "empty", text: "Sin datos de bolsa ahora mismo." }),
+      t.fx.length ? el("h3", { class: "lb sub", text: t.fxDate ? `Euro, BCE del ${t.fxDate}` : "Euro" }) : null,
+      t.fx.length ? el("ul", { class: "fx" }, t.fx.map((r) => el("li", {}, el("span", { text: r.pair }), el("span", { class: "num", text: r.value })))) : null,
+      link ? el("p", { class: "more" }, el("a", { href: link, target: "_blank", rel: "noopener", text: "Más índices en Yahoo Finanzas" })) : null);
+  }
+  function fichaAgenda() {
+    const a = L.agenda(state.docs.hoy, state.tabs, state.now);
+    const block = (cls, label, title, sub) => el("div", { class: cls }, el("p", { class: "lb", text: label }),
+      el("h3", { text: title }), sub ? el("p", { class: "s", text: sub }) : null);
+    return el("section", { class: "ficha agenda", "aria-labelledby": "ag-t" },
+      el("div", { class: "head" }, el("h2", { class: "lb", id: "ag-t", text: "Agenda" }), el("p", { class: "date", text: L.longDate(state.now) })),
+      a.days.length ? a.days.map((d) => block("dia", `${d.label}, ${d.date}`, d.title, d.sub))
+        : el("p", { class: "empty", text: "Sin datos del tiempo ahora mismo." }),
+      a.holiday ? block("fest", "Próximo festivo en Berlín", a.holiday.title, a.holiday.sub) : null,
+      a.private.map((x) => el("div", { class: "privado", "data-tab": x.id }, el("p", { class: "lb", text: "Privado" }),
+        el("h3", { text: x.title }), el("p", { class: "s", text: x.note }),
+        /no se publica/i.test(x.note) ? null : el("p", { class: "s", text: "No se publica nada en la web." }))));
+  }
+  function fichaSoon(name) {
+    return el("section", { class: "ficha soon" }, el("h2", { class: "lb", text: name }),
+      el("p", { text: "Llega en la siguiente fase del SA-5000." }));
+  }
+  function paintSide() {
+    const views = { hoy: fichaHoy, leer: lectura, radio: emisoras, radar: mercados, agenda: fichaAgenda };
+    const out = (views[state.entrada] || fichaHoy)();
+    side.replaceChildren(...[out].flat());
+    if (state.entrada === "radio") paintTuner();
+  }
+  function paintAll() {
+    paintLeds();
+    paintStage();
+    paintSide();
+    paintTuner();
   }
 
-  start();
+  function go(value) {
+    if (!ENTRADA_IDS.includes(value)) value = "hoy";
+    state.entrada = value;
+    app.dataset.entrada = value;
+    entrada.set(value);
+    stage.hidden = !(value === "hoy" || value === "radar");
+    reloj.hidden = value !== "agenda";
+    if (value === "radar") ensureMonitor();
+    if (monitor) monitor.hidden = value !== "radar";
+    clearInterval(clock.timer);
+    if (value === "agenda") { tick(); clock.timer = setInterval(tick, 15000); }
+    try { history.replaceState(null, "", value === "hoy" ? location.pathname : `#${value}`); } catch { /* file:// */ }
+    paintSide();
+    announce(`Entrada: ${L.ENTRADAS.find(([v]) => v === value)[1]}`);
+  }
+
+  function setFinish(black) {
+    const finish = black ? "negro" : "plata";
+    document.documentElement.dataset.acabado = finish;
+    noche.setAttribute("aria-pressed", black ? "true" : "false");
+    setLed("noche", black ? "white" : "off");
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute("content", black ? "#161618" : "#E5E4E0");
+    store.set("acabado", finish);
+  }
+
+  function openEstado() {
+    const st = L.status(state.tabs, state.docs, state.now);
+    const rows = st.rows.map((r) => {
+      const when = !r.generated ? "Sin datos"
+        : L.isToday(r.generated, state.now) ? `Hoy a las ${L.when(r.generated, state.now)}` : cap1(L.when(r.generated, state.now));
+      return el("li", { "data-row": r.id, "data-fresh": String(r.fresh && r.ok) },
+        el("span", { class: "led", "data-level": r.fresh && r.ok ? "green" : "amber", "aria-hidden": "true" }),
+        el("span", { text: r.title }),
+        el("span", { class: "when", text: r.ok || !r.generated ? when : `${when}, con errores` }));
+    });
+    dialog.replaceChildren(
+      el("h2", { class: "lb", id: "estado-t", text: "Estado de los datos" }),
+      el("ul", { class: "rows" }, rows),
+      el("p", { class: "close" }, el("button", { type: "button", class: "kc", onclick: () => dialog.close() },
+        el("span", { class: "lb", text: "Cerrar" }), el("span", { class: "cap", "aria-hidden": "true" }))));
+    if (!dialog.open) dialog.showModal();
+  }
+
+  async function load(fresh) {
+    if (state.loading) return;
+    state.loading = true;
+    setLed("actualizar", "pulse");
+    try {
+      const reg = await getJSON("./tabs.json", fresh);
+      if (reg && Array.isArray(reg.tabs)) state.tabs = reg.tabs;
+    } catch { /* keep the list we know */ }
+    const ids = state.tabs.filter((t) => t.visibility === "public" && (t.kind === "news" || t.kind === "data")).map((t) => t.id);
+    const got = await Promise.allSettled(ids.map((id) => getJSON(`./data/${id}.json`, fresh)));
+    const docs = {};
+    got.forEach((r, i) => { if (r.status === "fulfilled" && r.value && typeof r.value === "object") docs[ids[i]] = r.value; });
+    state.docs = docs;
+    state.now = new Date();
+    radioLoaded(docs.radio);
+    paintAll();
+    setLed("actualizar", "off");
+    state.loading = false;
+    app.dataset.ready = "true";
+    app.removeAttribute("aria-busy");
+    if (fresh) announce("Datos actualizados");
+  }
+
+  setFinish(store.get("acabado") === "negro");
+  go(state.entrada);
+  window.addEventListener("hashchange", () => go(fromHash()));
+  mediaHandlers();
+  load(false);
+  // Opens without a connection with the last data it read (the app's own service worker, network first).
+  if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => { /* not on file:// */ });
 })();
 </script>
 </body>

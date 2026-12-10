@@ -30,7 +30,7 @@ def main(argv):
     entradas = argv[1:] or ["hoy"]
     server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(_Quiet, directory=str(ROOT)))
     threading.Thread(target=server.serve_forever, daemon=True).start()
-    url = f"http://127.0.0.1:{server.server_address[1]}/sa5000/"
+    url = f"http://127.0.0.1:{server.server_address[1]}/"
     chrome = shutil.which("google-chrome") or shutil.which("chromium")
     with sync_playwright() as p:
         browser = p.chromium.launch(executable_path=chrome, args=["--no-sandbox"])

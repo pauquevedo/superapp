@@ -2,8 +2,7 @@
 
     python -m pipeline.site --out _site
 
-It copies index.html, tabs.json, assets/ and the SA-5000 page (sa5000/, published at /superapp/sa5000/ while it is
-on trial), and from data/ only the files of tabs that are public and build data today. A data file left behind by a
+It copies index.html, tabs.json, assets/ and sa5000/ (a redirect to the main page for old bookmarks), and from data/ only the files of tabs that are public and build data today. A data file left behind by a
 tab that later became private is never published.
 """
 from __future__ import annotations

@@ -1,6 +1,6 @@
 # Diseño de la Superapp
 
-## SA-5000 (en prueba en `/superapp/sa5000/`, desde el 10 dic 2026)
+## SA-5000 (app principal desde el 10 dic 2026, 17:15)
 
 Elegido por Pau el 10 de diciembre. La superapp como un equipo hi-fi de la serie 5000 de Yamaha (homenaje, sin su logo, nombre ni letra): frontal de aluminio cepillado, laterales negro piano, mandos de barra, teclas de piano, dos medidores de aguja tras un cristal y una ficha blanca con los titulares. Brief completo: `docs/superpowers/specs/2026-12-10-sa5000-design.md`. Plan: `docs/superpowers/plans/2026-12-10-sa5000.md`.
 
@@ -15,7 +15,7 @@ Elegido por Pau el 10 de diciembre. La superapp como un equipo hi-fi de la serie
 
 Reglas: cada mando hace algo de verdad; letra Archivo servida desde `assets/fonts/`; acabado negro con NOCHE (se recuerda en cada dispositivo); la radio nunca suena sola; mismas reglas de seguridad que la app actual. Tamaños: PC desde 1200 px, Fold abierto (previo compacto), Fold plegado (el volumen pasa al sintonizador).
 
-Mientras Pau no decida el cambio, la app de `/superapp/` sigue con Calma Nórdica, descrita abajo.
+Calma Nórdica, abajo, queda como historia: se puede recuperar desde git (PR #9 y anteriores).
 
 ---
 
