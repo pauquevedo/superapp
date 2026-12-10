@@ -245,3 +245,38 @@ def test_dial_spreads_each_country_over_its_band():
                 {"id": "c", "name": "C", "country": "DE"}, {"id": "d", "name": "D", "country": "DE"}]
     assert run("L.dial(stations).map(s => [s.id, s.x])", stations=stations) == [
         ["a", 13.5], ["b", 36.5], ["c", 63.5], ["d", 86.5]]
+
+
+# --- F3: Radar and Agenda ---
+
+def test_market_table_formats_every_index_and_the_euro():
+    got = run("L.marketTable(hoy)", hoy=HOY)
+    assert got["rows"][0] == {"name": "DAX", "value": "25.769,54", "pct": f"{MINUS}0,79{NBSP}%", "date": "10 de diciembre",
+                              "up": False}
+    assert [r["name"] for r in got["rows"]] == ["DAX", "IBEX 35", "EURO STOXX 50", "S&P 500"]
+    assert got["fx"] == [{"pair": "EUR/USD", "value": "1,0880"}]
+    assert got["fxDate"] == "9 de diciembre"
+
+
+def test_agenda_reads_today_tomorrow_the_holiday_and_the_private_notes():
+    hoy = json.loads(json.dumps(HOY))
+    hoy["weather"]["days"].append({"date": "2026-12-11", "text": "Aguanieve", "tmin": 1.3, "tmax": 5.1, "precip_mm": 4.1,
+                                   "rain_prob": 72, "gust_max": 44.5})
+    tabs = [{"id": "calendario", "name": "Calendario", "visibility": "private", "kind": "soon", "note": "Con tu cuenta."},
+            {"id": "cerca", "name": "Cerca de mí", "visibility": "private", "kind": "soon", "note": "Ocio."},
+            {"id": "adtech", "name": "AdTech", "visibility": "public", "kind": "news"}]
+    got = run(f"L.agenda(hoy, tabs, {NOW})", hoy=hoy, tabs=tabs)
+    assert [(d["label"], d["date"], d["title"]) for d in got["days"]] == [
+        ("Hoy", "Jueves 10 de diciembre", "Lluvia, de 6° a 8°"), ("Mañana", "Viernes 11 de diciembre", "Aguanieve, de 1° a 5°")]
+    assert got["days"][1]["sub"] == f"72{NBSP}% de lluvia, rachas de 45{NBSP}km/h"
+    assert got["holiday"] == {"title": "Navidad", "sub": "Viernes 25 de diciembre, en 15 días"}
+    assert [(p["id"], p["note"]) for p in got["private"]] == [("calendario", "Con tu cuenta."), ("cerca", "Ocio.")]
+
+
+def test_stage_caption_names_each_date_when_they_differ():
+    same = [{"name": "IBEX 35", "date": "2026-12-10"}, {"name": "EURO STOXX 50", "date": "2026-12-10"}]
+    mixed = [{"name": "DAX", "date": "2026-12-10"}, {"name": "S&P 500", "date": "2026-12-09"}]
+    assert run("[L.stageCaption(same), L.stageCaption(mixed), L.stageCaption([])]", same=same, mixed=mixed) == [
+        f"Último dato del 10 de diciembre. Escala de {MINUS}2{NBSP}% a +2{NBSP}%",
+        f"DAX, 10 de diciembre; S&P 500, 9 de diciembre. Escala de {MINUS}2{NBSP}% a +2{NBSP}%",
+        "Bolsa sin datos"]
