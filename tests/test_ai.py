@@ -61,11 +61,19 @@ def test_summary_keeps_checked_lines_fixes_and_drops_the_rest():
     assert (s["fixed"], s["dropped"], s["writer"], s["checker"]) == (1, 1, "gemini", "claude")
 
 
-def test_summary_lines_without_real_ids_are_never_published():
-    bad = {"lines": [{"text": "Algo", "ids": ["no-existe"]}]}
-    c, g, _, _ = providers({"verificador": CHECK}, {"resúmenes": bad})
-    with pytest.raises(ai.AIError):
-        ai.summary(news_doc("adtech"), g, c)
+def test_summary_ids_are_cleaned_but_the_checker_decides():
+    odd = {"lines": [{"text": "Algo", "ids": ["no-existe", "[adtech1]"]}]}
+    c, g, _, _ = providers({"verificador": {"lines": [{"n": 1, "verdict": "ok"}]}}, {"resúmenes": odd})
+    s = ai.summary(news_doc("adtech"), g, c)
+    assert s["lines"] == [{"text": "Algo", "ids": ["adtech1"], "checked": "ok"}]
+
+
+def test_an_answer_without_json_gets_one_more_try():
+    answers = iter(["perdón, aquí va", '{"lines": [{"text": "Bien", "ids": []}]}'])
+    def post(url, headers, body):
+        return {"candidates": [{"content": {"parts": [{"text": next(answers)}]}}], "usageMetadata": {}}
+    g = ai.Provider("gemini", "Gemini", "m", "k", ai.Budget(5), post=post)
+    assert g.ask_json("s", "u") == {"lines": [{"text": "Bien", "ids": []}]} and g.usage.calls == 2
 
 
 def test_a_line_the_checker_did_not_review_is_dropped():
