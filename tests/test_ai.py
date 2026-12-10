@@ -150,6 +150,8 @@ def test_json_is_read_even_inside_code_fences_and_broken_json_fails():
     assert ai.parse_json('```json\n{"a": 1}\n```') == {"a": 1}
     assert ai.parse_json('{"a": 1}\n{"b": 2}') == {"a": 1}
     assert ai.parse_json('[{"id": "x"}, {"id": "y"}]') == {"_list": [{"id": "x"}, {"id": "y"}]}
+    assert ai.parse_json('[{"lines": [1]}]') == {"lines": [1]}
+    assert ai.parse_json('[{"id": "x"}]') == {"_list": [{"id": "x"}]}
     with pytest.raises(ai.AIError):
         ai.parse_json("no hay json aquí")
 

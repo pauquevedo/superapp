@@ -170,6 +170,8 @@ def parse_json(text: str) -> dict:
         data, _ = json.JSONDecoder().raw_decode(t[min(starts):])  # the first value; anything after it is ignored
     except ValueError as exc:
         raise AIError(f"JSON roto: {exc}") from exc
+    if isinstance(data, list) and len(data) == 1 and isinstance(data[0], dict) and not {"id", "text"} & set(data[0]):
+        data = data[0]  # the whole answer wrapped in a list: [{"lines": [...]}]
     if isinstance(data, list):  # a bare list instead of {"picks": [...]}: keep it under "_list"
         return {"_list": data}
     if not isinstance(data, dict):
