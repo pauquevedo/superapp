@@ -58,3 +58,11 @@ def test_site_ships_the_sa5000_page(tmp_path):
 
 def test_the_real_sa5000_page_is_in_the_repo():
     assert (Path(__file__).resolve().parents[1] / "sa5000" / "index.html").is_file()
+
+
+def test_the_old_sa5000_address_opens_the_main_app():
+    # Pau retired the SA-5000 on 10 Dec 2026: its old address only sends him to the main app.
+    page = (Path(__file__).resolve().parents[1] / "sa5000" / "index.html").read_text(encoding="utf-8")
+    assert 'http-equiv="refresh" content="0; url=../"' in page
+    assert 'location.replace("../")' in page
+    assert "data-meter" not in page and "<style" not in page
