@@ -121,7 +121,21 @@ def yahoo(symbol, name, closes, ts=1796835600, tz="Europe/Berlin"):
 
 def test_an_index_gives_its_last_close_and_the_change_against_the_day_before():
     row = hoy.parse_index(yahoo("^GDAXI", "DAX       P", [25812.68, None, 25758.99, 25975.26]), "DAX")
-    assert row == {"name": "DAX", "value": 25975.26, "change_pct": 0.84, "date": "2026-12-09"}
+    assert row == {"name": "DAX", "value": 25975.26, "change_pct": 0.84, "week_pct": None, "date": "2026-12-09"}
+
+
+def test_an_index_gives_its_change_against_the_close_a_week_before():
+    closes = [100.0, 101.0, 102.0, 103.0, 104.0, 105.0, 106.0, 107.0, 110.0]  # one a day: the 8th before last is 7 days back
+    row = hoy.parse_index(yahoo("^GDAXI", "DAX", closes), "DAX")
+    assert row["change_pct"] == round((110 / 107 - 1) * 100, 2)
+    assert row["week_pct"] == round((110 / 101 - 1) * 100, 2)
+
+
+def test_entravision_comes_first_and_keeps_its_currency():
+    assert hoy.INDICES[0] == ("EVC", "Entravision")
+    payload = yahoo("EVC", "Entravision", [9.5, 9.6])
+    payload["chart"]["result"][0]["meta"]["currency"] = "USD"
+    assert hoy.parse_index(payload, "Entravision")["currency"] == "USD"
 
 
 def test_an_index_without_two_closes_is_refused():
@@ -140,11 +154,40 @@ HOLIDAYS = [
 
 
 def test_next_holiday_in_brandenburg_skips_past_and_other_states():
-    assert hoy.next_holiday(HOLIDAYS, TODAY) == {"date": "2026-12-25", "name": "Erster Weihnachtstag", "days": 15}
+    assert hoy.next_holiday(HOLIDAYS, TODAY) == {"date": "2026-12-25", "name": "Navidad", "name_de": "Erster Weihnachtstag", "days": 15}
 
 
 def test_next_holiday_counts_a_holiday_today_as_zero_days():
     assert hoy.next_holiday(HOLIDAYS, date(2026, 12, 25))["days"] == 0
+
+
+def test_easter_and_the_advent_sundays():
+    assert hoy.easter(2027) == date(2027, 3, 28) and hoy.easter(2026) == date(2026, 4, 5)
+    advent = {d["name_de"]: d["date"] for d in hoy.special_days_of(2026) if "Advent" in d["name_de"]}
+    assert advent == {"1. Advent": "2026-11-29", "2. Advent": "2026-12-06", "3. Advent": "2026-12-13", "4. Advent": "2026-12-20"}
+
+
+def test_clock_changes_fall_on_the_last_sundays_of_march_and_october():
+    days = {d["name_de"]: d["date"] for d in hoy.special_days_of(2027)}
+    assert days["Sommerzeit"] == "2027-03-28" and days["Winterzeit"] == "2027-10-31"
+
+
+def test_upcoming_days_mix_special_days_school_and_berlin_holidays_soonest_first():
+    holidays = HOLIDAYS + [{"date": "2027-03-08", "localName": "Internationaler Frauentag", "global": False, "counties": ["DE-BE", "DE-MV"]}]
+    school = hoy.school_holidays([{"startDate": "2026-12-23", "endDate": "2027-01-02", "name": [{"language": "DE", "text": "Weihnachtsferien"}]}])
+    rows = hoy.upcoming_days(holidays, school, TODAY, skip="2026-12-25", limit=10)
+    names = [r["name"] for r in rows]
+    assert names[:4] == ["3.º domingo de Adviento", "4.º domingo de Adviento", "Vacaciones de Navidad", "Nochebuena"]
+    assert "Navidad" not in names and "Nur Bayern" not in names  # the countdown's holiday and other states stay out
+    assert rows[2]["kind"] == "cole" and rows[2]["end"] == "2027-01-02" and rows[2]["days"] == 13
+    far = hoy.upcoming_days(holidays, [], date(2027, 2, 20), limit=10)
+    assert {"name": "Día de la Mujer", "kind": "berlin"}.items() <= next(r for r in far if r["date"] == "2027-03-08").items()
+
+
+def test_school_holidays_already_running_show_as_ongoing():
+    school = hoy.school_holidays([{"startDate": "2026-12-23", "endDate": "2027-01-02", "name": [{"language": "DE", "text": "Weihnachtsferien"}]}])
+    row = next(r for r in hoy.upcoming_days([], school, date(2026, 12, 28)) if r["kind"] == "cole")
+    assert row["ongoing"] and row["days"] == 0
 
 
 # --- the whole tab ---
@@ -166,6 +209,8 @@ def fake_fetch(url):
         return json.dumps(HOLIDAYS).encode()
     if "date.nager.at" in url and "/2027/" in url:
         raise RuntimeError("blocked")
+    if "openholidaysapi.org" in url:
+        return b"[]"
     return (b"<rss><channel><item><title>Titular de prueba</title><link>https://example.org/" + url.encode()[-8:]
             + b"</link><pubDate>Thu, 10 Dec 2026 04:00:00 GMT</pubDate></item></channel></rss>")
 
@@ -177,10 +222,12 @@ def test_whole_tab_builds_every_block_and_marks_a_failing_source_as_partial():
     assert [d["label"] for d in doc["weather"]["days"]] == ["Hoy", "Mañana"]
     assert [r["road"] for r in doc["roads"]["list"]] == ["A10", "A100", "A111"]
     assert doc["markets"]["fx"]["rows"][0]["pair"] == "EUR/USD"
-    assert [r["name"] for r in doc["markets"]["indices"]["rows"]] == ["DAX", "IBEX 35", "EURO STOXX 50", "S&P 500"]
+    assert [r["name"] for r in doc["markets"]["indices"]["rows"]] == ["Entravision", "DAX", "IBEX 35", "EURO STOXX 50", "S&P 500"]
     assert doc["markets"]["indices"]["rows"][0]["change_pct"] == 1.0
     assert doc["holiday"] is None  # the holiday block needs both years, and next year's request failed
-    assert [b["id"] for b in doc["news"]] == ["alemania", "berlin"]
+    assert [b["id"] for b in doc["news"]] == ["alemania", "berlin", "espana", "madrid", "realmadrid"]
+    assert [b["title"] for b in doc["news"]][2:4] == ["España", "Madrid"]
+    assert all(len(b["items"]) <= 5 for b in doc["news"])
     assert all(b["items"] for b in doc["news"])
     assert doc["status"] == "partial"
     assert [s["id"] for s in doc["sources"] if s["status"] == "error"] == ["nager"]
@@ -191,7 +238,8 @@ def test_whole_tab_is_ok_when_every_source_answers():
         return json.dumps(HOLIDAYS).encode() if "date.nager.at" in url else fake_fetch(url)
     doc = hoy.build({"id": "hoy", "title": "Hoy"}, NOW, ROOT, fetch=all_up)
     assert doc["status"] == "ok"
-    assert doc["holiday"]["name"] == "Erster Weihnachtstag"
+    assert doc["holiday"]["name_de"] == "Erster Weihnachtstag"
+    assert doc["special"] and all(d["date"] != "2026-12-25" for d in doc["special"])
 
 
 def test_whole_tab_never_publishes_home_coordinates():

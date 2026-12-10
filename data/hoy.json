@@ -3,9 +3,9 @@
  "tab": "hoy",
  "layout": "brief",
  "title": "Hoy",
- "description": "Berlín: el tiempo, la Autobahn, la bolsa y las noticias",
- "generated": "2026-12-10T18:21:02Z",
- "checked": "2026-12-10T18:21:02Z",
+ "description": "La bolsa, el tiempo, el calendario, la Autobahn y las noticias",
+ "generated": "2026-12-10T21:31:21Z",
+ "checked": "2026-12-10T21:31:21Z",
  "status": "ok",
  "sources": [
   {
@@ -57,12 +57,20 @@
    "newest": null
   },
   {
+   "id": "openholidays",
+   "name": "OpenHolidays (vacaciones escolares)",
+   "home": "https://www.openholidaysapi.org/",
+   "status": "ok",
+   "error": null,
+   "newest": null
+  },
+  {
    "id": "tagesschau",
    "name": "tagesschau",
    "home": "https://www.tagesschau.de/",
    "status": "ok",
-   "items": 67,
-   "newest": "2026-12-10T17:32:10Z",
+   "items": 66,
+   "newest": "2026-12-10T21:10:23Z",
    "error": null
   },
   {
@@ -71,7 +79,7 @@
    "home": "https://www.dw.com/en/",
    "status": "ok",
    "items": 21,
-   "newest": "2026-12-10T18:08:00Z",
+   "newest": "2026-12-10T21:08:00Z",
    "error": null
   },
   {
@@ -88,8 +96,8 @@
    "name": "rbb24",
    "home": "https://www.rbb24.de/",
    "status": "ok",
-   "items": 48,
-   "newest": "2026-12-10T18:15:03Z",
+   "items": 51,
+   "newest": "2026-12-10T21:02:03Z",
    "error": null
   },
   {
@@ -98,7 +106,160 @@
    "home": "https://www.rbb24.de/politik/",
    "status": "ok",
    "items": 131,
-   "newest": "2026-12-10T16:15:13Z",
+   "newest": "2026-12-10T20:45:48Z",
+   "error": null
+  },
+  {
+   "id": "elpais",
+   "name": "El País",
+   "home": "https://elpais.com/",
+   "status": "ok",
+   "items": 152,
+   "newest": "2026-12-10T21:08:52Z",
+   "error": null
+  },
+  {
+   "id": "elmundo",
+   "name": "El Mundo",
+   "home": "https://www.elmundo.es/",
+   "status": "ok",
+   "items": 24,
+   "newest": "2026-12-10T20:20:54Z",
+   "error": null
+  },
+  {
+   "id": "abc",
+   "name": "ABC",
+   "home": "https://www.abc.es/",
+   "status": "ok",
+   "items": 25,
+   "newest": "2026-12-10T21:07:49Z",
+   "error": null
+  },
+  {
+   "id": "eldiario",
+   "name": "elDiario.es",
+   "home": "https://www.eldiario.es/",
+   "status": "ok",
+   "items": 108,
+   "newest": "2026-12-10T20:30:02Z",
+   "error": null
+  },
+  {
+   "id": "lavanguardia",
+   "name": "La Vanguardia",
+   "home": "https://www.lavanguardia.com/",
+   "status": "ok",
+   "items": 142,
+   "newest": "2026-12-10T20:26:29Z",
+   "error": null
+  },
+  {
+   "id": "europapress",
+   "name": "Europa Press",
+   "home": "https://www.europapress.es/",
+   "status": "ok",
+   "items": 10,
+   "newest": "2026-12-10T17:21:19Z",
+   "error": null
+  },
+  {
+   "id": "20minutos",
+   "name": "20minutos",
+   "home": "https://www.20minutos.es/",
+   "status": "ok",
+   "items": 194,
+   "newest": "2026-12-10T21:12:44Z",
+   "error": null
+  },
+  {
+   "id": "telemadrid",
+   "name": "Telemadrid",
+   "home": "https://www.telemadrid.es/",
+   "status": "ok",
+   "items": 31,
+   "newest": "2026-12-10T19:47:43Z",
+   "error": null
+  },
+  {
+   "id": "elpais",
+   "name": "El País Madrid",
+   "home": "https://elpais.com/espana/madrid/",
+   "status": "ok",
+   "items": 33,
+   "newest": "2026-12-10T18:10:23Z",
+   "error": null
+  },
+  {
+   "id": "elmundo",
+   "name": "El Mundo Madrid",
+   "home": "https://www.elmundo.es/madrid.html",
+   "status": "ok",
+   "items": 47,
+   "newest": "2026-12-10T17:35:40Z",
+   "error": null
+  },
+  {
+   "id": "abc",
+   "name": "ABC Madrid",
+   "home": "https://www.abc.es/espana/madrid/",
+   "status": "ok",
+   "items": 25,
+   "newest": "2026-12-10T18:00:46Z",
+   "error": null
+  },
+  {
+   "id": "eldiario",
+   "name": "elDiario.es Madrid",
+   "home": "https://www.eldiario.es/madrid/",
+   "status": "ok",
+   "items": 64,
+   "newest": "2026-12-10T20:00:38Z",
+   "error": null
+  },
+  {
+   "id": "europapress",
+   "name": "Europa Press Madrid",
+   "home": "https://www.europapress.es/madrid/",
+   "status": "ok",
+   "items": 10,
+   "newest": "2026-12-10T17:08:13Z",
+   "error": null
+  },
+  {
+   "id": "20minutos",
+   "name": "20minutos Madrid",
+   "home": "https://www.20minutos.es/madrid/",
+   "status": "ok",
+   "items": 48,
+   "newest": "2026-12-10T18:09:17Z",
+   "error": null
+  },
+  {
+   "id": "marca-rm",
+   "name": "Marca",
+   "home": "https://www.marca.com/futbol/real-madrid.html",
+   "status": "ok",
+   "items": 48,
+   "newest": "2026-12-10T15:58:31Z",
+   "error": null
+  },
+  {
+   "id": "md-rm",
+   "name": "Mundo Deportivo",
+   "home": "https://www.mundodeportivo.com/futbol/real-madrid",
+   "status": "ok",
+   "items": 100,
+   "newest": "2026-12-10T19:40:38Z",
+   "error": null
+  },
+  {
+   "id": "as-futbol",
+   "name": "AS",
+   "home": "https://as.com/futbol/",
+   "status": "ok",
+   "items": 51,
+   "newest": "2026-12-10T21:26:38Z",
    "error": null
   }
  ],
@@ -110,19 +271,19 @@
     "date": "2026-12-10",
     "label": "Hoy",
     "text": "Lluvia",
-    "tmin": 6.6,
-    "tmax": 8.1,
-    "precip_mm": 13.4,
-    "rain_prob": 82,
-    "gust_max": 44.5
+    "tmin": 6.4,
+    "tmax": 9.2,
+    "precip_mm": 11.5,
+    "rain_prob": 76,
+    "gust_max": 42.6
    },
    {
     "date": "2026-12-11",
     "label": "Mañana",
     "text": "Aguanieve",
-    "tmin": 1.6,
-    "tmax": 5.5,
-    "precip_mm": 4.3,
+    "tmin": 1.2,
+    "tmax": 5.3,
+    "precip_mm": 4.5,
     "rain_prob": 70,
     "gust_max": 46.3
    }
@@ -138,7 +299,7 @@
  },
  "roads": {
   "link": "https://verkehr.autobahn.de/",
-  "checked": "2026-12-10T18:21:02Z",
+  "checked": "2026-12-10T21:31:21Z",
   "list": [
    {
     "road": "A10",
@@ -148,33 +309,26 @@
    },
    {
     "road": "A100",
-    "warnings": [
-     {
-      "where": "Detmolder Straße - Tempelhofer Damm",
-      "direction": "Wilmersdorf -> Neukölln",
-      "event": "Tráfico parado",
-      "since": "2026-12-10T05:41:00Z"
-     }
-    ],
+    "warnings": [],
     "closures": [
      {
       "where": "Halenseestraße - Funkturm",
       "direction": "Wilmersdorf -> Wedding"
      },
      {
-      "where": "A100 RiFa Hamburg Neubau Ringbahnbrücke und Westendbrücke",
-      "direction": "Avus (aus Richtung Hüttenweg)"
+      "where": "Ringbahnbrücke",
+      "direction": "Betroffene Fahrtrichtung: Wedding/Hamburg"
      },
      {
-      "where": "A100 RiFa Hamburg Neubau Ringbahnbrücke und Westendbrücke",
-      "direction": "Avus (aus Richtung Hüttenweg) nach A115"
+      "where": "A100 Fahrbahninstandsetzung",
+      "direction": "km 21.04"
      },
      {
-      "where": "A100 Rudolf-Wissell-Brücke - Bauwerksarbeiten",
-      "direction": "AS Siemensdamm (aus Richtung Charlottenburg) nach A100"
+      "where": "A100 Fahrbahninstandsetzung",
+      "direction": "AS Grenzallee (in Richtung Neukölln)"
      }
     ],
-    "closures_total": 10
+    "closures_total": 12
    },
    {
     "road": "A111",
@@ -211,27 +365,39 @@
    "link": "https://finance.yahoo.com/markets/world-indices/",
    "rows": [
     {
+     "name": "Entravision",
+     "value": 9.56,
+     "change_pct": -0.83,
+     "week_pct": -1.14,
+     "date": "2026-12-10",
+     "currency": "USD"
+    },
+    {
      "name": "DAX",
      "value": 25605.05,
      "change_pct": -1.43,
+     "week_pct": -0.8,
      "date": "2026-12-10"
     },
     {
      "name": "IBEX 35",
      "value": 19242.7,
      "change_pct": -1.15,
+     "week_pct": -1.77,
      "date": "2026-12-10"
     },
     {
      "name": "EURO STOXX 50",
      "value": 6120.96,
      "change_pct": -1.44,
+     "week_pct": -1.61,
      "date": "2026-12-10"
     },
     {
      "name": "S&P 500",
-     "value": 7079.76,
-     "change_pct": -2.46,
+     "value": 7046.57,
+     "change_pct": -2.91,
+     "week_pct": -4.85,
      "date": "2026-12-10"
     }
    ]
@@ -239,49 +405,111 @@
  },
  "holiday": {
   "date": "2026-12-25",
-  "name": "Erster Weihnachtstag",
+  "name": "Navidad",
+  "name_de": "Erster Weihnachtstag",
   "days": 15
  },
+ "special": [
+  {
+   "date": "2026-12-13",
+   "name": "3.º domingo de Adviento",
+   "name_de": "3. Advent",
+   "kind": "especial",
+   "note": null,
+   "days": 3,
+   "ongoing": false
+  },
+  {
+   "date": "2026-12-20",
+   "name": "4.º domingo de Adviento",
+   "name_de": "4. Advent",
+   "kind": "especial",
+   "note": null,
+   "days": 10,
+   "ongoing": false
+  },
+  {
+   "date": "2026-12-23",
+   "end": "2027-01-02",
+   "name": "Vacaciones de Navidad",
+   "name_de": "Weihnachtsferien",
+   "kind": "cole",
+   "note": "Sin colegio en Brandemburgo",
+   "days": 13,
+   "ongoing": false
+  },
+  {
+   "date": "2026-12-24",
+   "name": "Nochebuena",
+   "name_de": "Heiligabend",
+   "kind": "especial",
+   "note": "Tiendas abiertas solo hasta mediodía",
+   "days": 14,
+   "ongoing": false
+  },
+  {
+   "date": "2026-12-26",
+   "name": "Segundo día de Navidad",
+   "name_de": "Zweiter Weihnachtstag",
+   "kind": "festivo",
+   "note": null,
+   "days": 16,
+   "ongoing": false
+  },
+  {
+   "date": "2026-12-31",
+   "name": "Nochevieja",
+   "name_de": "Silvester",
+   "kind": "especial",
+   "note": "Tiendas cierran pronto; petardos por la noche",
+   "days": 21,
+   "ongoing": false
+  }
+ ],
  "news": [
   {
    "id": "alemania",
    "title": "Alemania",
    "items": [
     {
-     "id": "bda03c82912b",
-     "title": "Israel: Knesset votes on new Eisenkot coalition government",
-     "url": "https://www.dw.com/en/israel-knesset-votes-on-new-eisenkot-coalition-government/a-80193422?maca=en-rss-en-top-1022-rdf",
+     "id": "ede832681dfe",
+     "title": "Gadi Eisenkot becomes Israel's new prime minister, ousting Netanyahu",
+     "url": "https://www.dw.com/en/gadi-eisenkot-becomes-israel-s-new-prime-minister-ousting-netanyahu/a-80193422?maca=en-rss-en-top-1022-rdf",
      "source": "DW",
      "source_id": "dw",
-     "published": "2026-12-10T18:08:00Z",
-     "also": []
+     "published": "2026-12-10T21:08:00Z",
+     "also": [],
+     "image": "https://static.dw.com/image/80194581_6.jpg"
     },
     {
-     "id": "c9fc22e6081d",
-     "title": "Bundestag beschließt weiterhin Förderung kleiner Solaranlangen auf Dächern",
-     "url": "https://www.tagesschau.de/video/video-1699036.html",
-     "source": "tagesschau",
-     "source_id": "tagesschau",
-     "published": "2026-12-10T16:31:06Z",
-     "also": []
-    },
-    {
-     "id": "16f64c6ebb03",
-     "title": "Bundestag beschließt neue Regeln für Wind- und Solarstrom",
-     "url": "https://www.tagesschau.de/wirtschaft/energie/bundestag-beschliesst-reform-oekostromfoerderung-100.html",
-     "source": "tagesschau",
-     "source_id": "tagesschau",
-     "published": "2026-12-10T16:09:05Z",
-     "also": []
-    },
-    {
-     "id": "1dbc12b95aeb",
-     "title": "UK bans visas for Eritrean nationals over refused migrant returns",
-     "url": "https://www.dw.com/en/uk-bans-visas-for-eritrean-nationals-over-refused-migrant-returns/a-80190653?maca=en-rss-en-top-1022-rdf",
+     "id": "9d456e6dcb8a",
+     "title": "Gadi Eisenkot: A former IDF general and Israel's new prime minister",
+     "url": "https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-new-prime-minister/a-80119153?maca=en-rss-en-top-1022-rdf",
      "source": "DW",
      "source_id": "dw",
-     "published": "2026-12-10T15:46:00Z",
-     "also": []
+     "published": "2026-12-10T21:01:00Z",
+     "also": [],
+     "image": "https://static.dw.com/image/80121731_6.jpg"
+    },
+    {
+     "id": "61cc18fd57fd",
+     "title": "tagesschau 20:00 Uhr",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1699240.html",
+     "source": "tagesschau",
+     "source_id": "tagesschau",
+     "published": "2026-12-10T20:42:04Z",
+     "also": [],
+     "image": "https://images.tagesschau.de/image/a9806c23-6193-4fb1-b94f-7292a4ef7b41/AAABomFt2mg/AAABnSSvrFg/16x9-big/sendungsbild-1841088.jpg?width=1920"
+    },
+    {
+     "id": "71f20fc8335b",
+     "title": "Bundestag beschließt weiterhin Förderung von kleinen Solaranlangen",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1699228.html",
+     "source": "tagesschau",
+     "source_id": "tagesschau",
+     "published": "2026-12-10T19:34:23Z",
+     "also": [],
+     "image": "https://images.tagesschau.de/image/f97a1e95-c55f-4782-83bf-af357ade046f/AAABomFy7U4/AAABnSSvrFg/16x9-big/sendungsbild-1841096.jpg?width=1920"
     },
     {
      "id": "d2b94c3d5d14",
@@ -290,7 +518,8 @@
      "source": "The Local",
      "source_id": "thelocal",
      "published": "2026-12-10T15:25:21Z",
-     "also": []
+     "also": [],
+     "image": "https://assets.thelocal.com/cdn-cgi/plain/https://apiwp.thelocal.com/wp-content/uploads/2026/12/AFP__20261208__D9VT4Y8__v1__MidRes__GermanyPoliticsParliamentPartiesSaxonyAnhalt.jpg@webp"
     }
    ]
   },
@@ -299,42 +528,38 @@
    "title": "Berlín y Brandemburgo",
    "items": [
     {
-     "id": "87b0fce26a77",
-     "title": "Berlin-Mitte: Verein reicht Petition für Erhalt von NS-Bunker ein",
-     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/bunker-ns-reichskanzlei-mitte-unterwelten-petition.html",
+     "id": "1bff2d863853",
+     "title": "Linke-Politiker Filips ist neuer Bürgermeister von Treptow-Köpenick",
+     "url": "https://www.rbb24.de/politik/berlin-wahl-2026/bvv/treptow-koepenick-guido-filips-linke-neuer-bezirksbuergermeister.html",
      "source": "rbb24",
      "source_id": "rbb24",
-     "published": "2026-12-10T17:13:00Z",
-     "also": []
-    },
-    {
-     "id": "9602092c5e4a",
-     "title": "Union-Trainer Thorup vor Stuttgart: \"Du darfst keine Angst haben\"",
-     "url": "https://www.rbb24.de/sport/beitrag/2026/12/fussball-bundesliga-vfb-stuttgart-union-berlin-thorup-trimmel.html",
-     "source": "rbb24",
-     "source_id": "rbb24",
-     "published": "2026-12-10T16:47:26Z",
-     "also": []
-    },
-    {
-     "id": "464ddd61bb80",
-     "title": "Katrin Lange (SPD) wird neue Chefin der Staatskanzlei in Brandenburg",
-     "url": "https://www.rbb24.de/politik/beitrag/2026/12/katrin-lange-dietmar-woidke-brandenburg.html",
-     "source": "rbb24",
-     "source_id": "rbb24",
-     "published": "2026-12-10T14:02:52Z",
+     "published": "2026-12-10T20:45:48Z",
      "also": [
       "rbb24 Politik"
-     ]
+     ],
+     "image": "https://www.rbb-online.de/content/dam/rbb/rbb/rbb24/2026/2026_12/rbb-reporter/bezirksbuergermeister-filips-treptow-koepenick.jpg.jpg/size=1280x720.jpg"
     },
     {
-     "id": "b50afef10f5b",
-     "title": "Woidke im Interview: \"Die AfD will Brandenburg zum Atomklo machen\"",
-     "url": "https://www.rbb24.de/politik/beitrag/2026/12/brandenburg-dietmar-woidke-interview-afd-wahl-sachsen-anhalt.html",
-     "source": "rbb24 Politik",
-     "source_id": "rbb24-politik",
-     "published": "2026-12-10T11:11:31Z",
-     "also": []
+     "id": "a91d4a1fdcf6",
+     "title": "Chanukka-Leuchter in Berlin-Friedrichshain wiederholt beschädigt",
+     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-friedrichshain-frankfurter-tor-channuka-leuchter-beschaedigt.html",
+     "source": "rbb24",
+     "source_id": "rbb24",
+     "published": "2026-12-10T19:13:14Z",
+     "also": [],
+     "image": "https://www.rbb-online.de/content/dam/rbb/rbb/rbb24/2026/2026_12/rbb-reporter/chanukka-leuchter.jpg.jpg/size=1280x720.jpg"
+    },
+    {
+     "id": "24c9088593c1",
+     "title": "Ex-Ministerin Lange vor Comeback: Sie ist wieder da",
+     "url": "https://www.rbb24.de/politik/beitrag/2026/12/brandenburg-spd-katrin-lange-rueckkehr-staatskanzlei-ministerin.html",
+     "source": "rbb24",
+     "source_id": "rbb24",
+     "published": "2026-12-10T18:56:00Z",
+     "also": [
+      "rbb24 Politik"
+     ],
+     "image": "https://www.rbb-online.de/content/dam/rbb/rbb/rbb24/2026/2026_12/dpa-account/katrin-lange.jpg.jpg/size=1280x720.jpg"
     },
     {
      "id": "dd0a843a7bef",
@@ -343,7 +568,188 @@
      "source": "rbb24 Politik",
      "source_id": "rbb24-politik",
      "published": "2026-12-10T05:35:00Z",
-     "also": []
+     "also": [],
+     "image": "https://www.rbb-online.de/content/dam/rbb/rbb/rbb24/2026/2026_12/dpa-account/itdz.jpg.jpg/size=1280x720.jpg"
+    },
+    {
+     "id": "c1443ab59788",
+     "title": "Bildergalerie: Grafiken zum BrandenburgTrend",
+     "url": "https://www.rbb24.de/politik/beitrag/2026/12/bildergalerie-brandenburg-trend-landesregierung-zufriedenheit.html",
+     "source": "rbb24 Politik",
+     "source_id": "rbb24-politik",
+     "published": "2026-12-09T17:00:10Z",
+     "also": [],
+     "image": "https://www.rbb-online.de/content/dam/rbb/rbb/rbb24/2026/2026_12/sonstiges/01-Sonntagsfrage.jpg.jpg/size=1280x720.jpg"
+    }
+   ]
+  },
+  {
+   "id": "espana",
+   "title": "España",
+   "items": [
+    {
+     "id": "b3da4d28cc25",
+     "title": "Eisenkot pone fin a la era Netanyahu con el apoyo de los partidos árabes",
+     "url": "https://www.abc.es/internacional/gadi-eisenkot-desbanca-netanyahu-nuevo-primer-ministro-20261210211826-nt.html",
+     "source": "ABC",
+     "source_id": "abc",
+     "published": "2026-12-10T21:07:49Z",
+     "also": [],
+     "image": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/10/1521444728-RT72tgB9WnHbHthDPilJVxL-1200x840@diario_abc.JPG"
+    },
+    {
+     "id": "8418d2b055f3",
+     "title": "Gadi Eisenkot se convierte en el nuevo primer ministro de Israel en lugar de Benjamin Netanyahu",
+     "url": "https://www.elmundo.es/internacional/2026/12/10/6b1ad0cafc6c8338608b45a3.html",
+     "source": "El Mundo",
+     "source_id": "elmundo",
+     "published": "2026-12-10T20:19:53Z",
+     "also": [],
+     "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969244759106.jpg"
+    },
+    {
+     "id": "f0acc3e09c7f",
+     "title": "Esperanza Aguirre: «Feijóo debe deflactar el IRPF el primer día, y bajar Patrimonio, Donaciones y Sucesiones, el primer año»",
+     "url": "https://www.abc.es/economia/esperanza-aguirre-feijoo-debe-deflactar-irpf-primer-20261210165320-nt.html",
+     "source": "ABC",
+     "source_id": "abc",
+     "published": "2026-12-10T20:11:15Z",
+     "also": [],
+     "image": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/10/Esperanza%20Aguirre%20Angel%20de%20Antonio-RBMSaSI8uCEkRxbiQgD3J5I-1200x840@diario_abc.jpg"
+    },
+    {
+     "id": "c5d2531f1b5c",
+     "title": "La excusa de Sánchez para no votar el reparto presupuestario europeo: alega que no puede ir en funciones tras haber acudido así a cuatro cumbres en el pasado",
+     "url": "https://www.elmundo.es/espana/2026/12/10/6b1afe9421efa067168b456d.html",
+     "source": "El Mundo",
+     "source_id": "elmundo",
+     "published": "2026-12-10T19:39:59Z",
+     "also": [],
+     "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969313850801.jpg"
+    },
+    {
+     "id": "b6040560c6e8",
+     "title": "Revelado el comprador del vestido de la venganza de Diana de Gales: el Museo de la Moda de Chile",
+     "url": "https://elpais.com/gente/2026-12-10/revelado-el-comprador-del-vestido-de-la-venganza-de-diana-de-gales-el-museo-de-la-moda-de-chile.html",
+     "source": "El País",
+     "source_id": "elpais",
+     "published": "2026-12-10T19:22:47Z",
+     "also": [
+      "La Vanguardia"
+     ],
+     "image": "https://imagenes.elpais.com/resizer/v2/5VXAZSY4RNO6JNNULNMHO56Z4Q.jpg?auth=c4be33c977cbd2ebfe62236cb8fa9aafa21555fbf1f8c44d11775c5b072c284b"
+    }
+   ]
+  },
+  {
+   "id": "madrid",
+   "title": "Madrid",
+   "items": [
+    {
+     "id": "9fd79abd43b6",
+     "title": "La camella Isidra recoge cartas para los Reyes Magos en un bus de la EMT con parada en Oriente",
+     "url": "https://www.eldiario.es/madrid/somos/camella-isidra-recoge-cartas-reyes-magos-bus-emt-parada-oriente_1_13727371.html",
+     "source": "elDiario.es Madrid",
+     "source_id": "eldiario",
+     "published": "2026-12-10T20:00:38Z",
+     "also": [],
+     "image": "https://static.eldiario.es/clip/e298b41f-e10d-438b-8c44-88c64d76a02b_16-9-discover-aspect-ratio_default_0_x773y331.jpg"
+    },
+    {
+     "id": "f1ab80c23fe2",
+     "title": "Pitingo lleva las 'Navidades del Mundo' al Teatro Calderón con su nueva gira",
+     "url": "https://www.telemadrid.es/programas/madrid-directo/pitingo-lleva-navidad-mundo-teatro_1_2868491.html",
+     "source": "Telemadrid",
+     "source_id": "telemadrid",
+     "published": "2026-12-10T19:47:43Z",
+     "also": [],
+     "image": "https://static.telemadrid.es/clip/849ac517-0d75-4cd3-9fe2-75a033a25464_source-aspect-ratio_default_0.jpg"
+    },
+    {
+     "id": "c402cc8a9daf",
+     "title": "El Ayuntamiento de Madrid insiste en que no hay novedades sobre los conciertos en el Bernabéu: “Nadie nos ha comunicado nada”",
+     "url": "https://elpais.com/espana/madrid/2026-12-10/el-ayuntamiento-de-madrid-insiste-en-que-no-hay-novedades-sobre-los-conciertos-en-el-bernabeu-nadie-nos-ha-comunicado-nada.html",
+     "source": "El País Madrid",
+     "source_id": "elpais",
+     "published": "2026-12-10T18:10:23Z",
+     "also": [],
+     "image": "https://imagenes.elpais.com/resizer/v2/BICQJ54GSFFSJLLLTFMHDDOS3U.jpg?auth=b9b8b3d6dba181757d0c40f9d8ca2fdc07d35ccaeddb02b5ba77429696818080"
+    },
+    {
+     "id": "ba6d8d86a2af",
+     "title": "Madrid crea un registro obligatorio para controlar el fenómeno de los tuk-tuk",
+     "url": "https://www.abc.es/espana/madrid/madrid-crea-registro-obligatorio-controlar-fenomeno-tuktuk-20261210131304-nt.html",
+     "source": "ABC Madrid",
+     "source_id": "abc",
+     "published": "2026-12-10T18:00:46Z",
+     "also": [],
+     "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/10/1484375512-RGwPkEgU4yUKnGpQOdMwNlK-1200x840@diario_abc.jpg"
+    },
+    {
+     "id": "685b67da2362",
+     "title": "El autobús de la Navidad de la EMT vuelve a Cibeles para recoger las cartas a los Reyes Magos",
+     "url": "https://www.abc.es/espana/madrid/autobus-navidad-emt-vuelve-cibeles-recoger-cartas-20261210142228-nt.html",
+     "source": "ABC Madrid",
+     "source_id": "abc",
+     "published": "2026-12-10T17:40:38Z",
+     "also": [],
+     "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/10/Autobus-con-Isidra-la-camella-navidena-de-EMT-Madrid-1495x1000-RbgjYOjJmstIIjMtd8nVFPM-1200x840@diario_abc.jpeg"
+    }
+   ]
+  },
+  {
+   "id": "realmadrid",
+   "title": "Real Madrid",
+   "items": [
+    {
+     "id": "07e081b05da6",
+     "title": "Asusta lo impresionantemente líder que ya es: la llegada de Bellingham al vestuario tras el meneo al Arsenal",
+     "url": "https://as.com/futbol/videos/asusta-lo-impresionantemente-lider-que-ya-es-la-llegada-de-bellingham-al-vestuario-tras-el-meneo-al-arsenal-f202612-v/",
+     "source": "AS",
+     "source_id": "as-futbol",
+     "published": "2026-12-10T20:25:16Z",
+     "also": [],
+     "image": "https://vdmedia.as.com/diarioas/imagenes/202612/10/1796934299_still.jpg"
+    },
+    {
+     "id": "c03d04270a6c",
+     "title": "Joan Garcia y Mbappé lideran el once ideal de la sexta jornada de la Champions",
+     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261210/1004261555/joan-garcia-mbappe-lideran-once-ideal-sexta-jornada-champions.html",
+     "source": "Mundo Deportivo",
+     "source_id": "md-rm",
+     "published": "2026-12-10T19:40:38Z",
+     "also": [],
+     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/10/6b1b0020144a0.jpeg"
+    },
+    {
+     "id": "2b598cdcb4c3",
+     "title": "LaLiga denuncia \"Vinicius, que malo eres\" en San Mamés",
+     "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261210/1004261489/laliga-denuncia-vinicius-malo-san-mames.html",
+     "source": "Mundo Deportivo",
+     "source_id": "md-rm",
+     "published": "2026-12-10T16:49:23Z",
+     "also": [],
+     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/07/6b17019ba4926.jpeg"
+    },
+    {
+     "id": "bbdbc53ca928",
+     "title": "\"Al Atleti le falta en ataque lo que le sobra a Mou contra los árbitros: colmillo\"",
+     "url": "https://www.marca.com/radio/2026/12/10/atleti-le-falta-ataque-le-sobra-mou-arbitros-colmillo.html",
+     "source": "Marca",
+     "source_id": "marca-rm",
+     "published": "2026-12-10T15:58:31Z",
+     "also": [],
+     "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/09/19/17898018069099.jpg"
+    },
+    {
+     "id": "036ffa317f04",
+     "title": "El Real Madrid recupera su condición de favorito en Europa: \"Me parece un partido que te legitima\"",
+     "url": "https://www.marca.com/radio/2026/12/10/real-madrid-recupera-condicion-favorito-europa-me-parece-partido-te-legitima.html",
+     "source": "Marca",
+     "source_id": "marca-rm",
+     "published": "2026-12-10T10:11:42Z",
+     "also": [],
+     "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/10/17968945764988.jpg"
     }
    ]
   }

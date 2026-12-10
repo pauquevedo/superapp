@@ -1,4 +1,6 @@
-"""Hoy: the morning brief. Weather and warnings for Berlin, the Autobahn around Berlin, ECB exchange rates, the next holiday in Brandenburg, and headlines from Germany and from Berlin-Brandenburg.
+"""Hoy: the morning brief ("La Gaceta de Quevedo"). Markets with Entravision (EVC) first, each with its day and week change;
+weather and warnings for Berlin; the next holiday in Brandenburg and the special days coming up in Germany; the Autobahn
+around Berlin; ECB exchange rates; and headlines from Germany, Berlin-Brandenburg, Spain, Madrid and Real Madrid.
 
 Called by pipeline.run as build(tab, now, root). No AI, no keys. Each block fails on its own: the tab is
 "partial" if something did not answer and "error" only if nothing did.
@@ -7,6 +9,7 @@ Privacy: the site is public, so the weather is for Berlin (agreed with Pau on 9 
 """
 from __future__ import annotations
 
+import dataclasses
 import json
 import sys
 import xml.etree.ElementTree as ET
@@ -28,8 +31,11 @@ PLACE = {"name": "Berlín", "lat": 52.52, "lon": 13.405}  # city centre: public,
 ROADS = ("A10", "A100", "A111")  # chosen by Pau on 9 Dec 2026
 REGION = "DE-BB"  # Brandenburg, for holidays
 FX = ("USD", "GBP", "CHF")
-INDICES = (("%5EGDAXI", "DAX"), ("%5EIBEX", "IBEX 35"), ("%5ESTOXX50E", "EURO STOXX 50"), ("%5EGSPC", "S&P 500"))
+# Entravision first (Pau, 10 Dec 2026): Smadex's parent, and the shares he holds.
+INDICES = (("EVC", "Entravision"), ("%5EGDAXI", "DAX"), ("%5EIBEX", "IBEX 35"), ("%5ESTOXX50E", "EURO STOXX 50"), ("%5EGSPC", "S&P 500"))
 MAX_ROAD_ITEMS = 4
+SPECIAL_WINDOW_DAYS = 45  # how far ahead the "días especiales" list looks
+MAX_SPECIAL = 6
 
 LINKS = {
     "weather": "https://www.dwd.de/DE/wetter/wetterundklima_vorort/berlin_brandenburg/berlin_brandenburg_node.html",
@@ -140,23 +146,47 @@ def parse_ecb(content: bytes) -> dict:
 
 
 def parse_index(payload: dict, name: str) -> dict:
-    """Last daily close and its change against the close before, from Yahoo Finance's chart data."""
+    """Last daily close, its change against the close before (day) and against the last close at least 7 days
+    earlier (week), from Yahoo Finance's chart data."""
     result = (payload.get("chart") or {}).get("result") or []
     if not result:
         raise ValueError(f"Yahoo no trae datos de {name}")
     res = result[0]
+    meta = res.get("meta") or {}
     stamps = res.get("timestamp") or []
     closes = ((res.get("indicators") or {}).get("quote") or [{}])[0].get("close") or []
-    days = [(t, c) for t, c in zip(stamps, closes) if isinstance(c, (int, float))]
+    tz = ZoneInfo(meta.get("exchangeTimezoneName") or "Europe/Berlin")
+    days = [(datetime.fromtimestamp(t, tz).date(), c) for t, c in zip(stamps, closes) if isinstance(c, (int, float))]
     if len(days) < 2:
         raise ValueError(f"Yahoo no trae dos cierres de {name}")
     (_, before), (when, last) = days[-2], days[-1]
-    tz = ZoneInfo(res.get("meta", {}).get("exchangeTimezoneName") or "Europe/Berlin")
-    return {"name": name, "value": round(last, 2), "change_pct": round((last / before - 1) * 100, 2),
-            "date": datetime.fromtimestamp(when, tz).date().isoformat()}
+    week_ago = [c for d, c in days if d <= when - timedelta(days=7)]
+    row = {"name": name, "value": round(last, 2), "change_pct": round((last / before - 1) * 100, 2),
+           "week_pct": round((last / week_ago[-1] - 1) * 100, 2) if week_ago else None,
+           "date": when.isoformat()}
+    currency = meta.get("currency")
+    if currency and currency != "EUR" and not str(meta.get("symbol", "")).startswith("^"):
+        row["currency"] = currency  # shares get their currency; indices are points
+    return row
 
 
-# --- holidays (Nager.Date) ---
+# --- holidays (Nager.Date) and special days ---
+
+HOLIDAY_ES = {"Neujahr": "Año Nuevo", "Karfreitag": "Viernes Santo", "Ostersonntag": "Domingo de Pascua",
+              "Ostermontag": "Lunes de Pascua", "Tag der Arbeit": "Día del Trabajo", "Christi Himmelfahrt": "Ascensión",
+              "Pfingstsonntag": "Domingo de Pentecostés", "Pfingstmontag": "Lunes de Pentecostés",
+              "Tag der Deutschen Einheit": "Día de la Unidad Alemana", "Reformationstag": "Día de la Reforma",
+              "Erster Weihnachtstag": "Navidad", "Zweiter Weihnachtstag": "Segundo día de Navidad",
+              "Internationaler Frauentag": "Día de la Mujer", "Fronleichnam": "Corpus Christi",
+              "Allerheiligen": "Todos los Santos", "Heilige Drei Könige": "Reyes", "Weltkindertag": "Día de la Infancia",
+              "Buß- und Bettag": "Día de Penitencia", "Mariä Himmelfahrt": "Asunción"}
+HOLIDAY_NOTE = {"Christi Himmelfahrt": "También Día del Padre (Vatertag)"}
+
+
+def holiday_names(local: str | None) -> dict:
+    local = str(local or "").strip()
+    return {"name": HOLIDAY_ES.get(local, local), "name_de": local}
+
 
 def next_holiday(holidays: list[dict], today: date, region: str = REGION) -> dict | None:
     for h in sorted(holidays, key=lambda x: str(x.get("date"))):
@@ -164,8 +194,100 @@ def next_holiday(holidays: list[dict], today: date, region: str = REGION) -> dic
         if day < today:
             continue
         if h.get("global") or region in (h.get("counties") or []):
-            return {"date": day.isoformat(), "name": h.get("localName") or h.get("name"), "days": (day - today).days}
+            return {"date": day.isoformat(), **holiday_names(h.get("localName") or h.get("name")), "days": (day - today).days}
     return None
+
+
+def easter(year: int) -> date:
+    """Gregorian Easter Sunday (anonymous Gregorian algorithm)."""
+    a, b, c = year % 19, year // 100, year % 100
+    d, e = b // 4, b % 4
+    f = (b + 8) // 25
+    g = (b - f + 1) // 3
+    h = (19 * a + b - d - g + 15) % 30
+    i, k = c // 4, c % 4
+    l = (32 + 2 * e + 2 * i - h - k) % 7
+    m = (a + 11 * h + 22 * l) // 451
+    month = (h + l - 7 * m + 114) // 31
+    return date(year, month, (h + l - 7 * m + 114) % 31 + 1)
+
+
+def _last_sunday(year: int, month: int) -> date:
+    day = date(year, month + 1, 1) - timedelta(days=1) if month < 12 else date(year, 12, 31)
+    return day - timedelta(days=(day.weekday() + 1) % 7)
+
+
+def special_days_of(year: int) -> list[dict]:
+    """Days that are not holidays in Brandenburg but matter in everyday German life."""
+    e = easter(year)
+    fourth_advent = date(year, 12, 24) - timedelta(days=(date(year, 12, 24).weekday() + 1) % 7)
+    may1 = date(year, 5, 1)
+    mothers = may1 + timedelta(days=(6 - may1.weekday()) % 7 + 7)
+    out = [
+        (date(year, 2, 14), "San Valentín", "Valentinstag", None),
+        (e - timedelta(days=52), "Jueves de Carnaval", "Weiberfastnacht", "Empieza el carnaval en Renania"),
+        (e - timedelta(days=48), "Lunes de Carnaval", "Rosenmontag", "Desfiles en Colonia, Düsseldorf y Maguncia"),
+        (_last_sunday(year, 3), "Cambio de hora", "Sommerzeit", "Se adelanta el reloj una hora (2 → 3 h)"),
+        (mothers, "Día de la Madre", "Muttertag", None),
+        (_last_sunday(year, 10), "Cambio de hora", "Winterzeit", "Se atrasa el reloj una hora (3 → 2 h)"),
+        (date(year, 10, 31), "Halloween", "Halloween", None),
+        (date(year, 11, 11), "San Martín", "Sankt Martin", "Desfiles de farolillos; empieza el carnaval"),
+        (date(year, 12, 6), "San Nicolás", "Nikolaus", "Botas en la puerta la noche antes"),
+        (date(year, 12, 24), "Nochebuena", "Heiligabend", "Tiendas abiertas solo hasta mediodía"),
+        (date(year, 12, 31), "Nochevieja", "Silvester", "Tiendas cierran pronto; petardos por la noche"),
+    ]
+    for n in range(4):
+        out.append((fourth_advent - timedelta(weeks=3 - n), f"{n + 1}.º domingo de Adviento", f"{n + 1}. Advent", None))
+    days = [{"date": d.isoformat(), "name": es, "name_de": de, "kind": "especial", "note": note} for d, es, de, note in out]
+    return days
+
+
+def school_holidays(payload: list) -> list[dict]:
+    """Brandenburg school holidays from OpenHolidays (start and end dates, German name)."""
+    names_es = {"Weihnachtsferien": "Vacaciones de Navidad", "Winterferien": "Vacaciones de invierno",
+                "Osterferien": "Vacaciones de Semana Santa", "Sommerferien": "Vacaciones de verano",
+                "Herbstferien": "Vacaciones de otoño", "Pfingstferien": "Vacaciones de Pentecostés"}
+    out = []
+    for h in payload or []:
+        name_de = next((n.get("text") for n in h.get("name") or [] if n.get("language") == "DE"), None) or "Ferien"
+        if not h.get("startDate") or not h.get("endDate"):
+            continue
+        out.append({"date": str(h["startDate"])[:10], "end": str(h["endDate"])[:10],
+                    "name": names_es.get(name_de, name_de), "name_de": name_de, "kind": "cole",
+                    "note": "Sin colegio en Brandemburgo"})
+    return out
+
+
+def upcoming_days(holidays: list[dict], school: list[dict], today: date, skip: str | None = None,
+                  window: int = SPECIAL_WINDOW_DAYS, limit: int = MAX_SPECIAL) -> list[dict]:
+    """Next special days, Brandenburg and Berlin holidays and school holidays, soonest first, within `window` days.
+    `skip` is the date of the holiday already shown on its own (the big countdown)."""
+    rows: list[dict] = []
+    for h in holidays or []:
+        local = h.get("localName") or h.get("name")
+        counties = h.get("counties") or []
+        if h.get("global") or REGION in counties:
+            kind, note = "festivo", HOLIDAY_NOTE.get(local)
+        elif "DE-BE" in counties:
+            kind, note = "berlin", "Festivo en Berlín, no en Brandemburgo"
+        else:
+            continue
+        rows.append({"date": str(h.get("date")), **holiday_names(local), "kind": kind, "note": note})
+    for year in (today.year, today.year + 1):
+        rows.extend(special_days_of(year))
+    rows.extend(school or [])
+    out, seen = [], set()
+    horizon = today + timedelta(days=window)
+    for r in sorted(rows, key=lambda x: (x["date"], x["kind"] != "festivo")):
+        start = date.fromisoformat(r["date"])
+        end = date.fromisoformat(r.get("end") or r["date"])
+        if end < today or start > horizon or r["date"] == skip or (r["date"], r["name"]) in seen:
+            continue
+        seen.add((r["date"], r["name"]))
+        out.append({**r, "days": max(0, (start - today).days), "ongoing": start < today <= end})
+        if len(out) >= limit:
+            break
+    return out
 
 
 # --- the whole tab ---
@@ -204,17 +326,33 @@ def build(tab: dict, now: datetime, root: Path, fetch=fetch_bytes) -> dict:
 
     fx = attempt("ecb", "BCE", LINKS["fx"], lambda: parse_ecb(fetch("https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml")))
     rows = attempt("yahoo", "Yahoo Finance", LINKS["indices"], lambda: [parse_index(get_json(
-        f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?range=5d&interval=1d"), name) for sym, name in INDICES])
+        f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?range=1mo&interval=1d"), name) for sym, name in INDICES])
     indices = {"link": LINKS["indices"], "rows": rows} if rows else None
     markets = {"fx": fx, "indices": indices} if fx or indices else None
 
-    holiday = attempt("nager", "Nager.Date", "https://date.nager.at/", lambda: next_holiday(
-        get_json(f"https://date.nager.at/api/v3/PublicHolidays/{today.year}/DE")
-        + get_json(f"https://date.nager.at/api/v3/PublicHolidays/{today.year + 1}/DE"), today))
+    holidays = attempt("nager", "Nager.Date", "https://date.nager.at/", lambda: get_json(
+        f"https://date.nager.at/api/v3/PublicHolidays/{today.year}/DE")
+        + get_json(f"https://date.nager.at/api/v3/PublicHolidays/{today.year + 1}/DE"))
+    holiday = next_holiday(holidays, today) if holidays else None
+    school = attempt("openholidays", "OpenHolidays (vacaciones escolares)", "https://www.openholidaysapi.org/",
+                     lambda: school_holidays(get_json(
+                         "https://openholidaysapi.org/SchoolHolidays?countryIsoCode=DE&subdivisionCode=DE-BB"
+                         f"&validFrom={today - timedelta(days=30)}&validTo={today + timedelta(days=SPECIAL_WINDOW_DAYS)}"
+                         "&languageIsoCode=DE")))
+    special = upcoming_days(holidays or [], school or [], today, skip=holiday and holiday["date"])
 
+    # Front page order (Pau, 10 Dec 2026): Alemania | Berlín-Brandemburgo, then España | Madrid, then Real Madrid.
+    # España and Madrid reuse their tabs' sources, cut down to five headlines with no lead stories.
+    blocks = (("alemania", root / "modules" / "hoy" / "alemania.yaml", None),
+              ("berlin", root / "modules" / "hoy" / "berlin.yaml", None),
+              ("espana", root / "modules" / "espana" / "sources.yaml", "España"),
+              ("madrid", root / "modules" / "madrid" / "sources.yaml", "Madrid"),
+              ("realmadrid", root / "modules" / "hoy" / "realmadrid.yaml", None))
     news = []
-    for block_id, file in (("alemania", "alemania.yaml"), ("berlin", "berlin.yaml")):
-        cfg = load_module_config(root / "modules" / "hoy" / file)
+    for block_id, path, title in blocks:
+        cfg = load_module_config(path)
+        if title:
+            cfg = dataclasses.replace(cfg, id=f"hoy-{block_id}", title=title, max_items=5, highlights=0)
         doc = build_news_doc(cfg, now, fetch)
         sources.extend(doc["sources"])
         news.append({"id": block_id, "title": cfg.title, "items": doc["highlights"] + doc["items"]})
@@ -224,6 +362,6 @@ def build(tab: dict, now: datetime, root: Path, fetch=fetch_bytes) -> dict:
     status = "ok" if len(ok) == len(sources) else ("partial" if has_content else "error")
     stamp = iso_z(now)
     return {"schema_version": SCHEMA_VERSION, "tab": tab.get("id", "hoy"), "layout": "brief",
-            "title": tab.get("title") or "Hoy", "description": "Berlín: el tiempo, la Autobahn, la bolsa y las noticias",
+            "title": tab.get("title") or "Hoy", "description": "La bolsa, el tiempo, el calendario, la Autobahn y las noticias",
             "generated": stamp, "checked": stamp, "status": status, "sources": sources,
-            "weather": weather, "roads": roads, "markets": markets, "holiday": holiday, "news": news, "summary": None}
+            "weather": weather, "roads": roads, "markets": markets, "holiday": holiday, "special": special, "news": news, "summary": None}

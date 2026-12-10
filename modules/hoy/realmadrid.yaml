@@ -1,0 +1,17 @@
+# Hoy, bloque "Real Madrid": solo el club (titular, fuente, hora y enlace).
+# Fuentes comprobadas el 10 de diciembre de 2026 (mismas que la pestaña Deporte).
+id: hoy-realmadrid
+title: Real Madrid
+max_items: 5
+highlights: 0
+max_per_source: 2
+max_age_hours: 36
+fallback_age_hours: 120
+half_life_hours: 10
+boost_keywords: [real madrid, bernabéu, mbappé, vinícius, bellingham, xabi alonso, champions, laliga]
+# AS fútbol trae todo el fútbol: de ahí solo lo que nombra al Madrid.
+filter_keywords: [real madrid, madridista, bernabéu]
+sources:
+  - {id: marca-rm, name: Marca, url: "https://e00-marca.uecdn.es/rss/futbol/real-madrid.xml", home: "https://www.marca.com/futbol/real-madrid.html", weight: 1.0}
+  - {id: md-rm, name: Mundo Deportivo, url: "https://www.mundodeportivo.com/rss/futbol/real-madrid.xml", home: "https://www.mundodeportivo.com/futbol/real-madrid", weight: 0.9}
+  - {id: as-futbol, name: AS, url: "https://feeds.as.com/mrss-s/pages/as/site/as.com/section/futbol/portada", home: "https://as.com/futbol/", weight: 0.9, filter: true}

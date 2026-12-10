@@ -1,5 +1,19 @@
 # Estado de la Superapp
 
+Actualizado el 10 de diciembre de 2026 a las 22:45: nueva portada de Hoy (rama `hoy-portada`).
+
+## Hecho: portada de Hoy (rama `hoy-portada`)
+
+| Pieza | Qué |
+|---|---|
+| Orden | Bolsa arriba (ancho completo) · El tiempo \| Próximo festivo y días especiales · Autobahn \| Euro · Alemania \| Berlín-Brandemburgo · España \| Madrid · Real Madrid |
+| Bolsa | Entravision (EVC, NYSE, en $) primero; cada valor con cambio del día y de la semana (cierre frente al de hace 7 días; Yahoo con `range=1mo`) |
+| Calendario | Cuenta atrás al próximo festivo de Brandemburgo (en español, con el nombre alemán) y hasta 6 días especiales en 45 días: Adviento, Nochebuena, Nochevieja, cambio de hora, carnaval, San Martín, Día de la Madre…, festivos solo de Berlín y vacaciones escolares de Brandemburgo (OpenHolidays API, sin clave) |
+| Noticias | España y Madrid reutilizan las fuentes de sus pestañas (5 titulares, sin destacados); Real Madrid nuevo (`modules/hoy/realmadrid.yaml`: Marca, Mundo Deportivo y AS filtrado) |
+| Service worker | `superapp-v10` |
+
+Pruebas: `pytest` en verde (tests nuevos de semana, EVC, Pascua, Adviento, cambio de hora y días especiales), datos reales generados y capturas a 1440, 884 y 344 px sin errores ni desbordes.
+
 Actualizado el 10 de diciembre de 2026 a las 21:30: Trabajo con Entravision, Moloco y AppLovin, y fotos en las noticias (rama `trabajo-empresas-fotos`).
 
 ## Hecho: empresas en Trabajo y fotos (rama `trabajo-empresas-fotos`)

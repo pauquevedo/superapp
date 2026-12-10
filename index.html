@@ -178,10 +178,10 @@ main:focus { outline: none; }
 @media (min-width: 900px) {
   .bento { grid-template-columns: repeat(12, minmax(0, 1fr)); }
   .bento > * { grid-column: span 6; }
-  .bento > .card--wx { grid-column: span 5; }
-  .bento > .card--roads { grid-column: span 7; }
-  .bento > .card--stocks { grid-column: span 6; }
-  .bento > .card--fx, .bento > .card--holiday { grid-column: span 3; }
+  .bento > .card--stocks { grid-column: 1 / -1; }
+  .bento > .card--wx, .bento > .card--holiday { grid-column: span 6; }
+  .bento > .card--roads { grid-column: span 8; }
+  .bento > .card--fx { grid-column: span 4; }
   .bento > .card--full { grid-column: 1 / -1; }
 }
 
@@ -261,38 +261,41 @@ main:focus { outline: none; }
 .closure__more { color: var(--ink-2); }
 .closure__more a { text-decoration: underline; text-underline-offset: .18em; text-decoration-color: var(--rule); }
 
-/* Bolsa: list on narrow cards, four columns on wide ones */
+/* Bolsa: Entravision first; every row with its day and week change. A list on narrow cards, columns on wide ones */
 .card--stocks { container-type: inline-size; }
 .quotes { margin: 0; }
-.quote { display: grid; grid-template-columns: minmax(0, 1fr) auto 5.1rem; align-items: center; gap: .75rem; padding: .6rem 0; border-top: 1px solid var(--rule); }
+.quote { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; column-gap: .9rem; row-gap: .35rem;
+  padding: .6rem 0; border-top: 1px solid var(--rule); }
 .quote:first-child { border-top: 0; padding-top: 0; }
 .quote:last-child { padding-bottom: 0; }
-.quote dt { font-size: .9375rem; font-weight: 500; }
+.quote dt { min-width: 0; font-size: .9375rem; font-weight: 500; }
 .quote dd { margin: 0; }
+.quote__tick { display: block; color: var(--ink-3); font-size: .72rem; font-weight: 500; letter-spacing: .02em; }
 .quote__value { font-family: var(--serif); font-size: 1.2rem; font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
-.chg { justify-self: end; display: inline-flex; justify-content: center; min-width: 5.1rem; padding: .2rem .5rem; border-radius: 999px;
+.quote__cur { margin-left: .2rem; color: var(--ink-2); font-family: var(--sans, inherit); font-size: .78rem; }
+.quote__chgs { display: flex; gap: .35rem; justify-content: flex-end; }
+.chg { display: inline-flex; align-items: baseline; justify-content: flex-end; gap: .3rem; min-width: 5.6rem; padding: .2rem .5rem; border-radius: 999px;
   font-size: .8125rem; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.chg__k { font-size: .68rem; font-weight: 500; opacity: .75; }
 .chg--up { background: var(--ok-bg); color: var(--ok); }
 .chg--down { background: var(--bad-bg); color: var(--bad); }
 .chg--flat { background: var(--card-subtle); color: var(--ink-2); }
-@container (max-width: 300px) {   /* the folded Fold: a 2 x 2 grid, so long names keep one line */
-  .quotes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .quote, .quote:first-child, .quote:last-child { grid-template-columns: minmax(0, 1fr); justify-items: start; align-content: start; gap: .25rem;
-    padding: .8rem 0 0 .9rem; border-top: 1px solid var(--rule); border-left: 1px solid var(--rule); }
-  .quote:nth-child(odd) { padding-left: 0; border-left: 0; }
-  .quote:nth-child(-n+2) { padding-top: 0; padding-bottom: .8rem; border-top: 0; }
-  .quote dt { color: var(--ink-2); font-size: .8125rem; white-space: nowrap; }
-  .quote__value { font-size: 1.3rem; text-align: left; }
-  .chg { justify-self: start; min-width: 0; }
+.quote--star dt { font-weight: 650; }
+@container (max-width: 470px) {   /* phone and folded Fold: name and value, the two changes underneath */
+  .quote { grid-template-columns: minmax(0, 1fr) auto; }
+  .quote__chgs { grid-column: 1 / -1; justify-content: flex-start; }
+  .chg { min-width: 0; }
 }
-@container (min-width: 600px) {
-  .quotes { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  .quote, .quote:first-child, .quote:last-child { grid-template-columns: minmax(0, 1fr); justify-items: start; align-content: start; gap: .3rem;
+@container (min-width: 720px) {   /* wide: one column per value */
+  .quotes { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .quote, .quote:first-child, .quote:last-child { grid-template-columns: minmax(0, 1fr); justify-items: start; align-content: start; gap: .35rem;
     padding: 0 1rem; border-top: 0; border-left: 1px solid var(--rule); }
   .quote:first-child { padding-left: 0; border-left: 0; }
   .quote dt { color: var(--ink-2); font-size: .875rem; }
-  .quote__value { font-size: 1.6rem; text-align: left; }
-  .chg { justify-self: start; }
+  .quote--star dt { color: var(--ink); }
+  .quote__value { font-size: 1.55rem; text-align: left; }
+  .quote__chgs { flex-direction: column; align-items: flex-start; gap: .3rem; }
+  .chg { min-width: 0; justify-content: flex-start; }
 }
 
 /* Euro */
@@ -309,6 +312,22 @@ main:focus { outline: none; }
 .holiday__name { margin: .8rem 0 0; font-family: var(--serif); font-size: 1.12rem; line-height: 1.3; }
 .holiday__date { margin: .15rem 0 0; color: var(--ink-2); font-size: .875rem; }
 .holiday__date::first-letter { text-transform: uppercase; }
+.holiday__top { display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.holiday__top .holiday__name { margin-top: .5rem; }
+.special { list-style: none; margin: 1rem 0 0; padding: .4rem 0 0; border-top: 1px solid var(--rule); }
+.special__title { margin: .9rem 0 0; color: var(--ink-2); font-size: .78rem; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+.special li { display: grid; grid-template-columns: 3.4rem minmax(0, 1fr) auto; gap: .75rem; align-items: baseline; padding: .55rem 0; border-top: 1px solid var(--rule); }
+.special li:first-child { border-top: 0; }
+.special__when { color: var(--ink-2); font-size: .78rem; font-variant-numeric: tabular-nums; line-height: 1.25; }
+.special__when b { display: block; color: var(--ink); font-size: .9375rem; font-weight: 600; }
+.special__what { min-width: 0; font-size: .9375rem; line-height: 1.3; }
+.special__de { color: var(--ink-3); font-size: .78rem; }
+.special__note { display: block; color: var(--ink-2); font-size: .8125rem; }
+.special__in { color: var(--ink-2); font-size: .8125rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.tag { display: inline-block; margin-left: .35rem; padding: .05rem .4rem; border-radius: 999px; font-size: .68rem; font-weight: 600; vertical-align: .1em; white-space: nowrap; }
+.tag--festivo { background: var(--bad-bg); color: var(--bad); }
+.tag--berlin { background: var(--warn-bg); color: var(--warn); }
+.tag--cole { background: var(--ok-bg); color: var(--ok); }
 
 /* headlines: time, title, source */
 .headlines { list-style: none; margin: 0; padding: 0; }
@@ -1049,21 +1068,29 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
       el("p", { class: "card__foot", text: `Situación ${fromWhen((r && r.checked) || generated)}` }));
   }
 
+  const change = new Intl.NumberFormat("es-ES", { minimumFractionDigits: 2, maximumFractionDigits: 2, signDisplay: "exceptZero" });
+  function chgChip(value, key, label) {
+    const c = isNum(value) ? value : NaN;
+    const dir = c > 0 ? "up" : c < 0 ? "down" : "flat";
+    return el("span", { class: `chg chg--${dir}`, title: label },
+      el("span", { class: "chg__k", text: key }), el("span", { class: "sr-only", text: `${label}: ` }),
+      isNum(c) ? `${change.format(c).replace("-", MINUS)} %` : "–");
+  }
+  const CURRENCY = { USD: "$", GBP: "£", CHF: "CHF" };
+  const TICKERS = { Entravision: "EVC · NYSE" };
   function stocksBlock(m) {
     const ix = m && m.indices;
     const rows = ix && Array.isArray(ix.rows) ? ix.rows.filter(Boolean) : [];
     if (!rows.length) return emptyCard("card--stocks", "Bolsa", "Bolsa", "Sin datos de bolsa en esta actualización.");
-    const change = new Intl.NumberFormat("es-ES", { minimumFractionDigits: 2, maximumFractionDigits: 2, signDisplay: "exceptZero" });
     const last = rows.map((r) => r.date).filter(Boolean).sort().pop();
     return el("section", { class: "card card--stocks", "aria-label": "Bolsa" },
       cardHead("Bolsa", ix.link, "Yahoo Finance"),
-      el("dl", { class: "quotes" }, rows.map((r) => {
-        const c = isNum(r.change_pct) ? r.change_pct : NaN;
-        const dir = c > 0 ? "up" : c < 0 ? "down" : "flat";
-        return el("div", { class: "quote" }, el("dt", { text: r.name || "" }), el("dd", { class: "quote__value", text: num(r.value, 2, true) }),
-          el("dd", { class: `chg chg--${dir}`, text: isNum(c) ? `${change.format(c).replace("-", MINUS)} %` : "–" }));
-      })),
-      el("p", { class: "card__foot", text: last ? `Cierre del ${dayLongFmt.format(dayFrom(last))}, respecto al día anterior` : "Datos de Yahoo Finance" }));
+      el("dl", { class: "quotes" }, rows.map((r, i) => el("div", { class: `quote${i === 0 && TICKERS[r.name] ? " quote--star" : ""}` },
+        el("dt", {}, r.name || "", TICKERS[r.name] ? el("span", { class: "quote__tick", text: TICKERS[r.name] }) : null),
+        el("dd", { class: "quote__value" }, num(r.value, 2, true),
+          r.currency ? el("span", { class: "quote__cur", text: CURRENCY[r.currency] || r.currency }) : null),
+        el("dd", { class: "quote__chgs" }, chgChip(r.change_pct, "día", "Cambio en el día"), chgChip(r.week_pct, "sem.", "Cambio en la semana"))))),
+      el("p", { class: "card__foot", text: last ? `Cierre del ${dayLongFmt.format(dayFrom(last))}. Día: frente al cierre anterior. Semana: frente al cierre de hace 7 días` : "Datos de Yahoo Finance" }));
   }
 
   function moneyBlock(m) {
@@ -1076,20 +1103,48 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
       fx.date ? el("p", { class: "card__foot", text: `Referencia del ${dayLongFmt.format(dayFrom(fx.date))}` }) : null);
   }
 
-  function holidayBlock(h) {
-    if (!h || !h.date) return emptyCard("card--holiday", "Próximo festivo", "Próximo festivo", "Sin datos de festivos en esta actualización.");
+  const TAG_TEXT = { festivo: "festivo", berlin: "festivo Berlín", cole: "sin cole" };
+  function specialList(list) {
+    const rows = (Array.isArray(list) ? list : []).filter((d) => d && d.date);
+    if (!rows.length) return null;
+    return [el("h4", { class: "special__title", text: "Días especiales" }),
+      el("ul", { class: "special" }, rows.map((d) => {
+        const date = dayFrom(d.date);
+        const end = d.end ? dayFrom(d.end) : null;
+        const days = Number.isInteger(d.days) ? d.days : null;
+        const inText = d.ongoing ? (end ? `hasta el ${dayFmt.format(end)}` : "ahora")
+          : days === 0 ? "hoy" : days === 1 ? "mañana" : days != null ? `en ${days} días` : "";
+        return el("li", {},
+          el("span", { class: "special__when" }, el("b", { text: String(date.getDate()) }), `${weekdayFmt.format(date)} ${new Intl.DateTimeFormat("es-ES", { month: "short" }).format(date)}`),
+          el("span", { class: "special__what" }, d.name || "",
+            d.name_de && d.name_de !== d.name ? el("span", { class: "special__de", text: ` · ${d.name_de}` }) : null,
+            TAG_TEXT[d.kind] ? el("span", { class: `tag tag--${d.kind}`, text: TAG_TEXT[d.kind] }) : null,
+            d.note || (end && !d.ongoing) ? el("span", { class: "special__note", text: d.note && end && !d.ongoing ? `${d.note}, hasta el ${dayFmt.format(end)}` : d.note || `Hasta el ${dayFmt.format(end)}` }) : null),
+          el("span", { class: "special__in", text: inText }));
+      }))];
+  }
+
+  function holidayBlock(h, special) {
+    const extra = specialList(special);
+    if (!h || !h.date) {
+      return el("section", { class: "card card--holiday", "aria-label": "Calendario" }, cardHead("Próximo festivo"),
+        el("p", { class: "card__empty", text: "Sin datos de festivos en esta actualización." }), extra);
+    }
     const days = typeof h.days === "number" ? h.days : NaN;
     const date = dayFrom(h.date);
     const count = !Number.isInteger(days) || days < 0 ? null
       : days === 0 ? el("span", { class: "holiday__num", text: "Hoy" })
       : days === 1 ? el("span", { class: "holiday__num", text: "Mañana" })
       : [el("span", { class: "sr-only", text: "Dentro de " }), el("span", { class: "holiday__num", text: String(days) }), el("span", { class: "holiday__unit", text: "días" })];
-    return el("section", { class: "card card--holiday", "aria-label": "Próximo festivo en Brandemburgo" },
-      cardHead("Próximo festivo"),
-      count ? el("p", { class: "holiday__count" }, count) : null,
-      el("p", { class: "holiday__name", text: h.name || "" }),
-      el("p", { class: "holiday__date", text: `${weekdayLongFmt.format(date)}, ${dayLongFmt.format(date)}` }),
-      el("p", { class: "card__foot", text: "Calendario de Brandemburgo" }));
+    return el("section", { class: "card card--holiday", "aria-label": "Próximo festivo y días especiales" },
+      cardHead("Próximo festivo", null, null, "Brandemburgo"),
+      el("div", { class: "holiday__top" },
+        el("div", {},
+          count ? el("p", { class: "holiday__count" }, count) : null,
+          el("p", { class: "holiday__name" }, h.name || "",
+            h.name_de && h.name_de !== h.name ? el("span", { class: "special__de", text: ` · ${h.name_de}` }) : null),
+          el("p", { class: "holiday__date", text: `${weekdayLongFmt.format(date)}, ${dayLongFmt.format(date)}` }))),
+      extra);
   }
 
   function newsBlock(b, full) {
@@ -1105,8 +1160,11 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
       sectionHead(tab.title || doc.title || tab.name, doc.description),
       statusOf(doc, offline),
       el("div", { class: "bento" },
-        weatherBlock(doc.weather), roadsBlock(doc.roads, doc.generated),
-        stocksBlock(doc.markets), moneyBlock(doc.markets), holidayBlock(doc.holiday),
+        // La portada (Pau, 10 Dec 2026): bolsa arriba; el tiempo | festivos y días especiales;
+        // Autobahn | euro; Alemania | Berlín-Brandemburgo; España | Madrid; Real Madrid.
+        stocksBlock(doc.markets),
+        weatherBlock(doc.weather), holidayBlock(doc.holiday, doc.special),
+        roadsBlock(doc.roads, doc.generated), moneyBlock(doc.markets),
         news.map((b, i) => newsBlock(b, news.length % 2 === 1 && i === news.length - 1)),
         sourcesBox(doc)));
   }
