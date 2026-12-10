@@ -136,3 +136,60 @@ def test_on_the_folded_fold_the_volume_sits_with_the_radio(browser, base_url):
     assert page.locator(".tuner [data-knob='volumen']").count() == 1
     page, _ = open_page(browser, base_url, 1440, 900)
     assert page.locator(".previo [data-knob='volumen']").count() == 1
+
+
+# --- F2: Leer and Radio ---
+
+def test_leer_shows_one_sheet_per_tab_with_at_most_ten_headlines(browser, base_url):
+    page, _ = open_page(browser, base_url)
+    page.click("[data-knob='entrada'] button[data-value='leer']")
+    sheets = page.locator(".lectura")
+    assert sheets.count() == 11  # Alemania, Berlín, 6 news tabs and 3 work tabs
+    counts = sheets.evaluate_all("els => els.map(e => e.querySelectorAll('article.it').length)")
+    assert max(counts) <= 10 and sum(counts) >= 60
+
+
+def test_leer_follows_the_titulares_knob(browser, base_url):
+    page, _ = open_page(browser, base_url)
+    page.click("[data-knob='entrada'] button[data-value='leer']")
+    page.click("[data-knob='titulares'] button[data-value='espana']")
+    assert page.locator("#app").get_attribute("data-entrada") == "leer"
+    assert page.locator(".lectura").evaluate_all("els => els.map(e => e.dataset.tab)") == ["espana", "politica-es", "madrid"]
+
+
+def test_radio_lists_every_station_on_the_dial_and_in_the_sheet(browser, base_url):
+    page, _ = open_page(browser, base_url)
+    page.click("[data-knob='entrada'] button[data-value='radio']")
+    assert page.locator(".emisoras button.station").count() == 28
+    assert page.locator(".dialwin .tick").count() == 28
+    assert page.locator(".dialwin").is_visible()
+
+
+def test_turning_sintonia_moves_the_dial_without_playing(browser, base_url):
+    page, _ = open_page(browser, base_url)
+    page.click("[data-knob='entrada'] button[data-value='radio']")
+    knob = page.locator("[role='slider'][data-knob='sintonia']")
+    knob.focus()
+    page.keyboard.press("End")
+    last = page.locator(".emisoras button.station").last
+    assert last.get_attribute("aria-current") == "true"
+    pointer = page.locator(".dialwin .pointer").evaluate("e => parseFloat(e.style.left)")
+    assert pointer > 90
+    assert page.locator("[data-led='directo']").first.get_attribute("data-level") == "off"
+
+
+def test_on_the_phone_the_tuner_comes_before_the_station_list(browser, base_url):
+    page, _ = open_page(browser, base_url, 412, 915)
+    page.click("[data-knob='entrada'] button[data-value='radio']")
+    tuner_y = page.locator(".tuner").bounding_box()["y"]
+    list_y = page.locator(".emisoras").bounding_box()["y"]
+    assert tuner_y < list_y
+
+
+def test_leer_has_an_index_that_jumps_to_each_sheet(browser, base_url):
+    page, _ = open_page(browser, base_url)
+    page.click("[data-knob='entrada'] button[data-value='leer']")
+    entries = page.locator(".indice button")
+    assert entries.count() == page.locator(".lectura").count()
+    entries.nth(5).click()
+    assert page.locator("#app").get_attribute("data-entrada") == "leer"
