@@ -2,6 +2,15 @@
 
 Actualizado el 10 de diciembre de 2026 a las 22:45: nueva portada de Hoy (rama `hoy-portada`).
 
+## Hecho: «Hoy es…» y «Tal día como hoy» en la portada (rama `portada-dias-efemeride`)
+- Recuadro a lo ancho arriba del todo en Hoy: a la izquierda el día internacional de hoy (o el próximo, si hoy no hay);
+  a la derecha una efeméride con su año, en cursiva, con enlace a Wikipedia.
+- Días: lista fija en `modules/hoy/dias_mundiales.yaml` (ONU, OMS y otros conocidos; dos móviles). Añadir uno = una línea.
+- Efeméride: Wikipedia en español (todas las del día) + la selección editorial de la Wikipedia inglesa como señal
+  de importancia. Reglas sin IA y sin coste: suben lo de alcance mundial y lo de fuera de Europa y EE. UU.; bajan
+  ensayos nucleares, deporte, tomas de posesión rutinarias y lo de los últimos 10 años.
+- Merges: desde el 10 dic los hace Claude solo; Pau no tiene que aprobar nada.
+
 ## Hecho: pestaña Costes en Finanzas (rama `pestana-costes`)
 - Nueva subpestaña **Costes** dentro de Finanzas, al lado del radar. Es privada y solo tiene un botón que abre Cost Monitor en claude.ai.
 - No va incrustada: Cost Monitor es un artefacto privado de claude.ai, necesita la sesión de Pau y claude.ai no deja meterlo en otra página. Tampoco se copia aquí, porque esta web es pública.

@@ -261,6 +261,14 @@
    "items": 51,
    "newest": "2026-12-10T21:26:38Z",
    "error": null
+  },
+  {
+   "id": "wikipedia",
+   "name": "Wikipedia (efemérides)",
+   "home": "https://es.wikipedia.org/",
+   "status": "ok",
+   "error": null,
+   "newest": null
   }
  ],
  "weather": {
@@ -754,5 +762,18 @@
    ]
   }
  ],
- "summary": null
+ "summary": null,
+ "world_days": {
+  "today": [
+   "Día de los Derechos Humanos"
+  ],
+  "next": null,
+  "link": "https://www.un.org/es/observances/list-days-weeks"
+ },
+ "on_this_day": {
+  "year": 1948,
+  "text": "La ONU aprueba en París la Declaración Universal de los Derechos Humanos.",
+  "link": "https://es.wikipedia.org/wiki/Declaración_Universal_de_los_Derechos_Humanos",
+  "source": "Wikipedia"
+ }
 }
