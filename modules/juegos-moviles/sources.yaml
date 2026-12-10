@@ -1,0 +1,27 @@
+# Juegos > Juegos móviles: noticias de juegos para iPhone y Android, de webs del sector y de Hobby Consolas (filtrada).
+# Fuentes comprobadas el 11 de diciembre de 2026 (ver docs/FUENTES.md).
+# Para añadir una fuente, copia un bloque de "sources" y cambia id, name, url y home.
+# weight: importancia de 0 a 1. filter: true = solo entran sus titulares con alguna palabra de filter_keywords.
+
+id: juegos-moviles
+title: Juegos móviles
+description: Juegos para iPhone y Android, lanzamientos y noticias del sector móvil
+
+max_items: 10
+highlights: 3
+max_per_source: 3
+max_age_hours: 36
+fallback_age_hours: 168
+half_life_hours: 12
+
+boost_keywords: [app store, google play, ios, android, lanzamiento, análisis, review, oferta, gratis, free, apple arcade, suscripción]
+filter_keywords: [móvil, móviles, movil, android, iphone, ios, ipad, app store, google play, smartphone, apple arcade]
+
+sources:
+  - {id: pocketgamer, name: Pocket Gamer, url: "https://www.pocketgamer.com/rss/", home: "https://www.pocketgamer.com/", weight: 1.0}
+  - {id: mobilegamer, name: Mobile Gamer, url: "https://www.mobilegamer.biz/feed/", home: "https://www.mobilegamer.biz/", weight: 0.9}
+  - {id: pocketgamerbiz, name: Pocket Gamer Biz, url: "https://www.pocketgamer.biz/rss/", home: "https://www.pocketgamer.biz/", weight: 0.7}
+  - {id: gamingonphone, name: Gaming on Phone, url: "https://www.gamingonphone.com/feed/", home: "https://www.gamingonphone.com/", weight: 0.8}
+  - {id: hobbyconsolas, name: Hobby Consolas, url: "https://www.hobbyconsolas.com/rss/", home: "https://www.hobbyconsolas.com/", weight: 0.9, filter: true}
+  - {id: vandal, name: Vandal, url: "https://vandal.elespanol.com/xml.cgi", home: "https://vandal.elespanol.com/", weight: 0.7, filter: true}
+  - {id: 3djuegos, name: 3DJuegos, url: "https://www.3djuegos.com/feedburner.xml", home: "https://www.3djuegos.com/", weight: 0.7, filter: true}

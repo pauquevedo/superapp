@@ -59,7 +59,14 @@ filtradas: solo sus titulares con alguna palabra de la plataforma (`filter_keywo
 | Xbox | XboxEra | https://www.xboxera.com/feed/ |
 | Nintendo, PC, PS, Xbox | Vandal, 3DJuegos, Eurogamer.es (filtradas) | ver arriba en la tabla antigua |
 
-Descartadas: www.ign.com/rss y feeds.ign.com (403), la categoría de videojuegos de Xataka (no tiene feed),
+| Juegos móviles | Pocket Gamer | https://www.pocketgamer.com/rss/ |
+| Juegos móviles | Pocket Gamer Biz | https://www.pocketgamer.biz/rss/ |
+| Juegos móviles | Mobile Gamer | https://www.mobilegamer.biz/feed/ |
+| Juegos móviles | Gaming on Phone | https://www.gamingonphone.com/feed/ |
+| Juegos móviles | Hobby Consolas (filtrada) | https://www.hobbyconsolas.com/rss/ |
+| Juegos móviles | Vandal y 3DJuegos (filtradas) | ver arriba |
+
+Descartadas: Toucharcade (403), 148Apps (sin entradas), www.ign.com/rss y feeds.ign.com (403), la categoría de videojuegos de Xataka (no tiene feed),
 nintendo.com/es-es (sin RSS).
 
 ## SDKs (en uso, `modules/sdks/sources.yaml`)

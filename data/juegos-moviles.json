@@ -1,0 +1,179 @@
+{
+ "schema_version": "1.0",
+ "tab": "juegos-moviles",
+ "title": "Juegos móviles",
+ "description": "Juegos para iPhone y Android, lanzamientos y noticias del sector móvil",
+ "generated": "2026-12-10T23:36:47Z",
+ "checked": "2026-12-10T23:36:47Z",
+ "status": "ok",
+ "sources": [
+  {
+   "id": "pocketgamer",
+   "name": "Pocket Gamer",
+   "home": "https://www.pocketgamer.com/",
+   "status": "ok",
+   "items": 25,
+   "newest": "2026-12-10T17:28:00Z",
+   "error": null
+  },
+  {
+   "id": "mobilegamer",
+   "name": "Mobile Gamer",
+   "home": "https://www.mobilegamer.biz/",
+   "status": "ok",
+   "items": 10,
+   "newest": "2026-12-10T15:00:00Z",
+   "error": null
+  },
+  {
+   "id": "pocketgamerbiz",
+   "name": "Pocket Gamer Biz",
+   "home": "https://www.pocketgamer.biz/",
+   "status": "ok",
+   "items": 50,
+   "newest": "2026-12-10T18:00:00Z",
+   "error": null
+  },
+  {
+   "id": "gamingonphone",
+   "name": "Gaming on Phone",
+   "home": "https://www.gamingonphone.com/",
+   "status": "ok",
+   "items": 10,
+   "newest": "2026-12-10T22:00:00Z",
+   "error": null
+  },
+  {
+   "id": "hobbyconsolas",
+   "name": "Hobby Consolas",
+   "home": "https://www.hobbyconsolas.com/",
+   "status": "ok",
+   "items": 55,
+   "newest": "2026-12-10T22:52:52Z",
+   "error": null
+  },
+  {
+   "id": "vandal",
+   "name": "Vandal",
+   "home": "https://vandal.elespanol.com/",
+   "status": "ok",
+   "items": 30,
+   "newest": "2026-12-10T22:56:56Z",
+   "error": null
+  },
+  {
+   "id": "3djuegos",
+   "name": "3DJuegos",
+   "home": "https://www.3djuegos.com/",
+   "status": "ok",
+   "items": 27,
+   "newest": "2026-12-10T21:03:09Z",
+   "error": null
+  }
+ ],
+ "highlights": [
+  {
+   "id": "95d1652ec814",
+   "title": "Cauldron: The Minigame RPG arrives on iOS and Android in January",
+   "url": "https://www.pocketgamer.com/cauldron-the-minigame-rpg/ios-android-release-date/",
+   "source": "Pocket Gamer",
+   "source_id": "pocketgamer",
+   "published": "2026-12-10T15:43:00Z",
+   "also": [],
+   "image": "https://media.pocketgamer.com/artwork/na-38910-1796917028/cauldron-ios-android-1010x505.jpg"
+  },
+  {
+   "id": "47a3495c112d",
+   "title": "LightSpeed Studios launches AI-powered game creation platform Kubee",
+   "url": "https://www.pocketgamer.biz/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee/",
+   "source": "Pocket Gamer Biz",
+   "source_id": "pocketgamerbiz",
+   "published": "2026-12-10T18:00:00Z",
+   "also": [],
+   "image": "https://media.pocketgamer.biz/images/142594/90447/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee_l660.jpg"
+  },
+  {
+   "id": "e2697dbae677",
+   "title": "Tiny Lands Deluxe Edition is bringing its relaxing isometric puzzle experience to mobile soon; pre-registrations are now open",
+   "url": "https://gamingonphone.com/news/tiny-lands-deluxe-edition-is-bringing-its-relaxing-isometric-puzzle-experience-to-mobile-soon-pre-registrations-are-now-open/",
+   "source": "Gaming on Phone",
+   "source_id": "gamingonphone",
+   "published": "2026-12-10T17:00:00Z",
+   "also": [],
+   "image": "https://i0.wp.com/gamingonphone.com/wp-content/uploads/2026/12/Tiny-Lands-Deluxe-Edition-mobile-cover.jpg"
+  }
+ ],
+ "items": [
+  {
+   "id": "ddad2b9e8181",
+   "title": "Heartopia celebrates the festive holiday with new events, clothes, furniture and more this December 2026",
+   "url": "https://gamingonphone.com/news/heartopia-celebrates-the-festive-holiday-with-new-events-clothes-furniture-and-more-this-december-2026/",
+   "source": "Gaming on Phone",
+   "source_id": "gamingonphone",
+   "published": "2026-12-10T22:00:00Z",
+   "also": [],
+   "image": "https://i0.wp.com/gamingonphone.com/wp-content/uploads/2026/12/Heartopia-December-2026-festive-season-events-cover.jpg"
+  },
+  {
+   "id": "ef922f076656",
+   "title": "Hard Shutdown tasks you with hacking and slashing through an abandoned mining facility, out now",
+   "url": "https://www.pocketgamer.com/hard-shutdown/out-now-ios-android/",
+   "source": "Pocket Gamer",
+   "source_id": "pocketgamer",
+   "published": "2026-12-10T17:28:00Z",
+   "also": [],
+   "image": "https://media.pocketgamer.com/artwork/na-38975-1796921903/hard-shutdown-ios-android-key-art.jpg"
+  },
+  {
+   "id": "2116599b5b90",
+   "title": "Asphalt Legends teams up with Teenage Mutant Ninja Turltles, bringing new themed cars to collect",
+   "url": "https://www.pocketgamer.com/asphalt-legends-unite/teenage-mutant-ninja-turtles/",
+   "source": "Pocket Gamer",
+   "source_id": "pocketgamer",
+   "published": "2026-12-10T17:00:00Z",
+   "also": [],
+   "image": "https://media.pocketgamer.com/artwork/na-36202-1796925203/asphalt-legends-ios-android-tmnt.jpg"
+  },
+  {
+   "id": "fe0b56f68eb0",
+   "title": "Stillfront divests North American games in $30m sale to DECA Games",
+   "url": "https://www.pocketgamer.biz/stillfront-divests-north-american-games-in-30m-sale-to-deca-games/",
+   "source": "Pocket Gamer Biz",
+   "source_id": "pocketgamerbiz",
+   "published": "2026-12-10T15:51:00Z",
+   "also": [],
+   "image": "https://media.pocketgamer.biz/images/140279/90459/stillfront_l660.jpg"
+  },
+  {
+   "id": "05f856719ca6",
+   "title": "The US Supreme Court takes up steering: What it could mean for your web store",
+   "url": "https://www.pocketgamer.biz/the-us-supreme-court-takes-up-steering-what-it-could-mean-for-your-web-store-3687403/",
+   "source": "Pocket Gamer Biz",
+   "source_id": "pocketgamerbiz",
+   "published": "2026-12-10T15:45:00Z",
+   "also": [],
+   "image": "https://media.pocketgamer.biz/images/142596/90450/fastspringpocketgamersteeringbannercourtwebstorenotext-1_l660.jpg"
+  },
+  {
+   "id": "35f34da75375",
+   "title": "Experience a cosy town builder in Little Horizons, where handmade clay streets come alive on mobile",
+   "url": "https://gamingonphone.com/news/experience-a-cosy-town-builder-in-little-horizons-where-handmade-clay-streets-come-alive-on-mobile/",
+   "source": "Gaming on Phone",
+   "source_id": "gamingonphone",
+   "published": "2026-12-10T15:00:00Z",
+   "also": [],
+   "image": "https://i0.wp.com/gamingonphone.com/wp-content/uploads/2026/12/Little-Horizons-available-mobile-cover.jpg"
+  },
+  {
+   "id": "7cad1ff48bae",
+   "title": "Voting closes in our 2026 community awards TOMORROW",
+   "url": "https://mobilegamer.biz/nominate-your-work-heroes-in-our-2026-community-awards/",
+   "source": "Mobile Gamer",
+   "source_id": "mobilegamer",
+   "published": "2026-12-10T15:00:00Z",
+   "also": [],
+   "image": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/11/mobilegamerbiz-community-awards-2026.jpg?fit=1200%2C592&ssl=1"
+  }
+ ],
+ "summary": null
+}

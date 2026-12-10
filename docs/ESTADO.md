@@ -1,6 +1,13 @@
 # Estado de la Superapp
 
-Actualizado el 11 de diciembre de 2026 a las 01:00: Juegos pasa a sección propia con subpestañas (rama `juegos-subpestanas`).
+Actualizado el 11 de diciembre de 2026 a las 01:40: Juegos móviles como séptima subpestaña de Juegos (rama `juegos-moviles`).
+
+## Hecho: Juegos móviles (rama `juegos-moviles`)
+
+| Pieza | Qué |
+|---|---|
+| Subpestaña | **Móviles** dentro de Juegos: Pocket Gamer, Pocket Gamer Biz, Mobile Gamer, Gaming on Phone; de Hobby Consolas, Vandal y 3DJuegos solo lo que hable de móvil |
+| Service worker | `superapp-v12` |
 
 ## Hecho: Juegos con subpestañas (rama `juegos-subpestanas`)
 
