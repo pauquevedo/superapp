@@ -3,8 +3,8 @@
  "tab": "xbox",
  "title": "Xbox",
  "description": "Xbox, Game Pass y lanzamientos de Microsoft",
- "generated": "2026-12-10T23:50:03Z",
- "checked": "2026-12-10T23:50:03Z",
+ "generated": "2026-12-11T05:13:38Z",
+ "checked": "2026-12-11T05:13:38Z",
  "status": "ok",
  "sources": [
   {
@@ -13,7 +13,7 @@
    "home": "https://news.xbox.com/en-us/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-10T21:30:00Z",
+   "newest": "2026-12-11T04:20:00Z",
    "error": null
   },
   {
@@ -22,7 +22,7 @@
    "home": "https://www.purexbox.com/",
    "status": "ok",
    "items": 25,
-   "newest": "2026-12-10T22:30:00Z",
+   "newest": "2026-12-11T04:48:00Z",
    "error": null
   },
   {
@@ -31,7 +31,7 @@
    "home": "https://www.windowscentral.com/",
    "status": "ok",
    "items": 50,
-   "newest": "2026-12-10T12:00:00Z",
+   "newest": "2026-12-11T03:10:56Z",
    "error": null
   },
   {
@@ -40,7 +40,7 @@
    "home": "https://www.xboxera.com/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-10T20:53:26Z",
+   "newest": "2026-12-11T04:24:44Z",
    "error": null
   },
   {
@@ -49,7 +49,7 @@
    "home": "https://vandal.elespanol.com/",
    "status": "ok",
    "items": 30,
-   "newest": "2026-12-10T23:32:20Z",
+   "newest": "2026-12-11T04:33:00Z",
    "error": null
   },
   {
@@ -58,7 +58,7 @@
    "home": "https://www.3djuegos.com/",
    "status": "ok",
    "items": 27,
-   "newest": "2026-12-10T21:03:09Z",
+   "newest": "2026-12-11T05:01:26Z",
    "error": null
   },
   {
@@ -67,112 +67,112 @@
    "home": "https://www.eurogamer.es/",
    "status": "ok",
    "items": 100,
-   "newest": "2026-12-10T19:12:10Z",
+   "newest": "2026-12-11T04:09:30Z",
    "error": null
   }
  ],
  "highlights": [
   {
-   "id": "0b91488ab019",
-   "title": "Three BioShock 'Legacy' Games Added To Xbox Game Pass, Complete With Multiple Upgrades",
-   "url": "https://www.purexbox.com/news/2026/12/three-bioshock-legacy-games-added-to-xbox-game-pass-complete-with-multiple-upgrades",
+   "id": "1bde2a19d78a",
+   "title": "Spyro: A Realm Beyond Receives April 2027 Release Date For Xbox Game Pass",
+   "url": "https://www.purexbox.com/news/2026/12/spyro-a-realm-beyond-receives-april-2027-release-date-for-xbox-game-pass",
    "source": "Pure Xbox",
    "source_id": "purexbox",
-   "published": "2026-12-10T19:58:00Z",
+   "published": "2026-12-11T03:04:00Z",
    "also": [],
-   "image": "https://images.purexbox.com/2d0298afdf598/large.jpg"
+   "image": "https://images.purexbox.com/1bd5c2f4c22a4/large.jpg"
   },
   {
-   "id": "4eead7977485",
-   "title": "Bringing RuneScape’s Iconic Prayer Skill to Dragonwilds",
-   "url": "https://news.xbox.com/en-us/2026/12/10/bringing-runescapes-iconic-prayer-skill-to-dragonwilds/",
+   "id": "e9950542dc0a",
+   "title": "Race to the Top in Forza Horizon 6: Racers Paradise, Coming January 21",
+   "url": "https://news.xbox.com/en-us/2026/12/10/forza-horizon-6-dlc-racers-paradise/",
    "source": "Xbox Wire",
    "source_id": "xboxwire",
-   "published": "2026-12-10T21:00:00Z",
+   "published": "2026-12-11T04:00:57Z",
    "also": [],
-   "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/SS_Prayer_Battle_No_Logo_1080p-6d36725e10b230a5ab2b-1024x576.jpg"
+   "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/FH6-Exp1Reveal_PressKit-01-01-Racers_Paradise-16x9-1-d667bd8d5abce84703aa-1024x576.jpg"
   },
   {
-   "id": "7419e05a71f2",
-   "title": "Every Game Coming to Xbox Game Pass in 2027",
-   "url": "https://playday.one/2026/12/10/every-game-coming-to-xbox-game-pass-in-2027/",
-   "source": "XboxEra",
-   "source_id": "xboxera",
-   "published": "2026-12-10T20:53:26Z",
+   "id": "df9b4b44f771",
+   "title": "Spyro: A Realm Beyond enseña gameplay y desvela su fecha de lanzamiento",
+   "url": "https://vandal.elespanol.com/noticia/2026345019/spyro-a-realm-beyond-ensena-gameplay-y-desvela-su-fecha-de-lanzamiento/",
+   "source": "Vandal",
+   "source_id": "vandal",
+   "published": "2026-12-11T03:13:00Z",
    "also": [],
-   "image": "https://i0.wp.com/playday.one/wp-content/uploads/2026/11/Xbox-Splash-scaled.png?fit=2048%2C1152&ssl=1"
+   "image": "https://media.vandal.net/m/12-2026/11/202612114125778_1.jpg"
   }
  ],
  "items": [
   {
-   "id": "d3e23f440096",
-   "title": "Live: Watch The Game Awards 2026 Showcase Here",
-   "url": "https://www.purexbox.com/news/2026/12/live-watch-the-game-awards-2026-showcase-here",
+   "id": "db85a77a82d8",
+   "title": "Star Wars: KOTOR Remake Gets Re-Revealed, But Is It Definitely On Xbox Game Pass?",
+   "url": "https://www.purexbox.com/news/2026/12/star-wars-kotor-remake-gets-re-revealed-but-is-it-definitely-on-xbox-game-pass",
    "source": "Pure Xbox",
    "source_id": "purexbox",
-   "published": "2026-12-10T22:30:00Z",
+   "published": "2026-12-11T04:48:00Z",
    "also": [],
-   "image": "https://images.purexbox.com/84bda22b2b92c/large.jpg"
+   "image": "https://images.purexbox.com/2cf534d5396ec/large.jpg"
   },
   {
-   "id": "9eb5dd290f28",
-   "title": "Return to Arrakis with Microsoft Flight Simulator 2024 Dune Ornithopter Expansion",
-   "url": "https://news.xbox.com/en-us/2026/12/10/return-to-arrakis-with-microsoft-flight-simulator-2024-dune-ornithopter-expansion/",
-   "source": "Xbox Wire",
-   "source_id": "xboxwire",
-   "published": "2026-12-10T21:30:00Z",
-   "also": [],
-   "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/MSFS_Dune_NoSnipe_NoLogo-c2f4f8694d321a9854fa.jpg"
-  },
-  {
-   "id": "2fa7b0d8831c",
-   "title": "BioShock: Legacy Collection Live on All Platforms — Available on Game Pass",
-   "url": "https://playday.one/2026/12/10/bioshock-legacy-collection-live-on-xbox-store/",
+   "id": "2df8ef52e9ef",
+   "title": "Marvel Rivals Gets Doctor Doom As Playable Character in Season 12",
+   "url": "https://playday.one/2026/12/11/marvel-rivals-gets-doctor-doom-as-playable-character-in-season-12/",
    "source": "XboxEra",
    "source_id": "xboxera",
-   "published": "2026-12-10T18:32:52Z",
+   "published": "2026-12-11T04:24:44Z",
    "also": [],
-   "image": "https://i0.wp.com/playday.one/wp-content/uploads/2026/12/Bioshock-legacy-edition-scaled.jpg?fit=2048%2C1152&ssl=1"
+   "image": "https://i0.wp.com/playday.one/wp-content/uploads/2026/12/marvel-rivals-doctor-doom-season-12.jpg?fit=1237%2C589&ssl=1"
   },
   {
-   "id": "2dd69c1a9a52",
-   "title": "10 Million Pixels | Review",
-   "url": "https://playday.one/2026/12/10/10-million-pixels-review/",
-   "source": "XboxEra",
-   "source_id": "xboxera",
-   "published": "2026-12-10T18:00:00Z",
+   "id": "5cc688397572",
+   "title": "\"Cancelad vuestra suscripción a Game Pass\". El boicot contra XBOX se ha colado en los Game Awards en pleno discurso de agradecimiento",
+   "url": "https://www.3djuegos.com/juegos/big-walk/noticias/cancelad-vuestra-suscripcion-a-game-pass-boicot-xbox-se-ha-colado-game-awards-pleno-discurso-agradecimiento",
+   "source": "3DJuegos",
+   "source_id": "3djuegos",
+   "published": "2026-12-11T04:10:00Z",
    "also": [],
-   "image": "https://i0.wp.com/playday.one/wp-content/uploads/2026/12/10-Million-Pixels-Review-GIF.gif?fit=800%2C450&ssl=1"
+   "image": "https://i.blogs.es/098730/big-walk/1024_2000.jpeg"
   },
   {
-   "id": "a61dd6b74798",
-   "title": "Xbox Unveils The 'Doombox' Series X Console In Partnership With Marvel Studios",
-   "url": "https://www.purexbox.com/news/2026/12/xbox-unveils-the-doombox-series-x-console-in-partnership-with-marvel-studios",
+   "id": "f2756dfff99f",
+   "title": "'Cancel Your Game Pass, Boycott Xbox Games' - Big Walk Developer Speaks Out At TGA 2026",
+   "url": "https://www.purexbox.com/news/2026/12/cancel-your-game-pass-boycott-xbox-games-big-walk-developer-speaks-out-at-tga-2026",
    "source": "Pure Xbox",
    "source_id": "purexbox",
-   "published": "2026-12-10T16:45:00Z",
+   "published": "2026-12-11T02:51:00Z",
    "also": [],
-   "image": "https://images.purexbox.com/d2f5837b0ace1/large.jpg"
+   "image": "https://images.purexbox.com/33f9d0ed2f556/large.jpg"
   },
   {
-   "id": "7875598e9064",
-   "title": "Free Play Days – EA SPORTS Takeover: FC 27, Madden NFL 27, NHL 27, and More",
-   "url": "https://news.xbox.com/en-us/2026/12/10/free-play-days-ea-sports-takeover-december-2026/",
+   "id": "204d9fa70449",
+   "title": "How the Umbral Grapple is Evolving Combat for Lords of the Fallen II",
+   "url": "https://news.xbox.com/en-us/2026/12/10/how-the-umbral-grapple-is-evolving-combat-for-lords-of-the-fallen-ii/",
    "source": "Xbox Wire",
    "source_id": "xboxwire",
-   "published": "2026-12-10T16:00:00Z",
+   "published": "2026-12-11T02:40:00Z",
    "also": [],
-   "image": "https://store-images.s-microsoft.com/image/apps.51278.14192401188976353.df8d7fd5-ec6f-4089-881c-43dae2258f0a.997655f5-2317-4dbf-910b-ed5e072fe70f?w=400&h=600"
+   "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/GIF1-12d20f9aec2e1c342e74.gif"
   },
   {
-   "id": "ad837a268953",
-   "title": "Star Wars: Knights of the Old Republic remake has leaked — It's coming to Game Pass",
-   "url": "https://www.windowscentral.com/gaming/xbox/xbox-leaks-star-wars-knights-of-the-old-republic-remake-trailer",
-   "source": "Windows Central",
-   "source_id": "windowscentral",
-   "published": "2026-12-10T10:24:52Z",
+   "id": "d9462ce07cef",
+   "title": "The Dark and Vast Lands of The Witcher 4",
+   "url": "https://news.xbox.com/en-us/2026/12/10/the-dark-and-vast-lands-of-the-witcher-4/",
+   "source": "Xbox Wire",
+   "source_id": "xboxwire",
+   "published": "2026-12-11T02:35:00Z",
    "also": [],
-   "image": "https://cdn.mos.cms.futurecdn.net/RBH2qsD8B8whFyWtNiyZfM-1920-80.jpg"
+   "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/TW4_TGA2026_Ciri_Foglets_3840x2160_CLEAN-bc31535a4b88db57d40d-1024x576.jpg"
+  },
+  {
+   "id": "26e43a6dc87f",
+   "title": "El sucesor espiritual de Mass Effect ya se puede jugar gratis: Exodus estrena una demo de más de una hora",
+   "url": "https://vandal.elespanol.com/noticia/2026345013/el-sucesor-espiritual-de-mass-effect-ya-se-puede-jugar-gratis-exodus-estrena-una-demo-de-mas-de-una-hora/",
+   "source": "Vandal",
+   "source_id": "vandal",
+   "published": "2026-12-11T02:18:00Z",
+   "also": [],
+   "image": "https://media.vandal.net/m/12-2026/9/202612917554198_1.jpg"
   }
  ],
  "summary": null

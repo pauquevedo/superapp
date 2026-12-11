@@ -3,8 +3,8 @@
  "tab": "politica-es",
  "title": "Política de España",
  "description": "Gobierno, Congreso y partidos",
- "generated": "2026-12-10T23:50:04Z",
- "checked": "2026-12-10T23:50:04Z",
+ "generated": "2026-12-11T05:13:38Z",
+ "checked": "2026-12-11T05:13:38Z",
  "status": "ok",
  "sources": [
   {
@@ -13,7 +13,7 @@
    "home": "https://elpais.com/espana/",
    "status": "ok",
    "items": 19,
-   "newest": "2026-12-10T19:03:54Z",
+   "newest": "2026-12-11T04:30:01Z",
    "error": null
   },
   {
@@ -31,7 +31,7 @@
    "home": "https://www.abc.es/espana/",
    "status": "ok",
    "items": 25,
-   "newest": "2026-12-10T21:59:41Z",
+   "newest": "2026-12-11T04:45:15Z",
    "error": null
   },
   {
@@ -40,7 +40,7 @@
    "home": "https://www.eldiario.es/politica/",
    "status": "ok",
    "items": 20,
-   "newest": "2026-12-10T23:30:59Z",
+   "newest": "2026-12-11T05:00:20Z",
    "error": null
   },
   {
@@ -49,11 +49,82 @@
    "home": "https://www.elconfidencial.com/espana/",
    "status": "ok",
    "items": 15,
-   "newest": "2026-12-10T15:12:00Z",
+   "newest": "2026-12-11T05:00:00Z",
    "error": null
   }
  ],
  "highlights": [
+  {
+   "id": "e593fbdfb6fc",
+   "title": "Álvarez de Toledo presenta las credenciales de Feijóo en el exterior: un giro radical respecto a Sánchez",
+   "url": "https://elpais.com/espana/elecciones-generales/2026-12-11/alvarez-de-toledo-presenta-las-credenciales-de-feijoo-en-el-exterior-un-giro-radical-respecto-a-sanchez.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-11T04:30:01Z",
+   "also": [],
+   "image": "https://imagenes.elpais.com/resizer/v2/QDRD5U5FZNKVLLNL4CX73YIRII.jpg?auth=e777366d9d1289f1ff7a01863245a9aa4d01226e66dc05548c4e41984b30fdcd"
+  },
+  {
+   "id": "8f3e123bdeea",
+   "title": "Los letrados de la Junta Electoral Central proponen rechazar el recurso de Vox y PP para repetir las elecciones en Melilla",
+   "url": "https://www.eldiario.es/politica/letrados-junta-electoral-central-proponen-rechazar-recurso-vox-pp-repetir-elecciones-melilla_1_13728626.html",
+   "source": "elDiario.es",
+   "source_id": "eldiario",
+   "published": "2026-12-11T05:00:20Z",
+   "also": [],
+   "image": "https://static.eldiario.es/clip/61abc430-05f3-4969-81a6-6f779d4d5566_16-9-discover-aspect-ratio_default_1157724.jpg"
+  },
+  {
+   "id": "0d7a42a497f2",
+   "title": "Xavier García Albiol, tajante sobre si dejará la alcaldía de Badalona para ser ministro de Feijóo: «No, no seré ministro con toda seguridad»",
+   "url": "https://www.abc.es/espana/cataluna/xavier-garcia-albiol-tajante-sobre-dejara-alcaldia-20261211054500-nt.html",
+   "source": "ABC",
+   "source_id": "abc",
+   "published": "2026-12-11T04:45:15Z",
+   "also": [],
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/11/1-RFEpjkx6ygssswLMBfq3O2J-1200x840@diario_abc.PNG"
+  }
+ ],
+ "items": [
+  {
+   "id": "2c50f5785cd7",
+   "title": "El plato típico de Andalucía cuyo nombre parece una amenaza: de origen humilde y elaborado con espinas de pescado",
+   "url": "https://www.elconfidencial.com/espana/andalucia/2026-12-11/plato-tipico-andalucia-cadiz-nombre-amenaza-matamario_4481278/",
+   "source": "El Confidencial",
+   "source_id": "elconfidencial",
+   "published": "2026-12-11T05:00:00Z",
+   "also": [],
+   "image": "https://images.ecestaticos.com/2m6Zp-I2Aoi-TEPedETj5YHDvHg=/0x0:536x492/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F153%2Fb23%2Fe37%2F153b23e37c192d70c8643a98b5e4f84f.jpg"
+  },
+  {
+   "id": "1094f06ca2b9",
+   "title": "PP y Vox avanzan en la negociación mientras Abascal presiona para marcar perfil",
+   "url": "https://elpais.com/espana/2026-12-11/pp-y-vox-avanzan-en-la-negociacion-mientras-abascal-presiona-para-marcar-perfil.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-11T04:30:01Z",
+   "also": []
+  },
+  {
+   "id": "5460ae333fd7",
+   "title": "Frente Amplio busca evitar nuevas fugas tras el portazo de Compromís",
+   "url": "https://elpais.com/espana/elecciones-generales/2026-12-11/frente-amplio-busca-evitar-nuevas-fugas-tras-el-portazo-de-compromis.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-11T04:30:01Z",
+   "also": [],
+   "image": "https://imagenes.elpais.com/resizer/v2/EH4WQA7RWJHDJE3CEPJZFWFORY.jpg?auth=954d15037fb8320fb738e94f53e92d89ee7bbabad81c06b2918fea693de43459"
+  },
+  {
+   "id": "e16ccce2fa0b",
+   "title": "El choque por el Consejo Europeo enturbia más el encuentro entre Feijóo y Sánchez",
+   "url": "https://www.abc.es/espana/choque-consejo-europeo-enturbia-encuentro-feijoo-sanchez-20261211013438-nt.html",
+   "source": "ABC",
+   "source_id": "abc",
+   "published": "2026-12-11T00:35:31Z",
+   "also": [],
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/11/1521312740-RH0mHrKPJJsg03xnqu6xqaI-1200x840@diario_abc.jpg"
+  },
   {
    "id": "e8711f54b1f5",
    "title": "Illa no quiere tener su \"procés\" con el Gobierno de Feijóo",
@@ -63,38 +134,6 @@
    "published": "2026-12-10T23:03:02Z",
    "also": [],
    "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969312671735.jpg"
-  },
-  {
-   "id": "86dd6a3d931c",
-   "title": "El juez Pedraz prolonga la sospecha sobre Pedro Sánchez y deja su futuro en manos de Santos Cerdán",
-   "url": "https://www.eldiario.es/politica/juez-pedraz-prolonga-sospecha-pedro-sanchez-deja-futuro-manos-santos-cerdan_1_13728522.html",
-   "source": "elDiario.es",
-   "source_id": "eldiario",
-   "published": "2026-12-10T21:40:20Z",
-   "also": [],
-   "image": "https://static.eldiario.es/clip/33173f3d-b517-43d1-a93f-569c548c16ca_16-9-discover-aspect-ratio_default_0_x1148y711.jpg"
-  },
-  {
-   "id": "7cf73058e250",
-   "title": "Estupor y críticas en Bruselas por la maniobra de Sánchez",
-   "url": "https://www.abc.es/espana/estupor-criticas-bruselas-maniobra-sanchez-20261210183517-nt.html",
-   "source": "ABC",
-   "source_id": "abc",
-   "published": "2026-12-10T21:24:30Z",
-   "also": [],
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/10/1521308792-U40803038890r6E-1200x840@diario_abc.jpg"
-  }
- ],
- "items": [
-  {
-   "id": "5be0eed9119a",
-   "title": "Casi 300 colectivos piden al Gobierno que dé asilo a Fergie Chambers y denuncian la \"represión\" del movimiento propalestino",
-   "url": "https://www.eldiario.es/politica/300-colectivos-piden-gobierno-asilo-fergie-chambers-denuncian-represion-movimiento-propalestino_1_13728107.html",
-   "source": "elDiario.es",
-   "source_id": "eldiario",
-   "published": "2026-12-10T23:30:59Z",
-   "also": [],
-   "image": "https://static.eldiario.es/clip/80ba3aff-bce9-4073-8f7d-80c46fb53e6e_16-9-discover-aspect-ratio_default_0.jpg"
   },
   {
    "id": "fe076c61d249",
@@ -115,46 +154,6 @@
    "published": "2026-12-10T21:45:24Z",
    "also": [],
    "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969300922091.jpg"
-  },
-  {
-   "id": "d8666c1661dd",
-   "title": "Maíllo reúne a la cúpula de IU presionado por el batacazo del 29N y pendiente de decidir si asiste a la cumbre de Otegi",
-   "url": "https://www.eldiario.es/politica/maillo-reune-cupula-iu-presionado-batacazo-29n-pendiente-decidir-si-asiste-cumbre-otegi_1_13726835.html",
-   "source": "elDiario.es",
-   "source_id": "eldiario",
-   "published": "2026-12-10T21:40:21Z",
-   "also": [],
-   "image": "https://static.eldiario.es/clip/0cc01067-80d6-40ba-9067-0c7b38eefe47_16-9-discover-aspect-ratio_default_0_x917y316.jpg"
-  },
-  {
-   "id": "34a5bba6b163",
-   "title": "Vox acusa a Page de haber «fracasado» y dirigir un «gobierno de incompetentes»",
-   "url": "https://www.abc.es/espana/castilla-la-mancha/vox-acusa-page-haber-fracasado-dirigir-gobierno-20261210202117-nt.html",
-   "source": "ABC",
-   "source_id": "abc",
-   "published": "2026-12-10T20:05:14Z",
-   "also": [],
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/10/55701356414_10698a813f_o-R3TOUQoQbkcUF8q8yOP31oJ-1200x840@diario_abc.jpg"
-  },
-  {
-   "id": "c06ae9fde114",
-   "title": "Page se muestra “preocupado” por “qué pueda pasar” con la violencia machista y la discriminación a inmigrantes con el nuevo Gobierno",
-   "url": "https://elpais.com/espana/2026-12-10/page-se-muestra-preocupado-por-que-pueda-pasar-con-la-igualdad-y-el-feminismo-con-el-nuevo-gobierno.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-10T19:03:54Z",
-   "also": [],
-   "image": "https://imagenes.elpais.com/resizer/v2/E2KUIAMQ5VN3DEWKI5MMD4KJ5U.jpg?auth=5a4a0226e1223af883e5550237ff7d4ccc378f4480267fce0885b24dfbd2cd76"
-  },
-  {
-   "id": "294e6fde386c",
-   "title": "Sánchez logra aplazar a enero la negociación del presupuesto europeo",
-   "url": "https://elpais.com/espana/elecciones-generales/2026-12-10/sanchez-logra-aplazar-a-enero-la-negociacion-del-presupuesto-europeo.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-10T17:28:50Z",
-   "also": [],
-   "image": "https://imagenes.elpais.com/resizer/v2/KCXH2BDK5NMV7B7BEWMIEX2WXI.jpg?auth=5c8002081b6cdea4bc5b40760164e22a6425ed542bea79fe9c75eebeb37bfabe"
   }
  ],
  "summary": null

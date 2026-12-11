@@ -3,8 +3,8 @@
  "tab": "juegos-moviles",
  "title": "Juegos móviles",
  "description": "Juegos para iPhone y Android, lanzamientos y noticias del sector móvil",
- "generated": "2026-12-10T23:50:04Z",
- "checked": "2026-12-10T23:50:04Z",
+ "generated": "2026-12-11T05:13:37Z",
+ "checked": "2026-12-11T05:13:37Z",
  "status": "partial",
  "sources": [
   {
@@ -49,7 +49,7 @@
    "home": "https://www.hobbyconsolas.com/",
    "status": "ok",
    "items": 55,
-   "newest": "2026-12-10T22:52:52Z",
+   "newest": "2026-12-11T04:15:35Z",
    "error": null
   },
   {
@@ -58,7 +58,7 @@
    "home": "https://vandal.elespanol.com/",
    "status": "ok",
    "items": 30,
-   "newest": "2026-12-10T23:32:20Z",
+   "newest": "2026-12-11T04:33:00Z",
    "error": null
   },
   {
@@ -67,7 +67,7 @@
    "home": "https://www.3djuegos.com/",
    "status": "ok",
    "items": 27,
-   "newest": "2026-12-10T21:03:09Z",
+   "newest": "2026-12-11T05:01:26Z",
    "error": null
   }
  ],
@@ -153,16 +153,6 @@
    "published": "2026-12-10T10:47:51Z",
    "also": [],
    "image": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2025/01/moon-active-coin-master.jpg?fit=1193%2C494&ssl=1"
-  },
-  {
-   "id": "7aa910ddc481",
-   "title": "El Gobierno aclara cuánto ha costado Kill Democracy y pide a El Hormiguero que rectifique: No fueron 5 millones",
-   "url": "https://vandal.elespanol.com/noticia/2026344020/el-gobierno-aclara-cuanto-ha-costado-kill-democracy-y-pide-a-el-hormiguero-que-rectifique-no-fueron-5-millones/",
-   "source": "Vandal",
-   "source_id": "vandal",
-   "published": "2026-12-10T09:34:00Z",
-   "also": [],
-   "image": "https://media.vandal.net/m/12-2026/10/20261210105877_1.jpg"
   },
   {
    "id": "a87891fc2805",

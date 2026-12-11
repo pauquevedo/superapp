@@ -3,8 +3,8 @@
  "tab": "nintendo",
  "title": "Nintendo",
  "description": "Switch 2, lanzamientos y noticias de Nintendo",
- "generated": "2026-12-10T23:50:06Z",
- "checked": "2026-12-10T23:50:06Z",
+ "generated": "2026-12-11T05:13:40Z",
+ "checked": "2026-12-11T05:13:40Z",
  "status": "ok",
  "sources": [
   {
@@ -13,7 +13,7 @@
    "home": "https://www.nintenderos.com/",
    "status": "ok",
    "items": 9,
-   "newest": "2026-12-10T21:50:17Z",
+   "newest": "2026-12-11T01:38:02Z",
    "error": null
   },
   {
@@ -22,7 +22,7 @@
    "home": "https://www.nintendolife.com/",
    "status": "ok",
    "items": 25,
-   "newest": "2026-12-10T20:00:00Z",
+   "newest": "2026-12-11T04:15:00Z",
    "error": null
   },
   {
@@ -31,7 +31,7 @@
    "home": "https://mynintendonews.com/",
    "status": "ok",
    "items": 15,
-   "newest": "2026-12-10T22:18:30Z",
+   "newest": "2026-12-11T04:39:38Z",
    "error": null
   },
   {
@@ -40,7 +40,7 @@
    "home": "https://vandal.elespanol.com/",
    "status": "ok",
    "items": 30,
-   "newest": "2026-12-10T23:32:20Z",
+   "newest": "2026-12-11T04:33:00Z",
    "error": null
   },
   {
@@ -49,7 +49,7 @@
    "home": "https://www.3djuegos.com/",
    "status": "ok",
    "items": 27,
-   "newest": "2026-12-10T21:03:09Z",
+   "newest": "2026-12-11T05:01:26Z",
    "error": null
   },
   {
@@ -58,11 +58,107 @@
    "home": "https://www.eurogamer.es/",
    "status": "ok",
    "items": 100,
-   "newest": "2026-12-10T19:12:10Z",
+   "newest": "2026-12-11T04:09:30Z",
    "error": null
   }
  ],
  "highlights": [
+  {
+   "id": "a6d5cb040eb8",
+   "title": "Spyro: A Realm Beyond Takes Flight On Switch 2 In April 2027",
+   "url": "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-takes-flight-on-switch-2-in-april-2027",
+   "source": "Nintendo Life",
+   "source_id": "nintendolife",
+   "published": "2026-12-11T03:00:00Z",
+   "also": [
+    "My Nintendo News"
+   ],
+   "image": "https://images.nintendolife.com/828eff305ebf2/large.jpg"
+  },
+  {
+   "id": "c7b1428792a0",
+   "title": "The Legend of Zelda: Ocarina of Time Remake gana el premio a Mejor Dirección de Arte en The Game Awards 2026",
+   "url": "https://www.nintenderos.com/nintendo-switch-2/the-legend-of-zelda-ocarina-of-time-remake-gana-el-premio-a-mejor-direccion-de-arte-en-the-game-awards-2026/",
+   "source": "Nintenderos",
+   "source_id": "nintenderos",
+   "published": "2026-12-11T01:38:02Z",
+   "also": [],
+   "image": "https://www.nintenderos.com/wp-content/uploads/2026/11/zelda-ocarina-logo-hh-400x225.png"
+  },
+  {
+   "id": "e1b5487818bc",
+   "title": "The Duskbloods, lo nuevo de FromSoftware exclusivo para Switch 2, confirma fecha de lanzamiento",
+   "url": "https://vandal.elespanol.com/noticia/2026345010/the-duskbloods-lo-nuevo-de-fromsoftware-exclusivo-para-switch-2-confirma-fecha-de-lanzamiento/",
+   "source": "Vandal",
+   "source_id": "vandal",
+   "published": "2026-12-11T02:14:00Z",
+   "also": [],
+   "image": "https://media.vandal.net/m/12-2026/11/202612113134793_1.jpg"
+  }
+ ],
+ "items": [
+  {
+   "id": "fe62d1eeb5ac",
+   "title": "Star Wars: Knights Of The Old Republic Remake Revitalises Classic RPG For Switch 2",
+   "url": "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-revitalises-classic-rpg-for-switch-2",
+   "source": "Nintendo Life",
+   "source_id": "nintendolife",
+   "published": "2026-12-11T04:05:00Z",
+   "also": [
+    "My Nintendo News"
+   ],
+   "image": "https://images.nintendolife.com/23834612cced5/large.jpg"
+  },
+  {
+   "id": "f9b40881eaf8",
+   "title": "Tomb Raider: Legacy of Atlantis story trailer",
+   "url": "https://mynintendonews.com/2026/12/11/tomb-raider-legacy-of-atlantis-story-trailer/",
+   "source": "My Nintendo News",
+   "source_id": "mynintendonews",
+   "published": "2026-12-11T03:53:46Z",
+   "also": [],
+   "image": "https://i0.wp.com/mynintendonews.com/wp-content/uploads/2026/12/tomb_raider_legacy_of_atlantis_story_trailer.jpg?fit=1280%2C720&ssl=1"
+  },
+  {
+   "id": "95ebe8699c4f",
+   "title": "Resident Evil Veronica Locks In 'Fall' Release, Requiem 'Echoes Of Spencer DLC Out March",
+   "url": "https://www.nintendolife.com/news/2026/12/resident-evil-veronica-locks-in-fall-release-requiem-echoes-of-spencer-dlc-out-march",
+   "source": "Nintendo Life",
+   "source_id": "nintendolife",
+   "published": "2026-12-11T03:35:00Z",
+   "also": [],
+   "image": "https://images.nintendolife.com/def2b1065ee17/large.jpg"
+  },
+  {
+   "id": "924435c0f179",
+   "title": "El exclusivo de Nintendo Switch 2 que recuerda a Bloodborne reaparece. FromSoftware confirma la fecha de su próximo juego",
+   "url": "https://www.3djuegos.com/juegos/the-duskbloods/noticias/exclusivo-nintendo-switch-2-que-recuerda-a-bloodborne-reaparece-fromsoftware-confirma-fecha-su-proximo-juego",
+   "source": "3DJuegos",
+   "source_id": "3djuegos",
+   "published": "2026-12-11T02:51:24Z",
+   "also": [],
+   "image": "https://i.blogs.es/be505a/proyecto-nuevo-33-1-/1024_2000.jpeg"
+  },
+  {
+   "id": "96439095f92a",
+   "title": "Final Fantasy VII Revelation gets a new trailer alongside Fortnite collab tease",
+   "url": "https://mynintendonews.com/2026/12/11/final-fantasy-vii-revelation-gets-a-new-trailer-alongside-fortnite-collab-tease/",
+   "source": "My Nintendo News",
+   "source_id": "mynintendonews",
+   "published": "2026-12-11T02:32:56Z",
+   "also": [],
+   "image": "https://i0.wp.com/mynintendonews.com/wp-content/uploads/2026/12/final_fantasy_VII_revelation.png?fit=3840%2C2160&ssl=1"
+  },
+  {
+   "id": "dc30f3f6f2a8",
+   "title": "7 juegos que han concretado en las últimas horas sus estrenos en Nintendo Switch / Nintendo Switch 2: Salt and Sacrilege, Demi and the Fractured Dream y más",
+   "url": "https://www.nintenderos.com/nintendo-switch-2/7-juegos-que-han-concretado-en-las-ultimas-horas-sus-estrenos-en-nintendo-switch-nintendo-switch-2-salt-and-sacrilege-demi-and-the-fractured-dream-y-mas/",
+   "source": "Nintenderos",
+   "source_id": "nintenderos",
+   "published": "2026-12-10T23:50:55Z",
+   "also": [],
+   "image": "https://i.ytimg.com/vi/tpUR6_8NhTU/hqdefault.jpg"
+  },
   {
    "id": "57a2f195da70",
    "title": "Juegos de Nintendo Switch 2 más baratos: Mario Kart World por 66€ y hasta un 19% menos en la eShop",
@@ -72,98 +168,6 @@
    "published": "2026-12-10T20:00:18Z",
    "also": [],
    "image": "https://i.imgur.com/14ts9Fc.png"
-  },
-  {
-   "id": "710ca7929a9d",
-   "title": "Bioshock Collection Receives Surprise Update, Now Enhanced On Switch 2",
-   "url": "https://www.nintendolife.com/news/2026/12/bioshock-collection-receives-surprise-update-now-enhanced-on-switch-2",
-   "source": "Nintendo Life",
-   "source_id": "nintendolife",
-   "published": "2026-12-10T20:00:00Z",
-   "also": [],
-   "image": "https://images.nintendolife.com/109771cf1001d/large.jpg"
-  },
-  {
-   "id": "b7e326fa6d41",
-   "title": "Bioshock Collection now Bioshock Legacy Collection includes DLC and enhanced on Switch 2 (update notes)",
-   "url": "https://mynintendonews.com/2026/12/10/bioshock-collection-now-bioshock-legacy-collection-includes-dlc-and-enhanced-on-switch-2-update-notes/",
-   "source": "My Nintendo News",
-   "source_id": "mynintendonews",
-   "published": "2026-12-10T22:18:30Z",
-   "also": [],
-   "image": "https://i0.wp.com/mynintendonews.com/wp-content/uploads/2026/12/bioshock_legacy_collection.jpg?fit=3840%2C2160&ssl=1"
-  }
- ],
- "items": [
-  {
-   "id": "4980e06c2557",
-   "title": "Square Enix afirma que ha habido “muchas peticiones” para que Final Fantasy XI salga en Nintendo Switch",
-   "url": "https://www.nintenderos.com/2026/12/square-enix-afirma-que-ha-habido-muchas-peticiones-para-que-final-fantasy-xi-salga-en-nintendo-switch/",
-   "source": "Nintenderos",
-   "source_id": "nintenderos",
-   "published": "2026-12-10T21:08:30Z",
-   "also": [],
-   "image": "https://www.nintenderos.com/wp-content/uploads/2026/12/6900d2d632349-1200x630.jpg"
-  },
-  {
-   "id": "bef4d209795e",
-   "title": "Minecraft recibe este DLC de Shrek",
-   "url": "https://www.nintenderos.com/nintendo-switch-2/minecraft-recibe-este-dlc-de-shrek/",
-   "source": "Nintenderos",
-   "source_id": "nintenderos",
-   "published": "2026-12-10T19:37:57Z",
-   "also": [],
-   "image": "https://i.ytimg.com/vi/dA78OFusCkU/hqdefault.jpg"
-  },
-  {
-   "id": "f5c70bdc6400",
-   "title": "Professor Layton and the New World of Steam sells over 500,000 units in 1 day",
-   "url": "https://mynintendonews.com/2026/12/10/professor-layton-and-the-new-world-of-steam-sells-over-500000-units-in-1-day/",
-   "source": "My Nintendo News",
-   "source_id": "mynintendonews",
-   "published": "2026-12-10T17:31:18Z",
-   "also": [],
-   "image": "https://i0.wp.com/mynintendonews.com/wp-content/uploads/2026/12/professor_layton__new_world_of_steam.jpeg?fit=1240%2C698&ssl=1"
-  },
-  {
-   "id": "ff615fbee9e1",
-   "title": "US: Nintendo Download for 10th December, 2026",
-   "url": "https://mynintendonews.com/2026/12/10/us-nintendo-download-for-10th-december-2026/",
-   "source": "My Nintendo News",
-   "source_id": "mynintendonews",
-   "published": "2026-12-10T16:55:13Z",
-   "also": [],
-   "image": "https://i0.wp.com/mynintendonews.com/wp-content/uploads/2026/12/yooka_laylee_definitive_edition.jpeg?fit=1240%2C698&ssl=1"
-  },
-  {
-   "id": "8fbd43f32aec",
-   "title": "Japanese Charts: Dragon Quest Monsters Destroys GTA 6 And Legend Of Zelda: Ocarina Of Time",
-   "url": "https://www.nintendolife.com/news/2026/12/japanese-charts-dragon-quest-monsters-destroys-gta-6-and-legend-of-zelda-ocarina-of-time",
-   "source": "Nintendo Life",
-   "source_id": "nintendolife",
-   "published": "2026-12-10T15:15:00Z",
-   "also": [],
-   "image": "https://images.nintendolife.com/1db08cf41ddaf/large.jpg"
-  },
-  {
-   "id": "986cb4ca3a1c",
-   "title": "GTA 6 decae en Japón y el nuevo Dragon Quest se convierte en el juego más vendido de la semana",
-   "url": "https://vandal.elespanol.com/noticia/2026344035/gta-6-decae-en-japon-y-el-nuevo-dragon-quest-se-convierte-en-el-juego-mas-vendido-de-la-semana/",
-   "source": "Vandal",
-   "source_id": "vandal",
-   "published": "2026-12-10T15:07:00Z",
-   "also": [],
-   "image": "https://media.vandal.net/m/23/235097/dragon-quest-monsters-el-reino-marchito-20261231358499_29.jpg"
-  },
-  {
-   "id": "c3eff2e49b38",
-   "title": "PSA: Minecraft Finally Updated With The Switch 2 Control Scheme We All Wanted",
-   "url": "https://www.nintendolife.com/news/2026/12/psa-minecraft-finally-updated-with-the-switch-2-control-scheme-we-all-wanted",
-   "source": "Nintendo Life",
-   "source_id": "nintendolife",
-   "published": "2026-12-10T14:30:00Z",
-   "also": [],
-   "image": "https://images.nintendolife.com/b79d9aeb0bbfc/large.jpg"
   }
  ],
  "summary": null

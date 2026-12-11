@@ -3,8 +3,8 @@
  "tab": "playstation",
  "title": "PlayStation",
  "description": "PS5, PS Plus y lanzamientos de PlayStation",
- "generated": "2026-12-10T23:50:12Z",
- "checked": "2026-12-10T23:50:12Z",
+ "generated": "2026-12-11T05:13:38Z",
+ "checked": "2026-12-11T05:13:38Z",
  "status": "ok",
  "sources": [
   {
@@ -13,7 +13,7 @@
    "home": "https://blog.es.playstation.com/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-10T13:03:40Z",
+   "newest": "2026-12-11T03:41:23Z",
    "error": null
   },
   {
@@ -22,7 +22,7 @@
    "home": "https://www.pushsquare.com/",
    "status": "ok",
    "items": 25,
-   "newest": "2026-12-10T20:30:00Z",
+   "newest": "2026-12-11T04:45:00Z",
    "error": null
   },
   {
@@ -31,7 +31,7 @@
    "home": "https://blog.playstation.com/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-10T13:00:15Z",
+   "newest": "2026-12-11T05:08:13Z",
    "error": null
   },
   {
@@ -40,7 +40,7 @@
    "home": "https://vandal.elespanol.com/",
    "status": "ok",
    "items": 30,
-   "newest": "2026-12-10T23:32:20Z",
+   "newest": "2026-12-11T04:33:00Z",
    "error": null
   },
   {
@@ -49,7 +49,7 @@
    "home": "https://www.3djuegos.com/",
    "status": "ok",
    "items": 27,
-   "newest": "2026-12-10T21:03:09Z",
+   "newest": "2026-12-11T05:01:26Z",
    "error": null
   },
   {
@@ -58,112 +58,112 @@
    "home": "https://www.eurogamer.es/",
    "status": "ok",
    "items": 100,
-   "newest": "2026-12-10T19:12:10Z",
+   "newest": "2026-12-11T04:09:30Z",
    "error": null
   }
  ],
  "highlights": [
   {
-   "id": "2cee06c4f2b3",
-   "title": "Synth Riders Drops Massive Coldplay Music Pack on PSVR2",
-   "url": "https://www.pushsquare.com/news/2026/12/synth-riders-drops-massive-coldplay-music-pack-on-psvr2",
-   "source": "Push Square",
-   "source_id": "pushsquare",
-   "published": "2026-12-10T20:30:00Z",
-   "also": [],
-   "image": "https://images.pushsquare.com/06d64f41a28cd/large.jpg"
-  },
-  {
-   "id": "71330223c5e7",
-   "title": "Tras la actualización Spec IV de Gran Turismo 7: una entrevista con Kazunori Yamauchi, el productor de la serie",
-   "url": "https://blog.es.playstation.com/2026/12/10/tras-la-actualizacion-spec-iv-de-gran-turismo-7-una-entrevista-con-kazunori-yamauchi-el-productor-de-la-serie/",
+   "id": "61500673039e",
+   "title": "El nuevo tráiler de historia de God of War Laufey muestra la letal magia de Faye",
+   "url": "https://blog.es.playstation.com/2026/12/11/el-nuevo-trailer-de-historia-de-god-of-war-laufey-muestra-la-letal-magia-de-faye/",
    "source": "PlayStation Blog ES",
    "source_id": "psblog-es",
-   "published": "2026-12-10T13:03:40Z",
+   "published": "2026-12-11T03:41:23Z",
    "also": [],
-   "image": "https://live.staticflickr.com/65535/55698882991_de2d0253ff_k.jpg"
+   "image": "https://blog.es.playstation.com/content/themes/playstation-2018/images/placeholder.svg"
   },
   {
-   "id": "fd1bf16a30e6",
-   "title": "Sony se convierte en la mayor accionista de GungHo Online Entertainment",
-   "url": "https://www.eurogamer.es/sony-se-convierte-en-la-mayor-accionista-de-gungho-online-entertainment",
-   "source": "Eurogamer.es",
-   "source_id": "eurogamer-es",
-   "published": "2026-12-10T18:34:10Z",
+   "id": "941014771e88",
+   "title": "Warrants: A Ready or Not Story Brings a Single Player Spin on Multiplayer Hit",
+   "url": "https://www.pushsquare.com/news/2026/12/warrants-a-ready-or-not-story-brings-a-single-player-spin-on-multiplayer-hit",
+   "source": "Push Square",
+   "source_id": "pushsquare",
+   "published": "2026-12-11T03:40:00Z",
    "also": [],
-   "image": "https://assetsio.gnwcdn.com/1280x720_E74Ol7y.jpg?width=690&quality=85&format=jpg&auto=webp"
+   "image": "https://images.pushsquare.com/b2ecde5d0a63d/large.jpg"
+  },
+  {
+   "id": "9e96ca07bea1",
+   "title": "Resident Evil Veronica estrena su tráiler más sangriento con gameplay y anuncia ventana de lanzamiento",
+   "url": "https://vandal.elespanol.com/noticia/2026345021/resident-evil-veronica-estrena-su-trailer-mas-sangriento-con-gameplay-y-anuncia-ventana-de-lanzamiento/",
+   "source": "Vandal",
+   "source_id": "vandal",
+   "published": "2026-12-11T03:46:00Z",
+   "also": [],
+   "image": "https://media.vandal.net/m/12-2026/11/20261211443585_1.jpg"
   }
  ],
  "items": [
   {
-   "id": "26d7d29d176a",
-   "title": "PlayStation Wrap-Up 2026 Available Now, Share Your Year in Gaming",
-   "url": "https://www.pushsquare.com/news/2026/12/playstation-wrap-up-2026-available-now-share-your-year-in-gaming",
-   "source": "Push Square",
-   "source_id": "pushsquare",
-   "published": "2026-12-10T20:00:00Z",
-   "also": [],
-   "image": "https://images.pushsquare.com/6b00384ccaac0/large.jpg"
-  },
-  {
-   "id": "7ce28bb5d0cd",
-   "title": "BioShock Trilogy Upgraded with 4K, 60fps Boosts in New Legacy Versions",
-   "url": "https://www.pushsquare.com/news/2026/12/bioshock-trilogy-upgraded-with-4k-60fps-boosts-in-new-legacy-versions",
-   "source": "Push Square",
-   "source_id": "pushsquare",
-   "published": "2026-12-10T19:15:00Z",
-   "also": [],
-   "image": "https://images.pushsquare.com/e57eb204817b5/large.jpg"
-  },
-  {
-   "id": "c5a5d11fd073",
-   "title": "La nueva PlayStation Portal llega a Japón con 128 GB y Sony aún no ha explicado para qué",
-   "url": "https://vandal.elespanol.com/noticia/2026344042/la-nueva-playstation-portal-llega-a-japon-con-128-gb-y-sony-aun-no-ha-explicado-para-que/",
-   "source": "Vandal",
-   "source_id": "vandal",
-   "published": "2026-12-10T18:09:00Z",
-   "also": [],
-   "image": "https://media.vandal.net/m/12-2026/10/2026121023153188_1.jpg"
-  },
-  {
-   "id": "dfd8df506ba0",
-   "title": "Esta canción de GTA 6 está volviendo locos a los jugadores: ¿Es la sucesora del Monte Chiliad de GTA 5?",
-   "url": "https://vandal.elespanol.com/noticia/2026344038/esta-cancion-de-gta-6-esta-volviendo-locos-a-los-jugadores-es-la-sucesora-del-monte-chiliad-de-gta-5/",
-   "source": "Vandal",
-   "source_id": "vandal",
-   "published": "2026-12-10T16:30:00Z",
-   "also": [],
-   "image": "https://media.vandal.net/m/12-2026/10/20261210129526_1.jpg"
-  },
-  {
-   "id": "532630a4e35c",
-   "title": "Remedy actualiza Control Resonant: ¿qué novedades y cambios trae consigo la versión 1.5?",
-   "url": "https://vandal.elespanol.com/noticia/2026344034/remedy-actualiza-control-resonant-que-novedades-y-cambios-trae-consigo-la-version-15/",
-   "source": "Vandal",
-   "source_id": "vandal",
-   "published": "2026-12-10T14:58:00Z",
-   "also": [],
-   "image": "https://media.vandal.net/m/12-2026/10/2026121015555781_1.jpg"
-  },
-  {
-   "id": "099981891255",
-   "title": "Control Resonant se verá hoy mejor que ayer en tu PS5 de hace 6 años. El RPG estrena su mayor actualización y una demo gratis",
-   "url": "https://www.3djuegos.com/juegos/control-resonant/noticias/control-resonant-se-vera-mejor-que-nunca-tu-ps5-hace-6-anos-rpg-hoy-estrena-su-mayor-actualizacion-demo-gratis",
+   "id": "53584b476dc1",
+   "title": "El primer exclusivo de PS5 en 2027 presume de graficazos y decisiones mucho más reales en su nuevo tráiler",
+   "url": "https://www.3djuegos.com/juegos/until-dawn-2/noticias/playstation-quiere-recuperar-sus-mejores-sagas-terror-reciente-graficazos-decisiones-mucho-reales-nuevo-until-dawn",
    "source": "3DJuegos",
    "source_id": "3djuegos",
-   "published": "2026-12-10T12:00:00Z",
+   "published": "2026-12-11T03:55:00Z",
    "also": [],
-   "image": "https://i.blogs.es/b3ab50/resonant/1024_2000.jpeg"
+   "image": "https://i.blogs.es/efecde/until-dawn-2-1-/1024_2000.jpeg"
   },
   {
-   "id": "5aaeb83f8e5d",
-   "title": "Salt and Sacrilege anunciado, llegará a PS5 el año que viene",
-   "url": "https://blog.es.playstation.com/2026/12/10/salt-and-sacrilege-anunciado-llegara-a-ps5-el-ano-que-viene/",
-   "source": "PlayStation Blog ES",
-   "source_id": "psblog-es",
-   "published": "2026-12-10T11:36:46Z",
+   "id": "ffc14af3ae7c",
+   "title": "God of War Laufey va más allá de la mitología nórdica. El próximo exclusivo de PS5 sorprende con un nuevo tráiler cargado de acción y magia",
+   "url": "https://www.3djuegos.com/juegos/god-of-war-laufey/noticias/god-of-war-laufey-va-alla-mitologia-nordica-proximo-exclusivo-ps5-sorprende-nuevo-trailer-cargado-accion-magia",
+   "source": "3DJuegos",
+   "source_id": "3djuegos",
+   "published": "2026-12-11T03:25:26Z",
    "also": [],
-   "image": "https://blog.es.playstation.com/content/themes/playstation-2018/images/placeholder.svg"
+   "image": "https://i.blogs.es/f8cd0b/proyecto-nuevo-35-1-/1024_2000.jpeg"
+  },
+  {
+   "id": "ac8b7a876881",
+   "title": "Ken Levine's Long-Awaited Judas Finally Releases in 2027 on PS5",
+   "url": "https://www.pushsquare.com/news/2026/12/ken-levines-long-awaited-judas-finally-releases-in-2027-on-ps5",
+   "source": "Push Square",
+   "source_id": "pushsquare",
+   "published": "2026-12-11T03:25:00Z",
+   "also": [],
+   "image": "https://images.pushsquare.com/bea91af929ea2/large.jpg"
+  },
+  {
+   "id": "c228242d50d8",
+   "title": "Take That! Ace Attorney Is Getting Its First Brand New Game in a Decade",
+   "url": "https://www.pushsquare.com/news/2026/12/take-that-ace-attorney-is-getting-its-first-brand-new-game-in-a-decade",
+   "source": "Push Square",
+   "source_id": "pushsquare",
+   "published": "2026-12-11T03:15:00Z",
+   "also": [],
+   "image": "https://images.pushsquare.com/adbd17091044b/large.jpg"
+  },
+  {
+   "id": "8b5f4e602651",
+   "title": "God of War Laufey presenta un nuevo y épico tráiler en The Game Awards 2026",
+   "url": "https://vandal.elespanol.com/noticia/2026345014/god-of-war-laufey-presenta-un-nuevo-y-epico-trailer-en-the-game-awards-2026/",
+   "source": "Vandal",
+   "source_id": "vandal",
+   "published": "2026-12-11T02:27:00Z",
+   "also": [],
+   "image": "https://media.vandal.net/m/12-2026/11/20261211324297_1.jpg"
+  },
+  {
+   "id": "bbdf6cf354ff",
+   "title": "God of War Laufey’s new Story Trailer showcases Faye’s deadly magic",
+   "url": "https://blog.playstation.com/2026/12/10/god-of-war-laufeys-new-story-trailer-showcases-fayes-deadly-magic/",
+   "source": "PlayStation Blog",
+   "source_id": "psblog",
+   "published": "2026-12-11T02:22:13Z",
+   "also": [],
+   "image": "https://blog.playstation.com/content/themes/playstation-2018/images/placeholder.svg"
+  },
+  {
+   "id": "26e43a6dc87f",
+   "title": "El sucesor espiritual de Mass Effect ya se puede jugar gratis: Exodus estrena una demo de más de una hora",
+   "url": "https://vandal.elespanol.com/noticia/2026345013/el-sucesor-espiritual-de-mass-effect-ya-se-puede-jugar-gratis-exodus-estrena-una-demo-de-mas-de-una-hora/",
+   "source": "Vandal",
+   "source_id": "vandal",
+   "published": "2026-12-11T02:18:00Z",
+   "also": [],
+   "image": "https://media.vandal.net/m/12-2026/9/202612917554198_1.jpg"
   }
  ],
  "summary": null

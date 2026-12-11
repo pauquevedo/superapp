@@ -3,8 +3,8 @@
  "tab": "xataka",
  "title": "Xataka",
  "description": "Xataka y VidaExtra, su web de videojuegos",
- "generated": "2026-12-10T23:50:05Z",
- "checked": "2026-12-10T23:50:05Z",
+ "generated": "2026-12-11T05:13:48Z",
+ "checked": "2026-12-11T05:13:48Z",
  "status": "ok",
  "sources": [
   {
@@ -22,11 +22,31 @@
    "home": "https://www.vidaextra.com/",
    "status": "ok",
    "items": 20,
-   "newest": "2026-12-10T19:31:24Z",
+   "newest": "2026-12-11T04:47:02Z",
    "error": null
   }
  ],
  "highlights": [
+  {
+   "id": "3281f31f3372",
+   "title": "\"Cancelad vuestra suscripción a Game Pass\": el creador de Big Walk llama al boicot contra Xbox al recoger su premio en TGA",
+   "url": "https://www.vidaextra.com/eventos/cancelad-vuestra-suscripcion-a-game-pass-creador-big-walk-llama-al-boicot-xbox-al-recoger-su-premio-tga",
+   "source": "VidaExtra",
+   "source_id": "vidaextra",
+   "published": "2026-12-11T03:03:55Z",
+   "also": [],
+   "image": "https://i.blogs.es/0a39a5/hzoyjtywgaau1r5/1024_2000.jpeg"
+  },
+  {
+   "id": "83f66d02e46d",
+   "title": "Injustice 3: Superman volverá a tomar la justicia por su mano en el clímax superheroico de los creadores de Mortal Kombat",
+   "url": "https://www.vidaextra.com/accion/injustice-3-superman-volvera-a-tomar-justicia-su-mano-climax-superheroico-creadores-mortal-kombat",
+   "source": "VidaExtra",
+   "source_id": "vidaextra",
+   "published": "2026-12-11T03:54:13Z",
+   "also": [],
+   "image": "https://i.blogs.es/e1ad29/image-7-1-/1024_2000.jpeg"
+  },
   {
    "id": "55164157ade4",
    "title": "Linus Torvalds llevaba años sufriendo cortes en el WiFi de su portátil. Lo ha arreglado tocando una línea de código",
@@ -36,16 +56,48 @@
    "published": "2026-12-10T21:01:20Z",
    "also": [],
    "image": "https://i.blogs.es/5f7ede/linux-torvalds/1024_2000.jpeg"
-  },
+  }
+ ],
+ "items": [
   {
-   "id": "07b900365e80",
-   "title": "The Game Awards 2026: todos los juegos confirmados (y los filtrados) para la gala de Geoff Keighley",
-   "url": "https://www.vidaextra.com/eventos/the-game-awards-2026-todos-juegos-confirmados-filtrados-para-gala-geoff-keighley",
+   "id": "e4143d6a3074",
+   "title": "GTA 6 arrasa en los The Game Awards 2026 al convertirse en el mejor juego del año: aquí tienes todos los ganadores",
+   "url": "https://www.vidaextra.com/eventos/gta-6-arrasa-the-game-awards-2026-al-convertirse-mejor-juego-ano-aqui-tienes-todos-ganadores",
    "source": "VidaExtra",
    "source_id": "vidaextra",
-   "published": "2026-12-10T16:31:26Z",
+   "published": "2026-12-11T04:47:02Z",
    "also": [],
-   "image": "https://i.blogs.es/c148b7/tga_key_art_side/1024_2000.jpeg"
+   "image": "https://i.blogs.es/8983d8/gta-6-jason-lucia/1024_2000.jpeg"
+  },
+  {
+   "id": "fdd2eef8eed3",
+   "title": "Claire Redfield regresará a la Isla Rockfort: el remake de Resident Evil Veronica mete pánico entre zombis y oscuridad",
+   "url": "https://www.vidaextra.com/accion/claire-redfield-regresara-a-isla-rockfort-remake-resident-evil-veronica-mete-panico-zombis-oscuridad",
+   "source": "VidaExtra",
+   "source_id": "vidaextra",
+   "published": "2026-12-11T03:41:00Z",
+   "also": [],
+   "image": "https://i.blogs.es/b0ea89/hzoodiubuaa9bhd/1024_2000.jpeg"
+  },
+  {
+   "id": "3c841cac158f",
+   "title": "¡Mosquis! El remake de The Simpsons: Hit & Run es real como la vida misma y nos devuelve a Springfield 23 años después",
+   "url": "https://www.vidaextra.com/conduccion/mosquis-remake-the-simpsons-hit-run-real-como-vida-nos-devuelve-a-springfield-23-anos-despues",
+   "source": "VidaExtra",
+   "source_id": "vidaextra",
+   "published": "2026-12-11T02:32:39Z",
+   "also": [],
+   "image": "https://i.blogs.es/ad4765/the-simpsons-hit-and-run-remake-pc-cover/1024_2000.jpeg"
+  },
+  {
+   "id": "a7948a62c1c1",
+   "title": "El próximo gran viaje de BioShock nos llevará a un mundo congelado con el alucinante anuncio de BioShock: Memento Mori",
+   "url": "https://www.vidaextra.com/fps/proximo-gran-viaje-bioshock-nos-llevara-a-mundo-congelado-alucinante-anuncio-bioshock-memento-mori",
+   "source": "VidaExtra",
+   "source_id": "vidaextra",
+   "published": "2026-12-11T01:25:00Z",
+   "also": [],
+   "image": "https://i.blogs.es/c33f72/bioshock-memento-mori-1-/1024_2000.jpeg"
   },
   {
    "id": "6bedd0e14f99",
@@ -56,38 +108,6 @@
    "published": "2026-12-10T20:01:23Z",
    "also": [],
    "image": "https://i.blogs.es/7906e2/diseno-chips-1/1024_2000.jpeg"
-  }
- ],
- "items": [
-  {
-   "id": "c48646e8ae0c",
-   "title": "Path of Exile 2: hora de lanzamiento, mantenimiento, cuánto ocupará y las novedades de la versión 1.0",
-   "url": "https://www.vidaextra.com/rpg/path-of-exile-2-hora-lanzamiento-mantenimiento-cuanto-ocupara-novedades-version-1-0",
-   "source": "VidaExtra",
-   "source_id": "vidaextra",
-   "published": "2026-12-10T19:31:24Z",
-   "also": [],
-   "image": "https://i.blogs.es/fad81d/path-of-exile-2/1024_2000.jpeg"
-  },
-  {
-   "id": "d927d5930c69",
-   "title": "El año de Messi fuera de los campos de fútbol es para enmarcar: primero Spider-Man y ahora Harry Potter",
-   "url": "https://www.vidaextra.com/series/ano-messi-fuera-campos-futbol-para-enmarcar-primero-spider-man-ahora-harry-potter",
-   "source": "VidaExtra",
-   "source_id": "vidaextra",
-   "published": "2026-12-10T19:01:23Z",
-   "also": [],
-   "image": "https://i.blogs.es/ad8f2e/messi/1024_2000.jpeg"
-  },
-  {
-   "id": "48f95acb1bcd",
-   "title": "La saga BioShock se renueva al completo y gratis en todas las plataformas con sus Legacy Edition: aquí tienes todas las mejoras",
-   "url": "https://www.vidaextra.com/fps/saga-bioshock-se-renueva-al-completo-gratis-todas-plataformas-sus-legacy-edition-aqui-tienes-todas-mejoras",
-   "source": "VidaExtra",
-   "source_id": "vidaextra",
-   "published": "2026-12-10T18:58:32Z",
-   "also": [],
-   "image": "https://i.blogs.es/9add17/bioshock/1024_2000.jpeg"
   },
   {
    "id": "80725fb8ab86",
@@ -100,16 +120,6 @@
    "image": "https://i.blogs.es/046091/tim-mossholder-3xl3li5gjqg-unsplash/1024_2000.jpeg"
   },
   {
-   "id": "efec66bb624e",
-   "title": "Este jugador posee el mismo juego de Xbox 418 veces, y ni siquiera es que sea realmente bueno",
-   "url": "https://www.vidaextra.com/aventura-plataformas/este-jugador-posee-juego-xbox-418-veces-siquiera-que-sea-realmente-bueno",
-   "source": "VidaExtra",
-   "source_id": "vidaextra",
-   "published": "2026-12-10T15:19:47Z",
-   "also": [],
-   "image": "https://i.blogs.es/b460bc/kinect-adventures-xbox/1024_2000.jpeg"
-  },
-  {
    "id": "13f90fb86dda",
    "title": "PlayStation Pulse, análisis: Sony saca nota con unos planares de audio 3D sin disparar el precio",
    "url": "https://www.xataka.com/auriculares/playstation-pulse-analisis-sony-saca-nota-unos-planares-audio-3d-conexion-inmediata-ps5-pc-ps-portal-99-99-euros",
@@ -118,16 +128,6 @@
    "published": "2026-12-10T15:01:23Z",
    "also": [],
    "image": "https://i.blogs.es/5b91bf/img_1405/1024_2000.jpeg"
-  },
-  {
-   "id": "f5ca61a174e9",
-   "title": "Que el juego más vendido de Steam te anime a emborrachar una súcubo no es lo único que me ha hecho arquear la ceja",
-   "url": "https://www.vidaextra.com/casual-games/que-juego-vendido-steam-te-anime-a-emborrachar-sucubo-no-unico-que-me-ha-hecho-arquear-ceja",
-   "source": "VidaExtra",
-   "source_id": "vidaextra",
-   "published": "2026-12-10T12:20:22Z",
-   "also": [],
-   "image": "https://i.blogs.es/a5865d/drunken_goddess_sales_12_09_26_top_768x432_out/1024_2000.jpeg"
   }
  ],
  "summary": null

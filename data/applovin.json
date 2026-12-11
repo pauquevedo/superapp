@@ -3,8 +3,8 @@
  "tab": "applovin",
  "title": "AppLovin",
  "description": "AppLovin en las noticias",
- "generated": "2026-12-10T23:50:04Z",
- "checked": "2026-12-10T23:50:04Z",
+ "generated": "2026-12-11T05:13:38Z",
+ "checked": "2026-12-11T05:13:38Z",
  "status": "ok",
  "sources": [
   {
@@ -30,7 +30,7 @@
    "name": "Google News",
    "home": "https://news.google.com/search?q=%22AppLovin%22",
    "status": "ok",
-   "items": 100,
+   "items": 102,
    "newest": "2026-12-10T20:10:00Z",
    "error": null
   },
@@ -49,7 +49,7 @@
    "home": "https://digiday.com/",
    "status": "ok",
    "items": 15,
-   "newest": "2026-12-10T17:12:31Z",
+   "newest": "2026-12-11T05:01:00Z",
    "error": null
   },
   {
@@ -105,6 +105,16 @@
  ],
  "items": [
   {
+   "id": "c647d0fda3b9",
+   "title": "Wall Street Shrugs Off Short Seller Report on AppLovin as Stock Surges 11%",
+   "url": "https://247wallst.com/investing/2026/12/09/wall-street-shrugs-off-short-seller-report-on-applovin-as-stock-surges-11/",
+   "source": "24/7 Wall St.",
+   "source_id": "bing-week:24-7-wall-st",
+   "published": "2026-12-09T06:52:00Z",
+   "also": [],
+   "image": "https://www.bing.com/th?id=ONUT.UvF8NHRC1kR7YQ_-BDTE6w&pid=News"
+  },
+  {
    "id": "3a34fd886c3d",
    "title": "What Just Happened To AppLovin Stock?",
    "url": "https://finance.yahoo.com/markets/stocks/articles/just-happened-applovin-stock-143549218.html",
@@ -145,16 +155,6 @@
    "published": "2026-12-08T14:34:00Z",
    "also": [],
    "image": "https://www.bing.com/th?id=ONUT.Uhl4mtYe-P-mqJSJXjqhSQ&pid=News"
-  },
-  {
-   "id": "4f2c575df034",
-   "title": "Why Is AppLovin Stock Up Today? Shares Jump 10.9% as Stifel Starts at Buy Despite Culper Short Report",
-   "url": "https://aroundprague.cz/en/news/us/why-is-applovin-stock-up-today-shares-jump-10-9-as-stifel-starts-at-buy-despite",
-   "source": "Around Prague",
-   "source_id": "bing:around-prague",
-   "published": "2026-12-08T13:52:00Z",
-   "also": [],
-   "image": "https://www.bing.com/th?id=ONUT.E2Ebftj2faDxz00pK9Z3Nw&pid=News"
   },
   {
    "id": "b0184407b520",

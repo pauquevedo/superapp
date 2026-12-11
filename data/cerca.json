@@ -3,8 +3,8 @@
  "tab": "cerca",
  "title": "Cerca de mí",
  "description": "Ocio, cultura y planes en Berlín y Potsdam",
- "generated": "2026-12-10T23:50:09Z",
- "checked": "2026-12-10T23:50:09Z",
+ "generated": "2026-12-11T05:13:52Z",
+ "checked": "2026-12-11T05:13:52Z",
  "status": "ok",
  "sources": [
   {
@@ -31,7 +31,7 @@
    "home": "https://www.morgenpost.de/kultur/",
    "status": "ok",
    "items": 100,
-   "newest": "2026-12-10T16:00:00Z",
+   "newest": "2026-12-11T05:05:07Z",
    "error": null
   },
   {
@@ -40,7 +40,7 @@
    "home": "https://www.tagesspiegel.de/kultur/",
    "status": "ok",
    "items": 100,
-   "newest": "2026-12-10T22:26:40Z",
+   "newest": "2026-12-11T04:51:17Z",
    "error": null
   },
   {
@@ -57,12 +57,22 @@
    "name": "MAZ Potsdam",
    "home": "https://www.maz-online.de/lokales/potsdam/",
    "status": "ok",
-   "items": 23,
-   "newest": "2026-12-10T17:21:39Z",
+   "items": 22,
+   "newest": "2026-12-11T03:50:33Z",
    "error": null
   }
  ],
  "highlights": [
+  {
+   "id": "8298c4b4cd70",
+   "title": "„Raus, und zwar sofort“: Lanz hält Alice Weidel alte Mails vor",
+   "url": "https://www.morgenpost.de/kultur/tv-streaming/article413916921/raus-und-zwar-sofort-lanz-haelt-weidel-alte-mails-vor.html",
+   "source": "Berliner Morgenpost Kultur",
+   "source_id": "morgenpost",
+   "published": "2026-12-11T05:05:07Z",
+   "also": [],
+   "image": "https://img.sparknews.funkemedien.de/413916922/413916922_1796962053_v16_9_600.jpeg"
+  },
   {
    "id": "93833515ab41",
    "title": "Dritte Staffel Maxton Hall: Drehorte in Potsdam und Brandenburg",
@@ -72,6 +82,28 @@
    "published": "2026-12-10T17:10:03Z",
    "also": [],
    "image": "https://www.maz-online.de/resizer/v2/4FKP5MLMBBACVHXSCQ3225WGUI.jpeg?auth=3ffeb97b1838e4db41739a47ab7d9fb111d5eb8d109fe3f2bfc7e6a8e87a5c86&quality=70&width=596"
+  },
+  {
+   "id": "1de58ae8a5bf",
+   "title": "Wirbelsturm mit Wetterleuchten: Neue Bilder von Shootingstar Jenny Brosinski",
+   "url": "https://www.tagesspiegel.de/kultur/wirbelsturm-mit-wetterleuchten-neue-bilder-von-shootingstar-jenny-brosinski-16392041.html",
+   "source": "Tagesspiegel Kultur",
+   "source_id": "tagesspiegel",
+   "published": "2026-12-11T04:51:17Z",
+   "also": [],
+   "image": "https://www.tagesspiegel.de/images/16391994/alternates/BASE_4_3_W220/1796903908000/jb26p005.jpeg"
+  }
+ ],
+ "items": [
+  {
+   "id": "a8ba30fb33d2",
+   "title": "Potsdam: Club18 erhält nach anderthalb Jahren Stillstand neuen Träger",
+   "url": "https://www.maz-online.de/lokales/potsdam/potsdam-club18-erhaelt-nach-anderthalb-jahren-stillstand-neuen-traeger-NWYZBI6OJRDTFCTMLGCNGSJWOI.html",
+   "source": "MAZ Potsdam",
+   "source_id": "mazpotsdam",
+   "published": "2026-12-10T17:21:39Z",
+   "also": [],
+   "image": "https://www.maz-online.de/resizer/v2/UXIT6BPED5HXLNBRH6LFL6YKWI.jpg?auth=b302b2d37515b5c41048ec0b07037849d2e2762e3a9aa6cecb2f15662eb1a94a&quality=70&width=596"
   },
   {
    "id": "135300e7500b",
@@ -84,38 +116,6 @@
    "image": "https://img.sparknews.funkemedien.de/413911882/413911882_1796915504_v16_9_600.jpeg"
   },
   {
-   "id": "cc064cef3a18",
-   "title": "Marie Jacquot und die Staatskapelle Berlin: Bilder einer ukrainischen Ausstellung",
-   "url": "https://www.tagesspiegel.de/kultur/marie-jacquot-und-die-staatskapelle-berlin-bilder-einer-ukrainischen-ausstellung-16391537.html",
-   "source": "Tagesspiegel Kultur",
-   "source_id": "tagesspiegel",
-   "published": "2026-12-10T12:18:32Z",
-   "also": [],
-   "image": "https://www.tagesspiegel.de/images/16391541/alternates/BASE_4_3_W220/1796901689000/261208-214450-staatsoper-berlin-peteradamik-ad22613.jpeg"
-  }
- ],
- "items": [
-  {
-   "id": "fa849c965ba2",
-   "title": "Wolfram Weimer und der Kolonialismus: Bremer Elefant im Raum",
-   "url": "https://www.tagesspiegel.de/kultur/wolfram-weimer-und-der-kolonialismus-bremer-elefant-im-raum-16390814.html",
-   "source": "Tagesspiegel Kultur",
-   "source_id": "tagesspiegel",
-   "published": "2026-12-10T22:26:40Z",
-   "also": [],
-   "image": "https://www.tagesspiegel.de/images/16390808/alternates/BASE_4_3_W220/1796894911000/galerie008-am-rande-des-bremer-hauptbahnhofs-und-der-burgerweide-steht-ein-zehn-meter-hoher-backstein-elefant-der-1932-als-reichsk.jpeg"
-  },
-  {
-   "id": "a8ba30fb33d2",
-   "title": "Potsdam: Club18 erhält nach anderthalb Jahren Stillstand neuen Träger",
-   "url": "https://www.maz-online.de/lokales/potsdam/potsdam-club18-erhaelt-nach-anderthalb-jahren-stillstand-neuen-traeger-NWYZBI6OJRDTFCTMLGCNGSJWOI.html",
-   "source": "MAZ Potsdam",
-   "source_id": "mazpotsdam",
-   "published": "2026-12-10T17:21:39Z",
-   "also": [],
-   "image": "https://www.maz-online.de/resizer/v2/UXIT6BPED5HXLNBRH6LFL6YKWI.jpg?auth=b302b2d37515b5c41048ec0b07037849d2e2762e3a9aa6cecb2f15662eb1a94a&quality=70&width=596"
-  },
-  {
    "id": "b406a88a26e7",
    "title": "„Museum der Indizien“: Berlin im Jahr 1999 – Roman lädt zur besonderen Zeitreise ein",
    "url": "https://www.morgenpost.de/kultur/article413886205/das-leben-in-den-zeiten-des-anrufbeantworters-museum-der-indizien.html",
@@ -126,14 +126,14 @@
    "image": "https://img.sparknews.funkemedien.de/413889859/413889859_1796725035_v16_9_600.jpeg"
   },
   {
-   "id": "5bac5f67466a",
-   "title": "Niedecken ändert BAP-Konzert in Berlin: „Mit diesem Trick kommen Populisten an die Macht“",
-   "url": "https://www.morgenpost.de/kultur/article413885333/bap-in-berlin-was-niedecken-nach-der-magdeburg-wahl-in-der-uber-arena-sagt.html",
-   "source": "Berliner Morgenpost Kultur",
-   "source_id": "morgenpost",
-   "published": "2026-12-10T13:26:01Z",
+   "id": "cc064cef3a18",
+   "title": "Marie Jacquot und die Staatskapelle Berlin: Bilder einer ukrainischen Ausstellung",
+   "url": "https://www.tagesspiegel.de/kultur/marie-jacquot-und-die-staatskapelle-berlin-bilder-einer-ukrainischen-ausstellung-16391537.html",
+   "source": "Tagesspiegel Kultur",
+   "source_id": "tagesspiegel",
+   "published": "2026-12-10T12:18:32Z",
    "also": [],
-   "image": "https://img.sparknews.funkemedien.de/413801441/413801441_1795868463_v16_9_600.jpeg"
+   "image": "https://www.tagesspiegel.de/images/16391541/alternates/BASE_4_3_W220/1796901689000/261208-214450-staatsoper-berlin-peteradamik-ad22613.jpeg"
   },
   {
    "id": "2a53709ae033",

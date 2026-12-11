@@ -3,8 +3,8 @@
  "tab": "espana",
  "title": "Noticias de España",
  "description": "Lo más importante del día en España",
- "generated": "2026-12-10T23:50:05Z",
- "checked": "2026-12-10T23:50:05Z",
+ "generated": "2026-12-11T05:13:37Z",
+ "checked": "2026-12-11T05:13:37Z",
  "status": "ok",
  "sources": [
   {
@@ -12,8 +12,8 @@
    "name": "El País",
    "home": "https://elpais.com/",
    "status": "ok",
-   "items": 150,
-   "newest": "2026-12-10T23:05:00Z",
+   "items": 139,
+   "newest": "2026-12-11T04:45:01Z",
    "error": null
   },
   {
@@ -21,8 +21,8 @@
    "name": "El Mundo",
    "home": "https://www.elmundo.es/",
    "status": "ok",
-   "items": 25,
-   "newest": "2026-12-10T22:21:11Z",
+   "items": 23,
+   "newest": "2026-12-10T23:59:43Z",
    "error": null
   },
   {
@@ -31,7 +31,7 @@
    "home": "https://www.abc.es/",
    "status": "ok",
    "items": 25,
-   "newest": "2026-12-10T23:03:15Z",
+   "newest": "2026-12-11T01:50:29Z",
    "error": null
   },
   {
@@ -39,8 +39,8 @@
    "name": "elDiario.es",
    "home": "https://www.eldiario.es/",
    "status": "ok",
-   "items": 107,
-   "newest": "2026-12-10T23:30:59Z",
+   "items": 99,
+   "newest": "2026-12-11T05:02:27Z",
    "error": null
   },
   {
@@ -48,8 +48,8 @@
    "name": "La Vanguardia",
    "home": "https://www.lavanguardia.com/",
    "status": "ok",
-   "items": 142,
-   "newest": "2026-12-10T20:26:29Z",
+   "items": 146,
+   "newest": "2026-12-10T23:30:00Z",
    "error": null
   },
   {
@@ -66,12 +66,32 @@
    "name": "20minutos",
    "home": "https://www.20minutos.es/",
    "status": "ok",
-   "items": 195,
-   "newest": "2026-12-10T23:28:07Z",
+   "items": 187,
+   "newest": "2026-12-11T05:00:00Z",
    "error": null
   }
  ],
  "highlights": [
+  {
+   "id": "f005ea18b423",
+   "title": "Las familias de Madrid que desafían las restricciones de Ayuso a la huelga educativa: “Lo que piden los profesores es para nuestros hijos”",
+   "url": "https://elpais.com/educacion/2026-12-11/las-familias-de-madrid-que-desafian-las-restricciones-de-ayuso-a-la-huelga-educativa-lo-que-piden-los-profesores-es-para-nuestros-hijos.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-11T04:30:01Z",
+   "also": [],
+   "image": "https://imagenes.elpais.com/resizer/v2/FAC2JC2UXFDHRLJN5TFQTCU2VU.jpg?auth=059941681e72bb9044552ed15dd15819a4acb49ee6958cd47896f5b963697a3c"
+  },
+  {
+   "id": "bd1a5c7ed303",
+   "title": "Pleno empleo, pocas casas: el medio rural aragonés crea trabajo más deprisa de lo que puede alojar a quien lo habita",
+   "url": "https://www.eldiario.es/aragon/economia/pleno-empleo-casas-medio-rural-aragones-crea-trabajo-deprisa-alojar-habita_1_13726608.html",
+   "source": "elDiario.es",
+   "source_id": "eldiario",
+   "published": "2026-12-11T05:02:27Z",
+   "also": [],
+   "image": "https://static.eldiario.es/clip/4e276ddd-7356-405e-bd25-2158a036fb5b_16-9-discover-aspect-ratio_default_0.jpg"
+  },
   {
    "id": "f8c9274e6c2d",
    "title": "Muere Don McLean, cantautor de 'American Pie', a los 81 años",
@@ -80,104 +100,81 @@
    "source_id": "elmundo",
    "published": "2026-12-10T22:21:11Z",
    "also": [
-    "ABC",
     "20minutos"
    ],
    "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969407445728.jpg"
-  },
-  {
-   "id": "35d7a6be51bd",
-   "title": "Muere Don McLean, el cantante y compositor de ‘American Pie’",
-   "url": "https://elpais.com/us/entretenimiento/2026-12-10/muere-don-mclean-el-cantante-y-compositor-de-american-pie.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-10T22:23:16Z",
-   "also": [
-    "elDiario.es"
-   ],
-   "image": "https://imagenes.elpais.com/resizer/v2/2Y7DHZ3QEJBJXN6HZKVLOLA3KQ.jpg?auth=fb9481d51fb7a49d586d5c70605f6457912e821408d945df28c9c780521dc0de"
-  },
-  {
-   "id": "5be0eed9119a",
-   "title": "Casi 300 colectivos piden al Gobierno que dé asilo a Fergie Chambers y denuncian la \"represión\" del movimiento propalestino",
-   "url": "https://www.eldiario.es/politica/300-colectivos-piden-gobierno-asilo-fergie-chambers-denuncian-represion-movimiento-propalestino_1_13728107.html",
-   "source": "elDiario.es",
-   "source_id": "eldiario",
-   "published": "2026-12-10T23:30:59Z",
-   "also": [],
-   "image": "https://static.eldiario.es/clip/80ba3aff-bce9-4073-8f7d-80c46fb53e6e_16-9-discover-aspect-ratio_default_0.jpg"
   }
  ],
  "items": [
   {
-   "id": "d89e273a26e5",
-   "title": "El PP ve \"razonables\" sus 93 exigencias para el traspaso de poderes: \"No nos fiamos mucho de este Gobierno\"",
-   "url": "https://www.europapress.es/nacional/noticia-pp-ve-razonables-93-exigencias-traspaso-poderes-no-nos-fiamos-mucho-gobierno-20261210234646.html",
-   "source": "Europa Press",
-   "source_id": "europapress",
-   "published": "2026-12-10T22:46:46Z",
-   "also": [],
-   "image": "https://img.europapress.es/fotoweb/fotonoticia_20261210234646_120.jpg"
-  },
-  {
-   "id": "3a27d528d19b",
-   "title": "Republicanos y demócratas señalan a España por discriminar a empresas de EE.UU. con la tasa Google",
-   "url": "https://www.abc.es/internacional/republicanos-democratas-senalan-espana-discriminar-empresas-eeuu-20261209212801-nt.html",
-   "source": "ABC",
-   "source_id": "abc",
-   "published": "2026-12-10T22:06:59Z",
-   "also": [],
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/10/trump-von-der-leyen--758x531.jpeg"
-  },
-  {
-   "id": "b95355ebd521",
-   "title": "La caída de Netanyahu",
-   "url": "https://elpais.com/opinion/2026-12-10/la-caida-de-netanyahu.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-10T21:15:40Z",
-   "also": [],
-   "image": "https://imagenes.elpais.com/resizer/v2/4JSZ37IEIRAETEUJRWRN3JLHVM.jpg?auth=aed2034761e3f3eb037a27311f8daea8d638400c23d3fa5822a69c91f82113f8"
-  },
-  {
-   "id": "8418d2b055f3",
-   "title": "Gadi Eisenkot se convierte en el nuevo primer ministro de Israel en lugar de Benjamin Netanyahu",
-   "url": "https://www.elmundo.es/internacional/2026/12/10/6b1ad0cafc6c8338608b45a3.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-10T20:19:53Z",
-   "also": [],
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969244759106.jpg"
-  },
-  {
-   "id": "f0acc3e09c7f",
-   "title": "Esperanza Aguirre: «Feijóo debe deflactar el IRPF el primer día, y bajar Patrimonio, Donaciones y Sucesiones, el primer año»",
-   "url": "https://www.abc.es/economia/esperanza-aguirre-feijoo-debe-deflactar-irpf-primer-20261210165320-nt.html",
-   "source": "ABC",
-   "source_id": "abc",
-   "published": "2026-12-10T20:11:15Z",
-   "also": [],
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/10/Esperanza%20Aguirre%20Angel%20de%20Antonio-RBMSaSI8uCEkRxbiQgD3J5I-1200x840@diario_abc.jpg"
-  },
-  {
-   "id": "e35e3c7d221b",
-   "title": "Jensen Huang promete reforzar el control de los chips y se disculpa ante el Congreso de EEUU: \"Cometí un grave error personal\"",
-   "url": "https://www.eldiario.es/economia/jensen-huang-promete-reforzar-control-chips-disculpa-congreso-eeuu-cometi-grave-error-personal_1_13728612.html",
+   "id": "5eff5e134917",
+   "title": "Óscar Puente afirma que ningún miembro del PSOE “de los que desfilan estos días por los medios” será el sucesor de Sánchez",
+   "url": "https://www.eldiario.es/politica/oscar-puente-afirma-miembro-psoe-desfilan-dias-medios-sera-sucesor-sanchez_1_13726741.html",
    "source": "elDiario.es",
    "source_id": "eldiario",
-   "published": "2026-12-10T19:09:25Z",
+   "published": "2026-12-11T05:02:25Z",
    "also": [],
-   "image": "https://static.eldiario.es/clip/dffa53b5-2e3d-43d7-8994-d414dad8ed5e_16-9-discover-aspect-ratio_default_0_x1074y360.jpg"
+   "image": "https://static.eldiario.es/clip/ba9179fb-48cd-42ae-a10a-25b5e775e6fc_16-9-discover-aspect-ratio_default_0_x999y428.jpg"
   },
   {
-   "id": "e4cd2933a223",
-   "title": "El Senado de EE.UU. votará este viernes para evitar 'in extremis' el cierre de Gobierno",
-   "url": "https://www.lavanguardia.com/internacional/20261210/11705261/senado-ee-uu-votara-manana-evitar-in-extremis-cierre-gobierno.html",
-   "source": "La Vanguardia",
-   "source_id": "lavanguardia",
-   "published": "2026-12-10T17:56:49Z",
+   "id": "33ec361ae766",
+   "title": "La reforma del Código de Familia para las marroquíes se estanca dos años después de haber sido avalada por Mohamed VI",
+   "url": "https://elpais.com/internacional/2026-12-11/la-reforma-del-codigo-de-familia-para-las-marroquies-se-estanca-dos-anos-despues-de-haber-sido-avalada-por-mohamed-vi.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-11T04:40:00Z",
    "also": [],
-   "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/10/6b1ae75bb059b.jpeg"
+   "image": "https://imagenes.elpais.com/resizer/v2/HS7LYYO2OFHTHCPIFUWWS7ZW7Q.jpg?auth=f150f915cc362d9a2e3ad9300d6587feb8d64135d764cc79d53a842362ed4f1e"
+  },
+  {
+   "id": "70b9c891ad48",
+   "title": "Así es la Catalunya a la que llega Puigdemont: gobierno socialista, independentismo dividido y la vivienda, primera preocupación",
+   "url": "https://www.20minutos.es/cataluna/asi-es-catalunya-que-llega-puigdemont-gobierno-socialista-illa-independentismo-dividido-vivienda-primera-preocupacion_7071326_0.html",
+   "source": "20minutos",
+   "source_id": "20minutos",
+   "published": "2026-12-11T04:00:00Z",
+   "also": [],
+   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/10/6b1ad5414c1e01-51586567.jpeg"
+  },
+  {
+   "id": "66f2131b2c7d",
+   "title": "El juez Pedraz sale en defensa de la UCO tras las críticas del Gobierno al informe que implica a Pedro Sánchez en las cloacas",
+   "url": "https://www.20minutos.es/nacional/juez-pedraz-sale-defensa-uco-tras-las-criticas-gobierno-informe-que-implica-pedro-sanchez-las-cloacas_7071808_0.html",
+   "source": "20minutos",
+   "source_id": "20minutos",
+   "published": "2026-12-11T04:00:00Z",
+   "also": [],
+   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/09/6b19735b32a555-20458504.jpeg"
+  },
+  {
+   "id": "85fd4acc892a",
+   "title": "La pista del atentado contra De la Espriella llega hasta Sinaloa",
+   "url": "https://www.abc.es/internacional/pista-atentado-espriella-llega-sinaloa-20261209024902-nt.html",
+   "source": "ABC",
+   "source_id": "abc",
+   "published": "2026-12-11T01:50:29Z",
+   "also": [],
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/09/1521468928-kxjF-RbWgbfi595nXUX2jlnSj2HL-1200x840@diario_abc.jpg"
+  },
+  {
+   "id": "c308b19a4e97",
+   "title": "Informes de Inteligencia barajan la hipótesis de la «injerencia de Marruecos» en el voto de Melilla",
+   "url": "https://www.abc.es/espana/informes-inteligencia-barajan-hipotesis-injerencia-marruecos-voto-20261211013428-nt.html",
+   "source": "ABC",
+   "source_id": "abc",
+   "published": "2026-12-11T00:58:38Z",
+   "also": [],
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/10/1521006526-RTOZRt6szQsqp0eXNsFqAKM-1200x840@diario_abc.JPG"
+  },
+  {
+   "id": "88be1c6eddd7",
+   "title": "¿Por qué sube el precio de la vivienda? Falta oferta, hay especulación y los propietarios no quieren rivales para que sus casas no pierdan valor",
+   "url": "https://www.elmundo.es/economia/vivienda/2026/12/11/6b1a914de9cf4a98778b456f.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-10T23:59:43Z",
+   "also": [],
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961249871415.jpg"
   }
  ],
  "summary": null

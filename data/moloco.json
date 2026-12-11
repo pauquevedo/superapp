@@ -3,8 +3,8 @@
  "tab": "moloco",
  "title": "Moloco",
  "description": "Moloco en las noticias",
- "generated": "2026-12-10T23:50:07Z",
- "checked": "2026-12-10T23:50:07Z",
+ "generated": "2026-12-11T05:13:36Z",
+ "checked": "2026-12-11T05:13:36Z",
  "status": "ok",
  "sources": [
   {
@@ -49,7 +49,7 @@
    "home": "https://digiday.com/",
    "status": "ok",
    "items": 15,
-   "newest": "2026-12-10T17:12:31Z",
+   "newest": "2026-12-11T05:01:00Z",
    "error": null
   },
   {
@@ -95,17 +95,6 @@
    "image": "https://images.contentstack.io/v3/assets/blt4eb669caa7dc65b2/blta7dd42ebdd7b93b8/61899b34a3c7df383578294c/morningstar-og.png"
   },
   {
-   "id": "153ab20b8747",
-   "title": "Bidease hires ex-Moloco revenue leader after two years of 200%+ growth",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRlAxb2lVYmRnYUdGdWZNdUtxbC0tTXRRY1hJWThDWEt5b2JJeGVvNFZ0OW5zaGRUOGxDcTVRSVl1QUtDT2x3WGtPWlBNVHZpRUJxVmdjQ2JmeWFreS1HaE5jWF9NTllwYWpoOTdteUxRcjk0d0RlN0g5T0FCSi16SHBFUjhOelR6aVg2dzM2aw?oc=5",
-   "source": "PPC Land",
-   "source_id": "gnews:ppc-land",
-   "published": "2026-10-24T07:00:00Z",
-   "also": []
-  }
- ],
- "items": [
-  {
    "id": "1359eeefb710",
    "title": "Top 6 adtech tools this week: Moloco, Insightly, Reddit, MINT, ZyG and 51Degrees",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc1U5N080cThsRHRUOVVWM01VTHlGb2NUc3dWUWVfM0U2M0lfeU9RM3pIdFV6SzFvMC1YNUpNVi1ObVN5QWg5cElrR3ltcC1yOFFYVEs1bHZiNTBZZERHTTM5enBRdF9zNDZiVmM3MWpmWHFPLUoyVDI3M1Bfc1dNN1pCNmlhTjEwRVZ1TVFab1VuSHJCa3VUbWw0Uk5pTTZ3dmJsbUFCLU9RNk9GTEVpLWdaY1JMQTRWQ0d1aWtxRUJXUQ?oc=5",
@@ -113,7 +102,9 @@
    "source_id": "gnews:performance-marketing-world",
    "published": "2026-10-22T07:00:00Z",
    "also": []
-  },
+  }
+ ],
+ "items": [
   {
    "id": "7514e21ccc2c",
    "title": "Daily Research News no. 40479 - Moloco, Haus Partner to Measure Incremental Lift - printer-friendly",
@@ -122,16 +113,6 @@
    "source_id": "gnews:mrweb",
    "published": "2026-10-16T07:00:00Z",
    "also": []
-  },
-  {
-   "id": "201c39401c75",
-   "title": "Moloco gains first ad tech certification in IAB Europe retail media programme",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT2o1SG03djVTYWhFaGtQcldENVRCLUtfeExSSmx6ZTkxUjJLMW1oTE9VMndGSVQ2RzZIemhwSVRoZVdFYlM0RFBLNzhkQ0p4bmVGdk9ieDVjY01hUmhIQl83QjdqUll5LUtmM1E4TUhNYTd4a09tZGtUbWpxSzRBTXBocGExek94bm8ta1dZM0tyM3BLVlNjYWNjbw?oc=5",
-   "source": "PPC Land",
-   "source_id": "gnews:ppc-land",
-   "published": "2026-10-09T07:00:00Z",
-   "also": [],
-   "image": "https://cdn.exchangewire.com/wp-content/uploads/2026/10/IAB-RM-CERT-MOLOCO-1200x6282-1.jpg"
   },
   {
    "id": "3e5fdec37039",
@@ -169,6 +150,24 @@
    "source": "sbcnews.co.uk",
    "source_id": "gnews:sbcnews-co-uk",
    "published": "2026-09-23T07:00:00Z",
+   "also": []
+  },
+  {
+   "id": "a32cd700323d",
+   "title": "Moloco, a lens that collects light to focus",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZW1JVWoyOXo3aGdXempWblVtOXZmU0lkdWxtMWUxdGpyb3ozZ1RCcXo2RWJLSnpFU09TbUhNUm00azB2LWVLVGdfSTk5X1ltV05yQWxrUzhkQTQydHBma3EweWhNOUZVemZTUDlRVjhYa2xGS0xqRlVwQ09FbnpoaVBueVQtWnM?oc=5",
+   "source": "디자인 나침반",
+   "source_id": "gnews:",
+   "published": "2026-09-21T07:00:00Z",
+   "also": []
+  },
+  {
+   "id": "049f22956826",
+   "title": "Pentagram Rebrands Moloco, Adds Sharper Focus 09/18/2026",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaFhxS0p3b1V1aHhLaEl2WTloNHktRjV3REtSNFpJMGJvWVppVHVoZm9laUVxRHBCWGh5M2ZKbjZ4a1pmajVxdng1ZksyOWV3bUROd2JoVWVxYWM3QkRkd1lmOXQ4QTFfVzdmQm5CT3NqM3poaFpGWWFoQS1ZLUsyTVZCQ0RiMlQwVXMxZjBqdEk4NVk2aDZCYldFSnpfbC1MZHZrOTNB?oc=5",
+   "source": "MediaPost",
+   "source_id": "gnews:mediapost",
+   "published": "2026-09-17T15:01:47Z",
    "also": []
   }
  ],

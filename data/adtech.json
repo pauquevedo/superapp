@@ -3,8 +3,8 @@
  "tab": "adtech",
  "title": "AdTech",
  "description": "Programática, móvil, CTV y medición",
- "generated": "2026-12-10T23:50:06Z",
- "checked": "2026-12-10T23:50:06Z",
+ "generated": "2026-12-11T05:13:38Z",
+ "checked": "2026-12-11T05:13:38Z",
  "status": "ok",
  "sources": [
   {
@@ -31,7 +31,7 @@
    "home": "https://digiday.com/",
    "status": "ok",
    "items": 15,
-   "newest": "2026-12-10T17:12:31Z",
+   "newest": "2026-12-11T05:01:00Z",
    "error": null
   },
   {
@@ -76,7 +76,7 @@
    "home": "https://www.adweek.com/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-10T18:18:00Z",
+   "newest": "2026-12-10T20:25:36Z",
    "error": null
   },
   {
@@ -91,6 +91,16 @@
  ],
  "highlights": [
   {
+   "id": "e23a8e663ec8",
+   "title": "Are agencies retaking control of programmatic just to hand it to AI agents?",
+   "url": "https://digiday.com/media-buying/are-agencies-retaking-control-of-programmatic-just-to-hand-it-to-ai-agents/",
+   "source": "Digiday",
+   "source_id": "digiday",
+   "published": "2026-12-11T05:01:00Z",
+   "also": [],
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2023/07/programmatic-advertising-digiday.jpg"
+  },
+  {
    "id": "e6d8be8c2627",
    "title": "Streaming TV sellers that withhold data will lose out, IAS's Nick Welch says",
    "url": "https://ppc.land/streaming-tv-sellers-that-withhold-data-will-lose-out-iass-nick-welch-says/",
@@ -99,16 +109,6 @@
    "published": "2026-12-10T22:40:49Z",
    "also": [],
    "image": "https://ppc.land/content/images/2026/12/ias-nick-welch-ctv-publishers-data-transparency-invalid-traffic-curtained-tv-wind-up-bunnies.jpg"
-  },
-  {
-   "id": "98168ac55b85",
-   "title": "AI is not a strategy, but making good choices can be",
-   "url": "https://digiday.com/sponsored/ai-strategy-2027-planning/",
-   "source": "Digiday",
-   "source_id": "digiday",
-   "published": "2026-12-10T17:12:31Z",
-   "also": [],
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2026/12/Tradeshow2.jpg"
   },
   {
    "id": "6e626d638db0",
@@ -122,6 +122,26 @@
   }
  ],
  "items": [
+  {
+   "id": "d3fc8fc6d203",
+   "title": "‘The stuff works’: WPP’s CTO says agentic buying is now a commercial problem, not a tech one",
+   "url": "https://digiday.com/media-buying/the-stuff-works-wpps-cto-says-agentic-buying-is-now-a-commercial-problem-not-a-tech-one/",
+   "source": "Digiday",
+   "source_id": "digiday",
+   "published": "2026-12-11T05:01:00Z",
+   "also": [],
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2026/11/01_robot_fingers_computer-3.webp"
+  },
+  {
+   "id": "1f4e5aea47b9",
+   "title": "The rise of AI scam marketing",
+   "url": "https://digiday.com/marketing/the-rise-of-ai-scam-marketing/",
+   "source": "Digiday",
+   "source_id": "digiday",
+   "published": "2026-12-11T05:01:00Z",
+   "also": [],
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2026/12/AI-SCAM.webp"
+  },
   {
    "id": "b477f250592c",
    "title": "VAB's TV measurement directory grows to 24 firms, two owned by Viant",
@@ -141,26 +161,6 @@
    "published": "2026-12-10T22:24:00Z",
    "also": [],
    "image": "https://ppc.land/content/images/2026/12/cimm-wfa-european-cross-media-measurement-review-stitched-console-tv-unsigned-contract.jpg"
-  },
-  {
-   "id": "ea723fcb0859",
-   "title": "Why more creative isn’t the same as smarter creative",
-   "url": "https://digiday.com/sponsored/ai-creative-testing-evolution/",
-   "source": "Digiday",
-   "source_id": "digiday",
-   "published": "2026-12-10T17:00:31Z",
-   "also": [],
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2026/12/Creative-3.jpg"
-  },
-  {
-   "id": "912069fe7203",
-   "title": "Agentic AI is the new ad agency, bringing opportunities and risks",
-   "url": "https://digiday.com/sponsored/how-agentic-ai-is-changing-the-future-of-ad-agencies/",
-   "source": "Digiday",
-   "source_id": "digiday",
-   "published": "2026-12-10T15:56:53Z",
-   "also": [],
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2024/05/robot-creative-digiday.jpg"
   },
   {
    "id": "d252039fdda6",

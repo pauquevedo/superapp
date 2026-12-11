@@ -3,8 +3,8 @@
  "tab": "politica-de",
  "title": "Política de Alemania",
  "description": "Bundesregierung, Bundestag y partidos",
- "generated": "2026-12-10T23:50:04Z",
- "checked": "2026-12-10T23:50:04Z",
+ "generated": "2026-12-11T05:13:39Z",
+ "checked": "2026-12-11T05:13:39Z",
  "status": "ok",
  "sources": [
   {
@@ -13,7 +13,7 @@
    "home": "https://www.tagesschau.de/inland/",
    "status": "ok",
    "items": 49,
-   "newest": "2026-12-10T20:54:11Z",
+   "newest": "2026-12-11T04:15:21Z",
    "error": null
   },
   {
@@ -22,7 +22,7 @@
    "home": "https://www.spiegel.de/politik/",
    "status": "ok",
    "items": 20,
-   "newest": "2026-12-10T21:01:00Z",
+   "newest": "2026-12-11T04:43:00Z",
    "error": null
   },
   {
@@ -31,7 +31,7 @@
    "home": "https://www.faz.net/aktuell/politik/",
    "status": "ok",
    "items": 45,
-   "newest": "2026-12-10T21:56:40Z",
+   "newest": "2026-12-11T03:22:00Z",
    "error": null
   },
   {
@@ -40,7 +40,7 @@
    "home": "https://www.zeit.de/politik/",
    "status": "ok",
    "items": 15,
-   "newest": "2026-12-10T21:07:25Z",
+   "newest": "2026-12-11T05:00:08Z",
    "error": null
   },
   {
@@ -54,6 +54,88 @@
   }
  ],
  "highlights": [
+  {
+   "id": "01c1a5d96eef",
+   "title": "Pflegereform im Bundestag: Wer künftig mehr zahlen soll",
+   "url": "https://www.tagesschau.de/inland/innenpolitik/was-sich-bei-der-pflege-aendert-bundestag-100.html",
+   "source": "tagesschau",
+   "source_id": "tagesschau",
+   "published": "2026-12-11T04:15:21Z",
+   "also": [],
+   "image": "https://images.tagesschau.de/image/09c64a56-8d1c-4a9f-afca-c43cfb1c1a21/AAABm-RL5mk/AAABnSSvrFg/16x9-big/pflegekosten-104.jpg?width=1920"
+  },
+  {
+   "id": "1260d95105e3",
+   "title": "Ministerpräsidentenkonferenz in Berlin: Das erste Treffen",
+   "url": "https://www.zeit.de/politik/2026-12/ministerpraesidentenkonferenz-berlin-ulrich-siegmund-nachrichtenpodcast",
+   "source": "Zeit",
+   "source_id": "zeit",
+   "published": "2026-12-11T04:55:46Z",
+   "also": [],
+   "image": "https://img.zeit.de/politik/2026-12/was-jetzt-isegmund-ministerpraesident/original__640x360"
+  },
+  {
+   "id": "38e87336e133",
+   "title": "News: AfD-Pläne in Sachsen-Anhalt, Nvidia-Chips in China, Wort des Jahres",
+   "url": "https://www.spiegel.de/politik/deutschland/news-afd-plaene-in-sachsen-anhalt-nvidia-chips-in-china-wort-des-jahres-a-c4769c20-f008-47b6-a6d1-544140eb8bc9",
+   "source": "Spiegel",
+   "source_id": "spiegel",
+   "published": "2026-12-11T04:43:00Z",
+   "also": [],
+   "image": "https://cdn.prod.www.spiegel.de/images/be0195d3-55e3-403a-82a3-d12805d54835_w520_r2.08_fpx61.82_fpy49.99.jpg"
+  }
+ ],
+ "items": [
+  {
+   "id": "7f00933504ec",
+   "title": "Rechtsruck in Deutschland: Beginnt jetzt die Operation Aufräumen von rechts?",
+   "url": "https://www.zeit.de/politik/2026-12/rechtsruck-deutschland-afd-ulrich-siegmund-politikpodcast",
+   "source": "Zeit",
+   "source_id": "zeit",
+   "published": "2026-12-11T05:00:08Z",
+   "also": [],
+   "image": "https://img.zeit.de/politik/deutschland/2026-12/politikteil-sachsen-anhalt-ulrich-siegmund/original__640x360"
+  },
+  {
+   "id": "b72082211945",
+   "title": "Abelardo de la Espriella: Vier Festnahmen nach mutmaßlichem Attentat auf Kolumbiens Präsidenten",
+   "url": "https://www.zeit.de/politik/ausland/2026-12/drohnenangriff-abelardo-de-la-espriella-farc-kolumbien",
+   "source": "Zeit",
+   "source_id": "zeit",
+   "published": "2026-12-11T04:09:13Z",
+   "also": [],
+   "image": "https://img.zeit.de/politik/ausland/2026-12/drohnenangriff-abelardo-de-la-espriella-farc-kolumbien-foto-1/original__640x360"
+  },
+  {
+   "id": "0c9b51e26dc0",
+   "title": "Liveblog Nahost: EU-Spitze hofft nach Machtwechsel in Israel auf Neuanfang",
+   "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-eu-spitze-hofft-nach-machtwechsel-in-israel-auf-neuanfang-faz-200583539.html",
+   "source": "FAZ",
+   "source_id": "faz",
+   "published": "2026-12-11T03:22:00Z",
+   "also": [],
+   "image": "https://media0.faz.net/image/418388a50bf9/w5472h3078x0y285/202612/7584f1f3-3cba-456e-9fbf-470a38eff3ed/gadi-eisenkot-ist-neuer.webp"
+  },
+  {
+   "id": "05d0d84f1b5d",
+   "title": "Bundestag beschließt mehr Lärmschutz an Flughäfen",
+   "url": "https://www.tagesschau.de/inland/innenpolitik/schutz-fluglaerm-100.html",
+   "source": "tagesschau",
+   "source_id": "tagesschau",
+   "published": "2026-12-11T02:10:00Z",
+   "also": [],
+   "image": "https://images.tagesschau.de/image/678720f9-3034-4120-ac15-95a8b7e27ba4/AAABomLdTRo/AAABnSSvrFg/16x9-big/flugzeug-flughafen-frankfurt-100.jpg?width=1920"
+  },
+  {
+   "id": "8e78ae861463",
+   "title": "USA unter Trump: Trump fordert lebenslange Haft auch für Kinder",
+   "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-trump-fordert-lebenslange-haft-auch-fuer-kinder-faz-19444916.html",
+   "source": "FAZ",
+   "source_id": "faz",
+   "published": "2026-12-11T01:48:00Z",
+   "also": [],
+   "image": "https://media0.faz.net/image/e3b0cc391b34/w3485h1960x0y40/202612/9d5ac2a7-3baf-43b4-8bf1-d4022a221891/us-praesident-donald-trump.webp"
+  },
   {
    "id": "93a54262bf5f",
    "title": "Friedrich Merz: Erstes Treffen mit Siegmund wird zur Belastungsprobe",
@@ -73,90 +155,6 @@
    "published": "2026-12-10T20:54:11Z",
    "also": [],
    "image": "https://images.tagesschau.de/image/23b8b03c-0386-43e1-a686-ef6065aeab22/AAABomGrAj0/AAABnSSvrFg/16x9-big/siegmund-284.jpg?width=1920"
-  },
-  {
-   "id": "632d86407113",
-   "title": "»Was jetzt?«: Erster AfD-Ministerpräsident: Wie verändert das Deutschland?",
-   "url": "https://www.zeit.de/politik/2026-12/afd-sachsen-anhalt-ulrich-siegmund-ministerpraesident-cdu-mariam-lau-was-jetzt-videopodcast",
-   "source": "Zeit",
-   "source_id": "zeit",
-   "published": "2026-12-10T20:40:19Z",
-   "also": [],
-   "image": "https://img.zeit.de/politik/2026-12/wjdw-sachsen-anhalt-afd-ulrich-siegmund/original__640x360"
-  }
- ],
- "items": [
-  {
-   "id": "aefba5035fde",
-   "title": "Ministerpräsidentenkonferenz: »Streitige« Diskussion zwischen Merz und Siegmund über Ukrainehilfen",
-   "url": "https://www.zeit.de/politik/deutschland/2026-12/ministerpraesidentenkonferenz-berlin-afd-ulrich-siegmund",
-   "source": "Zeit",
-   "source_id": "zeit",
-   "published": "2026-12-10T21:07:25Z",
-   "also": [],
-   "image": "https://img.zeit.de/politik/2026-12/germany-politics-government-meeting-bild/original__640x360"
-  },
-  {
-   "id": "8c02d8049248",
-   "title": "Ursula von der Leyen: Keine dritte Amtszeit als EU-Kommissionspräsidentin",
-   "url": "https://www.spiegel.de/politik/ursula-von-der-leyen-keine-dritte-amtszeit-als-eu-kommissionspraesidentin-a-759749c0-ab77-432a-9130-785930b0e5a3",
-   "source": "Spiegel",
-   "source_id": "spiegel",
-   "published": "2026-12-10T20:37:00Z",
-   "also": [
-    "Zeit"
-   ],
-   "image": "https://cdn.prod.www.spiegel.de/images/68a39bcd-1b6c-423c-a93e-c6a2fafa412d_w520_r2.08_fpx54.65_fpy50.jpg"
-  },
-  {
-   "id": "fe6bf8f5402f",
-   "title": "Klingbeil will offenbar Bovenschulte als möglichen Nachfolger",
-   "url": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-klingbeil-bovenschulte-100.html",
-   "source": "tagesschau",
-   "source_id": "tagesschau",
-   "published": "2026-12-10T19:37:24Z",
-   "also": [],
-   "image": "https://images.tagesschau.de/image/f4867a80-1d32-49b9-8246-6a99dccb7a9f/AAABomE9dZs/AAABnSSvrFg/16x9-big/klingbeil-486.jpg?width=1920"
-  },
-  {
-   "id": "0550a3cf5cff",
-   "title": "Schnieder warnt vor Normalisierung von AfD-Ministern",
-   "url": "https://www.tagesschau.de/inland/innenpolitik/mpk-interview-schnieder-100.html",
-   "source": "tagesschau",
-   "source_id": "tagesschau",
-   "published": "2026-12-10T18:53:39Z",
-   "also": [],
-   "image": "https://images.tagesschau.de/image/95405236-5f8c-48aa-8a5f-7712d9ea7f9f/AAABomEuKpA/AAABnSSvrFg/16x9-big/sendungsbild-1841048.jpg?width=1920"
-  },
-  {
-   "id": "ffb1f867d7ee",
-   "title": "Friedrich Merz: Ministerpräsidentenkonferenz mit Ulrich Siegmund war »normal und unnormal«",
-   "url": "https://www.spiegel.de/politik/deutschland/friedrich-merz-ministerpraesidentenkonferenz-mit-ulrich-siegmund-war-normal-und-unnormal-a-360be34e-3378-4dcc-9ec8-f3e6243a756a",
-   "source": "Spiegel",
-   "source_id": "spiegel",
-   "published": "2026-12-10T18:11:00Z",
-   "also": [],
-   "image": "https://cdn.prod.www.spiegel.de/images/ff14d442-c524-4518-aded-3e6b22e5d229_w520_r2.08_fpx44.67_fpy55.01.jpg"
-  },
-  {
-   "id": "4393c7623f0a",
-   "title": "Treffen in Berlin: Als die Kameras verschwinden, sagt Siegmund kein Wort",
-   "url": "https://www.faz.net/aktuell/politik/inland/siegmund-schweigt-in-der-runde-der-ministerpraesidenten-201762801.html",
-   "source": "FAZ",
-   "source_id": "faz",
-   "published": "2026-12-10T17:11:32Z",
-   "also": [],
-   "image": "https://media0.faz.net/image/4c301615d25e/w4178h2350x0y390/b3e4fde1-20be-46db-87d2-19553c32b739-4Z8A2444.jpg/sitznachbarn-aus.webp"
-  },
-  {
-   "id": "fab7b0752af3",
-   "title": "Deutschland Liveblog: Merz spricht nach MPK von „guter Atmosphäre“",
-   "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-merz-spricht-nach-mpk-von-guter-atmosphaere-faz-110093143.html",
-   "source": "FAZ",
-   "source_id": "faz",
-   "published": "2026-12-10T17:07:03Z",
-   "also": [],
-   "image": "https://media0.faz.net/image/d3bd797bcb6b/w6000h3375x0y313/202612/3198d6e7-ac5e-4f13-9d52-39754e0a3590/pressekonferenz-in-berlin-olaf.webp"
   }
  ],
  "summary": null

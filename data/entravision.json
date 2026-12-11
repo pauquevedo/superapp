@@ -3,8 +3,8 @@
  "tab": "entravision",
  "title": "Entravision",
  "description": "Entravision en las noticias: medios, Smadex, resultados y bolsa",
- "generated": "2026-12-10T23:50:04Z",
- "checked": "2026-12-10T23:50:04Z",
+ "generated": "2026-12-11T05:13:38Z",
+ "checked": "2026-12-11T05:13:38Z",
  "status": "ok",
  "sources": [
   {
@@ -12,8 +12,8 @@
    "name": "Bing News",
    "home": "https://www.bing.com/news/search?q=%22Entravision%22",
    "status": "ok",
-   "items": 11,
-   "newest": "2026-12-10T07:50:00Z",
+   "items": 12,
+   "newest": "2026-12-10T16:00:00Z",
    "error": null
   },
   {
@@ -21,8 +21,8 @@
    "name": "Bing News",
    "home": "https://www.bing.com/news/search?q=Entravision",
    "status": "ok",
-   "items": 10,
-   "newest": "2026-12-10T07:50:00Z",
+   "items": 11,
+   "newest": "2026-12-10T17:37:00Z",
    "error": null
   },
   {
@@ -58,7 +58,7 @@
    "home": "https://digiday.com/",
    "status": "ok",
    "items": 15,
-   "newest": "2026-12-10T17:12:31Z",
+   "newest": "2026-12-11T05:01:00Z",
    "error": null
   },
   {

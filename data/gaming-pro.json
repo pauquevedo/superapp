@@ -3,8 +3,8 @@
  "tab": "gaming-pro",
  "title": "Gaming profesional",
  "description": "Negocio, móvil, monetización y desarrollo de juegos",
- "generated": "2026-12-10T23:50:05Z",
- "checked": "2026-12-10T23:50:05Z",
+ "generated": "2026-12-11T05:13:49Z",
+ "checked": "2026-12-11T05:13:49Z",
  "status": "ok",
  "sources": [
   {
@@ -49,7 +49,7 @@
    "home": "https://gamesbeat.com/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-10T18:14:32Z",
+   "newest": "2026-12-11T04:10:00Z",
    "error": null
   },
   {
@@ -76,11 +76,21 @@
    "home": "https://80.lv/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-10T23:37:00Z",
+   "newest": "2026-12-11T04:11:00Z",
    "error": null
   }
  ],
  "highlights": [
+  {
+   "id": "cfc84354d956",
+   "title": "That’s No Moon unveils narrative for Crossfire’s real-world Xenobot affliction and a story about empathy in conflict | deep dive",
+   "url": "https://gamesbeat.com/thats-no-moon-unveils-narrative-for-crossfires-real-world-xenobot-affliction-and-a-story-about-empathy-in-conflict/",
+   "source": "GamesBeat",
+   "source_id": "gamesbeat",
+   "published": "2026-12-11T03:42:00Z",
+   "also": [],
+   "image": "https://gamesbeat.com/wp-content/uploads/2026/12/Crossfire_Screenshot_6-1024x576.jpg"
+  },
   {
    "id": "6d4b1432d70c",
    "title": "Angry Birds' visual identity and the Classic vs Movie universe",
@@ -100,28 +110,48 @@
    "published": "2026-12-10T20:03:24Z",
    "also": [],
    "image": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/bltb8019aac68dd16a5/6a43ad7bf0b32d5b352ef44b/Super_Mario_Galaxy_Movie.png?width=720&quality=80&disable=upscale"
-  },
-  {
-   "id": "7cad1ff48bae",
-   "title": "Voting closes in our 2026 community awards TOMORROW",
-   "url": "https://mobilegamer.biz/nominate-your-work-heroes-in-our-2026-community-awards/",
-   "source": "MobileGamer.biz",
-   "source_id": "mobilegamer",
-   "published": "2026-12-10T15:00:00Z",
-   "also": [],
-   "image": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/11/mobilegamerbiz-community-awards-2026.jpg?fit=1200%2C592&ssl=1"
   }
  ],
  "items": [
   {
-   "id": "284bacb84cb4",
-   "title": "Tencent injects Ubisoft with a near-$500 million shot in the arm",
-   "url": "https://www.gamedeveloper.com/business/tencent-infuses-ubisoft-with-nearly-500-million",
-   "source": "Game Developer",
-   "source_id": "gamedeveloper",
-   "published": "2026-12-10T16:07:27Z",
+   "id": "b840e761a73d",
+   "title": "The Game Awards 2026 Winners: GTA 6 Takes Home Top Honors",
+   "url": "https://80.lv/articles/the-game-awards-2026-winners-gta-6-takes-home-top-honors/",
+   "source": "80 Level",
+   "source_id": "80lv",
+   "published": "2026-12-11T04:11:00Z",
    "also": [],
-   "image": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt3b30c4a834b40c99/6557821f11f6a4040aeecd86/rainbow_six_siege.jpg?width=720&quality=80&disable=upscale"
+   "image": "https://cdn.80.lv/api/upload/post/42581/images/6b1b781f01dc1/cover_800x800.jpg"
+  },
+  {
+   "id": "11996e77a11c",
+   "title": "Star Wars: KOTOR Remake Finally Resurfaces Five Years After Its Reveal",
+   "url": "https://80.lv/articles/star-wars-kotor-remake-finally-resurfaces-five-years-after-its-reveal/",
+   "source": "80 Level",
+   "source_id": "80lv",
+   "published": "2026-12-11T04:00:00Z",
+   "also": [],
+   "image": "https://cdn.80.lv/api/upload/post/42578/images/6b1b3e50ce1b6/cover_800x800.jpg"
+  },
+  {
+   "id": "95c88e8f7d53",
+   "title": "Keanu Reeves announces Cyberpunk: Night City Stories animated show on Netflix",
+   "url": "https://gamesbeat.com/keanu-reeves-announces-cyberpunk-night-city-stories-animated-show-on-netflix/",
+   "source": "GamesBeat",
+   "source_id": "gamesbeat",
+   "published": "2026-12-11T03:28:00Z",
+   "also": [],
+   "image": "https://gamesbeat.com/wp-content/uploads/2026/12/keanu-1024x650.jpg"
+  },
+  {
+   "id": "361e55f8998e",
+   "title": "Spyro: A Realm Beyond is an original title coming in April 2027 | deep dive with devs",
+   "url": "https://gamesbeat.com/spyro-a-realm-beyond-is-an-original-title-coming-in-april-2027-deep-dive-with-devs/",
+   "source": "GamesBeat",
+   "source_id": "gamesbeat",
+   "published": "2026-12-11T02:55:00Z",
+   "also": [],
+   "image": "https://gamesbeat.com/wp-content/uploads/2026/12/Spyro_Reveal_WorldInteracts_03_1920x1080_BRANDED_FINAL-1024x576.png"
   },
   {
    "id": "8c3c5c4f6a7d",
@@ -144,44 +174,14 @@
    "image": "https://media.pocketgamer.biz/images/142624/90461/mavens-notable-games-part1_l660.jpg"
   },
   {
-   "id": "1b7934f168d5",
-   "title": "\"We can't pretend that games are just toys any more\" – War Fantasy explores the diminishing line between military shooters and real-life war",
-   "url": "https://www.gamesindustry.biz/we-cant-pretend-that-games-are-just-toys-any-more-war-fantasy-explores-the-diminishing-line-between-military-shooters-and-real-life-war",
-   "source": "GamesIndustry.biz",
-   "source_id": "gamesindustry",
-   "published": "2026-12-10T15:12:10Z",
-   "also": [],
-   "image": "https://assetsio.gnwcdn.com/Sequence-26.00_01_11_00.Still004.png?width=690&quality=85&format=jpg&auto=webp"
-  },
-  {
-   "id": "18b75fef27fe",
-   "title": "PlayStation using AI tools in development workflow to improve efficiency, \"not as a tool to replace people\"",
-   "url": "https://www.gamesindustry.biz/playstation-using-ai-tools-in-development-workflow-to-improve-efficiency-not-as-a-tool-to-replace-people",
-   "source": "GamesIndustry.biz",
-   "source_id": "gamesindustry",
-   "published": "2026-12-10T15:00:00Z",
-   "also": [],
-   "image": "https://assetsio.gnwcdn.com/mahtab-mashuq-tonmoy-2eVNoI2omxE-unsplash.jpg?width=690&quality=85&format=jpg&auto=webp"
-  },
-  {
-   "id": "81d972ce0d8b",
-   "title": "Ampere Analysis: Over 350,000 PS4 owners upgraded to PS5 in two weeks following GTA 6 launch",
-   "url": "https://www.gamesindustry.biz/ampere-analysis-over-350000-ps4-owners-upgraded-to-ps5-in-two-weeks-following-gta-6-launch",
-   "source": "GamesIndustry.biz",
-   "source_id": "gamesindustry",
-   "published": "2026-12-10T14:03:00Z",
-   "also": [],
-   "image": "https://assetsio.gnwcdn.com/GTA-6-gaming-1200x675.webp?width=690&quality=85&format=jpg&auto=webp"
-  },
-  {
-   "id": "dcb1d5c234d4",
-   "title": "Coin Master maker Moon Active is cutting 200 staff despite record revenue",
-   "url": "https://mobilegamer.biz/coin-master-maker-moon-active-is-cutting-200-staff-despite-record-revenue/",
+   "id": "7cad1ff48bae",
+   "title": "Voting closes in our 2026 community awards TOMORROW",
+   "url": "https://mobilegamer.biz/nominate-your-work-heroes-in-our-2026-community-awards/",
    "source": "MobileGamer.biz",
    "source_id": "mobilegamer",
-   "published": "2026-12-10T10:47:51Z",
+   "published": "2026-12-10T15:00:00Z",
    "also": [],
-   "image": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2025/01/moon-active-coin-master.jpg?fit=1193%2C494&ssl=1"
+   "image": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/11/mobilegamerbiz-community-awards-2026.jpg?fit=1200%2C592&ssl=1"
   }
  ],
  "summary": null
