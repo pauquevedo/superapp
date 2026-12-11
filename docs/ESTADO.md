@@ -1,5 +1,18 @@
 # Estado de la Superapp
 
+Actualizado el 11 de diciembre de 2026 a las 21:00: el tiempo de Hoy pasa a ser de 8 días y hora a hora (rama `hoy-tiempo-semana`).
+
+## Hecho: el tiempo, hoy hora a hora y los 7 días siguientes (rama `hoy-tiempo-semana`)
+
+| Pieza | Qué |
+|---|---|
+| Hora a hora | Las 24 horas de hoy en una franja que se desliza; la hora actual está marcada y la franja se sitúa en ella. Cada hora: temperatura, cielo, probabilidad de lluvia |
+| 7 días siguientes | Lista con día de la semana, cielo, probabilidad de lluvia y mínima/máxima en una escala común a toda la semana |
+| Fuente | Bright Sky (DWD), `last_date` pasa de hoy+2 a hoy+7 |
+| Service worker | `superapp-v13` |
+
+Pruebas: `pytest` en verde (tests de días por nombre de semana, horas en orden y del día sin horas); capturas de la tarjeta a 1440 px y 412 px sin errores.
+
 Actualizado el 11 de diciembre de 2026 a las 01:40: Juegos móviles como séptima subpestaña de Juegos (rama `juegos-moviles`).
 
 ## Hecho: Juegos móviles (rama `juegos-moviles`)
