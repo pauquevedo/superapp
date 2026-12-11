@@ -3,8 +3,8 @@
  "tab": "adtech",
  "title": "AdTech",
  "description": "Programática, móvil, CTV y medición",
- "generated": "2026-12-11T05:13:38Z",
- "checked": "2026-12-11T05:13:38Z",
+ "generated": "2026-12-11T06:14:29Z",
+ "checked": "2026-12-11T06:14:29Z",
  "status": "ok",
  "sources": [
   {
@@ -13,7 +13,7 @@
    "home": "https://www.adexchanger.com/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-10T14:00:16Z",
+   "newest": "2026-12-11T05:35:45Z",
    "error": null
   },
   {
@@ -91,6 +91,16 @@
  ],
  "highlights": [
   {
+   "id": "caf60e46e87e",
+   "title": "Idomoo And Samsung Aim To Make Pricey Video Ad Production A Thing Of The Past",
+   "url": "https://www.adexchanger.com/ai/idomoo-and-samsung-want-to-make-pricey-video-ad-production-a-thing-of-the-past/",
+   "source": "AdExchanger",
+   "source_id": "adexchanger",
+   "published": "2026-12-11T05:35:45Z",
+   "also": [],
+   "image": "https://adexchanger.com/wp-content/uploads/2025/06/tin-Cannes-Lions-generative-AI-comic-featured.jpg"
+  },
+  {
    "id": "e23a8e663ec8",
    "title": "Are agencies retaking control of programmatic just to hand it to AI agents?",
    "url": "https://digiday.com/media-buying/are-agencies-retaking-control-of-programmatic-just-to-hand-it-to-ai-agents/",
@@ -109,19 +119,29 @@
    "published": "2026-12-10T22:40:49Z",
    "also": [],
    "image": "https://ppc.land/content/images/2026/12/ias-nick-welch-ctv-publishers-data-transparency-invalid-traffic-curtained-tv-wind-up-bunnies.jpg"
-  },
-  {
-   "id": "6e626d638db0",
-   "title": "Adelaide & MediaScience Partner to Train AU on Lab-Grade Advertising Experiments",
-   "url": "https://www.exchangewire.com/blog/2026/12/10/adelaide-mediascience-partner-to-train-au-on-lab-grade-advertising-experiments/",
-   "source": "ExchangeWire",
-   "source_id": "exchangewire",
-   "published": "2026-12-10T13:00:00Z",
-   "also": [],
-   "image": "https://cdn.exchangewire.com/wp-content/uploads/2026/12/Adeliade-Media-Science.png"
   }
  ],
  "items": [
+  {
+   "id": "06a59e44fb5d",
+   "title": "Comic: Agentic Shopping",
+   "url": "https://www.adexchanger.com/comic-strip/comic-agentic-shopping/",
+   "source": "AdExchanger",
+   "source_id": "adexchanger",
+   "published": "2026-12-11T05:15:15Z",
+   "also": [],
+   "image": "https://adexchanger.com/wp-content/uploads/2026/12/agentic-shopping-comic-featured.jpg"
+  },
+  {
+   "id": "fb2197748997",
+   "title": "Creator Marketing’s $50 Billion Blind Spot; Food And Beverage Brands Are Cookin’ Up Agentic Offerings",
+   "url": "https://www.adexchanger.com/daily-news-roundup/friday-11122026/",
+   "source": "AdExchanger",
+   "source_id": "adexchanger",
+   "published": "2026-12-11T05:03:39Z",
+   "also": [],
+   "image": "https://www.adexchanger.com/wp-content/uploads/2025/05/LinkedIn-video-B2B-TikTok-dance-comic-featured.jpg"
+  },
   {
    "id": "d3fc8fc6d203",
    "title": "‘The stuff works’: WPP’s CTO says agentic buying is now a commercial problem, not a tech one",
@@ -163,34 +183,14 @@
    "image": "https://ppc.land/content/images/2026/12/cimm-wfa-european-cross-media-measurement-review-stitched-console-tv-unsigned-contract.jpg"
   },
   {
-   "id": "d252039fdda6",
-   "title": "AI Shapes UK Shoppers’ Choices Before Brands See the Sale",
-   "url": "https://www.exchangewire.com/blog/2026/12/10/ai-shapes-uk-shoppers-choices-before-brands-see-the-sale/",
+   "id": "6e626d638db0",
+   "title": "Adelaide & MediaScience Partner to Train AU on Lab-Grade Advertising Experiments",
+   "url": "https://www.exchangewire.com/blog/2026/12/10/adelaide-mediascience-partner-to-train-au-on-lab-grade-advertising-experiments/",
    "source": "ExchangeWire",
    "source_id": "exchangewire",
-   "published": "2026-12-10T15:16:03Z",
+   "published": "2026-12-10T13:00:00Z",
    "also": [],
-   "image": "https://cdn.exchangewire.com/wp-content/uploads/2026/12/impact.com-image.jpg"
-  },
-  {
-   "id": "4a81704b4938",
-   "title": "Profound Wants Software Companies To Market To Coding Agents, Not Just Humans",
-   "url": "https://www.adexchanger.com/ai/profound-wants-software-companies-to-market-to-coding-agents-not-just-humans/",
-   "source": "AdExchanger",
-   "source_id": "adexchanger",
-   "published": "2026-12-10T14:00:16Z",
-   "also": [],
-   "image": "https://www.adexchanger.com/wp-content/uploads/2026/12/shutterstock_2769603423-scaled.jpg"
-  },
-  {
-   "id": "7c07389f60f7",
-   "title": "Happydemics Announces Brand Lift Partnership with WPP Media Across APAC Region",
-   "url": "https://www.exchangewire.com/blog/2026/12/10/happydemics-announces-brand-lift-partnership-with-wpp-media-across-apac-region/",
-   "source": "ExchangeWire",
-   "source_id": "exchangewire",
-   "published": "2026-12-10T12:28:41Z",
-   "also": [],
-   "image": "https://cdn.exchangewire.com/wp-content/uploads/2026/02/Happydemics-logo-620-x-350-.png"
+   "image": "https://cdn.exchangewire.com/wp-content/uploads/2026/12/Adeliade-Media-Science.png"
   }
  ],
  "summary": null

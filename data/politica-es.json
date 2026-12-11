@@ -3,8 +3,8 @@
  "tab": "politica-es",
  "title": "Política de España",
  "description": "Gobierno, Congreso y partidos",
- "generated": "2026-12-11T05:13:38Z",
- "checked": "2026-12-11T05:13:38Z",
+ "generated": "2026-12-11T06:14:26Z",
+ "checked": "2026-12-11T06:14:26Z",
  "status": "ok",
  "sources": [
   {
@@ -31,7 +31,7 @@
    "home": "https://www.abc.es/espana/",
    "status": "ok",
    "items": 25,
-   "newest": "2026-12-11T04:45:15Z",
+   "newest": "2026-12-11T06:05:52Z",
    "error": null
   },
   {
@@ -40,7 +40,7 @@
    "home": "https://www.eldiario.es/politica/",
    "status": "ok",
    "items": 20,
-   "newest": "2026-12-11T05:00:20Z",
+   "newest": "2026-12-11T05:02:25Z",
    "error": null
   },
   {
@@ -49,20 +49,52 @@
    "home": "https://www.elconfidencial.com/espana/",
    "status": "ok",
    "items": 15,
-   "newest": "2026-12-11T05:00:00Z",
+   "newest": "2026-12-11T06:00:00Z",
    "error": null
   }
  ],
  "highlights": [
   {
-   "id": "e593fbdfb6fc",
-   "title": "Álvarez de Toledo presenta las credenciales de Feijóo en el exterior: un giro radical respecto a Sánchez",
-   "url": "https://elpais.com/espana/elecciones-generales/2026-12-11/alvarez-de-toledo-presenta-las-credenciales-de-feijoo-en-el-exterior-un-giro-radical-respecto-a-sanchez.html",
+   "id": "1094f06ca2b9",
+   "title": "PP y Vox avanzan en la negociación mientras Abascal presiona para marcar perfil",
+   "url": "https://elpais.com/espana/2026-12-11/pp-y-vox-avanzan-en-la-negociacion-mientras-abascal-presiona-para-marcar-perfil.html",
    "source": "El País",
    "source_id": "elpais",
    "published": "2026-12-11T04:30:01Z",
    "also": [],
-   "image": "https://imagenes.elpais.com/resizer/v2/QDRD5U5FZNKVLLNL4CX73YIRII.jpg?auth=e777366d9d1289f1ff7a01863245a9aa4d01226e66dc05548c4e41984b30fdcd"
+   "image": "https://imagenes.elpais.com/resizer/v2/NUHWRQK36BCY5OPPTPDQXTKX7U.jpg?auth=d89b5b968a4e04627cc7d15d21f12fe640c09d9c00ad7a079de14f9c8158183f"
+  },
+  {
+   "id": "c7d1989db8b8",
+   "title": "La oposición rechaza el reconocimiento al concebido no nacido por ir contra los derechos de las mujeres",
+   "url": "https://www.abc.es/espana/andalucia/oposicion-rechaza-reconocimiento-concebido-nacido-derechos-mujeres-20261211190908-nts.html",
+   "source": "ABC",
+   "source_id": "abc",
+   "published": "2026-12-11T06:05:52Z",
+   "also": [],
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/11/montero-maillo-RyKlF6g0okUy1MmPgyS59gI-1200x840@diario_abc.jpg"
+  },
+  {
+   "id": "5eff5e134917",
+   "title": "Óscar Puente afirma que ningún miembro del PSOE “de los que desfilan estos días por los medios” será el sucesor de Sánchez",
+   "url": "https://www.eldiario.es/politica/oscar-puente-afirma-miembro-psoe-desfilan-dias-medios-sera-sucesor-sanchez_1_13726741.html",
+   "source": "elDiario.es",
+   "source_id": "eldiario",
+   "published": "2026-12-11T05:02:25Z",
+   "also": [],
+   "image": "https://static.eldiario.es/clip/ba9179fb-48cd-42ae-a10a-25b5e775e6fc_16-9-discover-aspect-ratio_default_0_x999y428.jpg"
+  }
+ ],
+ "items": [
+  {
+   "id": "c97117f5df9a",
+   "title": "El reconocimiento al concebido no nacido entra en la legislatura andaluza",
+   "url": "https://www.abc.es/espana/andalucia/reconocimiento-concebido-nacido-entra-legislatura-andaluza-20261211070540-nts.html",
+   "source": "ABC",
+   "source_id": "abc",
+   "published": "2026-12-11T06:05:41Z",
+   "also": [],
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/11/concebido-no-nacido-R0lo3VHtZPRJIZSwaSTMsVN-1200x840@diario_abc.jpg"
   },
   {
    "id": "8f3e123bdeea",
@@ -83,47 +115,16 @@
    "published": "2026-12-11T04:45:15Z",
    "also": [],
    "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/11/1-RFEpjkx6ygssswLMBfq3O2J-1200x840@diario_abc.PNG"
-  }
- ],
- "items": [
-  {
-   "id": "2c50f5785cd7",
-   "title": "El plato típico de Andalucía cuyo nombre parece una amenaza: de origen humilde y elaborado con espinas de pescado",
-   "url": "https://www.elconfidencial.com/espana/andalucia/2026-12-11/plato-tipico-andalucia-cadiz-nombre-amenaza-matamario_4481278/",
-   "source": "El Confidencial",
-   "source_id": "elconfidencial",
-   "published": "2026-12-11T05:00:00Z",
-   "also": [],
-   "image": "https://images.ecestaticos.com/2m6Zp-I2Aoi-TEPedETj5YHDvHg=/0x0:536x492/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F153%2Fb23%2Fe37%2F153b23e37c192d70c8643a98b5e4f84f.jpg"
   },
   {
-   "id": "1094f06ca2b9",
-   "title": "PP y Vox avanzan en la negociación mientras Abascal presiona para marcar perfil",
-   "url": "https://elpais.com/espana/2026-12-11/pp-y-vox-avanzan-en-la-negociacion-mientras-abascal-presiona-para-marcar-perfil.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-11T04:30:01Z",
-   "also": []
-  },
-  {
-   "id": "5460ae333fd7",
-   "title": "Frente Amplio busca evitar nuevas fugas tras el portazo de Compromís",
-   "url": "https://elpais.com/espana/elecciones-generales/2026-12-11/frente-amplio-busca-evitar-nuevas-fugas-tras-el-portazo-de-compromis.html",
+   "id": "e593fbdfb6fc",
+   "title": "Álvarez de Toledo presenta las credenciales de Feijóo en el exterior: un giro radical respecto a Sánchez",
+   "url": "https://elpais.com/espana/elecciones-generales/2026-12-11/alvarez-de-toledo-presenta-las-credenciales-de-feijoo-en-el-exterior-un-giro-radical-respecto-a-sanchez.html",
    "source": "El País",
    "source_id": "elpais",
    "published": "2026-12-11T04:30:01Z",
    "also": [],
-   "image": "https://imagenes.elpais.com/resizer/v2/EH4WQA7RWJHDJE3CEPJZFWFORY.jpg?auth=954d15037fb8320fb738e94f53e92d89ee7bbabad81c06b2918fea693de43459"
-  },
-  {
-   "id": "e16ccce2fa0b",
-   "title": "El choque por el Consejo Europeo enturbia más el encuentro entre Feijóo y Sánchez",
-   "url": "https://www.abc.es/espana/choque-consejo-europeo-enturbia-encuentro-feijoo-sanchez-20261211013438-nt.html",
-   "source": "ABC",
-   "source_id": "abc",
-   "published": "2026-12-11T00:35:31Z",
-   "also": [],
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/11/1521312740-RH0mHrKPJJsg03xnqu6xqaI-1200x840@diario_abc.jpg"
+   "image": "https://imagenes.elpais.com/resizer/v2/QDRD5U5FZNKVLLNL4CX73YIRII.jpg?auth=e777366d9d1289f1ff7a01863245a9aa4d01226e66dc05548c4e41984b30fdcd"
   },
   {
    "id": "e8711f54b1f5",

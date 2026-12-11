@@ -3,8 +3,8 @@
  "tab": "juegos-moviles",
  "title": "Juegos móviles",
  "description": "Juegos para iPhone y Android, lanzamientos y noticias del sector móvil",
- "generated": "2026-12-11T05:13:37Z",
- "checked": "2026-12-11T05:13:37Z",
+ "generated": "2026-12-11T06:14:28Z",
+ "checked": "2026-12-11T06:14:28Z",
  "status": "partial",
  "sources": [
   {
@@ -49,7 +49,7 @@
    "home": "https://www.hobbyconsolas.com/",
    "status": "ok",
    "items": 55,
-   "newest": "2026-12-11T04:15:35Z",
+   "newest": "2026-12-11T06:03:00Z",
    "error": null
   },
   {
@@ -67,7 +67,7 @@
    "home": "https://www.3djuegos.com/",
    "status": "ok",
    "items": 27,
-   "newest": "2026-12-11T05:01:26Z",
+   "newest": "2026-12-11T05:45:23Z",
    "error": null
   }
  ],

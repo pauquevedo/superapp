@@ -3,18 +3,18 @@
  "tab": "nintendo",
  "title": "Nintendo",
  "description": "Switch 2, lanzamientos y noticias de Nintendo",
- "generated": "2026-12-11T05:13:40Z",
- "checked": "2026-12-11T05:13:40Z",
- "status": "ok",
+ "generated": "2026-12-11T06:14:28Z",
+ "checked": "2026-12-11T06:14:28Z",
+ "status": "partial",
  "sources": [
   {
    "id": "nintenderos",
    "name": "Nintenderos",
    "home": "https://www.nintenderos.com/",
-   "status": "ok",
-   "items": 9,
-   "newest": "2026-12-11T01:38:02Z",
-   "error": null
+   "status": "error",
+   "items": 0,
+   "newest": null,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='www.nintenderos.com', port=443): Read timed out. (read timeout=20)"
   },
   {
    "id": "nintendolife",
@@ -31,7 +31,7 @@
    "home": "https://mynintendonews.com/",
    "status": "ok",
    "items": 15,
-   "newest": "2026-12-11T04:39:38Z",
+   "newest": "2026-12-11T05:34:27Z",
    "error": null
   },
   {
@@ -49,7 +49,7 @@
    "home": "https://www.3djuegos.com/",
    "status": "ok",
    "items": 27,
-   "newest": "2026-12-11T05:01:26Z",
+   "newest": "2026-12-11T05:45:23Z",
    "error": null
   },
   {
@@ -76,14 +76,14 @@
    "image": "https://images.nintendolife.com/828eff305ebf2/large.jpg"
   },
   {
-   "id": "c7b1428792a0",
-   "title": "The Legend of Zelda: Ocarina of Time Remake gana el premio a Mejor Dirección de Arte en The Game Awards 2026",
-   "url": "https://www.nintenderos.com/nintendo-switch-2/the-legend-of-zelda-ocarina-of-time-remake-gana-el-premio-a-mejor-direccion-de-arte-en-the-game-awards-2026/",
-   "source": "Nintenderos",
-   "source_id": "nintenderos",
-   "published": "2026-12-11T01:38:02Z",
+   "id": "1c24902939a5",
+   "title": "Resident Evil Veronica gets a new trailer",
+   "url": "https://mynintendonews.com/2026/12/11/resident-evil-veronica-gets-a-new-trailer/",
+   "source": "My Nintendo News",
+   "source_id": "mynintendonews",
+   "published": "2026-12-11T05:34:27Z",
    "also": [],
-   "image": "https://www.nintenderos.com/wp-content/uploads/2026/11/zelda-ocarina-logo-hh-400x225.png"
+   "image": "https://i0.wp.com/mynintendonews.com/wp-content/uploads/2026/12/resident_evil_veronica.png?fit=3840%2C2160&ssl=1"
   },
   {
    "id": "e1b5487818bc",
@@ -121,13 +121,13 @@
   },
   {
    "id": "95ebe8699c4f",
-   "title": "Resident Evil Veronica Locks In 'Fall' Release, Requiem 'Echoes Of Spencer DLC Out March",
+   "title": "Resident Evil Veronica Locks In Fall Release, Requiem 'Echoes Of Spencer' DLC Out March",
    "url": "https://www.nintendolife.com/news/2026/12/resident-evil-veronica-locks-in-fall-release-requiem-echoes-of-spencer-dlc-out-march",
    "source": "Nintendo Life",
    "source_id": "nintendolife",
    "published": "2026-12-11T03:35:00Z",
    "also": [],
-   "image": "https://images.nintendolife.com/def2b1065ee17/large.jpg"
+   "image": "https://images.nintendolife.com/91dee63606255/large.jpg"
   },
   {
    "id": "924435c0f179",
@@ -150,24 +150,24 @@
    "image": "https://i0.wp.com/mynintendonews.com/wp-content/uploads/2026/12/final_fantasy_VII_revelation.png?fit=3840%2C2160&ssl=1"
   },
   {
-   "id": "dc30f3f6f2a8",
-   "title": "7 juegos que han concretado en las últimas horas sus estrenos en Nintendo Switch / Nintendo Switch 2: Salt and Sacrilege, Demi and the Fractured Dream y más",
-   "url": "https://www.nintenderos.com/nintendo-switch-2/7-juegos-que-han-concretado-en-las-ultimas-horas-sus-estrenos-en-nintendo-switch-nintendo-switch-2-salt-and-sacrilege-demi-and-the-fractured-dream-y-mas/",
-   "source": "Nintenderos",
-   "source_id": "nintenderos",
-   "published": "2026-12-10T23:50:55Z",
+   "id": "73fe8ab11bbc",
+   "title": "Un nuevo tráiler de Star Wars: Knights of the Old Republic aparece en la Microsoft Store",
+   "url": "https://www.eurogamer.es/un-nuevo-trailer-de-star-wars-knights-of-the-old-republic-aparece-en-la-microsoft-store",
+   "source": "Eurogamer.es",
+   "source_id": "eurogamer-es",
+   "published": "2026-12-10T10:18:30Z",
    "also": [],
-   "image": "https://i.ytimg.com/vi/tpUR6_8NhTU/hqdefault.jpg"
+   "image": "https://assetsio.gnwcdn.com/KOTOR-Remake-Leak_12-10-26_002-1440x810.jpg?width=690&quality=85&format=jpg&auto=webp"
   },
   {
-   "id": "57a2f195da70",
-   "title": "Juegos de Nintendo Switch 2 más baratos: Mario Kart World por 66€ y hasta un 19% menos en la eShop",
-   "url": "https://www.nintenderos.com/2026/12/juegos-de-nintendo-switch-2-mas-baratos-mario-kart-world-por-66e-y-hasta-un-19-menos-en-la-eshop/",
-   "source": "Nintenderos",
-   "source_id": "nintenderos",
-   "published": "2026-12-10T20:00:18Z",
+   "id": "26a1531e2d81",
+   "title": "El segundo DLC de Fire Emblem: Fortune’s Weave llegará el día 16 de diciembre",
+   "url": "https://www.eurogamer.es/el-segundo-dlc-de-fire-emblem-fortunes-weave-llegara-el-dia-16-de-diciembre",
+   "source": "Eurogamer.es",
+   "source_id": "eurogamer-es",
+   "published": "2026-12-07T10:44:40Z",
    "also": [],
-   "image": "https://i.imgur.com/14ts9Fc.png"
+   "image": "https://assetsio.gnwcdn.com/image-2_oaNiAIw.jpg?width=690&quality=85&format=jpg&auto=webp"
   }
  ],
  "summary": null

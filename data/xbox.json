@@ -3,8 +3,8 @@
  "tab": "xbox",
  "title": "Xbox",
  "description": "Xbox, Game Pass y lanzamientos de Microsoft",
- "generated": "2026-12-11T05:13:38Z",
- "checked": "2026-12-11T05:13:38Z",
+ "generated": "2026-12-11T06:14:27Z",
+ "checked": "2026-12-11T06:14:27Z",
  "status": "ok",
  "sources": [
   {
@@ -58,7 +58,7 @@
    "home": "https://www.3djuegos.com/",
    "status": "ok",
    "items": 27,
-   "newest": "2026-12-11T05:01:26Z",
+   "newest": "2026-12-11T05:45:23Z",
    "error": null
   },
   {

@@ -3,8 +3,8 @@
  "tab": "pc",
  "title": "PC",
  "description": "Juegos de PC, Steam y Steam Deck",
- "generated": "2026-12-11T05:13:38Z",
- "checked": "2026-12-11T05:13:38Z",
+ "generated": "2026-12-11T06:14:38Z",
+ "checked": "2026-12-11T06:14:38Z",
  "status": "ok",
  "sources": [
   {
@@ -13,7 +13,7 @@
    "home": "https://www.pcgamer.com/",
    "status": "ok",
    "items": 50,
-   "newest": "2026-12-11T04:35:26Z",
+   "newest": "2026-12-11T06:04:45Z",
    "error": null
   },
   {
@@ -40,7 +40,7 @@
    "home": "https://store.steampowered.com/news/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-11T05:07:25Z",
+   "newest": "2026-12-11T05:38:40Z",
    "error": null
   },
   {
@@ -58,7 +58,7 @@
    "home": "https://www.3djuegos.com/",
    "status": "ok",
    "items": 27,
-   "newest": "2026-12-11T05:01:26Z",
+   "newest": "2026-12-11T05:45:23Z",
    "error": null
   },
   {
@@ -93,36 +93,26 @@
    "image": "https://media.vandal.net/m/12-2026/9/202612917554198_1.jpg"
   },
   {
-   "id": "2452c66ab5e0",
-   "title": "The founders of Games From Beyond, the developers of Dawnfire, are building a studio that focuses on \"providing opportunities to the next generation of developers\"",
-   "url": "https://www.pcgamesn.com/dawnfire/games-from-beyond-interview",
-   "source": "PCGamesN",
-   "source_id": "pcgamesn",
-   "published": "2026-12-11T04:10:31Z",
+   "id": "aeae701f279d",
+   "title": "Blazing Pass Duel 4: World Ablaze, Launches!",
+   "url": "https://store.steampowered.com/news/app/1384160/view/698783859690438696",
+   "source": "Steam",
+   "source_id": "steam",
+   "published": "2026-12-11T05:38:40Z",
    "also": [],
-   "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/Untitled-Design-26.jpg"
+   "image": "https://clan.akamai.steamstatic.com/images/39827373/1da080178a989a6e2cd4720c112dbd6590f6225a.png"
   }
  ],
  "items": [
   {
-   "id": "d4f7500c137d",
-   "title": "Injustice 3 announced, coming in 2027 with fan-favorite characters like Static Shock and Beast Boy",
-   "url": "https://store.steampowered.com/news/group/38509069/view/692028372031636466",
-   "source": "Steam",
-   "source_id": "steam",
-   "published": "2026-12-11T05:07:25Z",
-   "also": [],
-   "image": "https://cdn.mos.cms.futurecdn.net/EQ2y9C7L4hWxjrLfTrZJu-1920-80.jpg"
-  },
-  {
-   "id": "24adb8dabdf1",
-   "title": "BioWare gets tributes from the presenter and the winner of Best RPG at The Game Awards",
-   "url": "https://www.pcgamer.com/games/mass-effect/bioware-gets-tributes-from-the-presenter-and-the-winner-of-best-rpg-at-the-game-awards/",
+   "id": "050f4ae2879c",
+   "title": "How to get the Devil's Rope Gauntlet in GTA 6",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-devils-rope-gauntlet/",
    "source": "PC Gamer",
    "source_id": "pcgamer",
-   "published": "2026-12-11T04:35:26Z",
+   "published": "2026-12-11T06:04:45Z",
    "also": [],
-   "image": "https://cdn.mos.cms.futurecdn.net/ipwdLyc3sdMxnVV98pEAKc-1920-80.jpg"
+   "image": "https://cdn.mos.cms.futurecdn.net/FQofS4w9o95QSrhuscMkLA-1920-80.jpg"
   },
   {
    "id": "365ad3bbce07",
@@ -133,6 +123,16 @@
    "published": "2026-12-11T04:16:00Z",
    "also": [],
    "image": "https://media.vandal.net/m/12-2026/11/202612115141877_1.jpg"
+  },
+  {
+   "id": "2452c66ab5e0",
+   "title": "The founders of Games From Beyond, the developers of Dawnfire, are building a studio that focuses on \"providing opportunities to the next generation of developers\"",
+   "url": "https://www.pcgamesn.com/dawnfire/games-from-beyond-interview",
+   "source": "PCGamesN",
+   "source_id": "pcgamesn",
+   "published": "2026-12-11T04:10:31Z",
+   "also": [],
+   "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/Untitled-Design-26.jpg"
   },
   {
    "id": "d978251d612c",

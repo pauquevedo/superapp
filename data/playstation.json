@@ -3,8 +3,8 @@
  "tab": "playstation",
  "title": "PlayStation",
  "description": "PS5, PS Plus y lanzamientos de PlayStation",
- "generated": "2026-12-11T05:13:38Z",
- "checked": "2026-12-11T05:13:38Z",
+ "generated": "2026-12-11T06:14:27Z",
+ "checked": "2026-12-11T06:14:27Z",
  "status": "ok",
  "sources": [
   {
@@ -49,7 +49,7 @@
    "home": "https://www.3djuegos.com/",
    "status": "ok",
    "items": 27,
-   "newest": "2026-12-11T05:01:26Z",
+   "newest": "2026-12-11T05:45:23Z",
    "error": null
   },
   {
@@ -74,14 +74,14 @@
    "image": "https://blog.es.playstation.com/content/themes/playstation-2018/images/placeholder.svg"
   },
   {
-   "id": "941014771e88",
-   "title": "Warrants: A Ready or Not Story Brings a Single Player Spin on Multiplayer Hit",
-   "url": "https://www.pushsquare.com/news/2026/12/warrants-a-ready-or-not-story-brings-a-single-player-spin-on-multiplayer-hit",
+   "id": "bd51d8b3c866",
+   "title": "Final Fantasy 7 Boards the Astral Express in Honkai: Star Rail Crossover Next Year",
+   "url": "https://www.pushsquare.com/news/2026/12/final-fantasy-7-boards-the-astral-express-in-honkai-star-rail-crossover-next-year",
    "source": "Push Square",
    "source_id": "pushsquare",
-   "published": "2026-12-11T03:40:00Z",
+   "published": "2026-12-11T03:45:00Z",
    "also": [],
-   "image": "https://images.pushsquare.com/b2ecde5d0a63d/large.jpg"
+   "image": "https://images.pushsquare.com/045240bb82319/large.jpg"
   },
   {
    "id": "9e96ca07bea1",
@@ -106,6 +106,16 @@
    "image": "https://i.blogs.es/efecde/until-dawn-2-1-/1024_2000.jpeg"
   },
   {
+   "id": "941014771e88",
+   "title": "Warrants: A Ready or Not Story Brings a Single Player Spin on Multiplayer Hit",
+   "url": "https://www.pushsquare.com/news/2026/12/warrants-a-ready-or-not-story-brings-a-single-player-spin-on-multiplayer-hit",
+   "source": "Push Square",
+   "source_id": "pushsquare",
+   "published": "2026-12-11T03:40:00Z",
+   "also": [],
+   "image": "https://images.pushsquare.com/b2ecde5d0a63d/large.jpg"
+  },
+  {
    "id": "ffc14af3ae7c",
    "title": "God of War Laufey va más allá de la mitología nórdica. El próximo exclusivo de PS5 sorprende con un nuevo tráiler cargado de acción y magia",
    "url": "https://www.3djuegos.com/juegos/god-of-war-laufey/noticias/god-of-war-laufey-va-alla-mitologia-nordica-proximo-exclusivo-ps5-sorprende-nuevo-trailer-cargado-accion-magia",
@@ -124,16 +134,6 @@
    "published": "2026-12-11T03:25:00Z",
    "also": [],
    "image": "https://images.pushsquare.com/bea91af929ea2/large.jpg"
-  },
-  {
-   "id": "c228242d50d8",
-   "title": "Take That! Ace Attorney Is Getting Its First Brand New Game in a Decade",
-   "url": "https://www.pushsquare.com/news/2026/12/take-that-ace-attorney-is-getting-its-first-brand-new-game-in-a-decade",
-   "source": "Push Square",
-   "source_id": "pushsquare",
-   "published": "2026-12-11T03:15:00Z",
-   "also": [],
-   "image": "https://images.pushsquare.com/adbd17091044b/large.jpg"
   },
   {
    "id": "8b5f4e602651",

@@ -3,8 +3,8 @@
  "tab": "madrid",
  "title": "Noticias de Madrid",
  "description": "Ciudad y Comunidad de Madrid",
- "generated": "2026-12-11T05:13:50Z",
- "checked": "2026-12-11T05:13:50Z",
+ "generated": "2026-12-11T06:14:26Z",
+ "checked": "2026-12-11T06:14:26Z",
  "status": "ok",
  "sources": [
   {
@@ -12,8 +12,8 @@
    "name": "Telemadrid",
    "home": "https://www.telemadrid.es/",
    "status": "ok",
-   "items": 31,
-   "newest": "2026-12-10T19:47:43Z",
+   "items": 33,
+   "newest": "2026-12-11T05:43:02Z",
    "error": null
   },
   {
@@ -40,7 +40,7 @@
    "home": "https://www.abc.es/espana/madrid/",
    "status": "ok",
    "items": 25,
-   "newest": "2026-12-11T00:30:03Z",
+   "newest": "2026-12-11T05:46:29Z",
    "error": null
   },
   {
@@ -73,6 +73,16 @@
  ],
  "highlights": [
   {
+   "id": "97c38a7ee4d1",
+   "title": "Temperaturas negativas y heladas débiles este viernes en Madrid",
+   "url": "https://www.telemadrid.es/noticias/madrid/temperaturas-negativas-heladas-debiles-viernes_1_2868718.html",
+   "source": "Telemadrid",
+   "source_id": "telemadrid",
+   "published": "2026-12-11T05:43:02Z",
+   "also": [],
+   "image": "https://static.telemadrid.es/clip/0514e0d8-50f7-4aa9-9c05-fbd963b81467_source-aspect-ratio_default_0.jpg"
+  },
+  {
    "id": "f3d5e8aa636c",
    "title": "PP y Vox impiden que Madrid homenajee a Marisa Manchado, Premio Nacional de Música en 2024, víctima del accidente ferroviario de Urda",
    "url": "https://elpais.com/espana/madrid/2026-12-11/pp-y-vox-impiden-que-madrid-homenajee-a-marisa-manchado-premio-nacional-de-musica-en-2024-victima-del-accidente-ferroviario-de-urda.html",
@@ -83,24 +93,14 @@
    "image": "https://imagenes.elpais.com/resizer/v2/NGRJL5VBKBGOVFQHHALIQ3UHAU.JPG?auth=b070f64ce6dc7bec4005155e73415e8299a2a340b5fe6ecf4f182c301b80e1de"
   },
   {
-   "id": "7edd41e1b9b3",
-   "title": "Almeida tropieza tres veces con los buses de hidrógeno y fía ahora la apuesta verde de EMT a los vehículos eléctricos",
-   "url": "https://www.eldiario.es/madrid/somos/almeida-tropieza-tres-veces-buses-hidrogeno-fia-ahora-apuesta-verde-emt-vehiculos-electricos_1_13723312.html",
-   "source": "elDiario.es Madrid",
-   "source_id": "eldiario",
-   "published": "2026-12-10T21:40:30Z",
-   "also": [],
-   "image": "https://static.eldiario.es/clip/d3d76b50-828e-41a5-9a0e-73e3037d87b0_16-9-discover-aspect-ratio_default_0.jpg"
-  },
-  {
-   "id": "8be4f7d44cf9",
-   "title": "La vuelta de los conciertos al Bernabéu dependerá de una autorización municipal",
-   "url": "https://www.abc.es/espana/madrid/vuelta-conciertos-bernabeu-dependera-autorizacion-municipal-20261210135648-nt.html",
+   "id": "0ce39c3cf0b5",
+   "title": "El negocio del ejército de estafadores que compraba coches con DNI robados",
+   "url": "https://www.abc.es/espana/madrid/banda-pelos-estafadores-coches-20261211012822-nt.html",
    "source": "ABC Madrid",
    "source_id": "abc",
-   "published": "2026-12-10T23:35:15Z",
+   "published": "2026-12-11T05:46:29Z",
    "also": [],
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/10/1481807132-U20609936686kBE-RJ7ULKn5JdZ1DqdeUfw6AgK-1200x840@diario_abc.JPG"
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/10/foto%202-Rs0mDFL5y9StTHqvnMFAWZP-1200x840@diario_abc.jpg"
   }
  ],
  "items": [
@@ -123,6 +123,16 @@
    "published": "2026-12-11T03:55:00Z",
    "also": [],
    "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2023/09/20/sanz-acompanada-de-policia-nacional.jpeg"
+  },
+  {
+   "id": "8be4f7d44cf9",
+   "title": "La vuelta de los conciertos al Bernabéu dependerá de una autorización municipal",
+   "url": "https://www.abc.es/espana/madrid/vuelta-conciertos-bernabeu-dependera-autorizacion-municipal-20261210135648-nt.html",
+   "source": "ABC Madrid",
+   "source_id": "abc",
+   "published": "2026-12-10T23:35:15Z",
+   "also": [],
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/10/1481807132-U20609936686kBE-RJ7ULKn5JdZ1DqdeUfw6AgK-1200x840@diario_abc.JPG"
   },
   {
    "id": "860b7b7dcf9f",
@@ -155,24 +165,14 @@
    "image": "https://imagenes.elpais.com/resizer/v2/S6RBTB2AGRA4TONSWRIYL7C7ZY.jpg?auth=c34660821e85c0930405b9132ff07095615d8286a95beeaeba13de9b8c945ad7"
   },
   {
-   "id": "9fd79abd43b6",
-   "title": "La camella Isidra recoge cartas para los Reyes Magos en un bus de la EMT con parada en Oriente",
-   "url": "https://www.eldiario.es/madrid/somos/camella-isidra-recoge-cartas-reyes-magos-bus-emt-parada-oriente_1_13727371.html",
+   "id": "7edd41e1b9b3",
+   "title": "Almeida tropieza tres veces con los buses de hidrógeno y fía ahora la apuesta verde de EMT a los vehículos eléctricos",
+   "url": "https://www.eldiario.es/madrid/somos/almeida-tropieza-tres-veces-buses-hidrogeno-fia-ahora-apuesta-verde-emt-vehiculos-electricos_1_13723312.html",
    "source": "elDiario.es Madrid",
    "source_id": "eldiario",
-   "published": "2026-12-10T20:00:38Z",
+   "published": "2026-12-10T21:40:30Z",
    "also": [],
-   "image": "https://static.eldiario.es/clip/e298b41f-e10d-438b-8c44-88c64d76a02b_16-9-discover-aspect-ratio_default_0_x773y331.jpg"
-  },
-  {
-   "id": "685b67da2362",
-   "title": "El autobús de la Navidad de la EMT vuelve a Cibeles para recoger las cartas a los Reyes Magos",
-   "url": "https://www.abc.es/espana/madrid/autobus-navidad-emt-vuelve-cibeles-recoger-cartas-20261210142228-nt.html",
-   "source": "ABC Madrid",
-   "source_id": "abc",
-   "published": "2026-12-10T17:40:38Z",
-   "also": [],
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/10/Autobus-con-Isidra-la-camella-navidena-de-EMT-Madrid-1495x1000-RbgjYOjJmstIIjMtd8nVFPM-1200x840@diario_abc.jpeg"
+   "image": "https://static.eldiario.es/clip/d3d76b50-828e-41a5-9a0e-73e3037d87b0_16-9-discover-aspect-ratio_default_0.jpg"
   }
  ],
  "summary": null

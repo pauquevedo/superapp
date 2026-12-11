@@ -3,8 +3,8 @@
  "tab": "ign",
  "title": "IGN",
  "description": "IGN España e IGN",
- "generated": "2026-12-11T05:13:38Z",
- "checked": "2026-12-11T05:13:38Z",
+ "generated": "2026-12-11T06:14:31Z",
+ "checked": "2026-12-11T06:14:31Z",
  "status": "ok",
  "sources": [
   {
@@ -22,7 +22,7 @@
    "home": "https://www.ign.com/",
    "status": "ok",
    "items": 20,
-   "newest": "2026-12-11T03:33:36Z",
+   "newest": "2026-12-11T04:34:51Z",
    "error": null
   }
  ],
@@ -48,14 +48,14 @@
    "image": "https://sm.ign.com/ign_es/screenshot/default/spyro-a-realm-beyond_4brb.jpg"
   },
   {
-   "id": "7532ba6380c9",
-   "title": "Need for Speed, Forza Horizon Mash-Up Clutch Release Date Confirmed",
-   "url": "https://www.ign.com/articles/need-for-speed-forza-horizon-mash-up-clutch-release-date-confirmed",
+   "id": "8d1257c27e78",
+   "title": "Sword & Fairy: The Twin Blades Coming to PlayStation and PC in 2027",
+   "url": "https://www.ign.com/articles/sword-fairy-the-twin-blades-coming-to-playstation-and-pc-in-2027",
    "source": "IGN",
    "source_id": "ign",
-   "published": "2026-12-11T02:37:50Z",
+   "published": "2026-12-11T04:31:00Z",
    "also": [],
-   "image": "https://assets-prd.ignimgs.com/2026/06/02/clutch-1280-1780395643697.png"
+   "image": "https://assets-prd.ignimgs.com/2026/12/10/mengli-closeup1-1796941927122.JPEG"
   }
  ],
  "items": [
@@ -68,6 +68,26 @@
    "published": "2026-12-11T04:38:00Z",
    "also": [],
    "image": "https://sm.ign.com/ign_es/news/t/the-witche/the-witcher-4-and-all-cd-projekts-upcoming-games-remain-mult_gmux.jpg"
+  },
+  {
+   "id": "2cbd78d6e1dd",
+   "title": "Star Wars: Knights of the Old Republic Remake Officially Revealed With New Trailer",
+   "url": "https://www.ign.com/articles/star-wars-knights-of-the-old-republic-remake-officially-revealed-with-new-trailer",
+   "source": "IGN",
+   "source_id": "ign",
+   "published": "2026-12-11T04:03:07Z",
+   "also": [],
+   "image": "https://assets-prd.ignimgs.com/2026/12/11/kotor-1796961671311.jpg"
+  },
+  {
+   "id": "ae92970bc556",
+   "title": "Secret Level Season 2 Trailer Reveals Episodes Based on Halo, Warcraft, Slay the Spire, and Many More",
+   "url": "https://www.ign.com/articles/secret-level-season-2-trailer-reveals-episodes-based-on-halo-warcraft-slay-the-spire-and-many-more",
+   "source": "IGN",
+   "source_id": "ign",
+   "published": "2026-12-11T03:58:14Z",
+   "also": [],
+   "image": "https://assets-prd.ignimgs.com/2026/12/11/secret-level-season-2-1796961457795.png"
   },
   {
    "id": "46987003492d",
@@ -90,16 +110,6 @@
    "image": "https://sm.ign.com/ign_es/screenshot/default/sin-titulo-1_u97m.jpg"
   },
   {
-   "id": "993449589873",
-   "title": "The Simpsons: Hit & Run Remaster Announced for PS5, Xbox Series X|S, Nintendo Switch 2, and PC",
-   "url": "https://www.ign.com/articles/the-simpsons-hit-run-remaster-announced-for-ps5-xbox-series-xs-nintendo-switch-2-and-pc",
-   "source": "IGN",
-   "source_id": "ign",
-   "published": "2026-12-11T02:32:54Z",
-   "also": [],
-   "image": "https://assets-prd.ignimgs.com/2026/12/08/simpsons-hit-and-run-remake-1677768262562-1773425381087-1796761574871.png"
-  },
-  {
    "id": "75c6cff213d9",
    "title": "The Duskbloods ya tiene fecha de lanzamiento, y no habrá que esperar tanto como crees",
    "url": "https://es.ign.com/the-duskbloods/236438/the-duskbloods-ya-tiene-fecha-de-lanzamiento-y-no-habra-que-esperar-tanto-como-crees",
@@ -108,16 +118,6 @@
    "published": "2026-12-11T02:24:47Z",
    "also": [],
    "image": "https://sm.ign.com/ign_es/news/t/the-duskbl/the-duskbloods-release-date-trailer-reveals-march-2027-launc_zgmq.jpg"
-  },
-  {
-   "id": "3c0e9105a2ec",
-   "title": "The Duskbloods Release Date Trailer Reveals March 2027 Launch",
-   "url": "https://www.ign.com/articles/the-duskbloods-release-date-trailer-reveals-march-2027-launch",
-   "source": "IGN",
-   "source_id": "ign",
-   "published": "2026-12-11T02:08:20Z",
-   "also": [],
-   "image": "https://assets-prd.ignimgs.com/2026/12/11/the-duskbloods-release-date-1796954857314.png"
   },
   {
    "id": "e7287f049e7d",

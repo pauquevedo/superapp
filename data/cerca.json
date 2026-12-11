@@ -3,8 +3,8 @@
  "tab": "cerca",
  "title": "Cerca de mí",
  "description": "Ocio, cultura y planes en Berlín y Potsdam",
- "generated": "2026-12-11T05:13:52Z",
- "checked": "2026-12-11T05:13:52Z",
+ "generated": "2026-12-11T06:14:26Z",
+ "checked": "2026-12-11T06:14:26Z",
  "status": "ok",
  "sources": [
   {
@@ -31,7 +31,7 @@
    "home": "https://www.morgenpost.de/kultur/",
    "status": "ok",
    "items": 100,
-   "newest": "2026-12-11T05:05:07Z",
+   "newest": "2026-12-11T05:26:45Z",
    "error": null
   },
   {
@@ -64,14 +64,14 @@
  ],
  "highlights": [
   {
-   "id": "8298c4b4cd70",
-   "title": "„Raus, und zwar sofort“: Lanz hält Alice Weidel alte Mails vor",
-   "url": "https://www.morgenpost.de/kultur/tv-streaming/article413916921/raus-und-zwar-sofort-lanz-haelt-weidel-alte-mails-vor.html",
+   "id": "0ab6b14c7e04",
+   "title": "Phoebe Bridgers weint bei Auftritt in Berlin: „Mein Vater hat Deutschland geliebt“",
+   "url": "https://www.morgenpost.de/kultur/article413917059/phoebe-bridgers-weint-bei-auftritt-in-berlin-mein-vater-hat-deutschland-geliebt.html",
    "source": "Berliner Morgenpost Kultur",
    "source_id": "morgenpost",
-   "published": "2026-12-11T05:05:07Z",
+   "published": "2026-12-11T05:26:45Z",
    "also": [],
-   "image": "https://img.sparknews.funkemedien.de/413916922/413916922_1796962053_v16_9_600.jpeg"
+   "image": "https://img.sparknews.funkemedien.de/413917052/413917052_1796966805_v16_9_600.jpeg"
   },
   {
    "id": "93833515ab41",
@@ -96,6 +96,26 @@
  ],
  "items": [
   {
+   "id": "fa8e53982693",
+   "title": "AfD-Mann Rausch räumt bei „Maybrit Illner“ ein zentrales Wahlversprechen ab",
+   "url": "https://www.morgenpost.de/kultur/tv-streaming/article413916919/afd-mann-rausch-raeumt-bei-maybrit-illner-ein-zentrales-wahlversprechen-ab.html",
+   "source": "Berliner Morgenpost Kultur",
+   "source_id": "morgenpost",
+   "published": "2026-12-11T05:13:38Z",
+   "also": [],
+   "image": "https://img.sparknews.funkemedien.de/413916920/413916920_1796961140_v16_9_600.jpeg"
+  },
+  {
+   "id": "8298c4b4cd70",
+   "title": "„Raus, und zwar sofort“: Lanz hält Alice Weidel alte Mails vor",
+   "url": "https://www.morgenpost.de/kultur/tv-streaming/article413916921/raus-und-zwar-sofort-lanz-haelt-weidel-alte-mails-vor.html",
+   "source": "Berliner Morgenpost Kultur",
+   "source_id": "morgenpost",
+   "published": "2026-12-11T05:05:07Z",
+   "also": [],
+   "image": "https://img.sparknews.funkemedien.de/413916922/413916922_1796962053_v16_9_600.jpeg"
+  },
+  {
    "id": "a8ba30fb33d2",
    "title": "Potsdam: Club18 erhält nach anderthalb Jahren Stillstand neuen Träger",
    "url": "https://www.maz-online.de/lokales/potsdam/potsdam-club18-erhaelt-nach-anderthalb-jahren-stillstand-neuen-traeger-NWYZBI6OJRDTFCTMLGCNGSJWOI.html",
@@ -104,26 +124,6 @@
    "published": "2026-12-10T17:21:39Z",
    "also": [],
    "image": "https://www.maz-online.de/resizer/v2/UXIT6BPED5HXLNBRH6LFL6YKWI.jpg?auth=b302b2d37515b5c41048ec0b07037849d2e2762e3a9aa6cecb2f15662eb1a94a&quality=70&width=596"
-  },
-  {
-   "id": "135300e7500b",
-   "title": "Filme als XXL-Erlebnis: Neues Imax-Kino in Tegel",
-   "url": "https://www.morgenpost.de/kultur/article413914703/filme-als-xxl-erlebnis-neues-imax-kino-in-tegel.html",
-   "source": "Berliner Morgenpost Kultur",
-   "source_id": "morgenpost",
-   "published": "2026-12-10T15:11:44Z",
-   "also": [],
-   "image": "https://img.sparknews.funkemedien.de/413911882/413911882_1796915504_v16_9_600.jpeg"
-  },
-  {
-   "id": "b406a88a26e7",
-   "title": "„Museum der Indizien“: Berlin im Jahr 1999 – Roman lädt zur besonderen Zeitreise ein",
-   "url": "https://www.morgenpost.de/kultur/article413886205/das-leben-in-den-zeiten-des-anrufbeantworters-museum-der-indizien.html",
-   "source": "Berliner Morgenpost Kultur",
-   "source_id": "morgenpost",
-   "published": "2026-12-10T14:06:20Z",
-   "also": [],
-   "image": "https://img.sparknews.funkemedien.de/413889859/413889859_1796725035_v16_9_600.jpeg"
   },
   {
    "id": "cc064cef3a18",

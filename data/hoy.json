@@ -4,8 +4,8 @@
  "layout": "brief",
  "title": "Hoy",
  "description": "La bolsa, el tiempo, el calendario, la Autobahn y las noticias",
- "generated": "2026-12-11T05:13:41Z",
- "checked": "2026-12-11T05:13:41Z",
+ "generated": "2026-12-11T06:14:29Z",
+ "checked": "2026-12-11T06:14:29Z",
  "status": "ok",
  "sources": [
   {
@@ -77,8 +77,8 @@
    "name": "tagesschau",
    "home": "https://www.tagesschau.de/",
    "status": "ok",
-   "items": 68,
-   "newest": "2026-12-11T05:00:39Z",
+   "items": 54,
+   "newest": "2026-12-11T05:57:14Z",
    "error": null
   },
   {
@@ -87,7 +87,7 @@
    "home": "https://www.dw.com/en/",
    "status": "ok",
    "items": 21,
-   "newest": "2026-12-11T04:43:00Z",
+   "newest": "2026-12-11T05:24:00Z",
    "error": null
   },
   {
@@ -104,8 +104,8 @@
    "name": "rbb24",
    "home": "https://www.rbb24.de/",
    "status": "ok",
-   "items": 51,
-   "newest": "2026-12-10T21:02:03Z",
+   "items": 53,
+   "newest": "2026-12-11T05:16:15Z",
    "error": null
   },
   {
@@ -114,7 +114,7 @@
    "home": "https://www.rbb24.de/politik/",
    "status": "ok",
    "items": 131,
-   "newest": "2026-12-10T20:45:48Z",
+   "newest": "2026-12-11T05:16:15Z",
    "error": null
   },
   {
@@ -123,7 +123,7 @@
    "home": "https://elpais.com/",
    "status": "ok",
    "items": 139,
-   "newest": "2026-12-11T04:45:01Z",
+   "newest": "2026-12-11T06:00:00Z",
    "error": null
   },
   {
@@ -132,7 +132,7 @@
    "home": "https://www.elmundo.es/",
    "status": "ok",
    "items": 23,
-   "newest": "2026-12-10T23:59:43Z",
+   "newest": "2026-12-11T00:11:02Z",
    "error": null
   },
   {
@@ -141,7 +141,7 @@
    "home": "https://www.abc.es/",
    "status": "ok",
    "items": 25,
-   "newest": "2026-12-11T01:50:29Z",
+   "newest": "2026-12-11T05:54:16Z",
    "error": null
   },
   {
@@ -150,7 +150,7 @@
    "home": "https://www.eldiario.es/",
    "status": "ok",
    "items": 99,
-   "newest": "2026-12-11T05:02:27Z",
+   "newest": "2026-12-11T06:05:09Z",
    "error": null
   },
   {
@@ -158,8 +158,8 @@
    "name": "La Vanguardia",
    "home": "https://www.lavanguardia.com/",
    "status": "ok",
-   "items": 146,
-   "newest": "2026-12-10T23:30:00Z",
+   "items": 144,
+   "newest": "2026-12-11T05:00:00Z",
    "error": null
   },
   {
@@ -176,8 +176,8 @@
    "name": "20minutos",
    "home": "https://www.20minutos.es/",
    "status": "ok",
-   "items": 187,
-   "newest": "2026-12-11T05:00:00Z",
+   "items": 186,
+   "newest": "2026-12-11T05:54:29Z",
    "error": null
   },
   {
@@ -185,8 +185,8 @@
    "name": "Telemadrid",
    "home": "https://www.telemadrid.es/",
    "status": "ok",
-   "items": 31,
-   "newest": "2026-12-10T19:47:43Z",
+   "items": 33,
+   "newest": "2026-12-11T05:43:02Z",
    "error": null
   },
   {
@@ -213,7 +213,7 @@
    "home": "https://www.abc.es/espana/madrid/",
    "status": "ok",
    "items": 25,
-   "newest": "2026-12-11T00:30:03Z",
+   "newest": "2026-12-11T05:46:29Z",
    "error": null
   },
   {
@@ -249,7 +249,7 @@
    "home": "https://www.marca.com/futbol/real-madrid.html",
    "status": "ok",
    "items": 48,
-   "newest": "2026-12-10T15:58:31Z",
+   "newest": "2026-12-11T05:20:03Z",
    "error": null
   },
   {
@@ -281,8 +281,8 @@
     "text": "Nieve",
     "tmin": 1.4,
     "tmax": 3.8,
-    "precip_mm": 5.7,
-    "rain_prob": 69,
+    "precip_mm": 4.9,
+    "rain_prob": 64,
     "gust_max": 49.0
    },
    {
@@ -291,16 +291,23 @@
     "text": "Nieve",
     "tmin": 1.1,
     "tmax": 2.0,
-    "precip_mm": 2.1,
+    "precip_mm": 2.2,
     "rain_prob": 54,
     "gust_max": 37.0
    }
   ],
-  "alerts": []
+  "alerts": [
+   {
+    "headline": "Amtliche WARNUNG vor LEICHTEM SCHNEEFALL",
+    "severity": "minor",
+    "onset": "2026-12-11T07:00:00+00:00",
+    "expires": "2026-12-11T10:00:00+00:00"
+   }
+  ]
  },
  "roads": {
   "link": "https://verkehr.autobahn.de/",
-  "checked": "2026-12-11T05:13:41Z",
+  "checked": "2026-12-11T06:14:29Z",
   "list": [
    {
     "road": "A10",
@@ -486,6 +493,26 @@
    "title": "Alemania",
    "items": [
     {
+     "id": "37d6f5343cd6",
+     "title": "15 Minuten: Pflege-Änderungen, Digitale Kirchen-Spende, Neue Apfelsorten",
+     "url": "https://www.tagesschau.de/multimedia/podcast/15-minuten/15-minuten-pflege-spende-apfel-100.html",
+     "source": "tagesschau",
+     "source_id": "tagesschau",
+     "published": "2026-12-11T05:57:14Z",
+     "also": [],
+     "image": "https://images.tagesschau.de/image/5eb354fe-6af8-421f-8fa7-9d3672600d2e/AAABmwHhz-w/AAABnSSvrFg/16x9-big/podcast-15-minuten-cover-100.jpg?width=1920"
+    },
+    {
+     "id": "3bc5062fa1a4",
+     "title": "India news: Modi in Canada as New Delhi, Ottawa seek closer ties",
+     "url": "https://www.dw.com/en/india-news-modi-in-canada-as-new-delhi-ottawa-seek-closer-ties/live-80196014?maca=en-rss-en-top-1022-rdf",
+     "source": "DW",
+     "source_id": "dw",
+     "published": "2026-12-11T05:24:00Z",
+     "also": [],
+     "image": "https://static.dw.com/image/72956039_6.jpg"
+    },
+    {
      "id": "71e4852eacff",
      "title": "US lawmakers blast Nvidia as it outlines new chip controls",
      "url": "https://www.dw.com/en/us-lawmakers-blast-nvidia-as-it-outlines-new-chip-controls/a-80196000?maca=en-rss-en-top-1022-rdf",
@@ -506,26 +533,6 @@
      "image": "https://images.tagesschau.de/image/fc8766e8-e88a-474a-ba71-ce7be255990c/AAABomNQm7E/AAABnSSvrFg/16x9-big/arbeiter-ukraine-100.jpg?width=1920"
     },
     {
-     "id": "01c1a5d96eef",
-     "title": "Pflegereform im Bundestag: Wer künftig mehr zahlen soll",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/was-sich-bei-der-pflege-aendert-bundestag-100.html",
-     "source": "tagesschau",
-     "source_id": "tagesschau",
-     "published": "2026-12-11T04:15:21Z",
-     "also": [],
-     "image": "https://images.tagesschau.de/image/09c64a56-8d1c-4a9f-afca-c43cfb1c1a21/AAABm-RL5mk/AAABnSSvrFg/16x9-big/pflegekosten-104.jpg?width=1920"
-    },
-    {
-     "id": "0f11b4c9cd9a",
-     "title": "Ursula von der Leyen rules out third term as EU chief",
-     "url": "https://www.dw.com/en/ursula-von-der-leyen-rules-out-third-term-as-eu-chief/a-80196001?maca=en-rss-en-top-1022-rdf",
-     "source": "DW",
-     "source_id": "dw",
-     "published": "2026-12-11T04:01:00Z",
-     "also": [],
-     "image": "https://static.dw.com/image/80195836_6.jpg"
-    },
-    {
      "id": "d2b94c3d5d14",
      "title": "Germany's far-right state govt moves to limit public broadcasting",
      "url": "https://www.thelocal.de/20261210/germanys-far-right-state-govt-moves-to-limit-public-broadcasting",
@@ -542,6 +549,30 @@
    "title": "Berlín y Brandemburgo",
    "items": [
     {
+     "id": "c5967afd9c19",
+     "title": "Zwei Drittel der Brandenburger für Feuerwerksverbot an Silvester",
+     "url": "https://www.rbb24.de/politik/beitrag/2026/12/brandenburg-trend-dezember-boeller-verbot-silvester-feuerwerk.html",
+     "source": "rbb24",
+     "source_id": "rbb24",
+     "published": "2026-12-11T05:16:15Z",
+     "also": [
+      "rbb24 Politik"
+     ],
+     "image": "https://www.rbb-online.de/content/dam/rbb/rbb/rbb24/2026/2026_12/dpa-account/silvester-potsdam.jpg.jpg/size=1280x720.jpg"
+    },
+    {
+     "id": "7e43ab682454",
+     "title": "Abschiebehaft: Brandenburg fehlen Haftplätze und verlässliche Zahlen",
+     "url": "https://www.rbb24.de/politik/beitrag/2026/12/brandenburg-abschiebehaft-plaetze-zahlen-asyl-aufenthalt.html",
+     "source": "rbb24",
+     "source_id": "rbb24",
+     "published": "2026-12-11T05:15:49Z",
+     "also": [
+      "rbb24 Politik"
+     ],
+     "image": "https://www.rbb-online.de/content/dam/rbb/rbb/rbb24/2026/2026_12/dpa-account/abschiebehaft.jpg.jpg/size=1280x720.jpg"
+    },
+    {
      "id": "1bff2d863853",
      "title": "Linke-Politiker Filips ist neuer Bürgermeister von Treptow-Köpenick",
      "url": "https://www.rbb24.de/politik/berlin-wahl-2026/bvv/treptow-koepenick-guido-filips-linke-neuer-bezirksbuergermeister.html",
@@ -552,28 +583,6 @@
       "rbb24 Politik"
      ],
      "image": "https://www.rbb-online.de/content/dam/rbb/rbb/rbb24/2026/2026_12/rbb-reporter/bezirksbuergermeister-filips-treptow-koepenick.jpg.jpg/size=1280x720.jpg"
-    },
-    {
-     "id": "a91d4a1fdcf6",
-     "title": "Chanukka-Leuchter in Berlin-Friedrichshain wiederholt beschädigt",
-     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-friedrichshain-frankfurter-tor-channuka-leuchter-beschaedigt.html",
-     "source": "rbb24",
-     "source_id": "rbb24",
-     "published": "2026-12-10T19:13:14Z",
-     "also": [],
-     "image": "https://www.rbb-online.de/content/dam/rbb/rbb/rbb24/2026/2026_12/rbb-reporter/chanukka-leuchter.jpg.jpg/size=1280x720.jpg"
-    },
-    {
-     "id": "24c9088593c1",
-     "title": "Ex-Ministerin Lange vor Comeback: Sie ist wieder da",
-     "url": "https://www.rbb24.de/politik/beitrag/2026/12/brandenburg-spd-katrin-lange-rueckkehr-staatskanzlei-ministerin.html",
-     "source": "rbb24",
-     "source_id": "rbb24",
-     "published": "2026-12-10T18:56:00Z",
-     "also": [
-      "rbb24 Politik"
-     ],
-     "image": "https://www.rbb-online.de/content/dam/rbb/rbb/rbb24/2026/2026_12/dpa-account/katrin-lange.jpg.jpg/size=1280x720.jpg"
     },
     {
      "id": "dd0a843a7bef",
@@ -602,24 +611,24 @@
    "title": "España",
    "items": [
     {
-     "id": "bd1a5c7ed303",
-     "title": "Pleno empleo, pocas casas: el medio rural aragonés crea trabajo más deprisa de lo que puede alojar a quien lo habita",
-     "url": "https://www.eldiario.es/aragon/economia/pleno-empleo-casas-medio-rural-aragones-crea-trabajo-deprisa-alojar-habita_1_13726608.html",
-     "source": "elDiario.es",
-     "source_id": "eldiario",
-     "published": "2026-12-11T05:02:27Z",
+     "id": "f3748aadf769",
+     "title": "Huang vuelve al Congreso entre críticas de los demócratas al papel de Trump: «Es una catástrofe de contrainteligencia»",
+     "url": "https://www.abc.es/internacional/huang-vuelve-congreso-criticas-democratas-papel-trump-20261211010730-nt.html",
+     "source": "ABC",
+     "source_id": "abc",
+     "published": "2026-12-11T05:43:04Z",
      "also": [],
-     "image": "https://static.eldiario.es/clip/4e276ddd-7356-405e-bd25-2158a036fb5b_16-9-discover-aspect-ratio_default_0.jpg"
+     "image": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/11/1521477097-kqxH-U40812594777ukB-1200x840@diario_abc.jpg"
     },
     {
-     "id": "5eff5e134917",
-     "title": "Óscar Puente afirma que ningún miembro del PSOE “de los que desfilan estos días por los medios” será el sucesor de Sánchez",
-     "url": "https://www.eldiario.es/politica/oscar-puente-afirma-miembro-psoe-desfilan-dias-medios-sera-sucesor-sanchez_1_13726741.html",
-     "source": "elDiario.es",
-     "source_id": "eldiario",
-     "published": "2026-12-11T05:02:25Z",
+     "id": "4cc7e62de508",
+     "title": "Lo que se espera de Eisenkot: recuperar el apoyo internacional sin permitir un Estado palestino",
+     "url": "https://www.abc.es/internacional/espera-eisenkot-recuperar-apoyo-internacional-permitir-estado-20261211013422-nt.html",
+     "source": "ABC",
+     "source_id": "abc",
+     "published": "2026-12-11T05:18:10Z",
      "also": [],
-     "image": "https://static.eldiario.es/clip/ba9179fb-48cd-42ae-a10a-25b5e775e6fc_16-9-discover-aspect-ratio_default_0_x999y428.jpg"
+     "image": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/10/1521469222-U2011613023007DG-R9aG8FyHJmeGZUJtvg6qqnK-1200x840@diario_abc.jpg"
     },
     {
      "id": "33ec361ae766",
@@ -649,6 +658,7 @@
      "source_id": "elmundo",
      "published": "2026-12-10T22:21:11Z",
      "also": [
+      "ABC",
       "20minutos"
      ],
      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969407445728.jpg"
@@ -660,6 +670,26 @@
    "title": "Madrid",
    "items": [
     {
+     "id": "0ce39c3cf0b5",
+     "title": "El negocio del ejército de estafadores que compraba coches con DNI robados",
+     "url": "https://www.abc.es/espana/madrid/banda-pelos-estafadores-coches-20261211012822-nt.html",
+     "source": "ABC Madrid",
+     "source_id": "abc",
+     "published": "2026-12-11T05:46:29Z",
+     "also": [],
+     "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/10/foto%202-Rs0mDFL5y9StTHqvnMFAWZP-1200x840@diario_abc.jpg"
+    },
+    {
+     "id": "97c38a7ee4d1",
+     "title": "Temperaturas negativas y heladas débiles este viernes en Madrid",
+     "url": "https://www.telemadrid.es/noticias/madrid/temperaturas-negativas-heladas-debiles-viernes_1_2868718.html",
+     "source": "Telemadrid",
+     "source_id": "telemadrid",
+     "published": "2026-12-11T05:43:02Z",
+     "also": [],
+     "image": "https://static.telemadrid.es/clip/0514e0d8-50f7-4aa9-9c05-fbd963b81467_source-aspect-ratio_default_0.jpg"
+    },
+    {
      "id": "f3d5e8aa636c",
      "title": "PP y Vox impiden que Madrid homenajee a Marisa Manchado, Premio Nacional de Música en 2024, víctima del accidente ferroviario de Urda",
      "url": "https://elpais.com/espana/madrid/2026-12-11/pp-y-vox-impiden-que-madrid-homenajee-a-marisa-manchado-premio-nacional-de-musica-en-2024-victima-del-accidente-ferroviario-de-urda.html",
@@ -668,26 +698,6 @@
      "published": "2026-12-11T04:30:01Z",
      "also": [],
      "image": "https://imagenes.elpais.com/resizer/v2/NGRJL5VBKBGOVFQHHALIQ3UHAU.JPG?auth=b070f64ce6dc7bec4005155e73415e8299a2a340b5fe6ecf4f182c301b80e1de"
-    },
-    {
-     "id": "f2c38933bb73",
-     "title": "La transformación de Ermita del Santo, en imágenes: torres con azoteas verdes, un corredor peatonal y vistas a la ciudad",
-     "url": "https://www.20minutos.es/madrid/transformacion-ermita-santo-torres-con-azoteas-verdes-un-corredor-peatonal-vistas-ciudad_7071872_1.html",
-     "source": "20minutos Madrid",
-     "source_id": "20minutos",
-     "published": "2026-12-11T03:55:00Z",
-     "also": [],
-     "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/10/6b1acaf89ba132-13099810.jpeg"
-    },
-    {
-     "id": "f800e3a6737e",
-     "title": "El Ayuntamiento de Madrid abordará en 2027 con la nueva Delegación la alerta vecinal por drogas y armas tras los asesinatos en Tetuán",
-     "url": "https://www.20minutos.es/madrid/ayuntamiento-madrid-abordara-2027-con-nueva-delegacion-alerta-vecinal-por-drogas-armas-tras-los-asesinatos-tetuan_7071854_0.html",
-     "source": "20minutos Madrid",
-     "source_id": "20minutos",
-     "published": "2026-12-11T03:55:00Z",
-     "also": [],
-     "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2023/09/20/sanz-acompanada-de-policia-nacional.jpeg"
     },
     {
      "id": "8be4f7d44cf9",
@@ -716,6 +726,16 @@
    "title": "Real Madrid",
    "items": [
     {
+     "id": "46c09915e02c",
+     "title": "Carragher hace sangre en el Arsenal por el golazo de Mbappé y señala a un culpable: \"No le respetaron\"",
+     "url": "https://www.marca.com/futbol/champions-league/2026/12/11/carragher-sangre-arsenal-golazo-mbappe-senala-culpable-le-respetaron.html",
+     "source": "Marca",
+     "source_id": "marca-rm",
+     "published": "2026-12-11T05:20:03Z",
+     "also": [],
+     "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/12/11/17969663947991.jpg"
+    },
+    {
      "id": "4785140c09f2",
      "title": "Vinicius-PSG, como anillo al dedo",
      "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261211/1004261625/vinicius-psg-anillo-dedo.html",
@@ -734,16 +754,6 @@
      "published": "2026-12-10T21:11:39Z",
      "also": [],
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/10/6b1b1509b28ca.jpeg"
-    },
-    {
-     "id": "bbdbc53ca928",
-     "title": "\"Al Atleti le falta en ataque lo que le sobra a Mou contra los árbitros: colmillo\"",
-     "url": "https://www.marca.com/radio/2026/12/10/atleti-le-falta-ataque-le-sobra-mou-arbitros-colmillo.html",
-     "source": "Marca",
-     "source_id": "marca-rm",
-     "published": "2026-12-10T15:58:31Z",
-     "also": [],
-     "image": "https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2026/09/19/17898018069099.jpg"
     },
     {
      "id": "23641da3701c",

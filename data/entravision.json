@@ -3,8 +3,8 @@
  "tab": "entravision",
  "title": "Entravision",
  "description": "Entravision en las noticias: medios, Smadex, resultados y bolsa",
- "generated": "2026-12-11T05:13:38Z",
- "checked": "2026-12-11T05:13:38Z",
+ "generated": "2026-12-11T06:14:27Z",
+ "checked": "2026-12-11T06:14:27Z",
  "status": "ok",
  "sources": [
   {
@@ -12,7 +12,7 @@
    "name": "Bing News",
    "home": "https://www.bing.com/news/search?q=%22Entravision%22",
    "status": "ok",
-   "items": 12,
+   "items": 11,
    "newest": "2026-12-10T16:00:00Z",
    "error": null
   },
@@ -39,7 +39,7 @@
    "name": "Google News ES",
    "home": "https://news.google.com/search?q=%22Entravision%22&hl=es-419",
    "status": "ok",
-   "items": 52,
+   "items": 51,
    "newest": "2026-10-26T07:00:00Z",
    "error": null
   },
@@ -49,7 +49,7 @@
    "home": "https://www.adexchanger.com/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-10T14:00:16Z",
+   "newest": "2026-12-11T05:35:45Z",
    "error": null
   },
   {
@@ -171,14 +171,13 @@
    "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F818b8645c55663feb2d47d694fc72f9142ecc2c8-1280x720.jpg&w=1200&op=resize"
   },
   {
-   "id": "5cb1c3f17f15",
-   "title": "Hội nghị công bố kết quả kinh doanh Q3 2026 của Entravision (EVC): Doanh thu ATS tăng vọt 133%",
-   "url": "https://www.tradingkey.com/vn/news/transcripts/262294014-",
-   "source": "tradingkey",
-   "source_id": "bing:tradingkey",
-   "published": "2026-11-06T14:03:00Z",
-   "also": [],
-   "image": "https://www.bing.com/th?id=ONUT._BCXkUy507TviPEfxblqqg&pid=News"
+   "id": "142a6a8b8145",
+   "title": "Church of Scientology Buys An Entravision TV Station",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5LRDUxWUtZQ0xNNGJkbEZlY3B6eE9YN1FKa1JqdkZGU3N4MnBZRGc1QWRwZHpxMmJXTVNnQ0dGUndQY0xWQnJIV2VNTjcweGZncjB2dEJzbkg0ZWFMWFY0cFpZSjRzTEJoV093Y0lUZkhnYnZrSE9LRg?oc=5",
+   "source": "Radio & Television Business Report",
+   "source_id": "gnews:radio-television-business-report",
+   "published": "2026-11-07T08:00:00Z",
+   "also": []
   }
  ],
  "summary": null

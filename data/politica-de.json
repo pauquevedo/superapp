@@ -3,8 +3,8 @@
  "tab": "politica-de",
  "title": "Política de Alemania",
  "description": "Bundesregierung, Bundestag y partidos",
- "generated": "2026-12-11T05:13:39Z",
- "checked": "2026-12-11T05:13:39Z",
+ "generated": "2026-12-11T06:14:25Z",
+ "checked": "2026-12-11T06:14:25Z",
  "status": "ok",
  "sources": [
   {
@@ -22,7 +22,7 @@
    "home": "https://www.spiegel.de/politik/",
    "status": "ok",
    "items": 20,
-   "newest": "2026-12-11T04:43:00Z",
+   "newest": "2026-12-11T05:15:00Z",
    "error": null
   },
   {
@@ -31,7 +31,7 @@
    "home": "https://www.faz.net/aktuell/politik/",
    "status": "ok",
    "items": 45,
-   "newest": "2026-12-11T03:22:00Z",
+   "newest": "2026-12-11T05:49:51Z",
    "error": null
   },
   {
@@ -40,7 +40,7 @@
    "home": "https://www.zeit.de/politik/",
    "status": "ok",
    "items": 15,
-   "newest": "2026-12-11T05:00:08Z",
+   "newest": "2026-12-11T05:51:44Z",
    "error": null
   },
   {
@@ -54,6 +54,16 @@
   }
  ],
  "highlights": [
+  {
+   "id": "a2d67bc27b89",
+   "title": "Deutschland Liveblog: Hubig wirbt für Arbeitsgruppe zu AfD-Verbotsverfahren",
+   "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-hubig-wirbt-fuer-arbeitsgruppe-zu-afd-verbotsverfahren-faz-110093143.html",
+   "source": "FAZ",
+   "source_id": "faz",
+   "published": "2026-12-11T05:49:51Z",
+   "also": [],
+   "image": "https://media0.faz.net/image/d736a3c010db/w3798h2136x0y0/202612/56e14f56-0a70-4902-a47c-fba83a900ec9/10-12-2026-berlin-stefanie.webp"
+  },
   {
    "id": "01c1a5d96eef",
    "title": "Pflegereform im Bundestag: Wer künftig mehr zahlen soll",
@@ -73,19 +83,29 @@
    "published": "2026-12-11T04:55:46Z",
    "also": [],
    "image": "https://img.zeit.de/politik/2026-12/was-jetzt-isegmund-ministerpraesident/original__640x360"
-  },
-  {
-   "id": "38e87336e133",
-   "title": "News: AfD-Pläne in Sachsen-Anhalt, Nvidia-Chips in China, Wort des Jahres",
-   "url": "https://www.spiegel.de/politik/deutschland/news-afd-plaene-in-sachsen-anhalt-nvidia-chips-in-china-wort-des-jahres-a-c4769c20-f008-47b6-a6d1-544140eb8bc9",
-   "source": "Spiegel",
-   "source_id": "spiegel",
-   "published": "2026-12-11T04:43:00Z",
-   "also": [],
-   "image": "https://cdn.prod.www.spiegel.de/images/be0195d3-55e3-403a-82a3-d12805d54835_w520_r2.08_fpx61.82_fpy49.99.jpg"
   }
  ],
  "items": [
+  {
+   "id": "a4283d3f7f00",
+   "title": "Parteiverbote in Europa: Feuer mit Feuer bekämpfen. Oder: Ist es klug, die AfD zu verbieten?",
+   "url": "https://www.zeit.de/politik/2026-12/parteiverbote-europa-erkenntnisse-zweiter-weltkrieg",
+   "source": "Zeit",
+   "source_id": "zeit",
+   "published": "2026-12-11T05:51:44Z",
+   "also": [],
+   "image": "https://img.zeit.de/politik/2026-12/parteiverbote-europa-erkenntnisse/original__640x360"
+  },
+  {
+   "id": "1f8f9e561aeb",
+   "title": "Nur vier Krankenkassen haben einen Beauftragten bei Behandlungsfehlern",
+   "url": "https://www.spiegel.de/politik/deutschland/nur-vier-krankenkassen-haben-einen-beauftragten-bei-behandlungsfehlern-a-63ceed12-61d3-4f14-afc4-b5caa2c6a4c4",
+   "source": "Spiegel",
+   "source_id": "spiegel",
+   "published": "2026-12-11T05:15:00Z",
+   "also": [],
+   "image": "https://cdn.prod.www.spiegel.de/images/5b3900e3-67d2-484a-a07f-af0359a945f2_w520_r2.08_fpx31.63_fpy54.99.jpg"
+  },
   {
    "id": "7f00933504ec",
    "title": "Rechtsruck in Deutschland: Beginnt jetzt die Operation Aufräumen von rechts?",
@@ -97,14 +117,14 @@
    "image": "https://img.zeit.de/politik/deutschland/2026-12/politikteil-sachsen-anhalt-ulrich-siegmund/original__640x360"
   },
   {
-   "id": "b72082211945",
-   "title": "Abelardo de la Espriella: Vier Festnahmen nach mutmaßlichem Attentat auf Kolumbiens Präsidenten",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/drohnenangriff-abelardo-de-la-espriella-farc-kolumbien",
-   "source": "Zeit",
-   "source_id": "zeit",
-   "published": "2026-12-11T04:09:13Z",
+   "id": "38e87336e133",
+   "title": "News: AfD-Pläne in Sachsen-Anhalt, Nvidia-Chips in China, Wort des Jahres",
+   "url": "https://www.spiegel.de/politik/deutschland/news-afd-plaene-in-sachsen-anhalt-nvidia-chips-in-china-wort-des-jahres-a-c4769c20-f008-47b6-a6d1-544140eb8bc9",
+   "source": "Spiegel",
+   "source_id": "spiegel",
+   "published": "2026-12-11T04:43:00Z",
    "also": [],
-   "image": "https://img.zeit.de/politik/ausland/2026-12/drohnenangriff-abelardo-de-la-espriella-farc-kolumbien-foto-1/original__640x360"
+   "image": "https://cdn.prod.www.spiegel.de/images/be0195d3-55e3-403a-82a3-d12805d54835_w520_r2.08_fpx61.82_fpy49.99.jpg"
   },
   {
    "id": "0c9b51e26dc0",
@@ -127,16 +147,6 @@
    "image": "https://images.tagesschau.de/image/678720f9-3034-4120-ac15-95a8b7e27ba4/AAABomLdTRo/AAABnSSvrFg/16x9-big/flugzeug-flughafen-frankfurt-100.jpg?width=1920"
   },
   {
-   "id": "8e78ae861463",
-   "title": "USA unter Trump: Trump fordert lebenslange Haft auch für Kinder",
-   "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-trump-fordert-lebenslange-haft-auch-fuer-kinder-faz-19444916.html",
-   "source": "FAZ",
-   "source_id": "faz",
-   "published": "2026-12-11T01:48:00Z",
-   "also": [],
-   "image": "https://media0.faz.net/image/e3b0cc391b34/w3485h1960x0y40/202612/9d5ac2a7-3baf-43b4-8bf1-d4022a221891/us-praesident-donald-trump.webp"
-  },
-  {
    "id": "93a54262bf5f",
    "title": "Friedrich Merz: Erstes Treffen mit Siegmund wird zur Belastungsprobe",
    "url": "https://www.spiegel.de/politik/friedrich-merz-erstes-treffen-mit-siegmund-wird-zur-belastungsprobe-a-85bcd5c4-f7ec-4d39-9608-18ae7c12adce",
@@ -145,16 +155,6 @@
    "published": "2026-12-10T21:01:00Z",
    "also": [],
    "image": "https://cdn.prod.www.spiegel.de/images/3c7db3fb-3a4c-4510-9b23-a9b46550c11f_w520_r2.08_fpx48_fpy50.jpg"
-  },
-  {
-   "id": "c0474dbf9c54",
-   "title": "Erste MPK mit AfD-Beteiligung: Die Länder üben den neuen Spagat",
-   "url": "https://www.tagesschau.de/inland/innenpolitik/mpk-siegmund-100.html",
-   "source": "tagesschau",
-   "source_id": "tagesschau",
-   "published": "2026-12-10T20:54:11Z",
-   "also": [],
-   "image": "https://images.tagesschau.de/image/23b8b03c-0386-43e1-a686-ef6065aeab22/AAABomGrAj0/AAABnSSvrFg/16x9-big/siegmund-284.jpg?width=1920"
   }
  ],
  "summary": null
