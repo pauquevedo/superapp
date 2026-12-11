@@ -28,9 +28,10 @@ def weather_payload():
 
 # --- weather ---
 
-def test_weather_gives_today_and_tomorrow_with_min_max_and_rain():
+def test_weather_gives_today_and_the_days_after_with_min_max_and_rain():
     days = hoy.parse_weather(weather_payload(), TODAY)
-    assert [d["label"] for d in days] == ["Hoy", "Mañana"]
+    # the payload only has 10, 11 and 12 Dec: the days without data are left out, the rest keep their weekday name
+    assert [d["label"] for d in days] == ["Hoy", "Mañana", "Sábado"]
     today = days[0]
     assert today["date"] == "2026-12-10"
     assert (today["tmin"], today["tmax"]) == (2.0, 7.75)
@@ -39,8 +40,25 @@ def test_weather_gives_today_and_tomorrow_with_min_max_and_rain():
     assert today["gust_max"] == 41.0
 
 
+def test_weather_asks_for_eight_days_and_names_them_by_weekday():
+    assert hoy.FORECAST_DAYS == 8
+    days = hoy.parse_weather({"weather": [hour(f"2026-12-{d:02d}", 12, 5) for d in range(10, 18)]}, TODAY)
+    assert [d["date"] for d in days] == [f"2026-12-{d:02d}" for d in range(10, 18)]
+    assert [d["label"] for d in days[:3]] == ["Hoy", "Mañana", "Sábado"]  # 12 Dec 2026 is a Saturday
+    assert days[2]["label"] == "Sábado" and days[7]["label"] == "Jueves"  # 17 Dec 2026 is a Thursday again
+
+
+def test_weather_gives_every_hour_of_today_in_order_with_its_sky_and_rain():
+    today = hoy.parse_weather(weather_payload(), TODAY)[0]
+    hours = today["hours"]
+    assert len(hours) == 24 and [h["time"] for h in hours][:3] == ["00:00", "01:00", "02:00"]
+    assert hours[14] == {"time": "14:00", "temp": 7.5, "text": "Lluvia", "icon": "rain",
+                         "rain_prob": 70, "precip_mm": 1.2}
+    assert "hours" not in hoy.parse_weather(weather_payload(), TODAY)[1]
+
+
 def test_weather_names_the_worst_daytime_condition_in_spanish():
-    today, tomorrow = hoy.parse_weather(weather_payload(), TODAY)
+    today, tomorrow = hoy.parse_weather(weather_payload(), TODAY)[:2]
     assert today["text"] == "Lluvia"
     assert tomorrow["text"] == "Despejado"
 
@@ -233,7 +251,7 @@ def test_whole_tab_builds_every_block_and_marks_a_failing_source_as_partial():
     doc = hoy.build({"id": "hoy", "title": "Hoy"}, NOW, ROOT, fetch=fake_fetch)
     assert doc["layout"] == "brief" and doc["tab"] == "hoy"
     assert doc["weather"]["place"] == "Berlín"
-    assert [d["label"] for d in doc["weather"]["days"]] == ["Hoy", "Mañana"]
+    assert [d["label"] for d in doc["weather"]["days"]] == ["Hoy", "Mañana", "Sábado"]
     assert [r["road"] for r in doc["roads"]["list"]] == ["A10", "A100", "A111"]
     assert doc["markets"]["fx"]["rows"][0]["pair"] == "EUR/USD"
     assert [r["name"] for r in doc["markets"]["indices"]["rows"]] == ["Entravision", "DAX", "IBEX 35", "EURO STOXX 50", "S&P 500"]

@@ -54,6 +54,8 @@ ICON_TEXT = {"clear-day": "Despejado", "clear-night": "Despejado", "partly-cloud
 CONDITION_TEXT = (("thunderstorm", "Tormentas"), ("hail", "Granizo"), ("snow", "Nieve"), ("sleet", "Aguanieve"),
                   ("rain", "Lluvia"), ("fog", "Niebla"))
 DAYTIME = range(7, 21)
+FORECAST_DAYS = 8  # today plus the 7 that follow
+WEEKDAYS_ES = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
 
 
 def _num(value) -> float | None:
@@ -62,14 +64,16 @@ def _num(value) -> float | None:
 
 # --- weather (Bright Sky, open data from the DWD) ---
 
-def parse_weather(payload: dict, today: date) -> list[dict]:
+def parse_weather(payload: dict, today: date, count: int = FORECAST_DAYS) -> list[dict]:
     by_day: dict[str, list[dict]] = {}
     for row in payload.get("weather") or []:
         stamp = str(row.get("timestamp", ""))
         by_day.setdefault(stamp[:10], []).append(row)
     days = []
-    for offset, label in ((0, "Hoy"), (1, "Mañana")):
-        key = (today + timedelta(days=offset)).isoformat()
+    for offset in range(count):
+        day = today + timedelta(days=offset)
+        key = day.isoformat()
+        label = {0: "Hoy", 1: "Mañana"}.get(offset, WEEKDAYS_ES[day.weekday()].capitalize())
         rows = by_day.get(key) or []
         temps = [t for t in (_num(r.get("temperature")) for r in rows) if t is not None]
         if not temps:
@@ -82,12 +86,30 @@ def parse_weather(payload: dict, today: date) -> list[dict]:
             text = ICON_TEXT[icons.most_common(1)[0][0]] if icons else "Seco"
         probs = [p for p in (_num(r.get("precipitation_probability")) for r in rows) if p is not None]
         gusts = [g for g in (_num(r.get("wind_gust_speed")) for r in rows) if g is not None]
-        days.append({"date": key, "label": label, "text": text,
-                     "tmin": round(min(temps), 2), "tmax": round(max(temps), 2),
-                     "precip_mm": round(sum(_num(r.get("precipitation")) or 0 for r in rows), 1),
-                     "rain_prob": int(max(probs)) if probs else None,
-                     "gust_max": max(gusts) if gusts else None})
+        entry = {"date": key, "label": label, "text": text,
+                 "tmin": round(min(temps), 2), "tmax": round(max(temps), 2),
+                 "precip_mm": round(sum(_num(r.get("precipitation")) or 0 for r in rows), 1),
+                 "rain_prob": int(max(probs)) if probs else None,
+                 "gust_max": max(gusts) if gusts else None}
+        if offset == 0:
+            entry["hours"] = parse_hours(rows)
+        days.append(entry)
     return days
+
+
+def parse_hours(rows: list[dict]) -> list[dict]:
+    """Every hour of the day, in order: the local time, temperature, sky, rain chance and rain."""
+    hours = []
+    for r in sorted(rows, key=lambda r: str(r.get("timestamp"))):
+        temp = _num(r.get("temperature"))
+        if temp is None:
+            continue
+        prob = _num(r.get("precipitation_probability"))
+        hours.append({"time": str(r.get("timestamp"))[11:16], "temp": round(temp, 1),
+                      "text": ICON_TEXT.get(r.get("icon"), "Seco"), "icon": r.get("icon"),
+                      "rain_prob": int(prob) if prob is not None else None,
+                      "precip_mm": round(_num(r.get("precipitation")) or 0, 1)})
+    return hours
 
 
 def parse_alerts(payload: dict) -> list[dict]:
@@ -429,7 +451,7 @@ def build(tab: dict, now: datetime, root: Path, fetch=fetch_bytes) -> dict:
 
     lat, lon = PLACE["lat"], PLACE["lon"]
     days = attempt("brightsky", "Bright Sky (DWD)", "https://brightsky.dev/", lambda: parse_weather(get_json(
-        f"https://api.brightsky.dev/weather?lat={lat}&lon={lon}&date={today}&last_date={today + timedelta(days=2)}"
+        f"https://api.brightsky.dev/weather?lat={lat}&lon={lon}&date={today}&last_date={today + timedelta(days=FORECAST_DAYS - 1)}"
         f"&tz=Europe/Berlin"), today) or None)
     alerts = attempt("dwd-alerts", "Avisos del DWD", "https://www.dwd.de/",
                      lambda: parse_alerts(get_json(f"https://api.brightsky.dev/alerts?lat={lat}&lon={lon}")))

@@ -218,19 +218,33 @@ main:focus { outline: none; }
   .dt-short { display: inline; }
   .has-short .dt-long { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 }
-.wx__next { display: grid; grid-template-columns: 24px minmax(0, 1fr) auto; grid-template-areas: "icon day temps" "icon text rain";
-  align-items: baseline; column-gap: .75rem; row-gap: .05rem; margin-top: 1rem; padding-top: .9rem; border-top: 1px solid var(--rule); font-size: .875rem; }
-.wx__next > .wxi { grid-area: icon; align-self: center; }
-.wx__next p { margin: 0; min-width: 0; }
-.wx__next-day { grid-area: day; font-weight: 600; }
-.wx__next-text { grid-area: text; color: var(--ink-2); }
-.wx__next-temps { grid-area: temps; justify-self: end; display: flex; align-items: center; gap: .45rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
-.wx__next-temps .range { width: 4.25rem; }
 .wx__sep { display: none; color: var(--ink-3); }
-.wx__next-rain { grid-area: rain; justify-self: end; color: var(--ink-2); font-size: .8125rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+/* hora a hora: franja horizontal con las 24 horas de hoy */
+.wx__hours { display: flex; gap: .2rem; margin: 1rem -.15rem 0; padding: .5rem .15rem; overflow-x: auto; scroll-snap-type: x proximity;
+  scrollbar-width: thin; border-radius: 10px; background: var(--card-subtle); }
+.wx__hour { flex: none; display: grid; justify-items: center; gap: .18rem; min-width: 2.85rem; padding: .45rem .25rem; border-radius: 8px;
+  font-size: .78rem; font-variant-numeric: tabular-nums; scroll-snap-align: start; }
+.wx__hour.is-now { background: var(--card); box-shadow: inset 0 0 0 1px var(--rule); }
+.wx__hour-time { color: var(--ink-2); }
+.wx__hour-temp { font-weight: 600; font-size: .875rem; }
+.wx__hour-rain { min-height: 1em; color: #4F6F94; font-size: .7rem; }
+/* los 7 días siguientes */
+.wx__days { list-style: none; margin: .9rem 0 0; padding: 0; }
+.wx__day { display: grid; grid-template-columns: 5.4rem 22px minmax(0, 1fr) 2.9rem auto; align-items: center; gap: .5rem;
+  padding: .42rem 0; border-top: 1px solid var(--rule); font-size: .875rem; }
+.wx__day:first-child { border-top: 0; }
+.wx__day > .wxi { align-self: center; }
+.wx__day-name { font-weight: 600; text-transform: capitalize; white-space: nowrap; }
+.wx__day-text { color: var(--ink-2); min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.wx__day-rain { justify-self: end; color: #4F6F94; font-size: .8125rem; font-variant-numeric: tabular-nums; }
+.wx__day-temps { display: flex; align-items: center; gap: .4rem; justify-self: end; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.wx__day-temps .range { width: 4.25rem; }
+.wx__day-min { color: var(--ink-2); min-width: 2.2rem; text-align: right; }
+.wx__day-max { min-width: 2.2rem; font-weight: 600; }
 @container (max-width: 310px) {
-  .wx__next-temps .range { display: none; }
-  .wx__sep { display: inline; }
+  .wx__day { grid-template-columns: 4.4rem 22px minmax(0, 1fr) auto; }
+  .wx__day-text { display: none; }
+  .wx__day-temps .range { display: none; }
 }
 .alert { display: flex; align-items: flex-start; gap: .55rem; margin: .9rem 0 0; padding: .6rem .75rem; border: 1px solid color-mix(in srgb, var(--warn) 30%, transparent);
   border-radius: 10px; background: var(--warn-bg); color: var(--warn); font-size: .8125rem; line-height: 1.4; }
@@ -1018,8 +1032,9 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
   function weatherBlock(w) {
     const days = w && Array.isArray(w.days) ? w.days.filter(Boolean) : [];
     if (!days.length) return emptyCard("card--wx wx--cloud", "El tiempo", "El tiempo", "Sin previsión en esta actualización.");
-    const [today, tomorrow] = days;
-    const temps = days.slice(0, 2).flatMap((d) => [d.tmin, d.tmax]).filter(isNum);
+    const [today, ...next] = days;
+    // one scale for the whole week, so the bars can be compared day by day
+    const temps = days.flatMap((d) => [d.tmin, d.tmax]).filter(isNum);
     const lo = temps.length ? Math.min(...temps) : NaN;
     const hi = temps.length ? Math.max(...temps) : NaN;
     const place = w.place || "Berlín";
@@ -1030,6 +1045,31 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
     const alerts = (Array.isArray(w.alerts) ? w.alerts : []).filter(Boolean).map((a) => el("p", {
       class: `alert${/severe|extreme/i.test(String(a.severity || "")) ? " alert--bad" : ""}` }, icon(ALERT_ICON),
       el("span", { text: `${a.headline || "Aviso del DWD"}${untilWhen(a.expires) ? ` (${untilWhen(a.expires)})` : ""}` })));
+    // hour by hour: today's hours, the current one marked and brought into view
+    const hours = Array.isArray(today.hours) ? today.hours.filter(Boolean) : [];
+    const nowHour = Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Berlin", hour: "2-digit", hour12: false }).format(new Date()));
+    const hourCells = hours.map((h) => {
+      const isNow = Number(String(h.time).slice(0, 2)) === nowHour;
+      return el("div", { class: `wx__hour${isNow ? " is-now" : ""}`, role: "listitem", "aria-current": isNow ? "time" : null },
+        el("span", { class: "wx__hour-time", text: h.time || "" }),
+        weatherIcon(h.text, 22),
+        el("span", { class: "wx__hour-temp", text: deg(h.temp) }),
+        el("span", { class: "wx__hour-rain", text: isNum(h.rain_prob) && h.rain_prob > 0 ? pct(h.rain_prob) : "" }));
+    });
+    const strip = hourCells.length ? el("div", { class: "wx__hours", role: "list", "aria-label": "Hora a hora" }, hourCells) : null;
+    if (strip) requestAnimationFrame(() => {
+      const now = strip.querySelector(".is-now");
+      if (now) strip.scrollLeft = Math.max(0, now.offsetLeft - strip.offsetLeft - 8);
+    });
+    const rows = next.map((d) => el("li", { class: "wx__day" },
+      el("span", { class: "wx__day-name", text: d.label || "" }),
+      weatherIcon(d.text, 22),
+      el("span", { class: "wx__day-text", text: d.text || "" }),
+      el("span", { class: "wx__day-rain", text: isNum(d.rain_prob) ? pct(d.rain_prob) : "" }),
+      el("span", { class: "wx__day-temps" },
+        el("span", { class: "sr-only", text: "Mínima " }), el("span", { class: "wx__day-min", text: deg(d.tmin) }),
+        rangeBar(d, lo, hi, "range"),
+        el("span", { class: "sr-only", text: ", máxima " }), el("span", { class: "wx__day-max", text: deg(d.tmax) }))));
     return el("section", { class: `card card--wx wx--${skyOf(today.text).tint}`, "aria-label": `El tiempo en ${place}` },
       cardHead(place, w.link, "DWD"),
       el("div", { class: "wx__hero" }, weatherIcon(today.text, 56),
@@ -1037,19 +1077,11 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
           el("p", { class: "wx__temps" },
             el("span", { class: "sr-only", text: "Máxima " }), el("span", { class: "wx__max", text: deg(today.tmax) }),
             el("span", { class: "sr-only", text: ", mínima " }), el("span", { class: "wx__min", text: deg(today.tmin) })),
-          el("p", { class: "wx__text", text: !today.label || today.label === "Hoy" ? today.text || "" : `${today.label}: ${today.text || ""}` }))),
+          el("p", { class: "wx__text", text: today.text || "" }))),
       rangeBar(today, lo, hi, "range"),
-      el("dl", { class: "wx__metrics" }, metric("Lluvia", mm(today.precip_mm)), metric("Probabilidad", pct(today.rain_prob), "Prob."),metric("Rachas", kmh(today.gust_max))),
-      tomorrow ? el("div", { class: "wx__next" }, weatherIcon(tomorrow.text, 24),
-        el("p", { class: "wx__next-day", text: tomorrow.label || "Mañana" }),
-        el("p", { class: "wx__next-text", text: tomorrow.text || "" }),
-        el("p", { class: "wx__next-temps" },
-          el("span", { class: "sr-only", text: "Mínima " }), el("span", { text: deg(tomorrow.tmin) }),
-          rangeBar(tomorrow, lo, hi, "range"), el("span", { class: "wx__sep", "aria-hidden": "true", text: "/" }),
-          el("span", { class: "sr-only", text: ", máxima " }), el("span", { text: deg(tomorrow.tmax) })),
-        el("p", { class: "wx__next-rain" },
-          el("span", { class: "sr-only", text: "Lluvia: " }), mm(tomorrow.precip_mm),
-          el("span", { "aria-hidden": "true", text: " / " }), el("span", { class: "sr-only", text: ", probabilidad " }), pct(tomorrow.rain_prob))) : null,
+      el("dl", { class: "wx__metrics" }, metric("Lluvia", mm(today.precip_mm)), metric("Probabilidad", pct(today.rain_prob), "Prob."), metric("Rachas", kmh(today.gust_max))),
+      strip,
+      rows.length ? el("ol", { class: "wx__days", "aria-label": "Próximos días" }, rows) : null,
       alerts);
   }
 
