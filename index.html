@@ -324,6 +324,10 @@ main:focus { outline: none; }
 .today__year { grid-row: span 2; font-family: var(--serif); font-size: 2.1rem; font-weight: 500; line-height: 1; color: var(--sec-text); font-variant-numeric: tabular-nums; }
 .today__text { margin: 0; font-family: var(--serif); font-size: 1.12rem; font-style: italic; line-height: 1.4; overflow-wrap: anywhere; }
 .today__src { margin: .35rem 0 0; color: var(--ink-3); font-size: .78rem; }
+/* palabra del día: castellano y alemán, lado a lado */
+.card--word { display: flex; flex-direction: column; gap: .3rem; }
+.word__name { margin: .3rem 0 0; font-family: var(--serif); font-size: 1.9rem; font-weight: 500; line-height: 1.1; letter-spacing: -.01em; overflow-wrap: anywhere; }
+.word__kind { margin: 0; color: var(--ink-2); font-size: .875rem; }
 .bento > .card--today { grid-column: 1 / -1; }
 
 /* Euro */
@@ -1085,6 +1089,25 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
       alerts);
   }
 
+  // Palabra del día: castellano (RAE) y alemán (Duden), una al lado de la otra.
+  function wordBlock(word, title, label, source, text) {
+    if (!word || !word.word) return emptyCard("card--word", label, title, text);
+    const de = /Deutsch/.test(title);
+    return el("section", { class: "card card--word", "aria-label": `${label}: ${word.word}` },
+      cardHead(title, word.link, source),
+      el("p", { class: "word__name", text: word.word, lang: de ? "de" : "es" }),
+      word.kind ? el("p", { class: "word__kind", text: word.kind }) : null);
+  }
+  function wordsBlocks(words) {
+    const w = words || {};
+    return [
+      wordBlock(w.es, "Palabra del día · castellano", "Palabra del día en castellano", "RAE",
+        "Sin palabra en esta actualización."),
+      wordBlock(w.de, "Wort des Tages · Deutsch", "Wort des Tages auf Deutsch", "Duden",
+        "Sin Wort des Tages en esta actualización."),
+    ];
+  }
+
   // Autobahn: what goes on now first; roadworks folded away.
   const SEVERE = /accidente|parado|peligro|cortada|corte total|kamikaze/i;
   function roadsBlock(r, generated) {
@@ -1233,8 +1256,9 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
         // Autobahn | euro; Alemania | Berlín-Brandemburgo; España | Madrid; Real Madrid.
         // Arriba del todo, el día internacional y la efeméride (Pau, 10 Dec 2026).
         todayBlock(doc.world_days, doc.on_this_day),
-        stocksBlock(doc.markets),
+        wordsBlocks(doc.words),
         weatherBlock(doc.weather), holidayBlock(doc.holiday, doc.special),
+        stocksBlock(doc.markets),
         roadsBlock(doc.roads, doc.generated), moneyBlock(doc.markets),
         news.map((b, i) => newsBlock(b, news.length % 2 === 1 && i === news.length - 1)),
         sourcesBox(doc)));

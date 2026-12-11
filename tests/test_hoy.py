@@ -1,6 +1,7 @@
 """Tests for the Hoy tab (modules/hoy/build.py): weather, Autobahn, markets, holidays and the two news blocks."""
 import importlib.util
 import json
+import pytest
 from datetime import date, datetime, timezone
 from pathlib import Path
 
@@ -220,6 +221,12 @@ ON_THIS_DAY = {"events": [
 ]}
 
 
+RAE_PAGE = ("<div><h2>Palabra del día</h2><p>martes, 1 de diciembre de 2026</p>"
+            "<a href='/aliciente'>aliciente</a><p>Diccionario de la lengua española</p></div>")
+DUDEN_PAGE = ("<h2>Wort des Tages</h2><p>Jeden Tag präsentiert Duden ein Wort.</p>"
+              "<span>Wort des Tages</span><h1>satt&shy;se&shy;hen</h1><div>starkes Verb</div>")
+
+
 def fake_fetch(url):
     if "brightsky.dev/weather" in url:
         return json.dumps(weather_payload()).encode()
@@ -243,6 +250,10 @@ def fake_fetch(url):
         return json.dumps(ON_THIS_DAY).encode()
     if "en.wikipedia.org" in url and "onthisday" in url:
         return json.dumps({"selected": [{"year": 1948, "text": "x"}]}).encode()
+    if "dle.rae.es" in url:
+        return RAE_PAGE.encode()
+    if "duden.de" in url:
+        return DUDEN_PAGE.encode()
     return (b"<rss><channel><item><title>Titular de prueba</title><link>https://example.org/" + url.encode()[-8:]
             + b"</link><pubDate>Thu, 10 Dec 2026 04:00:00 GMT</pubDate></item></channel></rss>")
 
@@ -338,3 +349,35 @@ def test_whole_tab_carries_the_world_day_and_the_event():
     doc = hoy.build({"id": "hoy", "title": "Hoy"}, NOW, ROOT, fetch=fake_fetch)
     assert doc["world_days"]["today"] == ["Día de los Derechos Humanos"]
     assert doc["on_this_day"]["year"] == 1948
+
+
+# --- palabra del día ---
+
+def test_rae_word_of_the_day_is_read_from_the_line_after_the_date():
+    assert hoy.parse_rae(RAE_PAGE) == {"word": "aliciente", "kind": None, "link": "https://dle.rae.es/aliciente"}
+
+
+def test_rae_word_with_a_gender_keeps_it_and_links_the_bare_word():
+    page = "<p>Palabra del día</p><p>domingo, 5 de julio de 2026</p><p>heteróclito, ta</p>"
+    word = hoy.parse_rae(page)
+    assert word["word"] == "heteróclito, ta" and word["link"] == "https://dle.rae.es/heter%C3%B3clito"
+
+
+def test_duden_word_of_the_day_is_read_with_its_word_class_and_no_soft_hyphens():
+    assert hoy.parse_duden(DUDEN_PAGE) == {"word": "sattsehen", "kind": "starkes Verb",
+                                           "link": "https://www.duden.de/wort-des-tages"}
+
+
+def test_a_page_without_the_word_fails_alone():
+    with pytest.raises(ValueError):
+        hoy.parse_rae("<p>Nada aquí</p>")
+    with pytest.raises(ValueError):
+        hoy.parse_duden("<p>Nada aquí</p>")
+
+
+def test_whole_tab_has_both_words_and_a_failed_one_is_only_marked():
+    doc = hoy.build({"id": "hoy", "title": "Hoy"}, NOW, ROOT, fetch=fake_fetch)
+    assert doc["words"]["es"]["word"] == "aliciente" and doc["words"]["de"]["word"] == "sattsehen"
+    failing = lambda url, **kw: (_ for _ in ()).throw(RuntimeError("caído")) if "dle.rae.es" in url else fake_fetch(url, **kw)
+    doc = hoy.build({"id": "hoy", "title": "Hoy"}, NOW, ROOT, fetch=failing)
+    assert doc["words"]["es"] is None and doc["words"]["de"]["word"] == "sattsehen"
