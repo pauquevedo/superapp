@@ -10,6 +10,7 @@ Privacy: the site is public, so the weather is for Berlin (agreed with Pau on 9 
 from __future__ import annotations
 
 import dataclasses
+import html
 import json
 import re
 import sys
@@ -17,6 +18,7 @@ import xml.etree.ElementTree as ET
 from collections import Counter
 from datetime import date, datetime, timedelta
 from pathlib import Path
+from urllib.parse import quote
 from zoneinfo import ZoneInfo
 
 import yaml
@@ -115,6 +117,43 @@ def parse_hours(rows: list[dict]) -> list[dict]:
 def parse_alerts(payload: dict) -> list[dict]:
     return [{"headline": str(a.get("headline_de") or a.get("event_de") or "Aviso"), "severity": a.get("severity"),
              "onset": a.get("onset"), "expires": a.get("expires")} for a in payload.get("alerts") or []]
+
+
+# --- palabra del día: castellano (RAE) y alemán (Duden) ---
+
+RAE_URL = "https://dle.rae.es/"
+DUDEN_URL = "https://www.duden.de/wort-des-tages"
+DUDEN_KINDS = ("Verb", "Substantiv", "Adjektiv", "Adverb", "Pronomen", "Präposition", "Konjunktion", "Interjektion",
+               "Partikel", "Artikel", "Numerale")
+RAE_DATE = re.compile(r"^[a-záéíóúñ]+, \d{1,2} de [a-záéíóúñ]+ de \d{4}$", re.IGNORECASE)
+
+
+def _lines(markup: str) -> list[str]:
+    """The visible text of a page, one line per block, with soft hyphens removed."""
+    text = re.sub(r"<script.*?</script>|<style.*?</style>", " ", markup, flags=re.S | re.I)
+    text = re.sub(r"<br\s*/?>|</(p|div|li|h\d|a|span|blockquote|button)>", "\n", text, flags=re.I)
+    text = html.unescape(re.sub(r"<[^>]+>", " ", text)).replace("\xad", "")
+    return [re.sub(r"\s+", " ", line).strip() for line in text.split("\n") if line.strip()]
+
+
+def parse_rae(markup: str) -> dict:
+    """RAE: the line after "Palabra del día" is the date, the one after it the word."""
+    lines = _lines(markup)
+    for i, line in enumerate(lines[:-2]):
+        if line.lower().startswith("palabra del día") and RAE_DATE.match(lines[i + 1]):
+            word = lines[i + 2]
+            if re.fullmatch(r"[\wáéíóúüñÁÉÍÓÚÜÑ' -]{2,40}(, ?[a-záéíóúñ]+)?", word):
+                return {"word": word, "kind": None, "link": f"https://dle.rae.es/{quote(word.split(',')[0])}"}
+    raise ValueError("RAE: no encuentro la palabra del día")
+
+
+def parse_duden(markup: str) -> dict:
+    """Duden: "Wort des Tages", then the word, then its word class."""
+    lines = _lines(markup)
+    for i in range(len(lines) - 2):
+        if lines[i] == "Wort des Tages" and any(k in lines[i + 2] for k in DUDEN_KINDS):
+            return {"word": lines[i + 1], "kind": lines[i + 2], "link": DUDEN_URL}
+    raise ValueError("Duden: no encuentro el Wort des Tages")
 
 
 # --- Autobahn (Autobahn GmbH open data) ---
@@ -481,6 +520,13 @@ def build(tab: dict, now: datetime, root: Path, fetch=fetch_bytes) -> dict:
                          "&languageIsoCode=DE")))
     special = upcoming_days(holidays or [], school or [], today, skip=holiday and holiday["date"])
 
+    words = {
+        "es": attempt("rae", "RAE (palabra del día)", "https://dle.rae.es/", lambda: parse_rae(
+            fetch(RAE_URL).decode("utf-8", "replace"))),
+        "de": attempt("duden", "Duden (Wort des Tages)", "https://www.duden.de/", lambda: parse_duden(
+            fetch(DUDEN_URL).decode("utf-8", "replace"))),
+    }
+
     days_table = yaml.safe_load(WORLD_DAYS_FILE.read_text(encoding="utf-8")) or {}
     world = world_days(today, days_table)
     md = f"{today.month:02d}/{today.day:02d}"
@@ -515,4 +561,4 @@ def build(tab: dict, now: datetime, root: Path, fetch=fetch_bytes) -> dict:
             "title": tab.get("title") or "Hoy", "description": "La bolsa, el tiempo, el calendario, la Autobahn y las noticias",
             "generated": stamp, "checked": stamp, "status": status, "sources": sources,
             "weather": weather, "roads": roads, "markets": markets, "holiday": holiday, "special": special,
-            "world_days": world, "on_this_day": on_this_day, "news": news, "summary": None}
+            "words": words, "world_days": world, "on_this_day": on_this_day, "news": news, "summary": None}

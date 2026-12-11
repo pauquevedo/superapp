@@ -1,5 +1,17 @@
 # Estado de la Superapp
 
+Actualizado el 11 de diciembre de 2026 a las 23:50: portada reordenada y palabra del día (rama `hoy-orden-palabras`).
+
+## Hecho: portada de Hoy y palabra del día (rama `hoy-orden-palabras`)
+
+| Pieza | Qué |
+|---|---|
+| Orden | Hoy es (arriba) · Palabra del día castellano y alemán · Tiempo \| Próximo festivo · Bolsa · Autobahn \| Euro · Noticias |
+| Palabra del día | Castellano: RAE (`dle.rae.es`). Alemán: Duden, «Wort des Tages» (`duden.de/wort-des-tages`). Solo la palabra y, en alemán, su clase. Si una fuente falla, su tarjeta dice «Sin palabra» y el resto sigue |
+| Service worker | `superapp-v14` |
+
+Pruebas: `pytest` en verde (analizadores de RAE y Duden, fallo de una sola fuente); captura de la portada a 1440 px sin errores.
+
 Actualizado el 11 de diciembre de 2026 a las 21:00: el tiempo de Hoy pasa a ser de 8 días y hora a hora (rama `hoy-tiempo-semana`).
 
 ## Hecho: el tiempo, hoy hora a hora y los 7 días siguientes (rama `hoy-tiempo-semana`)
