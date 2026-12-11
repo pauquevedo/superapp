@@ -3,8 +3,8 @@
  "tab": "entravision",
  "title": "Entravision",
  "description": "Entravision en las noticias: medios, Smadex, resultados y bolsa",
- "generated": "2026-12-11T22:46:26Z",
- "checked": "2026-12-11T22:46:26Z",
+ "generated": "2026-12-11T23:29:04Z",
+ "checked": "2026-12-11T23:29:04Z",
  "status": "ok",
  "sources": [
   {
@@ -39,7 +39,7 @@
    "name": "Google News ES",
    "home": "https://news.google.com/search?q=%22Entravision%22&hl=es-419",
    "status": "ok",
-   "items": 49,
+   "items": 50,
    "newest": "2026-10-26T07:00:00Z",
    "error": null
   },
@@ -167,8 +167,7 @@
    "source": "Nasdaq",
    "source_id": "gnews:nasdaq",
    "published": "2026-11-07T08:00:00Z",
-   "also": [],
-   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F818b8645c55663feb2d47d694fc72f9142ecc2c8-1280x720.jpg&w=1200&op=resize"
+   "also": []
   },
   {
    "id": "142a6a8b8145",

@@ -3,8 +3,8 @@
  "tab": "adtech",
  "title": "AdTech",
  "description": "Programática, móvil, CTV y medición",
- "generated": "2026-12-11T22:46:25Z",
- "checked": "2026-12-11T22:46:25Z",
+ "generated": "2026-12-11T23:29:02Z",
+ "checked": "2026-12-11T23:29:02Z",
  "status": "ok",
  "sources": [
   {
@@ -49,7 +49,7 @@
    "home": "https://www.tvrev.com/",
    "status": "ok",
    "items": 15,
-   "newest": "2026-12-11T22:43:27Z",
+   "newest": "2026-12-11T23:20:15Z",
    "error": null
   },
   {
@@ -91,14 +91,14 @@
  ],
  "highlights": [
   {
-   "id": "4912c18ffe51",
-   "title": "Netflix World Cup Cashes In On Its Already-High Sports Engagement",
-   "url": "https://www.tvrev.com/netflix-world-cup-cashes-in-on-its-already-high-sports-engagement/",
+   "id": "37b8faeed708",
+   "title": "Sean Buckley On How Yospace Fits Into Magnite’s Live TV Strategy",
+   "url": "https://www.tvrev.com/sean-buckley-on-how-yospace-fits-into-magnites-live-tv-strategy/",
    "source": "TVREV",
    "source_id": "tvrev",
-   "published": "2026-12-11T22:43:27Z",
+   "published": "2026-12-11T23:20:15Z",
    "also": [],
-   "image": "https://images.unsplash.com/photo-1671459622301-78cf3f419b61?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDMxfHx3b3JsZCUyMGN1cHxlbnwwfHx8fDE3OTcwMjg2OTl8MA&ixlib=rb-4.1.0&q=80&w=2000"
+   "image": "https://storage.ghost.io/c/18/4b/184bce7f-90ef-4333-95df-ad6ebcbdad98/content/images/2026/12/Sean.png.webp"
   },
   {
    "id": "9446d2b02d5f",
@@ -122,6 +122,16 @@
   }
  ],
  "items": [
+  {
+   "id": "4912c18ffe51",
+   "title": "Netflix World Cup Cashes In On Its Already-High Sports Engagement",
+   "url": "https://www.tvrev.com/netflix-world-cup-cashes-in-on-its-already-high-sports-engagement/",
+   "source": "TVREV",
+   "source_id": "tvrev",
+   "published": "2026-12-11T22:43:27Z",
+   "also": [],
+   "image": "https://images.unsplash.com/photo-1671459622301-78cf3f419b61?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDMxfHx3b3JsZCUyMGN1cHxlbnwwfHx8fDE3OTcwMjg2OTl8MA&ixlib=rb-4.1.0&q=80&w=2000"
+  },
   {
    "id": "fdd55c29989d",
    "title": "Gigi and Code3 on turning live sports into 3x growth",
@@ -171,16 +181,6 @@
    "published": "2026-12-11T10:07:49Z",
    "also": [],
    "image": "https://cdn.exchangewire.com/wp-content/uploads/2026/05/SuiteDSP-logo.png"
-  },
-  {
-   "id": "bd8dbee03291",
-   "title": "Netflix Catches Its Breath, 19 Reasons You’ll Love BuzzFeed TV",
-   "url": "https://www.tvrev.com/wir20261211/",
-   "source": "TVREV",
-   "source_id": "tvrev",
-   "published": "2026-12-11T09:34:52Z",
-   "also": [],
-   "image": "https://storage.ghost.io/c/18/4b/184bce7f-90ef-4333-95df-ad6ebcbdad98/content/images/2026/12/wir-feature-2.jpg"
   },
   {
    "id": "caf60e46e87e",

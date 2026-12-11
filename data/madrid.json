@@ -3,8 +3,8 @@
  "tab": "madrid",
  "title": "Noticias de Madrid",
  "description": "Ciudad y Comunidad de Madrid",
- "generated": "2026-12-11T22:46:25Z",
- "checked": "2026-12-11T22:46:25Z",
+ "generated": "2026-12-11T23:29:03Z",
+ "checked": "2026-12-11T23:29:03Z",
  "status": "ok",
  "sources": [
   {
@@ -30,8 +30,8 @@
    "name": "El Mundo Madrid",
    "home": "https://www.elmundo.es/madrid.html",
    "status": "ok",
-   "items": 50,
-   "newest": "2026-12-11T17:45:25Z",
+   "items": 49,
+   "newest": "2026-12-11T23:06:13Z",
    "error": null
   },
   {
@@ -107,6 +107,26 @@
  ],
  "items": [
   {
+   "id": "0d5e640a9c96",
+   "title": "De espectadores a protagonistas: 927 aficionados cantarán 'El Mesías' de Händel en el Auditorio Nacional",
+   "url": "https://www.elmundo.es/madrid/2026/12/12/6b1c38ace85eceda4e8b4592.html",
+   "source": "El Mundo Madrid",
+   "source_id": "elmundo",
+   "published": "2026-12-11T23:06:13Z",
+   "also": [],
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970117693158.jpg"
+  },
+  {
+   "id": "8696a938ffbb",
+   "title": "Los músicos que habitan en la mejor ópera del mundo: \"No tenemos los recursos de la Orquesta Nacional ni se nos ve por la tele, pero nos pasa como a la catedral de Palencia, somos la bella desconocida\"",
+   "url": "https://www.elmundo.es/madrid/2026/12/12/6b1c02affdddff10528b45a4.html",
+   "source": "El Mundo Madrid",
+   "source_id": "elmundo",
+   "published": "2026-12-11T23:06:12Z",
+   "also": [],
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970001450327.jpg"
+  },
+  {
    "id": "a4c2ad934b4c",
    "title": "El Gobierno recurrirá la suspensión de la extinción de la Fundación Francisco Franco",
    "url": "https://www.telemadrid.es/noticias/nacional/gobierno-recurrira-suspension-extincion-fundacion_1_2870853.html",
@@ -125,26 +145,6 @@
    "published": "2026-12-11T19:47:10Z",
    "also": [],
    "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/09/6b198757105466-86708527.png"
-  },
-  {
-   "id": "25391f4dafda",
-   "title": "Ayuso defiende que el cambio de Gobierno acaba con las broncas \"estériles\" Madrid-Cataluña",
-   "url": "https://www.20minutos.es/madrid/ayuso-defiende-que-cambio-gobierno-acaba-con-las-broncas-esteriles-madrid-cataluna_7072495_0.html",
-   "source": "20minutos Madrid",
-   "source_id": "20minutos",
-   "published": "2026-12-11T19:13:44Z",
-   "also": [],
-   "image": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/12/11/6b1c4af3030a65-97001994.r_d.960-640-13545.jpeg"
-  },
-  {
-   "id": "b29f21b82484",
-   "title": "Ayuso aboga por derogar la Ley de Memoria Histórica \"redactada por Bildu\"",
-   "url": "https://www.elmundo.es/madrid/2026/12/11/6b1c2e85e9cf4ade428b4582.html",
-   "source": "El Mundo Madrid",
-   "source_id": "elmundo",
-   "published": "2026-12-11T17:45:25Z",
-   "also": [],
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970091018575.jpg"
   },
   {
    "id": "8c1fd02bd748",

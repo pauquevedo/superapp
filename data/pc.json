@@ -3,8 +3,8 @@
  "tab": "pc",
  "title": "PC",
  "description": "Juegos de PC, Steam y Steam Deck",
- "generated": "2026-12-11T22:46:30Z",
- "checked": "2026-12-11T22:46:30Z",
+ "generated": "2026-12-11T23:29:01Z",
+ "checked": "2026-12-11T23:29:01Z",
  "status": "ok",
  "sources": [
   {
@@ -13,7 +13,7 @@
    "home": "https://www.pcgamer.com/",
    "status": "ok",
    "items": 50,
-   "newest": "2026-12-11T20:56:18Z",
+   "newest": "2026-12-11T22:48:52Z",
    "error": null
   },
   {
@@ -40,7 +40,7 @@
    "home": "https://store.steampowered.com/news/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-11T22:28:14Z",
+   "newest": "2026-12-11T23:27:50Z",
    "error": null
   },
   {
@@ -105,24 +105,26 @@
  ],
  "items": [
   {
-   "id": "50260d611daf",
-   "title": "Blizzard \"argued constantly\" over Diablo 3's skill system, says ex-lead: \"Just do it like Diablo 2\"",
-   "url": "https://store.steampowered.com/news/group/38509069/view/692028372031637292",
+   "id": "44c81ad2b550",
+   "title": "Lady Gaga Films Her Witcher 4 Debut in Perfectly Creepy New Behind-the-Scenes Video",
+   "url": "https://store.steampowered.com/news/group/9869/view/693154271938479814",
    "source": "Steam",
    "source_id": "steam",
-   "published": "2026-12-11T22:28:14Z",
+   "published": "2026-12-11T23:27:50Z",
    "also": [],
-   "image": "https://cdn.mos.cms.futurecdn.net/NJz4XPFFiXJH79vd8HgF9k-1920-80.jpg"
+   "image": "https://assets-prd.ignimgs.com/2026/12/11/lady-gaga-in-the-witcher-4-1797030995147.png"
   },
   {
-   "id": "796542c4efc4",
-   "title": "The 6 biggest no-shows of The Game Awards",
-   "url": "https://www.pcgamer.com/games/the-6-biggest-no-shows-of-the-game-awards/",
+   "id": "a12fdb65fe39",
+   "title": "The BioShock remake will 'fully realize' Rapture in a way the original game never could: 'There were so many places where we scaled back our ambitions ... now, we can bring that vision fully to life'",
+   "url": "https://www.pcgamer.com/games/fps/the-bioshock-remake-will-fully-realize-rapture-in-a-way-the-original-game-never-could-there-were-so-many-places-where-we-scaled-back-our-ambitions-now-we-can-bring-that-vision-fully-to-life/",
    "source": "PC Gamer",
    "source_id": "pcgamer",
-   "published": "2026-12-11T20:19:01Z",
-   "also": [],
-   "image": "https://cdn.mos.cms.futurecdn.net/kLNkWd5GCVDL2dcwnXzeSP-1920-80.jpg"
+   "published": "2026-12-11T22:48:52Z",
+   "also": [
+    "Steam"
+   ],
+   "image": "https://cdn.mos.cms.futurecdn.net/EoA6aXVDkq2KzRBv9Pkqcj-1920-80.jpg"
   },
   {
    "id": "ee342917a7f2",

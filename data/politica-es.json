@@ -3,8 +3,8 @@
  "tab": "politica-es",
  "title": "Política de España",
  "description": "Gobierno, Congreso y partidos",
- "generated": "2026-12-11T22:46:27Z",
- "checked": "2026-12-11T22:46:27Z",
+ "generated": "2026-12-11T23:28:59Z",
+ "checked": "2026-12-11T23:28:59Z",
  "status": "ok",
  "sources": [
   {
@@ -22,7 +22,7 @@
    "home": "https://www.elmundo.es/espana.html",
    "status": "ok",
    "items": 54,
-   "newest": "2026-12-11T22:27:19Z",
+   "newest": "2026-12-11T23:10:41Z",
    "error": null
   },
   {
@@ -31,7 +31,7 @@
    "home": "https://www.abc.es/espana/",
    "status": "ok",
    "items": 25,
-   "newest": "2026-12-11T21:13:19Z",
+   "newest": "2026-12-11T22:46:36Z",
    "error": null
   },
   {
@@ -65,18 +65,6 @@
    "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970267365317.jpg"
   },
   {
-   "id": "550df782d9df",
-   "title": "La Fiscalía se opone a la retirada del pasaporte a Begoña Gómez ante la petición de HazteOir tras las elecciones",
-   "url": "https://www.eldiario.es/politica/fiscalia-opone-retirada-pasaporte-begona-gomez-elecciones-peticion-hazteoir_1_13731220.html",
-   "source": "elDiario.es",
-   "source_id": "eldiario",
-   "published": "2026-12-11T18:03:28Z",
-   "also": [
-    "ABC"
-   ],
-   "image": "https://static.eldiario.es/clip/0e6b6bf5-6b2b-42a2-8dd2-089c3996e54b_16-9-discover-aspect-ratio_default_0_x1054y498.jpg"
-  },
-  {
    "id": "2efa721f52e0",
    "title": "Ayuso, proclamada candidata única ante el congreso del PP de Madrid de enero",
    "url": "https://www.abc.es/espana/madrid/ayuso-proclamada-candidata-unica-ante-congreso-pp-20261211203646-nt.html",
@@ -85,6 +73,16 @@
    "published": "2026-12-11T20:28:58Z",
    "also": [],
    "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/11/ayuso-pp-RAnGdtNqDNhbUSgTMjgk0TJ-1200x840@diario_abc.jpg"
+  },
+  {
+   "id": "87ee98a076ef",
+   "title": "El control de la política exterior irrumpe en la negociación de PP y Vox para un Gobierno",
+   "url": "https://www.eldiario.es/politica/control-politica-exterior-irrumpe-negociacion-pp-vox-gobierno_1_13730307.html",
+   "source": "elDiario.es",
+   "source_id": "eldiario",
+   "published": "2026-12-11T20:23:48Z",
+   "also": [],
+   "image": "https://static.eldiario.es/clip/6c49bba5-b5bc-484a-9101-089c6d11cf69_16-9-discover-aspect-ratio_default_0_x550y649.jpg"
   }
  ],
  "items": [
@@ -109,16 +107,6 @@
    "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970154434982.jpg"
   },
   {
-   "id": "87ee98a076ef",
-   "title": "El control de la política exterior irrumpe en la negociación de PP y Vox para un Gobierno",
-   "url": "https://www.eldiario.es/politica/control-politica-exterior-irrumpe-negociacion-pp-vox-gobierno_1_13730307.html",
-   "source": "elDiario.es",
-   "source_id": "eldiario",
-   "published": "2026-12-11T20:23:48Z",
-   "also": [],
-   "image": "https://static.eldiario.es/clip/6c49bba5-b5bc-484a-9101-089c6d11cf69_16-9-discover-aspect-ratio_default_0_x550y649.jpg"
-  },
-  {
    "id": "425b4c5000a2",
    "title": "Las sanciones a Delcy agrietan todavía más el traspaso de poderes de Sánchez a Feijóo",
    "url": "https://www.abc.es/espana/moncloa-advierte-pp-mantener-sanciones-delcy-rodriguez-20261211141736-nt.html",
@@ -137,6 +125,16 @@
    "published": "2026-12-11T19:05:53Z",
    "also": [],
    "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/11/armengol%20y%20amanda%20-RSm6bMhpIUWKyPu1yFOXCKK-1200x840@diario_abc.jpeg"
+  },
+  {
+   "id": "550df782d9df",
+   "title": "La Fiscalía se opone a la retirada del pasaporte a Begoña Gómez ante la petición de HazteOir tras las elecciones",
+   "url": "https://www.eldiario.es/politica/fiscalia-opone-retirada-pasaporte-begona-gomez-elecciones-peticion-hazteoir_1_13731220.html",
+   "source": "elDiario.es",
+   "source_id": "eldiario",
+   "published": "2026-12-11T18:03:28Z",
+   "also": [],
+   "image": "https://static.eldiario.es/clip/0e6b6bf5-6b2b-42a2-8dd2-089c3996e54b_16-9-discover-aspect-ratio_default_0_x1054y498.jpg"
   },
   {
    "id": "86ec3abe0fd0",

@@ -3,8 +3,8 @@
  "tab": "politica-de",
  "title": "Política de Alemania",
  "description": "Bundesregierung, Bundestag y partidos",
- "generated": "2026-12-11T22:46:27Z",
- "checked": "2026-12-11T22:46:27Z",
+ "generated": "2026-12-11T23:28:58Z",
+ "checked": "2026-12-11T23:28:58Z",
  "status": "ok",
  "sources": [
   {
@@ -40,7 +40,7 @@
    "home": "https://www.zeit.de/politik/",
    "status": "ok",
    "items": 15,
-   "newest": "2026-12-11T22:35:45Z",
+   "newest": "2026-12-11T22:50:02Z",
    "error": null
   },
   {
