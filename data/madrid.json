@@ -3,8 +3,8 @@
  "tab": "madrid",
  "title": "Noticias de Madrid",
  "description": "Ciudad y Comunidad de Madrid",
- "generated": "2026-12-11T20:06:35Z",
- "checked": "2026-12-11T20:06:35Z",
+ "generated": "2026-12-11T22:46:25Z",
+ "checked": "2026-12-11T22:46:25Z",
  "status": "ok",
  "sources": [
   {
@@ -12,8 +12,8 @@
    "name": "Telemadrid",
    "home": "https://www.telemadrid.es/",
    "status": "ok",
-   "items": 32,
-   "newest": "2026-12-11T19:41:16Z",
+   "items": 31,
+   "newest": "2026-12-11T21:13:12Z",
    "error": null
   },
   {
@@ -40,7 +40,7 @@
    "home": "https://www.abc.es/espana/madrid/",
    "status": "ok",
    "items": 25,
-   "newest": "2026-12-11T19:36:47Z",
+   "newest": "2026-12-11T20:28:58Z",
    "error": null
   },
   {
@@ -49,7 +49,7 @@
    "home": "https://www.eldiario.es/madrid/",
    "status": "ok",
    "items": 64,
-   "newest": "2026-12-11T15:57:31Z",
+   "newest": "2026-12-11T20:23:53Z",
    "error": null
   },
   {
@@ -67,7 +67,7 @@
    "home": "https://www.20minutos.es/madrid/",
    "status": "ok",
    "items": 49,
-   "newest": "2026-12-11T19:47:10Z",
+   "newest": "2026-12-11T20:00:59Z",
    "error": null
   }
  ],
@@ -78,9 +78,21 @@
    "url": "https://www.abc.es/espana/madrid/ayuso-proclamada-candidata-unica-ante-congreso-pp-20261211203646-nt.html",
    "source": "ABC Madrid",
    "source_id": "abc",
-   "published": "2026-12-11T19:36:47Z",
-   "also": [],
+   "published": "2026-12-11T20:28:58Z",
+   "also": [
+    "20minutos Madrid"
+   ],
    "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/11/ayuso-pp-RAnGdtNqDNhbUSgTMjgk0TJ-1200x840@diario_abc.jpg"
+  },
+  {
+   "id": "e0b1e1555307",
+   "title": "Ayuso deja en manos de Almeida permitir los conciertos del Bernabéu mientras el Real Madrid intenta aislar el ruido",
+   "url": "https://www.eldiario.es/madrid/somos/ayuso-deja-manos-almeida-permitir-conciertos-bernabeu-real-madrid-aislar-ruido_1_13726058.html",
+   "source": "elDiario.es Madrid",
+   "source_id": "eldiario",
+   "published": "2026-12-11T20:23:53Z",
+   "also": [],
+   "image": "https://static.eldiario.es/clip/d99f78ea-0fc2-49ec-a4f6-aec31f81848a_16-9-discover-aspect-ratio_default_0_x1002y539.jpg"
   },
   {
    "id": "417f10413dfe",
@@ -91,19 +103,19 @@
    "published": "2026-12-11T19:41:16Z",
    "also": [],
    "image": "https://static.telemadrid.es/clip/28dfe03a-ef0b-480c-9711-a362e3f24fd4_source-aspect-ratio_default_0.jpg"
-  },
-  {
-   "id": "4ac966356081",
-   "title": "Salvar a Julieta, una operación solo posible en la sanidad pública y con un coste de 500.000 euros: “En otro país mi hija estaría muerta”",
-   "url": "https://elpais.com/espana/madrid/2026-12-11/salvar-a-julieta-una-operacion-solo-posible-en-la-sanidad-publica-y-con-un-coste-de-500000-euros-en-otro-pais-mi-hija-estaria-muerta.html",
-   "source": "El País Madrid",
-   "source_id": "elpais",
-   "published": "2026-12-11T17:23:21Z",
-   "also": [],
-   "image": "https://imagenes.elpais.com/resizer/v2/PMA2HHCXJNFBFIS2GDSCJAHV54.jpg?auth=fdffd0cec67768532bd6e4e287490cb26682d6914a9ccc2978b763adc29c42bc"
   }
  ],
  "items": [
+  {
+   "id": "a4c2ad934b4c",
+   "title": "El Gobierno recurrirá la suspensión de la extinción de la Fundación Francisco Franco",
+   "url": "https://www.telemadrid.es/noticias/nacional/gobierno-recurrira-suspension-extincion-fundacion_1_2870853.html",
+   "source": "Telemadrid",
+   "source_id": "telemadrid",
+   "published": "2026-12-11T21:13:12Z",
+   "also": [],
+   "image": "https://static.telemadrid.es/clip/45a118bb-ff5a-47d8-9f35-426872d7f7ee_source-aspect-ratio_default_0.jpg"
+  },
   {
    "id": "0d21a9b4757d",
    "title": "La cruz proyectada junto al Bernabéu para recordar la visita del Papa a Madrid rebaja su altura a 20 metros y eliminarán las luces",
@@ -113,16 +125,6 @@
    "published": "2026-12-11T19:47:10Z",
    "also": [],
    "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/09/6b198757105466-86708527.png"
-  },
-  {
-   "id": "3bb458857dcb",
-   "title": "Lotería de Navidad: claves para encontrar el número con el que sueñas",
-   "url": "https://www.telemadrid.es/sorteo-loteria-navidad/Loteria-de-Navidad-2025-como-buscar-el-numero-de-tus-suenos-0-2829617044--20251029055906.html",
-   "source": "Telemadrid",
-   "source_id": "telemadrid",
-   "published": "2026-12-11T19:38:00Z",
-   "also": [],
-   "image": "https://static.telemadrid.es/clip/456228c3-95ce-40c6-a456-4f3b36c3870d_source-aspect-ratio_default_0.jpg"
   },
   {
    "id": "25391f4dafda",
@@ -155,6 +157,16 @@
    "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/11/fatima-matute-RhwFfPzpo0oCU17evQrZJtJ-1200x840@diario_abc.jpg"
   },
   {
+   "id": "4ac966356081",
+   "title": "Salvar a Julieta, una operación solo posible en la sanidad pública y con un coste de 500.000 euros: “En otro país mi hija estaría muerta”",
+   "url": "https://elpais.com/espana/madrid/2026-12-11/salvar-a-julieta-una-operacion-solo-posible-en-la-sanidad-publica-y-con-un-coste-de-500000-euros-en-otro-pais-mi-hija-estaria-muerta.html",
+   "source": "El País Madrid",
+   "source_id": "elpais",
+   "published": "2026-12-11T17:23:21Z",
+   "also": [],
+   "image": "https://imagenes.elpais.com/resizer/v2/PMA2HHCXJNFBFIS2GDSCJAHV54.jpg?auth=fdffd0cec67768532bd6e4e287490cb26682d6914a9ccc2978b763adc29c42bc"
+  },
+  {
    "id": "e46bb1b8c8cc",
    "title": "Robe Iniesta por fin tiene su placa en Madrid, colocada donde Extremoduro celebró \"su gran concierto\"",
    "url": "https://www.eldiario.es/madrid/somos/robe-iniesta-placa-madrid-colocada-extremoduro-celebro-gran-concierto_1_13729859.html",
@@ -163,16 +175,6 @@
    "published": "2026-12-11T15:57:31Z",
    "also": [],
    "image": "https://static.eldiario.es/clip/4bf25758-780c-43c5-974e-30999c688a99_16-9-discover-aspect-ratio_default_0_x382y282.jpg"
-  },
-  {
-   "id": "75bc8c06fc9b",
-   "title": "La cruz gigante que Almeida quiere instalar en la Castellana sale aprobada en comisión pese a obtener 6 votos en contra",
-   "url": "https://www.eldiario.es/madrid/somos/cruz-gigante-almeida-quiere-instalar-castellana-sale-aprobada-comision-pese-obtener-6-votos_1_13729871.html",
-   "source": "elDiario.es Madrid",
-   "source_id": "eldiario",
-   "published": "2026-12-11T12:02:47Z",
-   "also": [],
-   "image": "https://static.eldiario.es/clip/8014bc06-db01-4f4c-83e2-3698e2984711_16-9-discover-aspect-ratio_default_0.jpg"
   }
  ],
  "summary": null

@@ -3,8 +3,8 @@
  "tab": "politica-de",
  "title": "Política de Alemania",
  "description": "Bundesregierung, Bundestag y partidos",
- "generated": "2026-12-11T20:06:35Z",
- "checked": "2026-12-11T20:06:35Z",
+ "generated": "2026-12-11T22:46:27Z",
+ "checked": "2026-12-11T22:46:27Z",
  "status": "ok",
  "sources": [
   {
@@ -40,7 +40,7 @@
    "home": "https://www.zeit.de/politik/",
    "status": "ok",
    "items": 15,
-   "newest": "2026-12-11T19:50:28Z",
+   "newest": "2026-12-11T22:35:45Z",
    "error": null
   },
   {
@@ -49,7 +49,7 @@
    "home": "https://www.dw.com/en/germany/s-1432",
    "status": "ok",
    "items": 12,
-   "newest": "2026-12-11T18:14:00Z",
+   "newest": "2026-12-11T21:22:00Z",
    "error": null
   }
  ],
@@ -127,6 +127,16 @@
    "image": "https://media0.faz.net/image/b3bace550eb7/w5000h2812x0y261/202612/f790b1bf-fb3d-423b-bd97-d25183b81977/klingbeil-im-november-in.webp"
   },
   {
+   "id": "97b295d8e055",
+   "title": "Klingbeil kandidiert nicht wieder als SPD-Chef",
+   "url": "https://www.tagesschau.de/inland/klingbeil-spd-vorsitz-100.html",
+   "source": "tagesschau",
+   "source_id": "tagesschau",
+   "published": "2026-12-11T18:45:03Z",
+   "also": [],
+   "image": "https://images.tagesschau.de/image/c6e13094-5432-406b-9649-3788c92e75a5/AAABomXjQ3k/AAABnSSvrFg/16x9-big/klingbeil-494.jpg?width=1920"
+  },
+  {
    "id": "1a5e97ac6f51",
    "title": "Zentralrat der Juden: Präsident Schuster kritisiert antisemitische Äußerungen der AfD",
    "url": "https://www.spiegel.de/politik/deutschland/zentralrat-der-juden-praesident-schuster-kritisiert-antisemitische-aeusserungen-der-afd-a-8754e320-4973-4ae3-b3ce-82b4cf4307dc",
@@ -145,18 +155,6 @@
    "published": "2026-12-11T16:40:45Z",
    "also": [],
    "image": "https://images.tagesschau.de/image/09c64a56-8d1c-4a9f-afca-c43cfb1c1a21/AAABm-RL5mk/AAABnSSvrFg/16x9-big/pflegekosten-104.jpg?width=1920"
-  },
-  {
-   "id": "082326095383",
-   "title": "Bundestag beschließt schwarz-rote Pflegereform",
-   "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-pflegereform-100.html",
-   "source": "tagesschau",
-   "source_id": "tagesschau",
-   "published": "2026-12-11T11:27:09Z",
-   "also": [
-    "Zeit"
-   ],
-   "image": "https://images.tagesschau.de/image/23f1f0e3-70c4-44aa-a04a-62be32032bbc/AAABomS5cpA/AAABnSSvrFg/16x9-big/merz-abstimmung-100.jpg?width=1920"
   }
  ],
  "summary": null

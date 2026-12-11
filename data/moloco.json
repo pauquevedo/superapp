@@ -3,8 +3,8 @@
  "tab": "moloco",
  "title": "Moloco",
  "description": "Moloco en las noticias",
- "generated": "2026-12-11T20:06:41Z",
- "checked": "2026-12-11T20:06:41Z",
+ "generated": "2026-12-11T22:46:24Z",
+ "checked": "2026-12-11T22:46:24Z",
  "status": "ok",
  "sources": [
   {
@@ -31,7 +31,7 @@
    "home": "https://news.google.com/search?q=%22Moloco%22",
    "status": "ok",
    "items": 100,
-   "newest": "2026-12-09T14:41:05Z",
+   "newest": "2026-10-23T07:00:00Z",
    "error": null
   },
   {

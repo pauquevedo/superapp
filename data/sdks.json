@@ -3,8 +3,8 @@
  "tab": "sdks",
  "title": "SDKs",
  "description": "Android, Apple, Google Ads, IAB Tech Lab, Unity y Godot",
- "generated": "2026-12-11T20:06:36Z",
- "checked": "2026-12-11T20:06:36Z",
+ "generated": "2026-12-11T22:46:29Z",
+ "checked": "2026-12-11T22:46:29Z",
  "status": "ok",
  "sources": [
   {
@@ -58,7 +58,7 @@
    "home": "https://godotengine.org/",
    "status": "ok",
    "items": 15,
-   "newest": "2026-12-10T16:00:00Z",
+   "newest": "2026-12-11T22:00:00Z",
    "error": null
   }
  ],
@@ -84,6 +84,18 @@
    "image": "https://developer.android.com/static/blog/assets/image_7_41c39ddd7d_2uTjPV.webp"
   },
   {
+   "id": "327b16d13590",
+   "title": "Godot Wild Jam #100 🎉",
+   "url": "https://godotengine.org/article/godot-wild-jam-100/",
+   "source": "Godot",
+   "source_id": "godot",
+   "published": "2026-12-11T22:00:00Z",
+   "also": [],
+   "image": "https://godotengine.org/storage/blog/covers/godot-wild-jam-100.jpg"
+  }
+ ],
+ "items": [
+  {
    "id": "e74f2109b3fe",
    "title": "Automate 3D data prep with AI agents and pipelines: Four workflows from Unity experts",
    "url": "https://unity.com/blog/automate-3d-data-prep-ai-agents-and-pipelines",
@@ -92,9 +104,7 @@
    "published": "2026-12-11T00:00:00Z",
    "also": [],
    "image": "https://cdn.sanity.io/images/fuvbjjlp/production/7bfd016d43d9a46d35f61b07a170717d4bf265bd-1999x1125.jpg"
-  }
- ],
- "items": [
+  },
   {
    "id": "6e4d17091d50",
    "title": "How Vespertales uses custom flood fill lighting in Unity",
@@ -153,16 +163,6 @@
    "published": "2026-12-09T00:00:00Z",
    "also": [],
    "image": "https://cdn.sanity.io/images/fuvbjjlp/production/abeb475cfcd8c4468f4b364bdb71920d545b830f-1920x1080.png"
-  },
-  {
-   "id": "28ef97eb43ae",
-   "title": "Hello Developer: December 2026",
-   "url": "https://developer.apple.com/news/?id=z7a901rb",
-   "source": "Apple Developer News",
-   "source_id": "apple",
-   "published": "2026-12-08T17:00:55Z",
-   "also": [],
-   "image": "https://devimages-cdn.apple.com/wwdc-services/articles/images/7B544D74-64D5-4486-9ED6-5FA68B45CB7F/1024.png"
   }
  ],
  "summary": null

@@ -3,8 +3,8 @@
  "tab": "gaming-pro",
  "title": "Gaming profesional",
  "description": "Negocio, móvil, monetización y desarrollo de juegos",
- "generated": "2026-12-11T20:06:33Z",
- "checked": "2026-12-11T20:06:33Z",
+ "generated": "2026-12-11T22:46:39Z",
+ "checked": "2026-12-11T22:46:39Z",
  "status": "ok",
  "sources": [
   {
@@ -40,7 +40,7 @@
    "home": "https://www.gamedeveloper.com/",
    "status": "ok",
    "items": 50,
-   "newest": "2026-12-11T16:52:12Z",
+   "newest": "2026-12-11T20:01:47Z",
    "error": null
   },
   {
@@ -116,6 +116,16 @@
  ],
  "items": [
   {
+   "id": "d77f83873547",
+   "title": "Multiple devs call for free Palestine at Game Awards, bucking years-long trend",
+   "url": "https://www.gamedeveloper.com/business/multiple-devs-call-for-free-palestine-at-game-awards-bucking-years-long-trend",
+   "source": "Game Developer",
+   "source_id": "gamedeveloper",
+   "published": "2026-12-11T20:01:47Z",
+   "also": [],
+   "image": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt564a472d34890af9/6b1c5803135f72be1f4d3eba/househousebdsfeatured.jpg?width=720&quality=80&disable=upscale"
+  },
+  {
    "id": "e1a757bfc47c",
    "title": "Coin Master developer Moon Active to lay off 200 staff",
    "url": "https://www.pocketgamer.biz/coin-master-developer-moon-active-to-lay-off-200-staff/",
@@ -134,16 +144,6 @@
    "published": "2026-12-11T16:30:00Z",
    "also": [],
    "image": "https://media.pocketgamer.biz/images/139187/90470/astrocade-raises-56m-to-expand-ai-powered-game-creation-platform_l660.jpg"
-  },
-  {
-   "id": "23b01819eff8",
-   "title": "Gods Don’t Gives Gifts becomes 1st AI film to debut in theaters",
-   "url": "https://gamesbeat.com/gods-dont-gives-gifts-becomes-1st-ai-film-to-debut-in-theaters/",
-   "source": "GamesBeat",
-   "source_id": "gamesbeat",
-   "published": "2026-12-11T16:30:00Z",
-   "also": [],
-   "image": "https://gamesbeat.com/wp-content/uploads/2026/12/gods-2-1024x649.jpg"
   },
   {
    "id": "6659be713177",

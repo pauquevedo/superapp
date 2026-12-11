@@ -3,8 +3,8 @@
  "tab": "nintendo",
  "title": "Nintendo",
  "description": "Switch 2, lanzamientos y noticias de Nintendo",
- "generated": "2026-12-11T20:06:34Z",
- "checked": "2026-12-11T20:06:34Z",
+ "generated": "2026-12-11T22:46:25Z",
+ "checked": "2026-12-11T22:46:25Z",
  "status": "ok",
  "sources": [
   {
@@ -13,7 +13,7 @@
    "home": "https://www.nintenderos.com/",
    "status": "ok",
    "items": 9,
-   "newest": "2026-12-11T16:31:05Z",
+   "newest": "2026-12-11T21:50:02Z",
    "error": null
   },
   {
@@ -64,6 +64,16 @@
  ],
  "highlights": [
   {
+   "id": "8364fa5a79bf",
+   "title": "Dónde reservar Spyro: A Realm Beyond en Nintendo Switch 2 al mejor precio",
+   "url": "https://www.nintenderos.com/2026/12/donde-reservar-spyro-a-realm-beyond-en-nintendo-switch-2-al-mejor-precio/",
+   "source": "Nintenderos",
+   "source_id": "nintenderos",
+   "published": "2026-12-11T20:07:30Z",
+   "also": [],
+   "image": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/Spyro-A-Realm-Beyond-aparece-en-The-Game-Awards-para-anunciar-su-fecha-de-lanzamiento-Skin-Digital-Edition.jpg"
+  },
+  {
    "id": "9b0aa5481051",
    "title": "Review: Barbie Rewind (Switch 2) - Nostalgia Can't Fix Our Pinkwashed Past",
    "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/barbie-rewind",
@@ -72,16 +82,6 @@
    "published": "2026-12-11T16:00:00Z",
    "also": [],
    "image": "https://images.nintendolife.com/d75d1fd8d3f7f/large.jpg"
-  },
-  {
-   "id": "8efc02adeafc",
-   "title": "The Duskbloods detalla los precios de sus diferentes ediciones en Nintendo Switch 2",
-   "url": "https://www.nintenderos.com/nintendo-switch-2/the-duskbloods-detalla-los-precios-de-sus-diferentes-ediciones-en-nintendo-switch-2/",
-   "source": "Nintenderos",
-   "source_id": "nintenderos",
-   "published": "2026-12-11T15:59:19Z",
-   "also": [],
-   "image": "https://pbs.twimg.com/media/HZRFJVuXkAA-dWF?format=jpg&name=large"
   },
   {
    "id": "f16480bbaf7b",
@@ -96,6 +96,16 @@
  ],
  "items": [
   {
+   "id": "375e5d640afa",
+   "title": "Ninjala lanza el episodio 245 de su anime oficial",
+   "url": "https://www.nintenderos.com/nintendo-switch-2/ninjala-lanza-el-episodio-245-de-su-anime-oficial/",
+   "source": "Nintenderos",
+   "source_id": "nintenderos",
+   "published": "2026-12-11T21:50:02Z",
+   "also": [],
+   "image": "https://i.ytimg.com/vi/Kh6kdOnLhYA/hqdefault.jpg"
+  },
+  {
    "id": "166f3761029d",
    "title": "Impressions: Pokémon Pokopia's Dazzling Decorations Has Turned Me Into A Diva",
    "url": "https://www.nintendolife.com/features/impressions-pokemon-pokopias-dazzling-decorations-has-turned-me-into-a-diva",
@@ -106,14 +116,14 @@
    "image": "https://images.nintendolife.com/67e152578d869/large.jpg"
   },
   {
-   "id": "a843d1405141",
-   "title": "Sonic the Hedgehog 4 bate récord con 161 millones de visualizaciones de su tráiler en solo 24 horas",
-   "url": "https://www.nintenderos.com/2026/12/sonic-the-hedgehog-4-bate-record-con-161-millones-de-visualizaciones-de-su-trailer-en-solo-24-horas/",
+   "id": "8efc02adeafc",
+   "title": "The Duskbloods detalla los precios de sus diferentes ediciones en Nintendo Switch 2",
+   "url": "https://www.nintenderos.com/nintendo-switch-2/the-duskbloods-detalla-los-precios-de-sus-diferentes-ediciones-en-nintendo-switch-2/",
    "source": "Nintenderos",
    "source_id": "nintenderos",
-   "published": "2026-12-11T16:24:49Z",
+   "published": "2026-12-11T15:59:19Z",
    "also": [],
-   "image": "https://www.nintenderos.com/wp-content/uploads/2026/12/first-trailer-for-sonic-the-hedgehog-4-revealed_-1200x630.jpg"
+   "image": "https://pbs.twimg.com/media/HZRFJVuXkAA-dWF?format=jpg&name=large"
   },
   {
    "id": "59eeb94bd59e",
@@ -134,16 +144,6 @@
    "published": "2026-12-11T15:19:00Z",
    "also": [],
    "image": "https://media.vandal.net/m/12-2026/11/2026121116191750_1.jpg"
-  },
-  {
-   "id": "10eb25c92632",
-   "title": "Fans de Resident Evil Requiem se quejan del nuevo protagonista de su expansión por su parecido con Leon Kennedy",
-   "url": "https://www.nintenderos.com/nintendo-switch-2/fans-de-resident-evil-requiem-se-quejan-del-nuevo-protagonista-de-su-expansion-por-su-parecido-con-leon-kennedy/",
-   "source": "Nintenderos",
-   "source_id": "nintenderos",
-   "published": "2026-12-11T14:11:11Z",
-   "also": [],
-   "image": "https://i.ytimg.com/vi/St1nczQiuAE/hqdefault.jpg"
   },
   {
    "id": "f0768c0860cb",

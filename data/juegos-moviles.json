@@ -3,8 +3,8 @@
  "tab": "juegos-moviles",
  "title": "Juegos móviles",
  "description": "Juegos para iPhone y Android, lanzamientos y noticias del sector móvil",
- "generated": "2026-12-11T20:06:35Z",
- "checked": "2026-12-11T20:06:35Z",
+ "generated": "2026-12-11T22:46:37Z",
+ "checked": "2026-12-11T22:46:37Z",
  "status": "partial",
  "sources": [
   {
@@ -49,7 +49,7 @@
    "home": "https://www.hobbyconsolas.com/",
    "status": "ok",
    "items": 55,
-   "newest": "2026-12-11T19:05:00Z",
+   "newest": "2026-12-11T22:01:33Z",
    "error": null
   },
   {

@@ -3,8 +3,8 @@
  "tab": "politica-es",
  "title": "Política de España",
  "description": "Gobierno, Congreso y partidos",
- "generated": "2026-12-11T20:06:34Z",
- "checked": "2026-12-11T20:06:34Z",
+ "generated": "2026-12-11T22:46:27Z",
+ "checked": "2026-12-11T22:46:27Z",
  "status": "ok",
  "sources": [
   {
@@ -22,7 +22,7 @@
    "home": "https://www.elmundo.es/espana.html",
    "status": "ok",
    "items": 54,
-   "newest": "2026-12-11T17:08:23Z",
+   "newest": "2026-12-11T22:27:19Z",
    "error": null
   },
   {
@@ -31,7 +31,7 @@
    "home": "https://www.abc.es/espana/",
    "status": "ok",
    "items": 25,
-   "newest": "2026-12-11T19:45:27Z",
+   "newest": "2026-12-11T21:13:19Z",
    "error": null
   },
   {
@@ -40,7 +40,7 @@
    "home": "https://www.eldiario.es/politica/",
    "status": "ok",
    "items": 20,
-   "newest": "2026-12-11T18:03:28Z",
+   "newest": "2026-12-11T20:23:52Z",
    "error": null
   },
   {
@@ -49,11 +49,21 @@
    "home": "https://www.elconfidencial.com/espana/",
    "status": "ok",
    "items": 15,
-   "newest": "2026-12-11T16:39:00Z",
+   "newest": "2026-12-11T20:37:00Z",
    "error": null
   }
  ],
  "highlights": [
+  {
+   "id": "57f19c166276",
+   "title": "El gobierno de Delcy Rodríguez responde ante los \"condicionamientos externos\" de Feijóo",
+   "url": "https://www.elmundo.es/espana/2026/12/11/6b1c78c5fdddff90038b457a.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-11T22:27:19Z",
+   "also": [],
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970267365317.jpg"
+  },
   {
    "id": "550df782d9df",
    "title": "La Fiscalía se opone a la retirada del pasaporte a Begoña Gómez ante la petición de HazteOir tras las elecciones",
@@ -67,27 +77,47 @@
    "image": "https://static.eldiario.es/clip/0e6b6bf5-6b2b-42a2-8dd2-089c3996e54b_16-9-discover-aspect-ratio_default_0_x1054y498.jpg"
   },
   {
-   "id": "86ec3abe0fd0",
-   "title": "La Audiencia Nacional da la razón a la Fundación Franco y suspende la ejecución del procedimiento previo para instar a su extinción",
-   "url": "https://elpais.com/espana/2026-12-11/la-audiencia-nacional-da-la-razon-a-la-fundacion-franco-y-suspende-la-ejecucion-del-procedimiento-previo-para-instar-a-su-extincion.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-11T17:56:02Z",
-   "also": [],
-   "image": "https://imagenes.elpais.com/resizer/v2/EOIUELFJAVH2JIDQYN4NYCETEU.jpg?auth=96c81c34aa328b187ae16fd18a402af08caddf024bc23f73879acabc3a06a798"
-  },
-  {
    "id": "2efa721f52e0",
    "title": "Ayuso, proclamada candidata única ante el congreso del PP de Madrid de enero",
    "url": "https://www.abc.es/espana/madrid/ayuso-proclamada-candidata-unica-ante-congreso-pp-20261211203646-nt.html",
    "source": "ABC",
    "source_id": "abc",
-   "published": "2026-12-11T19:36:47Z",
+   "published": "2026-12-11T20:28:58Z",
    "also": [],
    "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/11/ayuso-pp-RAnGdtNqDNhbUSgTMjgk0TJ-1200x840@diario_abc.jpg"
   }
  ],
  "items": [
+  {
+   "id": "c0fde8c83f1f",
+   "title": "El enfrentamiento entre Sánchez y Feijóo deja en un limbo las sanciones a 68 jerarcas chavistas",
+   "url": "https://www.elmundo.es/espana/2026/12/11/6b1c436cfdddff6e798b4588.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-11T21:53:55Z",
+   "also": [],
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/09/17/17896649720617.jpg"
+  },
+  {
+   "id": "501ca43fb073",
+   "title": "Feijóo lleva al límite su veto a absolver a Delcy Rodríguez en la UE: \"Sánchez quería salvarla, pero lo hemos pillado\"",
+   "url": "https://www.elmundo.es/espana/2026/12/11/6b1c4703fdddff0c148b4587.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-11T21:53:08Z",
+   "also": [],
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970154434982.jpg"
+  },
+  {
+   "id": "87ee98a076ef",
+   "title": "El control de la política exterior irrumpe en la negociación de PP y Vox para un Gobierno",
+   "url": "https://www.eldiario.es/politica/control-politica-exterior-irrumpe-negociacion-pp-vox-gobierno_1_13730307.html",
+   "source": "elDiario.es",
+   "source_id": "eldiario",
+   "published": "2026-12-11T20:23:48Z",
+   "also": [],
+   "image": "https://static.eldiario.es/clip/6c49bba5-b5bc-484a-9101-089c6d11cf69_16-9-discover-aspect-ratio_default_0_x550y649.jpg"
+  },
   {
    "id": "425b4c5000a2",
    "title": "Las sanciones a Delcy agrietan todavía más el traspaso de poderes de Sánchez a Feijóo",
@@ -109,6 +139,16 @@
    "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/11/armengol%20y%20amanda%20-RSm6bMhpIUWKyPu1yFOXCKK-1200x840@diario_abc.jpeg"
   },
   {
+   "id": "86ec3abe0fd0",
+   "title": "La Audiencia Nacional da la razón a la Fundación Franco y suspende la ejecución del procedimiento previo para instar a su extinción",
+   "url": "https://elpais.com/espana/2026-12-11/la-audiencia-nacional-da-la-razon-a-la-fundacion-franco-y-suspende-la-ejecucion-del-procedimiento-previo-para-instar-a-su-extincion.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-11T17:56:02Z",
+   "also": [],
+   "image": "https://imagenes.elpais.com/resizer/v2/EOIUELFJAVH2JIDQYN4NYCETEU.jpg?auth=96c81c34aa328b187ae16fd18a402af08caddf024bc23f73879acabc3a06a798"
+  },
+  {
    "id": "08ff497e1361",
    "title": "El Gobierno pide que se posponga la votación europea sobre las sanciones a dirigentes venezolanos tras el choque con el PP",
    "url": "https://elpais.com/espana/2026-12-11/feijoo-pide-a-sanchez-que-el-gobierno-en-funciones-se-oponga-al-levantamiento-de-sanciones-a-delcy-rodriguez.html",
@@ -117,48 +157,6 @@
    "published": "2026-12-11T17:16:16Z",
    "also": [],
    "image": "https://imagenes.elpais.com/resizer/v2/CWHP776B7NGPVLAE6J5PUEOJ3M.jpeg?auth=0cde5f5b78bb08e95a5fdb040b9c67e7f3946b9f78723758e85693ca274b6b3b"
-  },
-  {
-   "id": "e7cdd7826092",
-   "title": "Feijóo exige a Sánchez rechazar que se levanten las sanciones a Delcy Rodríguez y Moncloa se niega a cambiar su posición y pide aplazar la votación en la UE",
-   "url": "https://www.elmundo.es/espana/2026/12/11/6b1be19ee85ece7e1f8b45a8.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-11T16:42:49Z",
-   "also": [],
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969903787782.jpg"
-  },
-  {
-   "id": "a497bba784e2",
-   "title": "El gobierno de Milei le impide la entrada al diputado español Enrique Santiago acusándolo de \"falso turismo\"",
-   "url": "https://www.elmundo.es/espana/2026/12/11/6b1c1a2ce4d4d898048b4571.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-11T15:43:45Z",
-   "also": [],
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970032169697.jpg"
-  },
-  {
-   "id": "e77ab425b75f",
-   "title": "La Junta Electoral Central rechaza los recursos del PP y Vox contra el resultado de la votación del 29-N en Melilla",
-   "url": "https://www.elmundo.es/espana/2026/12/11/6b1bee83fc6c83034e8b456e.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-11T14:57:36Z",
-   "also": [],
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/04/17964105963172.jpg"
-  },
-  {
-   "id": "55fa31232c64",
-   "title": "La Junta Electoral rechaza por unanimidad el recurso de Vox y PP para repetir las elecciones en Melilla",
-   "url": "https://www.eldiario.es/politica/junta-electoral-rechaza-unanimidad-recurso-vox-pp-repetir-elecciones-melilla_1_13730201.html",
-   "source": "elDiario.es",
-   "source_id": "eldiario",
-   "published": "2026-12-11T12:44:20Z",
-   "also": [
-    "ABC"
-   ],
-   "image": "https://static.eldiario.es/clip/79fe0a32-544d-49aa-a0fa-9000df99affc_16-9-discover-aspect-ratio_default_0.jpg"
   }
  ],
  "summary": null

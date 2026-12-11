@@ -3,8 +3,8 @@
  "tab": "xbox",
  "title": "Xbox",
  "description": "Xbox, Game Pass y lanzamientos de Microsoft",
- "generated": "2026-12-11T20:06:34Z",
- "checked": "2026-12-11T20:06:34Z",
+ "generated": "2026-12-11T22:46:36Z",
+ "checked": "2026-12-11T22:46:36Z",
  "status": "ok",
  "sources": [
   {
@@ -13,7 +13,7 @@
    "home": "https://news.xbox.com/en-us/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-11T18:30:00Z",
+   "newest": "2026-12-11T20:30:00Z",
    "error": null
   },
   {
@@ -22,7 +22,7 @@
    "home": "https://www.purexbox.com/",
    "status": "ok",
    "items": 25,
-   "newest": "2026-12-11T17:12:00Z",
+   "newest": "2026-12-11T21:00:00Z",
    "error": null
   },
   {
@@ -40,7 +40,7 @@
    "home": "https://www.xboxera.com/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-11T19:43:51Z",
+   "newest": "2026-12-11T20:54:16Z",
    "error": null
   },
   {
@@ -83,14 +83,14 @@
    "image": "https://images.purexbox.com/f62b771425172/large.jpg"
   },
   {
-   "id": "bd627164f22d",
-   "title": "Next Week on XBOX: New Games for December 14 to 18",
-   "url": "https://news.xbox.com/en-us/2026/12/11/next-week-on-xbox-new-games-for-december-14-to-18/",
+   "id": "6e8211aaede0",
+   "title": "Brave the Flooded Banks of the Tigris in Gallipoli’s new Hanna Expedition",
+   "url": "https://news.xbox.com/en-us/2026/12/11/brave-the-flooded-banks-of-the-tigris-in-gallipolis-new-hanna-expedition/",
    "source": "Xbox Wire",
    "source_id": "xboxwire",
-   "published": "2026-12-11T15:00:00Z",
+   "published": "2026-12-11T20:30:00Z",
    "also": [],
-   "image": "https://store-images.s-microsoft.com/image/apps.22185.13893396622111701.d81e237c-b895-4fb9-b206-5b90f082b793.3edddb1e-2f69-413c-bb50-168d2fa3447f?w=400&h=600"
+   "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Hanna_flooded-2730ca0a0bf43d711c47.jpg"
   },
   {
    "id": "a154ee865c84",
@@ -105,14 +105,24 @@
  ],
  "items": [
   {
-   "id": "d086a5d79d65",
-   "title": "Tifa Makes Her Way to ‘Honkai: Star Rail’ in ‘FINAL FANTASY VII Remake’ Series Collab, Set for Q3 ’27",
-   "url": "https://playday.one/2026/12/11/tifa-makes-her-way-to-honkai-star-rail-in-final-fantasy-vii-remake-series-collab-set-for-q3-27/",
+   "id": "daf8e373dbd5",
+   "title": "Four Xbox-Published Games Have Been Announced To Date For 2027",
+   "url": "https://www.purexbox.com/news/2026/12/four-xbox-published-games-have-been-announced-to-date-for-2027",
+   "source": "Pure Xbox",
+   "source_id": "purexbox",
+   "published": "2026-12-11T21:00:00Z",
+   "also": [],
+   "image": "https://images.purexbox.com/d89071f874a8a/large.jpg"
+  },
+  {
+   "id": "ec3e1310a328",
+   "title": "BioShock Developer Explains Name Change, Promises More Details for Series’ 20th Anniversary",
+   "url": "https://playday.one/2026/12/11/bioshock-developer-explains-name-change-promises-more-details-for-series-20th-anniversary/",
    "source": "XboxEra",
    "source_id": "xboxera",
-   "published": "2026-12-11T19:43:51Z",
+   "published": "2026-12-11T20:54:16Z",
    "also": [],
-   "image": "https://i0.wp.com/playday.one/wp-content/uploads/2026/12/EN-2-scaled.jpg?fit=2048%2C1152&ssl=1"
+   "image": "https://i0.wp.com/playday.one/wp-content/uploads/2026/12/bioshock-remake-announce.jpg?fit=1600%2C900&ssl=1"
   },
   {
    "id": "c18695cee397",
@@ -125,16 +135,6 @@
    "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/AL_UP16_BCNA9-38370_TMNT_Keyart_01_Resizes_1920x1080-c2a53fb88b29b60d0456-1024x576.jpg"
   },
   {
-   "id": "a58e7e8455e6",
-   "title": "How Community Tournaments Inspired Super Animal Royale’s Competitive Mode",
-   "url": "https://news.xbox.com/en-us/2026/12/11/how-community-tournaments-inspired-super-animal-royale/",
-   "source": "Xbox Wire",
-   "source_id": "xboxwire",
-   "published": "2026-12-11T18:00:00Z",
-   "also": [],
-   "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Super-Animal-Royale-Tundra-Tumble-992089482e7d85a40d67.jpg"
-  },
-  {
    "id": "bbffdaf0d72c",
    "title": "Microsoft CFO Delivers Statement On The Future Of Xbox At Annual Shareholders Meeting",
    "url": "https://www.purexbox.com/news/2026/12/microsoft-cfo-delivers-statement-on-the-future-of-xbox-at-annual-shareholders-meeting",
@@ -145,14 +145,14 @@
    "image": "https://images.purexbox.com/638b86f3b6b02/large.jpg"
   },
   {
-   "id": "559104a982ad",
-   "title": "Dying Light 2 Has Just Received Its Biggest Xbox Reduction Of All Time",
-   "url": "https://www.purexbox.com/news/2026/12/dying-light-2-has-just-received-its-biggest-xbox-reduction-of-all-time",
-   "source": "Pure Xbox",
-   "source_id": "purexbox",
-   "published": "2026-12-11T14:00:00Z",
+   "id": "bd627164f22d",
+   "title": "Next Week on XBOX: New Games for December 14 to 18",
+   "url": "https://news.xbox.com/en-us/2026/12/11/next-week-on-xbox-new-games-for-december-14-to-18/",
+   "source": "Xbox Wire",
+   "source_id": "xboxwire",
+   "published": "2026-12-11T15:00:00Z",
    "also": [],
-   "image": "https://images.purexbox.com/2b3170aebf8f9/large.jpg"
+   "image": "https://store-images.s-microsoft.com/image/apps.22185.13893396622111701.d81e237c-b895-4fb9-b206-5b90f082b793.3edddb1e-2f69-413c-bb50-168d2fa3447f?w=400&h=600"
   },
   {
    "id": "c2e60507d640",

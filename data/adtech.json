@@ -3,8 +3,8 @@
  "tab": "adtech",
  "title": "AdTech",
  "description": "Programática, móvil, CTV y medición",
- "generated": "2026-12-11T20:06:34Z",
- "checked": "2026-12-11T20:06:34Z",
+ "generated": "2026-12-11T22:46:25Z",
+ "checked": "2026-12-11T22:46:25Z",
  "status": "ok",
  "sources": [
   {
@@ -48,8 +48,8 @@
    "name": "TVREV",
    "home": "https://www.tvrev.com/",
    "status": "ok",
-   "items": 20,
-   "newest": "2026-12-11T09:34:52Z",
+   "items": 15,
+   "newest": "2026-12-11T22:43:27Z",
    "error": null
   },
   {
@@ -58,7 +58,7 @@
    "home": "https://ppc.land/",
    "status": "ok",
    "items": 100,
-   "newest": "2026-12-11T07:26:32Z",
+   "newest": "2026-12-11T21:50:49Z",
    "error": null
   },
   {
@@ -76,7 +76,7 @@
    "home": "https://www.adweek.com/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-11T15:02:29Z",
+   "newest": "2026-12-11T17:15:07Z",
    "error": null
   },
   {
@@ -85,11 +85,21 @@
    "home": "https://www.tvtechnology.com/",
    "status": "ok",
    "items": 50,
-   "newest": "2026-12-11T17:22:17Z",
+   "newest": "2026-12-11T20:11:29Z",
    "error": null
   }
  ],
  "highlights": [
+  {
+   "id": "4912c18ffe51",
+   "title": "Netflix World Cup Cashes In On Its Already-High Sports Engagement",
+   "url": "https://www.tvrev.com/netflix-world-cup-cashes-in-on-its-already-high-sports-engagement/",
+   "source": "TVREV",
+   "source_id": "tvrev",
+   "published": "2026-12-11T22:43:27Z",
+   "also": [],
+   "image": "https://images.unsplash.com/photo-1671459622301-78cf3f419b61?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDMxfHx3b3JsZCUyMGN1cHxlbnwwfHx8fDE3OTcwMjg2OTl8MA&ixlib=rb-4.1.0&q=80&w=2000"
+  },
   {
    "id": "9446d2b02d5f",
    "title": "Why AI Startup Veylan Sees Marketing Tech Becoming The New Enterprise Harness (Whatever That Means)",
@@ -101,24 +111,14 @@
    "image": "https://www.adexchanger.com/wp-content/uploads/2025/04/real-time-optimization-detail.jpg"
   },
   {
-   "id": "38f69a34a73d",
-   "title": "The Stack: AI’s Expanding Influence",
-   "url": "https://www.exchangewire.com/blog/2026/12/11/the-stack-ais-expanding-influence/",
-   "source": "ExchangeWire",
-   "source_id": "exchangewire",
-   "published": "2026-12-11T10:26:16Z",
+   "id": "1e6170bece59",
+   "title": "Optimizely wins Swedish approval to move EU data to its own companies abroad",
+   "url": "https://ppc.land/optimizely-wins-swedish-approval-to-move-eu-data-to-its-own-companies-abroad/",
+   "source": "PPC Land",
+   "source_id": "ppcland",
+   "published": "2026-12-11T21:32:29Z",
    "also": [],
-   "image": "https://cdn.exchangewire.com/wp-content/uploads/2023/11/the-stack-logo-1.jpg"
-  },
-  {
-   "id": "e7de529acb53",
-   "title": "Week in Review: Meta Loses EU Data Challenge, TAK Launches to Bring Up-To-Date TV Data to AI Tools, and RTL AdAlliance Signs Up CANAL+",
-   "url": "https://videoweek.com/2026/12/11/week-in-review-meta-loses-eu-data-challenge-tak-launches-to-bring-up-to-date-tv-data-to-ai-tools-and-rtl-adalliance-signs-up-canal/",
-   "source": "VideoWeek",
-   "source_id": "videoweek",
-   "published": "2026-12-11T12:47:37Z",
-   "also": [],
-   "image": "https://videoweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-11.22.25-1024x818.png"
+   "image": "https://ppc.land/content/images/2026/12/optimizely-imy-sweden-binding-corporate-rules-pneumatic-tube-sister-offices-shut-off-valve.jpg"
   }
  ],
  "items": [
@@ -133,6 +133,16 @@
    "image": "https://crain-crain-prod.web.arc-cdn.net/resizer/3dI19mHET0yeaMg_99kwGRTKdUU=/0x800/cloudfront-us-east-1.images.arcpublishing.com/crain/6G4QGDN6KJEWXLHWXTOUQGU4CE.jpg"
   },
   {
+   "id": "e7de529acb53",
+   "title": "Week in Review: Meta Loses EU Data Challenge, TAK Launches to Bring Up-To-Date TV Data to AI Tools, and RTL AdAlliance Signs Up CANAL+",
+   "url": "https://videoweek.com/2026/12/11/week-in-review-meta-loses-eu-data-challenge-tak-launches-to-bring-up-to-date-tv-data-to-ai-tools-and-rtl-adalliance-signs-up-canal/",
+   "source": "VideoWeek",
+   "source_id": "videoweek",
+   "published": "2026-12-11T12:47:37Z",
+   "also": [],
+   "image": "https://videoweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-11.22.25-1024x818.png"
+  },
+  {
    "id": "80b58eea74da",
    "title": "Eskimi Partners with VIOOH to Unlock Access to Programmatic DOOH in 50 Markets",
    "url": "https://www.exchangewire.com/blog/2026/12/11/eskimi-partners-with-viooh-to-unlock-access-to-programmatic-dooh-in-50-markets/",
@@ -141,6 +151,16 @@
    "published": "2026-12-11T12:03:58Z",
    "also": [],
    "image": "https://cdn.exchangewire.com/wp-content/uploads/2026/12/Eskimi-x-VIOOH-PR-image-1.jpg"
+  },
+  {
+   "id": "38f69a34a73d",
+   "title": "The Stack: AI’s Expanding Influence",
+   "url": "https://www.exchangewire.com/blog/2026/12/11/the-stack-ais-expanding-influence/",
+   "source": "ExchangeWire",
+   "source_id": "exchangewire",
+   "published": "2026-12-11T10:26:16Z",
+   "also": [],
+   "image": "https://cdn.exchangewire.com/wp-content/uploads/2023/11/the-stack-logo-1.jpg"
   },
   {
    "id": "f07297ece6e1",
@@ -153,14 +173,14 @@
    "image": "https://cdn.exchangewire.com/wp-content/uploads/2026/05/SuiteDSP-logo.png"
   },
   {
-   "id": "c8eb223688d4",
+   "id": "bd8dbee03291",
    "title": "Netflix Catches Its Breath, 19 Reasons You’ll Love BuzzFeed TV",
-   "url": "https://www.tvrev.com/news/wir20261211",
+   "url": "https://www.tvrev.com/wir20261211/",
    "source": "TVREV",
    "source_id": "tvrev",
    "published": "2026-12-11T09:34:52Z",
    "also": [],
-   "image": "https://images.squarespace-cdn.com/content/v1/60df3ea739725c04ca27d651/49f82166-cbdc-478b-b669-d8ab6c9a17b5/wir-feature.jpg?format=1500w"
+   "image": "https://storage.ghost.io/c/18/4b/184bce7f-90ef-4333-95df-ad6ebcbdad98/content/images/2026/12/wir-feature-2.jpg"
   },
   {
    "id": "caf60e46e87e",
@@ -171,26 +191,6 @@
    "published": "2026-12-11T05:35:45Z",
    "also": [],
    "image": "https://www.adexchanger.com/wp-content/uploads/2025/06/tin-Cannes-Lions-generative-AI-comic-featured.jpg"
-  },
-  {
-   "id": "06a59e44fb5d",
-   "title": "Comic: Agentic Shopping",
-   "url": "https://www.adexchanger.com/comic-strip/comic-agentic-shopping/",
-   "source": "AdExchanger",
-   "source_id": "adexchanger",
-   "published": "2026-12-11T05:15:15Z",
-   "also": [],
-   "image": "https://adexchanger.com/wp-content/uploads/2026/12/agentic-shopping-comic-featured.jpg"
-  },
-  {
-   "id": "e23a8e663ec8",
-   "title": "Are agencies retaking control of programmatic just to hand it to AI agents?",
-   "url": "https://digiday.com/media-buying/are-agencies-retaking-control-of-programmatic-just-to-hand-it-to-ai-agents/",
-   "source": "Digiday",
-   "source_id": "digiday",
-   "published": "2026-12-11T05:01:00Z",
-   "also": [],
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2023/07/programmatic-advertising-digiday.jpg"
   }
  ],
  "summary": null

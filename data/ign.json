@@ -3,8 +3,8 @@
  "tab": "ign",
  "title": "IGN",
  "description": "IGN España e IGN",
- "generated": "2026-12-11T20:06:36Z",
- "checked": "2026-12-11T20:06:36Z",
+ "generated": "2026-12-11T22:46:24Z",
+ "checked": "2026-12-11T22:46:24Z",
  "status": "ok",
  "sources": [
   {
@@ -22,7 +22,7 @@
    "home": "https://www.ign.com/",
    "status": "ok",
    "items": 20,
-   "newest": "2026-12-11T18:32:10Z",
+   "newest": "2026-12-11T21:29:49Z",
    "error": null
   }
  ],
@@ -59,6 +59,26 @@
   }
  ],
  "items": [
+  {
+   "id": "853b965b3880",
+   "title": "This Awesome Duskbloods-Themed Switch 2 Is Now Available to Preorder",
+   "url": "https://www.ign.com/articles/this-awesome-duskbloods-themed-switch-2-is-now-available-to-preorder",
+   "source": "IGN",
+   "source_id": "ign",
+   "published": "2026-12-11T20:57:41Z",
+   "also": [],
+   "image": "https://assets-prd.ignimgs.com/2026/12/11/switch-2-duskbloods-limited-edition-preorder-1797021326563.jpeg"
+  },
+  {
+   "id": "7392f82aa4d6",
+   "title": "Bad Day Review",
+   "url": "https://www.ign.com/articles/bad-day-review-netflix-cameron-diaz",
+   "source": "IGN",
+   "source_id": "ign",
+   "published": "2026-12-11T20:26:42Z",
+   "also": [],
+   "image": "https://assets-prd.ignimgs.com/2026/12/11/bad-day-thumb-1797020586364.jpg"
+  },
   {
    "id": "49940467d306",
    "title": "No me esperaba encontrarme a Lady Gaga en The Witcher 4, pero desde luego hay muchas razones para querer conocer a su personaje",
@@ -98,26 +118,6 @@
    "published": "2026-12-11T18:14:10Z",
    "also": [],
    "image": "https://sm.ign.com/ign_es/news/n/new-warham/new-warhammer-age-of-sigmar-logo-hidden-in-secret-level-seas_wc8a.jpg"
-  },
-  {
-   "id": "5f1980d61ad8",
-   "title": "Percy Jackson and the Olympians Season 3 Finale Review",
-   "url": "https://www.ign.com/articles/percy-jackson-and-the-olympians-season-3-episodes-7-and-8-review",
-   "source": "IGN",
-   "source_id": "ign",
-   "published": "2026-12-11T17:39:06Z",
-   "also": [],
-   "image": "https://assets-prd.ignimgs.com/2026/12/11/181271-0157-v3-7d4fff07-1796976511237.jpeg"
-  },
-  {
-   "id": "9a3ef58033c0",
-   "title": "Star Wars: Knights of the Old Republic Remake Dev Says It Hasn't Signed Any Xbox Game Pass Day One Deals Yet",
-   "url": "https://www.ign.com/articles/knights-of-the-old-republic-remake-isnt-confirmed-for-game-pass-no-release-date",
-   "source": "IGN",
-   "source_id": "ign",
-   "published": "2026-12-11T16:33:41Z",
-   "also": [],
-   "image": "https://assets-prd.ignimgs.com/2026/12/11/ss-0149670bba93bb0530274bcf61ced5ef11ea3cbe-1920x1080-1797006633262.jpg"
   },
   {
    "id": "624d6fc29e13",
