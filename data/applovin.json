@@ -3,9 +3,9 @@
  "tab": "applovin",
  "title": "AppLovin",
  "description": "AppLovin en las noticias",
- "generated": "2026-12-11T06:14:38Z",
- "checked": "2026-12-11T06:14:38Z",
- "status": "ok",
+ "generated": "2026-12-11T20:06:34Z",
+ "checked": "2026-12-11T20:06:34Z",
+ "status": "partial",
  "sources": [
   {
    "id": "bing",
@@ -13,7 +13,7 @@
    "home": "https://www.bing.com/news/search?q=%22AppLovin%22",
    "status": "ok",
    "items": 12,
-   "newest": "2026-12-10T09:05:00Z",
+   "newest": "2026-12-11T11:30:00Z",
    "error": null
   },
   {
@@ -22,17 +22,17 @@
    "home": "https://www.bing.com/news/search?q=AppLovin",
    "status": "ok",
    "items": 12,
-   "newest": "2026-12-10T09:05:00Z",
+   "newest": "2026-12-11T08:21:00Z",
    "error": null
   },
   {
    "id": "gnews",
    "name": "Google News",
    "home": "https://news.google.com/search?q=%22AppLovin%22",
-   "status": "ok",
-   "items": 102,
-   "newest": "2026-12-10T20:10:00Z",
-   "error": null
+   "status": "error",
+   "items": 0,
+   "newest": null,
+   "error": "HTTP 429"
   },
   {
    "id": "adexchanger",
@@ -40,7 +40,7 @@
    "home": "https://www.adexchanger.com/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-11T05:35:45Z",
+   "newest": "2026-12-11T19:06:10Z",
    "error": null
   },
   {
@@ -58,7 +58,7 @@
    "home": "https://www.pocketgamer.biz/",
    "status": "ok",
    "items": 50,
-   "newest": "2026-12-10T18:00:00Z",
+   "newest": "2026-12-11T17:25:00Z",
    "error": null
   },
   {
@@ -67,11 +67,83 @@
    "home": "https://mobilegamer.biz/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-10T15:00:00Z",
+   "newest": "2026-12-11T15:00:00Z",
    "error": null
   }
  ],
  "highlights": [
+  {
+   "id": "6407e30f4af0",
+   "title": "AppLovin stock adds to rebound rally after JPMorgan upgrade",
+   "url": "https://www.msn.com/en-us/money/top-stocks/applovin-stock-adds-to-rebound-rally-after-jpmorgan-upgrade/ar-AA2jmQsz",
+   "source": "Investor's Business Daily",
+   "source_id": "bing:investor-s-business-daily",
+   "published": "2026-12-11T08:21:00Z",
+   "also": [],
+   "image": "https://www.bing.com/th?id=ONUT.AkRIR6dZSGFKi60QNFH96Q&pid=News"
+  },
+  {
+   "id": "b8deac14d355",
+   "title": "AppLovin (APP) Wins Fresh Analyst Support, Is It Still A Bargain?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/applovin-app-wins-fresh-analyst-161442426.html",
+   "source": "Yahoo Finance",
+   "source_id": "bing:yahoo-finance",
+   "published": "2026-12-11T08:14:00Z",
+   "also": [],
+   "image": "https://s.yimg.com/lo/mysterio/api/a6b236a3431453041cc7bbde0bc5b12728fef71924d0afc27ebba7875a06c8da/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F0979ad47e9a3c62cfd56683251ca8f65.jpg"
+  },
+  {
+   "id": "48858e7e4022",
+   "title": "AppLovin (APP) Stock Is Down 35% This Year. Why Is JPMorgan Upgrading It Now?",
+   "url": "https://blockonomi.com/applovin-app-stock-is-down-35-this-year-why-is-jpmorgan-upgrading-it-now/",
+   "source": "Blockonomi",
+   "source_id": "bing:blockonomi",
+   "published": "2026-12-11T06:06:00Z",
+   "also": [],
+   "image": "https://www.bing.com/th?id=ONUT.67i1jbpX_zZbiLf_-ydtSw&pid=News"
+  }
+ ],
+ "items": [
+  {
+   "id": "a2b54f13cc87",
+   "title": "Applovin Corporation Class A Common Stock",
+   "url": "https://www.businessinsider.com/markets/stocks/app-stock",
+   "source": "Business Insider",
+   "source_id": "bing:business-insider",
+   "published": "2026-12-11T11:30:00Z",
+   "also": [],
+   "image": "https://www.businessinsider.com/public/assets/logos/og-image-logo-social.png?v=2023-11"
+  },
+  {
+   "id": "c8cdb67b2910",
+   "title": "JPMorgan reveals its top internet picks for 2027",
+   "url": "https://www.thenews.com.pk/latest/1427304-jpmorgan-reveals-its-top-internet-picks-for-2027",
+   "source": "The News International",
+   "source_id": "bing-week:the-news-international",
+   "published": "2026-12-11T06:42:00Z",
+   "also": [],
+   "image": "https://www.bing.com/th?id=ONUT.P0CKExLKjaX26FjN-yV5kg&pid=News"
+  },
+  {
+   "id": "f473e449fdb9",
+   "title": "JPMorgan upgrades AppLovin, lifts target to $525, shares rise",
+   "url": "https://www.msn.com/en-us/news/other/jpmorgan-upgrades-applovin-lifts-target-to-525-shares-rise/ar-AA2jm7bQ",
+   "source": "Benzinga",
+   "source_id": "bing:benzinga",
+   "published": "2026-12-11T05:50:15Z",
+   "also": [],
+   "image": "https://www.bing.com/th?id=ONUT.cEBdy2E9NG4PtOkl2rqbnQ&pid=News"
+  },
+  {
+   "id": "bc8abf6754c1",
+   "title": "AppLovin, Duolingo, and Roblox among JPMorgan's upgraded stock picks",
+   "url": "https://seekingalpha.com/news/4681552-applovin-duolingo-and-roblox-among-jpmorgans-upgraded-stock-picks",
+   "source": "Seeking Alpha",
+   "source_id": "bing:seeking-alpha",
+   "published": "2026-12-11T04:24:00Z",
+   "also": [],
+   "image": "https://www.bing.com/th?id=ONUT.Po5abdasToRu44EbD1GAEQ&pid=News"
+  },
   {
    "id": "5d2d7aaf8cb4",
    "title": "AppLovin’s Next Big AI Act Has Yet to Be Priced Into the Stock",
@@ -82,30 +154,6 @@
    "also": [],
    "image": "https://www.bing.com/th?id=ONUT.-AAiioRytZsCLZCHSQpXmQ&pid=News"
   },
-  {
-   "id": "c8de14899058",
-   "title": "Wedbush adds AppLovin to best ideas list, maintains $600 PT",
-   "url": "https://seekingalpha.com/news/4681157-wedbush-adds-applovin-to-best-ideas-list-maintains-600-pt",
-   "source": "Seeking Alpha",
-   "source_id": "bing:seeking-alpha",
-   "published": "2026-12-10T05:10:00Z",
-   "also": [],
-   "image": "https://www.bing.com/th?id=ONUT.PEBM-Enfj_5448NxPPZxeA&pid=News"
-  },
-  {
-   "id": "a773974ca0d6",
-   "title": "AppLovin vs. Pinterest: Here's the Stock I'd Rather Own",
-   "url": "https://www.fool.com/coverage/better-buy/2026/12/08/applovin-vs-pinterest-here-s-the-stock-i-d-rather-own/",
-   "source": "The Motley Fool",
-   "source_id": "bing:the-motley-fool",
-   "published": "2026-12-08T09:50:00Z",
-   "also": [
-    "Yahoo Finance"
-   ],
-   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F154fe35425737a29776b2aa967ecbb47056f02eb-2121x1414.jpg&w=1200&op=resize"
-  }
- ],
- "items": [
   {
    "id": "c647d0fda3b9",
    "title": "Wall Street Shrugs Off Short Seller Report on AppLovin as Stock Surges 11%",
@@ -125,59 +173,6 @@
    "published": "2026-12-09T06:35:00Z",
    "also": [],
    "image": "https://www.bing.com/th?id=ONUT.ZoB_ucwV8l3do7Q8DrZz0A&pid=News"
-  },
-  {
-   "id": "1f3031f77c14",
-   "title": "Short Seller Culper Accuses AppLovin of 14,000 Scam Shops, Yet the Stock Rises",
-   "url": "https://www.trendingtopics.eu/applovin-culper-short-seller-scam-shops/",
-   "source": "Trending Topics",
-   "source_id": "bing:trending-topics",
-   "published": "2026-12-09T00:59:00Z",
-   "also": [
-    "www.trendingtopics.eu"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.c4KCffAqazppJt7uC2YYTQ&pid=News"
-  },
-  {
-   "id": "aa0cc29103ba",
-   "title": "AppLovin stock: Why the analyst who warned on Nvidia and Jensen Huang is now short",
-   "url": "https://invezz.com/news/2026/12/09/applovin-stock-why-the-analyst-who-warned-on-nvidia-and-jensen-huang-is-now-short/",
-   "source": "Invezz",
-   "source_id": "bing:invezz",
-   "published": "2026-12-08T17:28:00Z",
-   "also": [],
-   "image": "https://www.bing.com/th?id=ONUT.rWv0zemcerLsBtVjldxcMg&pid=News"
-  },
-  {
-   "id": "7c3a20605cb9",
-   "title": "Why AppLovin stock rose 11% today even after Culper Research went short again",
-   "url": "https://startupfortune.com/why-applovin-stock-rose-11-today-even-after-culper-research-went-short-again/",
-   "source": "Startup Fortune",
-   "source_id": "bing:startup-fortune",
-   "published": "2026-12-08T14:34:00Z",
-   "also": [],
-   "image": "https://www.bing.com/th?id=ONUT.Uhl4mtYe-P-mqJSJXjqhSQ&pid=News"
-  },
-  {
-   "id": "57bb7315c514",
-   "title": "AppLovin stock climbs despite short report alleging 'shell and scam' storefronts",
-   "url": "https://www.msn.com/en-us/money/other/applovin-stock-climbs-despite-short-report-alleging-shell-and-scam-storefronts/ar-AA2j8Ppb",
-   "source": "Benzinga",
-   "source_id": "bing:benzinga",
-   "published": "2026-12-08T11:53:32Z",
-   "also": [
-    "TradingView"
-   ]
-  },
-  {
-   "id": "b0184407b520",
-   "title": "Culper Research shorts AppLovin over alleged scam storefront ties",
-   "url": "https://cryptobriefing.com/culper-research-shorts-applovin-scam-storefronts/",
-   "source": "Crypto Briefing",
-   "source_id": "bing:crypto-briefing",
-   "published": "2026-12-08T10:33:00Z",
-   "also": [],
-   "image": "https://www.bing.com/th?id=ONUT.bYUbBq52bxiX8DbFErmWGw&pid=News"
   }
  ],
  "summary": null

@@ -3,18 +3,18 @@
  "tab": "nintendo",
  "title": "Nintendo",
  "description": "Switch 2, lanzamientos y noticias de Nintendo",
- "generated": "2026-12-11T06:14:28Z",
- "checked": "2026-12-11T06:14:28Z",
- "status": "partial",
+ "generated": "2026-12-11T20:06:34Z",
+ "checked": "2026-12-11T20:06:34Z",
+ "status": "ok",
  "sources": [
   {
    "id": "nintenderos",
    "name": "Nintenderos",
    "home": "https://www.nintenderos.com/",
-   "status": "error",
-   "items": 0,
-   "newest": null,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='www.nintenderos.com', port=443): Read timed out. (read timeout=20)"
+   "status": "ok",
+   "items": 9,
+   "newest": "2026-12-11T16:31:05Z",
+   "error": null
   },
   {
    "id": "nintendolife",
@@ -22,7 +22,7 @@
    "home": "https://www.nintendolife.com/",
    "status": "ok",
    "items": 25,
-   "newest": "2026-12-11T04:15:00Z",
+   "newest": "2026-12-11T18:00:00Z",
    "error": null
   },
   {
@@ -31,7 +31,7 @@
    "home": "https://mynintendonews.com/",
    "status": "ok",
    "items": 15,
-   "newest": "2026-12-11T05:34:27Z",
+   "newest": "2026-12-11T16:27:02Z",
    "error": null
   },
   {
@@ -40,7 +40,7 @@
    "home": "https://vandal.elespanol.com/",
    "status": "ok",
    "items": 30,
-   "newest": "2026-12-11T04:33:00Z",
+   "newest": "2026-12-11T18:00:00Z",
    "error": null
   },
   {
@@ -49,7 +49,7 @@
    "home": "https://www.3djuegos.com/",
    "status": "ok",
    "items": 27,
-   "newest": "2026-12-11T05:45:23Z",
+   "newest": "2026-12-11T19:15:23Z",
    "error": null
   },
   {
@@ -58,116 +58,112 @@
    "home": "https://www.eurogamer.es/",
    "status": "ok",
    "items": 100,
-   "newest": "2026-12-11T04:09:30Z",
+   "newest": "2026-12-11T10:21:50Z",
    "error": null
   }
  ],
  "highlights": [
   {
-   "id": "a6d5cb040eb8",
-   "title": "Spyro: A Realm Beyond Takes Flight On Switch 2 In April 2027",
-   "url": "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-takes-flight-on-switch-2-in-april-2027",
+   "id": "9b0aa5481051",
+   "title": "Review: Barbie Rewind (Switch 2) - Nostalgia Can't Fix Our Pinkwashed Past",
+   "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/barbie-rewind",
    "source": "Nintendo Life",
    "source_id": "nintendolife",
-   "published": "2026-12-11T03:00:00Z",
-   "also": [
-    "My Nintendo News"
-   ],
-   "image": "https://images.nintendolife.com/828eff305ebf2/large.jpg"
-  },
-  {
-   "id": "1c24902939a5",
-   "title": "Resident Evil Veronica gets a new trailer",
-   "url": "https://mynintendonews.com/2026/12/11/resident-evil-veronica-gets-a-new-trailer/",
-   "source": "My Nintendo News",
-   "source_id": "mynintendonews",
-   "published": "2026-12-11T05:34:27Z",
+   "published": "2026-12-11T16:00:00Z",
    "also": [],
-   "image": "https://i0.wp.com/mynintendonews.com/wp-content/uploads/2026/12/resident_evil_veronica.png?fit=3840%2C2160&ssl=1"
+   "image": "https://images.nintendolife.com/d75d1fd8d3f7f/large.jpg"
   },
   {
-   "id": "e1b5487818bc",
-   "title": "The Duskbloods, lo nuevo de FromSoftware exclusivo para Switch 2, confirma fecha de lanzamiento",
-   "url": "https://vandal.elespanol.com/noticia/2026345010/the-duskbloods-lo-nuevo-de-fromsoftware-exclusivo-para-switch-2-confirma-fecha-de-lanzamiento/",
+   "id": "8efc02adeafc",
+   "title": "The Duskbloods detalla los precios de sus diferentes ediciones en Nintendo Switch 2",
+   "url": "https://www.nintenderos.com/nintendo-switch-2/the-duskbloods-detalla-los-precios-de-sus-diferentes-ediciones-en-nintendo-switch-2/",
+   "source": "Nintenderos",
+   "source_id": "nintenderos",
+   "published": "2026-12-11T15:59:19Z",
+   "also": [],
+   "image": "https://pbs.twimg.com/media/HZRFJVuXkAA-dWF?format=jpg&name=large"
+  },
+  {
+   "id": "f16480bbaf7b",
+   "title": "Lords of the Fallen 2 confirma su fecha de lanzamiento con un nuevo tráiler y anuncia su primera expansión",
+   "url": "https://vandal.elespanol.com/noticia/2026345041/lords-of-the-fallen-2-confirma-su-fecha-de-lanzamiento-con-un-nuevo-trailer-y-anuncia-su-primera-expansion/",
    "source": "Vandal",
    "source_id": "vandal",
-   "published": "2026-12-11T02:14:00Z",
+   "published": "2026-12-11T12:47:00Z",
    "also": [],
-   "image": "https://media.vandal.net/m/12-2026/11/202612113134793_1.jpg"
+   "image": "https://media.vandal.net/m/12-2026/11/2026121113271718_1.jpg"
   }
  ],
  "items": [
   {
-   "id": "fe62d1eeb5ac",
-   "title": "Star Wars: Knights Of The Old Republic Remake Revitalises Classic RPG For Switch 2",
-   "url": "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-revitalises-classic-rpg-for-switch-2",
+   "id": "166f3761029d",
+   "title": "Impressions: Pokémon Pokopia's Dazzling Decorations Has Turned Me Into A Diva",
+   "url": "https://www.nintendolife.com/features/impressions-pokemon-pokopias-dazzling-decorations-has-turned-me-into-a-diva",
    "source": "Nintendo Life",
    "source_id": "nintendolife",
-   "published": "2026-12-11T04:05:00Z",
-   "also": [
-    "My Nintendo News"
-   ],
-   "image": "https://images.nintendolife.com/23834612cced5/large.jpg"
-  },
-  {
-   "id": "f9b40881eaf8",
-   "title": "Tomb Raider: Legacy of Atlantis story trailer",
-   "url": "https://mynintendonews.com/2026/12/11/tomb-raider-legacy-of-atlantis-story-trailer/",
-   "source": "My Nintendo News",
-   "source_id": "mynintendonews",
-   "published": "2026-12-11T03:53:46Z",
+   "published": "2026-12-11T18:00:00Z",
    "also": [],
-   "image": "https://i0.wp.com/mynintendonews.com/wp-content/uploads/2026/12/tomb_raider_legacy_of_atlantis_story_trailer.jpg?fit=1280%2C720&ssl=1"
+   "image": "https://images.nintendolife.com/67e152578d869/large.jpg"
   },
   {
-   "id": "95ebe8699c4f",
-   "title": "Resident Evil Veronica Locks In Fall Release, Requiem 'Echoes Of Spencer' DLC Out March",
-   "url": "https://www.nintendolife.com/news/2026/12/resident-evil-veronica-locks-in-fall-release-requiem-echoes-of-spencer-dlc-out-march",
-   "source": "Nintendo Life",
-   "source_id": "nintendolife",
-   "published": "2026-12-11T03:35:00Z",
+   "id": "a843d1405141",
+   "title": "Sonic the Hedgehog 4 bate récord con 161 millones de visualizaciones de su tráiler en solo 24 horas",
+   "url": "https://www.nintenderos.com/2026/12/sonic-the-hedgehog-4-bate-record-con-161-millones-de-visualizaciones-de-su-trailer-en-solo-24-horas/",
+   "source": "Nintenderos",
+   "source_id": "nintenderos",
+   "published": "2026-12-11T16:24:49Z",
    "also": [],
-   "image": "https://images.nintendolife.com/91dee63606255/large.jpg"
+   "image": "https://www.nintenderos.com/wp-content/uploads/2026/12/first-trailer-for-sonic-the-hedgehog-4-revealed_-1200x630.jpg"
   },
   {
-   "id": "924435c0f179",
-   "title": "El exclusivo de Nintendo Switch 2 que recuerda a Bloodborne reaparece. FromSoftware confirma la fecha de su próximo juego",
-   "url": "https://www.3djuegos.com/juegos/the-duskbloods/noticias/exclusivo-nintendo-switch-2-que-recuerda-a-bloodborne-reaparece-fromsoftware-confirma-fecha-su-proximo-juego",
+   "id": "59eeb94bd59e",
+   "title": "Nintendo vuelve a decepcionar a miles de jugadores. The Duskbloods confirma la peor noticia para los fans del formato físico",
+   "url": "https://www.3djuegos.com/juegos/the-duskbloods/noticias/nintendo-vuelve-a-decepcionar-a-miles-jugadores-the-duskbloods-confirma-peor-noticia-para-fans-formato-fisico",
    "source": "3DJuegos",
    "source_id": "3djuegos",
-   "published": "2026-12-11T02:51:24Z",
+   "published": "2026-12-11T15:31:27Z",
    "also": [],
-   "image": "https://i.blogs.es/be505a/proyecto-nuevo-33-1-/1024_2000.jpeg"
+   "image": "https://i.blogs.es/f92d34/the-duskbloods-2-/1024_2000.jpeg"
   },
   {
-   "id": "96439095f92a",
-   "title": "Final Fantasy VII Revelation gets a new trailer alongside Fortnite collab tease",
-   "url": "https://mynintendonews.com/2026/12/11/final-fantasy-vii-revelation-gets-a-new-trailer-alongside-fortnite-collab-tease/",
-   "source": "My Nintendo News",
-   "source_id": "mynintendonews",
-   "published": "2026-12-11T02:32:56Z",
+   "id": "8d51299f065d",
+   "title": "El nuevo juego de FromSoftware tendrá amiibo: Nintendo anuncia una figura de The Duskbloods",
+   "url": "https://vandal.elespanol.com/noticia/2026345046/el-nuevo-juego-de-fromsoftware-tendra-amiibo-nintendo-anuncia-una-figura-de-the-duskbloods/",
+   "source": "Vandal",
+   "source_id": "vandal",
+   "published": "2026-12-11T15:19:00Z",
    "also": [],
-   "image": "https://i0.wp.com/mynintendonews.com/wp-content/uploads/2026/12/final_fantasy_VII_revelation.png?fit=3840%2C2160&ssl=1"
+   "image": "https://media.vandal.net/m/12-2026/11/2026121116191750_1.jpg"
   },
   {
-   "id": "73fe8ab11bbc",
-   "title": "Un nuevo tráiler de Star Wars: Knights of the Old Republic aparece en la Microsoft Store",
-   "url": "https://www.eurogamer.es/un-nuevo-trailer-de-star-wars-knights-of-the-old-republic-aparece-en-la-microsoft-store",
-   "source": "Eurogamer.es",
-   "source_id": "eurogamer-es",
-   "published": "2026-12-10T10:18:30Z",
+   "id": "10eb25c92632",
+   "title": "Fans de Resident Evil Requiem se quejan del nuevo protagonista de su expansión por su parecido con Leon Kennedy",
+   "url": "https://www.nintenderos.com/nintendo-switch-2/fans-de-resident-evil-requiem-se-quejan-del-nuevo-protagonista-de-su-expansion-por-su-parecido-con-leon-kennedy/",
+   "source": "Nintenderos",
+   "source_id": "nintenderos",
+   "published": "2026-12-11T14:11:11Z",
    "also": [],
-   "image": "https://assetsio.gnwcdn.com/KOTOR-Remake-Leak_12-10-26_002-1440x810.jpg?width=690&quality=85&format=jpg&auto=webp"
+   "image": "https://i.ytimg.com/vi/St1nczQiuAE/hqdefault.jpg"
   },
   {
-   "id": "26a1531e2d81",
-   "title": "El segundo DLC de Fire Emblem: Fortune’s Weave llegará el día 16 de diciembre",
-   "url": "https://www.eurogamer.es/el-segundo-dlc-de-fire-emblem-fortunes-weave-llegara-el-dia-16-de-diciembre",
-   "source": "Eurogamer.es",
-   "source_id": "eurogamer-es",
-   "published": "2026-12-07T10:44:40Z",
+   "id": "f0768c0860cb",
+   "title": "Tomb Raider: Legacy Of Atlantis Is Shaping Up To Be Much More Than A Simple Remake",
+   "url": "https://www.nintendolife.com/news/2026/12/tomb-raider-legacy-of-atlantis-is-shaping-up-to-be-much-more-than-a-simple-remake",
+   "source": "Nintendo Life",
+   "source_id": "nintendolife",
+   "published": "2026-12-11T13:30:00Z",
    "also": [],
-   "image": "https://assetsio.gnwcdn.com/image-2_oaNiAIw.jpg?width=690&quality=85&format=jpg&auto=webp"
+   "image": "https://images.nintendolife.com/852ef68ca6eb2/large.jpg"
+  },
+  {
+   "id": "dab7bc9e051f",
+   "title": "Confirmado por FromSoftware y Nintendo: la edición física de The Duskbloods será una tarjeta llave",
+   "url": "https://vandal.elespanol.com/noticia/2026345038/confirmado-por-fromsoftware-y-nintendo-la-edicion-fisica-de-the-duskbloods-sera-una-tarjeta-llave/",
+   "source": "Vandal",
+   "source_id": "vandal",
+   "published": "2026-12-11T12:15:00Z",
+   "also": [],
+   "image": "https://media.vandal.net/m/12-2026/11/2026121113113132_1.jpg"
   }
  ],
  "summary": null

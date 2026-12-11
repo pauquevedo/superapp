@@ -3,8 +3,8 @@
  "tab": "juegos-moviles",
  "title": "Juegos móviles",
  "description": "Juegos para iPhone y Android, lanzamientos y noticias del sector móvil",
- "generated": "2026-12-11T06:14:28Z",
- "checked": "2026-12-11T06:14:28Z",
+ "generated": "2026-12-11T20:06:35Z",
+ "checked": "2026-12-11T20:06:35Z",
  "status": "partial",
  "sources": [
   {
@@ -13,7 +13,7 @@
    "home": "https://www.pocketgamer.com/",
    "status": "ok",
    "items": 25,
-   "newest": "2026-12-10T17:28:00Z",
+   "newest": "2026-12-11T18:00:00Z",
    "error": null
   },
   {
@@ -22,7 +22,7 @@
    "home": "https://www.mobilegamer.biz/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-10T15:00:00Z",
+   "newest": "2026-12-11T15:00:00Z",
    "error": null
   },
   {
@@ -31,7 +31,7 @@
    "home": "https://www.pocketgamer.biz/",
    "status": "ok",
    "items": 50,
-   "newest": "2026-12-10T18:00:00Z",
+   "newest": "2026-12-11T17:25:00Z",
    "error": null
   },
   {
@@ -49,7 +49,7 @@
    "home": "https://www.hobbyconsolas.com/",
    "status": "ok",
    "items": 55,
-   "newest": "2026-12-11T06:03:00Z",
+   "newest": "2026-12-11T19:05:00Z",
    "error": null
   },
   {
@@ -58,7 +58,7 @@
    "home": "https://vandal.elespanol.com/",
    "status": "ok",
    "items": 30,
-   "newest": "2026-12-11T04:33:00Z",
+   "newest": "2026-12-11T18:00:00Z",
    "error": null
   },
   {
@@ -67,102 +67,112 @@
    "home": "https://www.3djuegos.com/",
    "status": "ok",
    "items": 27,
-   "newest": "2026-12-11T05:45:23Z",
+   "newest": "2026-12-11T19:15:23Z",
    "error": null
   }
  ],
  "highlights": [
   {
-   "id": "95d1652ec814",
-   "title": "Cauldron: The Minigame RPG arrives on iOS and Android in January",
-   "url": "https://www.pocketgamer.com/cauldron-the-minigame-rpg/ios-android-release-date/",
+   "id": "71ed93a169dc",
+   "title": "The Wrapp - Truckin', Dispatchin', and Manifestin'",
+   "url": "https://www.pocketgamer.com/the-wrapp/112/",
    "source": "Pocket Gamer",
    "source_id": "pocketgamer",
-   "published": "2026-12-10T15:43:00Z",
+   "published": "2026-12-11T18:00:00Z",
    "also": [],
-   "image": "https://media.pocketgamer.com/artwork/na-38910-1796917028/cauldron-ios-android-1010x505.jpg"
+   "image": "https://media.pocketgamer.com/artwork/na-36724-1797002646/wrapp-112.jpg"
   },
   {
-   "id": "47a3495c112d",
-   "title": "LightSpeed Studios launches AI-powered game creation platform Kubee",
-   "url": "https://www.pocketgamer.biz/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee/",
+   "id": "e1a757bfc47c",
+   "title": "Coin Master developer Moon Active to lay off 200 staff",
+   "url": "https://www.pocketgamer.biz/coin-master-developer-moon-active-to-lay-off-200-staff/",
    "source": "Pocket Gamer Biz",
    "source_id": "pocketgamerbiz",
-   "published": "2026-12-10T18:00:00Z",
+   "published": "2026-12-11T17:25:00Z",
    "also": [],
-   "image": "https://media.pocketgamer.biz/images/142594/90447/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee_l660.jpg"
+   "image": "https://media.pocketgamer.biz/images/134572/90472/coin-master-board-adventure-header_l660.jpg"
   },
   {
    "id": "7cad1ff48bae",
-   "title": "Voting closes in our 2026 community awards TOMORROW",
+   "title": "Voting closes in our 2026 community awards TODAY",
    "url": "https://mobilegamer.biz/nominate-your-work-heroes-in-our-2026-community-awards/",
    "source": "Mobile Gamer",
    "source_id": "mobilegamer",
-   "published": "2026-12-10T15:00:00Z",
+   "published": "2026-12-11T15:00:00Z",
    "also": [],
    "image": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/11/mobilegamerbiz-community-awards-2026.jpg?fit=1200%2C592&ssl=1"
   }
  ],
  "items": [
   {
-   "id": "ef922f076656",
-   "title": "Hard Shutdown tasks you with hacking and slashing through an abandoned mining facility, out now",
-   "url": "https://www.pocketgamer.com/hard-shutdown/out-now-ios-android/",
-   "source": "Pocket Gamer",
-   "source_id": "pocketgamer",
-   "published": "2026-12-10T17:28:00Z",
-   "also": [],
-   "image": "https://media.pocketgamer.com/artwork/na-38975-1796921903/hard-shutdown-ios-android-key-art.jpg"
-  },
-  {
-   "id": "2116599b5b90",
-   "title": "Asphalt Legends teams up with Teenage Mutant Ninja Turltles, bringing new themed cars to collect",
-   "url": "https://www.pocketgamer.com/asphalt-legends-unite/teenage-mutant-ninja-turtles/",
-   "source": "Pocket Gamer",
-   "source_id": "pocketgamer",
-   "published": "2026-12-10T17:00:00Z",
-   "also": [],
-   "image": "https://media.pocketgamer.com/artwork/na-36202-1796925203/asphalt-legends-ios-android-tmnt.jpg"
-  },
-  {
-   "id": "fe0b56f68eb0",
-   "title": "Stillfront divests North American games in $30m sale to DECA Games",
-   "url": "https://www.pocketgamer.biz/stillfront-divests-north-american-games-in-30m-sale-to-deca-games/",
+   "id": "07fcb1012389",
+   "title": "AI's existential threat to game studios",
+   "url": "https://www.pocketgamer.biz/ais-existential-threat-to-game-studios/",
    "source": "Pocket Gamer Biz",
    "source_id": "pocketgamerbiz",
-   "published": "2026-12-10T15:51:00Z",
+   "published": "2026-12-11T17:10:00Z",
    "also": [],
-   "image": "https://media.pocketgamer.biz/images/140279/90459/stillfront_l660.jpg"
+   "image": "https://media.pocketgamer.biz/images/131443/90473/artificial-intelligence-ai-image_l660.jpg"
   },
   {
-   "id": "05f856719ca6",
-   "title": "The US Supreme Court takes up steering: What it could mean for your web store",
-   "url": "https://www.pocketgamer.biz/the-us-supreme-court-takes-up-steering-what-it-could-mean-for-your-web-store-3687403/",
+   "id": "fef26af1ac62",
+   "title": "Interview: Weiwei Xiao and Hailiang Yin discuss the challenges translating Azur Promilia into English",
+   "url": "https://www.pocketgamer.com/azur-promilia/weiwei-xiao-hailiang-yin/",
+   "source": "Pocket Gamer",
+   "source_id": "pocketgamer",
+   "published": "2026-12-11T17:00:00Z",
+   "also": [],
+   "image": "https://media.pocketgamer.com/artwork/na-37406-1797006013/azur-promilia-ios-android-1010x505-fight.jpg"
+  },
+  {
+   "id": "4c7590c4d314",
+   "title": "UK games industry success, the future of loot boxes, Angry Birds' visual identity and the future of family gaming | Week in Views",
+   "url": "https://www.pocketgamer.biz/uk-games-industry-success-the-future-of-loot-boxes-angry-birds-visual-identity-and-the-future-of-family-gaming-week-in-views/",
    "source": "Pocket Gamer Biz",
    "source_id": "pocketgamerbiz",
-   "published": "2026-12-10T15:45:00Z",
+   "published": "2026-12-11T16:40:00Z",
    "also": [],
-   "image": "https://media.pocketgamer.biz/images/142596/90450/fastspringpocketgamersteeringbannercourtwebstorenotext-1_l660.jpg"
+   "image": "https://media.pocketgamer.biz/images/142651/90471/week-in-views-111226_l660.jpg"
   },
   {
-   "id": "dcb1d5c234d4",
-   "title": "Coin Master maker Moon Active is cutting 200 staff despite record revenue",
-   "url": "https://mobilegamer.biz/coin-master-maker-moon-active-is-cutting-200-staff-despite-record-revenue/",
-   "source": "Mobile Gamer",
-   "source_id": "mobilegamer",
-   "published": "2026-12-10T10:47:51Z",
+   "id": "2801e8e665d1",
+   "title": "Sony se convierte en el mayor accionista de GungHo, la compañía japonesa responsable de Puzzle & Dragons",
+   "url": "https://vandal.elespanol.com/noticia/2026345051/sony-se-convierte-en-el-mayor-accionista-de-gungho-la-compania-japonesa-responsable-de-puzzle-dragons/",
+   "source": "Vandal",
+   "source_id": "vandal",
+   "published": "2026-12-11T15:58:00Z",
    "also": [],
-   "image": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2025/01/moon-active-coin-master.jpg?fit=1193%2C494&ssl=1"
+   "image": "https://media.vandal.net/m/12-2026/11/202612111657521_1.jpg"
   },
   {
-   "id": "a87891fc2805",
-   "title": "On the podcast: Playrix and Playtika cuts, Monopoly Go ads, Amazon’s dodgy handhelds, November’s top games, more",
-   "url": "https://mobilegamer.biz/subscribe-to-the-mobilegamer-biz-podcast-now/",
+   "id": "aa5aa09b2c2f",
+   "title": "Pathogenic is a roguelike where you create a disease then take down your host's immune system",
+   "url": "https://www.pocketgamer.com/pathogenic/ios-android-announcement/",
+   "source": "Pocket Gamer",
+   "source_id": "pocketgamer",
+   "published": "2026-12-11T15:52:00Z",
+   "also": [],
+   "image": "https://media.pocketgamer.com/artwork/na-38979-1797004056/pathogenic-ios-android-1010x505.jpg"
+  },
+  {
+   "id": "281856e8be6c",
+   "title": "New game digest: Lost Order, Silver Palace, another new Century beta, Dispatch, Bugsnax, Gothic II, more",
+   "url": "https://mobilegamer.biz/new-game-digest-lost-order-silver-palace-another-new-century-beta-dispatch-bugsnax-gothic-ii-more/",
    "source": "Mobile Gamer",
    "source_id": "mobilegamer",
-   "published": "2026-12-10T09:10:00Z",
+   "published": "2026-12-11T11:11:20Z",
    "also": [],
-   "image": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/01/mobilegamerbiz-digest-podcast-e1790855796601.png?fit=1200%2C376&ssl=1"
+   "image": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/12/new-game-digest-1.jpg?fit=1200%2C553&ssl=1"
+  },
+  {
+   "id": "24dcb5313ffb",
+   "title": "Un propietario instala una cámara de seguridad en su plaza de garaje y los vecinos se quejan: la Ley de Propiedad Horizontal aclara los límites y cuándo le puede sancionar la comunidad",
+   "url": "https://www.3djuegos.com/tecnologia/noticias/propietario-instala-camara-seguridad-su-plaza-garaje-vecinos-se-quejan-ley-propiedad-horizontal-aclara-limites-cuando-le-puede-sancionar-comunidad",
+   "source": "3DJuegos",
+   "source_id": "3djuegos",
+   "published": "2026-12-11T09:55:20Z",
+   "also": [],
+   "image": "https://i.blogs.es/31eb7c/un-propietario-instala-una-camara-de-seguridad-en-su-plaza-de-garaje-y-los-vecinos-se-quejan-la-ley-de-propiedad-horizontal-aclara-los-limites-y-cuando-le-puede-sancionar-la-comunidad/1024_2000.jpeg"
   }
  ],
  "summary": null

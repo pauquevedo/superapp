@@ -3,8 +3,8 @@
  "tab": "adtech",
  "title": "AdTech",
  "description": "Programática, móvil, CTV y medición",
- "generated": "2026-12-11T06:14:29Z",
- "checked": "2026-12-11T06:14:29Z",
+ "generated": "2026-12-11T20:06:34Z",
+ "checked": "2026-12-11T20:06:34Z",
  "status": "ok",
  "sources": [
   {
@@ -13,7 +13,7 @@
    "home": "https://www.adexchanger.com/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-11T05:35:45Z",
+   "newest": "2026-12-11T19:06:10Z",
    "error": null
   },
   {
@@ -22,7 +22,7 @@
    "home": "https://www.exchangewire.com/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-10T15:16:03Z",
+   "newest": "2026-12-11T12:03:58Z",
    "error": null
   },
   {
@@ -40,7 +40,7 @@
    "home": "https://videoweek.com/",
    "status": "ok",
    "items": 12,
-   "newest": "2026-12-10T10:15:07Z",
+   "newest": "2026-12-11T12:47:37Z",
    "error": null
   },
   {
@@ -49,7 +49,7 @@
    "home": "https://www.tvrev.com/",
    "status": "ok",
    "items": 20,
-   "newest": "2026-12-10T10:23:31Z",
+   "newest": "2026-12-11T09:34:52Z",
    "error": null
   },
   {
@@ -58,7 +58,7 @@
    "home": "https://ppc.land/",
    "status": "ok",
    "items": 100,
-   "newest": "2026-12-10T22:50:35Z",
+   "newest": "2026-12-11T07:26:32Z",
    "error": null
   },
   {
@@ -67,7 +67,7 @@
    "home": "https://adage.com/",
    "status": "ok",
    "items": 100,
-   "newest": "2026-12-10T22:05:21Z",
+   "newest": "2026-12-11T19:42:30Z",
    "error": null
   },
   {
@@ -76,7 +76,7 @@
    "home": "https://www.adweek.com/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-10T20:25:36Z",
+   "newest": "2026-12-11T15:02:29Z",
    "error": null
   },
   {
@@ -85,11 +85,83 @@
    "home": "https://www.tvtechnology.com/",
    "status": "ok",
    "items": 50,
-   "newest": "2026-12-10T21:20:19Z",
+   "newest": "2026-12-11T17:22:17Z",
    "error": null
   }
  ],
  "highlights": [
+  {
+   "id": "9446d2b02d5f",
+   "title": "Why AI Startup Veylan Sees Marketing Tech Becoming The New Enterprise Harness (Whatever That Means)",
+   "url": "https://www.adexchanger.com/ai/why-ai-startup-veylan-sees-marketing-tech-becoming-the-new-enterprise-harness-whatever-that-means/",
+   "source": "AdExchanger",
+   "source_id": "adexchanger",
+   "published": "2026-12-11T19:06:10Z",
+   "also": [],
+   "image": "https://www.adexchanger.com/wp-content/uploads/2025/04/real-time-optimization-detail.jpg"
+  },
+  {
+   "id": "38f69a34a73d",
+   "title": "The Stack: AI’s Expanding Influence",
+   "url": "https://www.exchangewire.com/blog/2026/12/11/the-stack-ais-expanding-influence/",
+   "source": "ExchangeWire",
+   "source_id": "exchangewire",
+   "published": "2026-12-11T10:26:16Z",
+   "also": [],
+   "image": "https://cdn.exchangewire.com/wp-content/uploads/2023/11/the-stack-logo-1.jpg"
+  },
+  {
+   "id": "e7de529acb53",
+   "title": "Week in Review: Meta Loses EU Data Challenge, TAK Launches to Bring Up-To-Date TV Data to AI Tools, and RTL AdAlliance Signs Up CANAL+",
+   "url": "https://videoweek.com/2026/12/11/week-in-review-meta-loses-eu-data-challenge-tak-launches-to-bring-up-to-date-tv-data-to-ai-tools-and-rtl-adalliance-signs-up-canal/",
+   "source": "VideoWeek",
+   "source_id": "videoweek",
+   "published": "2026-12-11T12:47:37Z",
+   "also": [],
+   "image": "https://videoweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-11.22.25-1024x818.png"
+  }
+ ],
+ "items": [
+  {
+   "id": "fdd55c29989d",
+   "title": "Gigi and Code3 on turning live sports into 3x growth",
+   "url": "https://adage.com/studio-30/publishing-partners/aa-gigi-and-code3-on-turning-live-sports-into-3x-growth/",
+   "source": "Ad Age",
+   "source_id": "adage",
+   "published": "2026-12-11T14:00:00Z",
+   "also": [],
+   "image": "https://crain-crain-prod.web.arc-cdn.net/resizer/3dI19mHET0yeaMg_99kwGRTKdUU=/0x800/cloudfront-us-east-1.images.arcpublishing.com/crain/6G4QGDN6KJEWXLHWXTOUQGU4CE.jpg"
+  },
+  {
+   "id": "80b58eea74da",
+   "title": "Eskimi Partners with VIOOH to Unlock Access to Programmatic DOOH in 50 Markets",
+   "url": "https://www.exchangewire.com/blog/2026/12/11/eskimi-partners-with-viooh-to-unlock-access-to-programmatic-dooh-in-50-markets/",
+   "source": "ExchangeWire",
+   "source_id": "exchangewire",
+   "published": "2026-12-11T12:03:58Z",
+   "also": [],
+   "image": "https://cdn.exchangewire.com/wp-content/uploads/2026/12/Eskimi-x-VIOOH-PR-image-1.jpg"
+  },
+  {
+   "id": "f07297ece6e1",
+   "title": "SuiteDSP Expands Access to Premium Programmatic Inventory Across Global Markets",
+   "url": "https://www.exchangewire.com/blog/2026/12/11/suitedsp-expands-access-to-premium-programmatic-inventory-across-global-markets/",
+   "source": "ExchangeWire",
+   "source_id": "exchangewire",
+   "published": "2026-12-11T10:07:49Z",
+   "also": [],
+   "image": "https://cdn.exchangewire.com/wp-content/uploads/2026/05/SuiteDSP-logo.png"
+  },
+  {
+   "id": "c8eb223688d4",
+   "title": "Netflix Catches Its Breath, 19 Reasons You’ll Love BuzzFeed TV",
+   "url": "https://www.tvrev.com/news/wir20261211",
+   "source": "TVREV",
+   "source_id": "tvrev",
+   "published": "2026-12-11T09:34:52Z",
+   "also": [],
+   "image": "https://images.squarespace-cdn.com/content/v1/60df3ea739725c04ca27d651/49f82166-cbdc-478b-b669-d8ab6c9a17b5/wir-feature.jpg?format=1500w"
+  },
   {
    "id": "caf60e46e87e",
    "title": "Idomoo And Samsung Aim To Make Pricey Video Ad Production A Thing Of The Past",
@@ -98,30 +170,8 @@
    "source_id": "adexchanger",
    "published": "2026-12-11T05:35:45Z",
    "also": [],
-   "image": "https://adexchanger.com/wp-content/uploads/2025/06/tin-Cannes-Lions-generative-AI-comic-featured.jpg"
+   "image": "https://www.adexchanger.com/wp-content/uploads/2025/06/tin-Cannes-Lions-generative-AI-comic-featured.jpg"
   },
-  {
-   "id": "e23a8e663ec8",
-   "title": "Are agencies retaking control of programmatic just to hand it to AI agents?",
-   "url": "https://digiday.com/media-buying/are-agencies-retaking-control-of-programmatic-just-to-hand-it-to-ai-agents/",
-   "source": "Digiday",
-   "source_id": "digiday",
-   "published": "2026-12-11T05:01:00Z",
-   "also": [],
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2023/07/programmatic-advertising-digiday.jpg"
-  },
-  {
-   "id": "e6d8be8c2627",
-   "title": "Streaming TV sellers that withhold data will lose out, IAS's Nick Welch says",
-   "url": "https://ppc.land/streaming-tv-sellers-that-withhold-data-will-lose-out-iass-nick-welch-says/",
-   "source": "PPC Land",
-   "source_id": "ppcland",
-   "published": "2026-12-10T22:40:49Z",
-   "also": [],
-   "image": "https://ppc.land/content/images/2026/12/ias-nick-welch-ctv-publishers-data-transparency-invalid-traffic-curtained-tv-wind-up-bunnies.jpg"
-  }
- ],
- "items": [
   {
    "id": "06a59e44fb5d",
    "title": "Comic: Agentic Shopping",
@@ -133,64 +183,14 @@
    "image": "https://adexchanger.com/wp-content/uploads/2026/12/agentic-shopping-comic-featured.jpg"
   },
   {
-   "id": "fb2197748997",
-   "title": "Creator Marketing’s $50 Billion Blind Spot; Food And Beverage Brands Are Cookin’ Up Agentic Offerings",
-   "url": "https://www.adexchanger.com/daily-news-roundup/friday-11122026/",
-   "source": "AdExchanger",
-   "source_id": "adexchanger",
-   "published": "2026-12-11T05:03:39Z",
-   "also": [],
-   "image": "https://www.adexchanger.com/wp-content/uploads/2025/05/LinkedIn-video-B2B-TikTok-dance-comic-featured.jpg"
-  },
-  {
-   "id": "d3fc8fc6d203",
-   "title": "‘The stuff works’: WPP’s CTO says agentic buying is now a commercial problem, not a tech one",
-   "url": "https://digiday.com/media-buying/the-stuff-works-wpps-cto-says-agentic-buying-is-now-a-commercial-problem-not-a-tech-one/",
+   "id": "e23a8e663ec8",
+   "title": "Are agencies retaking control of programmatic just to hand it to AI agents?",
+   "url": "https://digiday.com/media-buying/are-agencies-retaking-control-of-programmatic-just-to-hand-it-to-ai-agents/",
    "source": "Digiday",
    "source_id": "digiday",
    "published": "2026-12-11T05:01:00Z",
    "also": [],
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2026/11/01_robot_fingers_computer-3.webp"
-  },
-  {
-   "id": "1f4e5aea47b9",
-   "title": "The rise of AI scam marketing",
-   "url": "https://digiday.com/marketing/the-rise-of-ai-scam-marketing/",
-   "source": "Digiday",
-   "source_id": "digiday",
-   "published": "2026-12-11T05:01:00Z",
-   "also": [],
-   "image": "https://digiday.com/wp-content/uploads/sites/3/2026/12/AI-SCAM.webp"
-  },
-  {
-   "id": "b477f250592c",
-   "title": "VAB's TV measurement directory grows to 24 firms, two owned by Viant",
-   "url": "https://ppc.land/vabs-tv-measurement-directory-grows-to-24-firms-two-owned-by-viant/",
-   "source": "PPC Land",
-   "source_id": "ppcland",
-   "published": "2026-12-10T22:35:37Z",
-   "also": [],
-   "image": "https://ppc.land/content/images/2026/12/vab-tv-measurement-directory-24-firms-viant-ownership-card-index-self-awarded-stars.jpg"
-  },
-  {
-   "id": "9fda2cda7dd2",
-   "title": "Deals, not code, slow Europe's cross-media measurement, CIMM and WFA find",
-   "url": "https://ppc.land/deals-not-code-slow-europes-cross-media-measurement-cimm-and-wfa-find/",
-   "source": "PPC Land",
-   "source_id": "ppcland",
-   "published": "2026-12-10T22:24:00Z",
-   "also": [],
-   "image": "https://ppc.land/content/images/2026/12/cimm-wfa-european-cross-media-measurement-review-stitched-console-tv-unsigned-contract.jpg"
-  },
-  {
-   "id": "6e626d638db0",
-   "title": "Adelaide & MediaScience Partner to Train AU on Lab-Grade Advertising Experiments",
-   "url": "https://www.exchangewire.com/blog/2026/12/10/adelaide-mediascience-partner-to-train-au-on-lab-grade-advertising-experiments/",
-   "source": "ExchangeWire",
-   "source_id": "exchangewire",
-   "published": "2026-12-10T13:00:00Z",
-   "also": [],
-   "image": "https://cdn.exchangewire.com/wp-content/uploads/2026/12/Adeliade-Media-Science.png"
+   "image": "https://digiday.com/wp-content/uploads/sites/3/2023/07/programmatic-advertising-digiday.jpg"
   }
  ],
  "summary": null

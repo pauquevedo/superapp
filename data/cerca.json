@@ -3,8 +3,8 @@
  "tab": "cerca",
  "title": "Cerca de mí",
  "description": "Ocio, cultura y planes en Berlín y Potsdam",
- "generated": "2026-12-11T06:14:26Z",
- "checked": "2026-12-11T06:14:26Z",
+ "generated": "2026-12-11T20:06:37Z",
+ "checked": "2026-12-11T20:06:37Z",
  "status": "ok",
  "sources": [
   {
@@ -22,7 +22,7 @@
    "home": "https://www.rbb24.de/kultur/",
    "status": "ok",
    "items": 112,
-   "newest": "2026-12-10T12:09:43Z",
+   "newest": "2026-12-11T17:00:32Z",
    "error": null
   },
   {
@@ -31,7 +31,7 @@
    "home": "https://www.morgenpost.de/kultur/",
    "status": "ok",
    "items": 100,
-   "newest": "2026-12-11T05:26:45Z",
+   "newest": "2026-12-11T17:46:04Z",
    "error": null
   },
   {
@@ -40,7 +40,7 @@
    "home": "https://www.tagesspiegel.de/kultur/",
    "status": "ok",
    "items": 100,
-   "newest": "2026-12-11T04:51:17Z",
+   "newest": "2026-12-11T19:34:46Z",
    "error": null
   },
   {
@@ -57,113 +57,113 @@
    "name": "MAZ Potsdam",
    "home": "https://www.maz-online.de/lokales/potsdam/",
    "status": "ok",
-   "items": 22,
-   "newest": "2026-12-11T03:50:33Z",
+   "items": 23,
+   "newest": "2026-12-11T19:26:45Z",
    "error": null
   }
  ],
  "highlights": [
   {
-   "id": "0ab6b14c7e04",
-   "title": "Phoebe Bridgers weint bei Auftritt in Berlin: „Mein Vater hat Deutschland geliebt“",
-   "url": "https://www.morgenpost.de/kultur/article413917059/phoebe-bridgers-weint-bei-auftritt-in-berlin-mein-vater-hat-deutschland-geliebt.html",
-   "source": "Berliner Morgenpost Kultur",
-   "source_id": "morgenpost",
-   "published": "2026-12-11T05:26:45Z",
-   "also": [],
-   "image": "https://img.sparknews.funkemedien.de/413917052/413917052_1796966805_v16_9_600.jpeg"
-  },
-  {
-   "id": "93833515ab41",
-   "title": "Dritte Staffel Maxton Hall: Drehorte in Potsdam und Brandenburg",
-   "url": "https://www.maz-online.de/lokales/potsdam/dritte-staffel-maxton-hall-drehorte-in-potsdam-und-brandenburg-ICFM5CNC4BEURI3BELM23W6D6E.html",
+   "id": "6b9eb48777c0",
+   "title": "Potsdam-Museum-Chef Thomas Steller steht Rede und Antwort im Kulturausschuss Potsdam",
+   "url": "https://www.maz-online.de/lokales/potsdam/potsdam-museum-chef-thomas-steller-steht-rede-und-antwort-im-kulturausschuss-potsdam-HNDY5D2RKFAOTKCKM6I7524INA.html",
    "source": "MAZ Potsdam",
    "source_id": "mazpotsdam",
-   "published": "2026-12-10T17:10:03Z",
+   "published": "2026-12-11T17:42:01Z",
    "also": [],
-   "image": "https://www.maz-online.de/resizer/v2/4FKP5MLMBBACVHXSCQ3225WGUI.jpeg?auth=3ffeb97b1838e4db41739a47ab7d9fb111d5eb8d109fe3f2bfc7e6a8e87a5c86&quality=70&width=596"
+   "image": "https://www.maz-online.de/resizer/v2/WL3SYA5VABCOXI5QX53C74AEQY.jpg?auth=bd2eca7e6eff0af6bcd08c1ffd1ee53859ef06d1f97a33bc216645aa8b928010&quality=70&width=596"
   },
   {
-   "id": "1de58ae8a5bf",
-   "title": "Wirbelsturm mit Wetterleuchten: Neue Bilder von Shootingstar Jenny Brosinski",
-   "url": "https://www.tagesspiegel.de/kultur/wirbelsturm-mit-wetterleuchten-neue-bilder-von-shootingstar-jenny-brosinski-16392041.html",
-   "source": "Tagesspiegel Kultur",
-   "source_id": "tagesspiegel",
-   "published": "2026-12-11T04:51:17Z",
+   "id": "40c0e6910b5c",
+   "title": "Das Kolbe-Museum weist mit Tieren den Weg aus dem Doomscrolling",
+   "url": "https://www.morgenpost.de/kultur/article413922728/das-kolbe-museum-weist-mit-tieren-den-weg-aus-dem-doomscrolling.html",
+   "source": "Berliner Morgenpost Kultur",
+   "source_id": "morgenpost",
+   "published": "2026-12-11T17:26:10Z",
    "also": [],
-   "image": "https://www.tagesspiegel.de/images/16391994/alternates/BASE_4_3_W220/1796903908000/jb26p005.jpeg"
+   "image": "https://img.sparknews.funkemedien.de/413926011/413926011_1797009968_v16_9_600.jpeg"
+  },
+  {
+   "id": "991529404ea1",
+   "title": "Sound City Festival kommt 2027 in die Sängerstadt Finsterwalde",
+   "url": "https://www.rbb24.de/kultur/beitrag/2026/12/brandenburg-sound-city-finsterwalde.html",
+   "source": "rbb24 Kultur",
+   "source_id": "rbb24kultur",
+   "published": "2026-12-11T17:00:32Z",
+   "also": [],
+   "image": "https://www.rbb-online.de/content/dam/rbb/rbb/rbb24/2026/2026_12/dpa-news/drehorgelspieler-finsterwalde-brandenburg.jpg.jpg/size=1280x720.jpg"
   }
  ],
  "items": [
   {
-   "id": "fa8e53982693",
-   "title": "AfD-Mann Rausch räumt bei „Maybrit Illner“ ein zentrales Wahlversprechen ab",
-   "url": "https://www.morgenpost.de/kultur/tv-streaming/article413916919/afd-mann-rausch-raeumt-bei-maybrit-illner-ein-zentrales-wahlversprechen-ab.html",
+   "id": "e3eda3b65374",
+   "title": "Die Berlinische Galerie zeigt Lovis Corinth in seinen glücklichen Jahren",
+   "url": "https://www.morgenpost.de/kultur/article413926123/die-berlinische-galerie-zeigt-lovis-corinth-in-seinen-gluecklichen-jahren.html",
    "source": "Berliner Morgenpost Kultur",
    "source_id": "morgenpost",
-   "published": "2026-12-11T05:13:38Z",
+   "published": "2026-12-11T17:46:04Z",
    "also": [],
-   "image": "https://img.sparknews.funkemedien.de/413916920/413916920_1796961140_v16_9_600.jpeg"
+   "image": "https://img.sparknews.funkemedien.de/413926176/413926176_1797011162_v16_9_600.jpeg"
   },
   {
-   "id": "8298c4b4cd70",
-   "title": "„Raus, und zwar sofort“: Lanz hält Alice Weidel alte Mails vor",
-   "url": "https://www.morgenpost.de/kultur/tv-streaming/article413916921/raus-und-zwar-sofort-lanz-haelt-weidel-alte-mails-vor.html",
-   "source": "Berliner Morgenpost Kultur",
-   "source_id": "morgenpost",
-   "published": "2026-12-11T05:05:07Z",
-   "also": [],
-   "image": "https://img.sparknews.funkemedien.de/413916922/413916922_1796962053_v16_9_600.jpeg"
-  },
-  {
-   "id": "a8ba30fb33d2",
-   "title": "Potsdam: Club18 erhält nach anderthalb Jahren Stillstand neuen Träger",
-   "url": "https://www.maz-online.de/lokales/potsdam/potsdam-club18-erhaelt-nach-anderthalb-jahren-stillstand-neuen-traeger-NWYZBI6OJRDTFCTMLGCNGSJWOI.html",
+   "id": "2d018cb26973",
+   "title": "Potsdam: Ex-Chefarzt warnt vor Babyklappe am Bergmann-Klinikum (EvB)",
+   "url": "https://www.maz-online.de/lokales/potsdam/potsdam-ex-chefarzt-warnt-vor-babyklappe-am-bergmann-klinikum-evb-YXK45I64CZF2FENMYACJLQ6TVI.html",
    "source": "MAZ Potsdam",
    "source_id": "mazpotsdam",
-   "published": "2026-12-10T17:21:39Z",
+   "published": "2026-12-11T17:11:01Z",
    "also": [],
-   "image": "https://www.maz-online.de/resizer/v2/UXIT6BPED5HXLNBRH6LFL6YKWI.jpg?auth=b302b2d37515b5c41048ec0b07037849d2e2762e3a9aa6cecb2f15662eb1a94a&quality=70&width=596"
+   "image": "https://www.maz-online.de/resizer/v2/PMLZQOPDRRFRBJ3HGNBNHCFPKI.jpg?auth=23ba6db99f522fe722a891fdb92c1432415f1f54cb9ebf4d0ed23a6669e7471c&quality=70&width=596"
   },
   {
-   "id": "cc064cef3a18",
-   "title": "Marie Jacquot und die Staatskapelle Berlin: Bilder einer ukrainischen Ausstellung",
-   "url": "https://www.tagesspiegel.de/kultur/marie-jacquot-und-die-staatskapelle-berlin-bilder-einer-ukrainischen-ausstellung-16391537.html",
+   "id": "3883623a0757",
+   "title": "Glühwein in Potsdam – MAZ-Jury kürt Sieger und günstigen Geheimtipp",
+   "url": "https://www.maz-online.de/lokales/potsdam/gluehwein-in-potsdam-maz-jury-kuert-sieger-und-guenstigen-geheimtipp-SJ5LF4N3FBCC3JTAO6CEQEDXPE.html",
+   "source": "MAZ Potsdam",
+   "source_id": "mazpotsdam",
+   "published": "2026-12-11T16:22:09Z",
+   "also": [],
+   "image": "https://www.maz-online.de/resizer/v2/BHES3A2ZGFFCXNIFCYS2XTITCA.jpg?auth=ab05c855c1e360de6b804f2bd831043e07362c78b2fb3c916f857cd87dc507f6&quality=70&width=596"
+  },
+  {
+   "id": "594bb284f3ee",
+   "title": "Komödie „Das Eichhörnchen“ im Kino: Auf Archivregalen verstaubt die Natur",
+   "url": "https://www.tagesspiegel.de/kultur/komodie-das-eichhornchen-im-kino-auf-archivregalen-verstaubt-die-natur-16385761.html",
    "source": "Tagesspiegel Kultur",
    "source_id": "tagesspiegel",
-   "published": "2026-12-10T12:18:32Z",
+   "published": "2026-12-11T12:44:11Z",
    "also": [],
-   "image": "https://www.tagesspiegel.de/images/16391541/alternates/BASE_4_3_W220/1796901689000/261208-214450-staatsoper-berlin-peteradamik-ad22613.jpeg"
+   "image": "https://www.tagesspiegel.de/images/16357515/alternates/BASE_4_3_W220/1796217884000/das-eichhornchen.jpeg"
   },
   {
-   "id": "2a53709ae033",
-   "title": "Ausstellung im Archäologie-Lab Petri Berlin: Warum Schinkels Bauakademie so sensationell war",
-   "url": "https://www.tagesspiegel.de/kultur/ausstellung-im-archaologie-lab-petri-berlin-warum-schinkels-bauakademie-so-sensationell-war-16391164.html",
+   "id": "f2f9a240d8d1",
+   "title": "Die Miettinen Collection erinnert an ein gestohlenes Bild",
+   "url": "https://www.morgenpost.de/kultur/article413906159/die-miettinen-collection-erinnert-an-ein-gestohlenes-bild.html",
+   "source": "Berliner Morgenpost Kultur",
+   "source_id": "morgenpost",
+   "published": "2026-12-11T12:09:58Z",
+   "also": [],
+   "image": "https://img.sparknews.funkemedien.de/413921425/413921425_1796990998_v16_9_600.jpeg"
+  },
+  {
+   "id": "a12ada240b7b",
+   "title": "„Cursed“ im Prater der Volksbühne: Verwirrendes Mitmach-Theater, das Fluchtreflexe auslöst",
+   "url": "https://www.tagesspiegel.de/kultur/rollenspiel-vor-dem-weltuntergang-cursed-im-prater-der-volksbuhne-16395375.html",
    "source": "Tagesspiegel Kultur",
    "source_id": "tagesspiegel",
-   "published": "2026-12-10T12:09:43Z",
+   "published": "2026-12-11T10:56:25Z",
    "also": [],
-   "image": "https://www.tagesspiegel.de/images/16391308/alternates/BASE_4_3_W220/1796899040000/gaertner-e-bauakademie-aii61a-001.jpeg"
+   "image": "https://www.tagesspiegel.de/images/16395838/alternates/BASE_4_3_W220/1796984028000/cursed-bearbeitet-bahar-kaygusuz-p3a5805-kopie.jpeg"
   },
   {
-   "id": "94de686776ea",
-   "title": "Berlinale 2027 zeigt Filme mit Cate Blanchett und Anthony Hopkins",
-   "url": "https://www.rbb24.de/kultur/beitrag/2026/12/berlinale-2027-filme-stars-cate-blanchett-anthony-hopkins.html",
+   "id": "18d6967d3a4c",
+   "title": "\"Cursed\"-Premiere im Prater der Volksbühne: Unterwältigungstheater",
+   "url": "https://www.rbb24.de/kultur/beitrag/2026/12/volksbuehne-prater-cursed-omsk-social-club-kritik-lilienthal.html",
    "source": "rbb24 Kultur",
    "source_id": "rbb24kultur",
-   "published": "2026-12-10T12:09:43Z",
+   "published": "2026-12-11T10:17:00Z",
    "also": [],
-   "image": "https://www.rbb-online.de/content/dam/rbb/rbb/rbb24/2026/2026_12/imago-images/cate-blanchett.jpg.jpg/size=1280x720.jpg"
-  },
-  {
-   "id": "3e200f2b0b39",
-   "title": "Potsdam: Hier gilt an Silvester Böllerverbot – Luisenplatz und Alter Markt betroffen",
-   "url": "https://www.maz-online.de/lokales/potsdam/potsdam-hier-gilt-an-silvester-boellerverbot-luisenplatz-und-alter-markt-betroffen-VZDWQY3RANAWREHTPZOVHM5ZEQ.html",
-   "source": "MAZ Potsdam",
-   "source_id": "mazpotsdam",
-   "published": "2026-12-10T07:32:00Z",
-   "also": [],
-   "image": "https://www.maz-online.de/resizer/v2/4YH66SBFUBANDG34ANC7W7VXRU.jpg?auth=3128b9a971fa108a6abc83ce2e9775a989666caf0469020ce86b090adc525c5c&quality=70&width=596"
+   "image": "https://www.rbb-online.de/content/dam/rbb/rbb/rbb24/2026/2026_12/presse/cursed-volksbuehne.jpg.jpg/size=1280x720.jpg"
   }
  ],
  "summary": null

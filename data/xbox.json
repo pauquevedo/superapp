@@ -3,8 +3,8 @@
  "tab": "xbox",
  "title": "Xbox",
  "description": "Xbox, Game Pass y lanzamientos de Microsoft",
- "generated": "2026-12-11T06:14:27Z",
- "checked": "2026-12-11T06:14:27Z",
+ "generated": "2026-12-11T20:06:34Z",
+ "checked": "2026-12-11T20:06:34Z",
  "status": "ok",
  "sources": [
   {
@@ -13,7 +13,7 @@
    "home": "https://news.xbox.com/en-us/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-11T04:20:00Z",
+   "newest": "2026-12-11T18:30:00Z",
    "error": null
   },
   {
@@ -22,7 +22,7 @@
    "home": "https://www.purexbox.com/",
    "status": "ok",
    "items": 25,
-   "newest": "2026-12-11T04:48:00Z",
+   "newest": "2026-12-11T17:12:00Z",
    "error": null
   },
   {
@@ -31,7 +31,7 @@
    "home": "https://www.windowscentral.com/",
    "status": "ok",
    "items": 50,
-   "newest": "2026-12-11T03:10:56Z",
+   "newest": "2026-12-11T13:38:02Z",
    "error": null
   },
   {
@@ -40,7 +40,7 @@
    "home": "https://www.xboxera.com/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-11T04:24:44Z",
+   "newest": "2026-12-11T19:43:51Z",
    "error": null
   },
   {
@@ -49,7 +49,7 @@
    "home": "https://vandal.elespanol.com/",
    "status": "ok",
    "items": 30,
-   "newest": "2026-12-11T04:33:00Z",
+   "newest": "2026-12-11T18:00:00Z",
    "error": null
   },
   {
@@ -58,7 +58,7 @@
    "home": "https://www.3djuegos.com/",
    "status": "ok",
    "items": 27,
-   "newest": "2026-12-11T05:45:23Z",
+   "newest": "2026-12-11T19:15:23Z",
    "error": null
   },
   {
@@ -67,112 +67,112 @@
    "home": "https://www.eurogamer.es/",
    "status": "ok",
    "items": 100,
-   "newest": "2026-12-11T04:09:30Z",
+   "newest": "2026-12-11T10:21:50Z",
    "error": null
   }
  ],
  "highlights": [
   {
-   "id": "1bde2a19d78a",
-   "title": "Spyro: A Realm Beyond Receives April 2027 Release Date For Xbox Game Pass",
-   "url": "https://www.purexbox.com/news/2026/12/spyro-a-realm-beyond-receives-april-2027-release-date-for-xbox-game-pass",
+   "id": "4521bd49c036",
+   "title": "Star Wars: KOTOR Remake Dev Explains Why Xbox Game Pass Mention Was Removed",
+   "url": "https://www.purexbox.com/news/2026/12/star-wars-kotor-remake-dev-explains-why-xbox-game-pass-mention-was-removed",
    "source": "Pure Xbox",
    "source_id": "purexbox",
-   "published": "2026-12-11T03:04:00Z",
+   "published": "2026-12-11T17:12:00Z",
    "also": [],
-   "image": "https://images.purexbox.com/1bd5c2f4c22a4/large.jpg"
+   "image": "https://images.purexbox.com/f62b771425172/large.jpg"
   },
   {
-   "id": "e9950542dc0a",
-   "title": "Race to the Top in Forza Horizon 6: Racers Paradise, Coming January 21",
-   "url": "https://news.xbox.com/en-us/2026/12/10/forza-horizon-6-dlc-racers-paradise/",
+   "id": "bd627164f22d",
+   "title": "Next Week on XBOX: New Games for December 14 to 18",
+   "url": "https://news.xbox.com/en-us/2026/12/11/next-week-on-xbox-new-games-for-december-14-to-18/",
    "source": "Xbox Wire",
    "source_id": "xboxwire",
-   "published": "2026-12-11T04:00:57Z",
+   "published": "2026-12-11T15:00:00Z",
    "also": [],
-   "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/FH6-Exp1Reveal_PressKit-01-01-Racers_Paradise-16x9-1-d667bd8d5abce84703aa-1024x576.jpg"
+   "image": "https://store-images.s-microsoft.com/image/apps.22185.13893396622111701.d81e237c-b895-4fb9-b206-5b90f082b793.3edddb1e-2f69-413c-bb50-168d2fa3447f?w=400&h=600"
   },
   {
-   "id": "df9b4b44f771",
-   "title": "Spyro: A Realm Beyond enseña gameplay y desvela su fecha de lanzamiento",
-   "url": "https://vandal.elespanol.com/noticia/2026345019/spyro-a-realm-beyond-ensena-gameplay-y-desvela-su-fecha-de-lanzamiento/",
+   "id": "a154ee865c84",
+   "title": "Microsoft responde al polémico mensaje del estudio de Big Walk en TGA 2026 que pidió boicot a Xbox y Game Pass",
+   "url": "https://vandal.elespanol.com/noticia/2026345055/microsoft-responde-al-polemico-mensaje-del-estudio-de-big-walk-en-tga-2026-que-pidio-boicot-a-xbox-y-game-pass/",
    "source": "Vandal",
    "source_id": "vandal",
-   "published": "2026-12-11T03:13:00Z",
+   "published": "2026-12-11T16:54:00Z",
    "also": [],
-   "image": "https://media.vandal.net/m/12-2026/11/202612114125778_1.jpg"
+   "image": "https://media.vandal.net/m/12-2026/11/202612111748562_1.jpg"
   }
  ],
  "items": [
   {
-   "id": "db85a77a82d8",
-   "title": "Star Wars: KOTOR Remake Gets Re-Revealed, But Is It Definitely On Xbox Game Pass?",
-   "url": "https://www.purexbox.com/news/2026/12/star-wars-kotor-remake-gets-re-revealed-but-is-it-definitely-on-xbox-game-pass",
-   "source": "Pure Xbox",
-   "source_id": "purexbox",
-   "published": "2026-12-11T04:48:00Z",
-   "also": [],
-   "image": "https://images.purexbox.com/2cf534d5396ec/large.jpg"
-  },
-  {
-   "id": "2df8ef52e9ef",
-   "title": "Marvel Rivals Gets Doctor Doom As Playable Character in Season 12",
-   "url": "https://playday.one/2026/12/11/marvel-rivals-gets-doctor-doom-as-playable-character-in-season-12/",
+   "id": "d086a5d79d65",
+   "title": "Tifa Makes Her Way to ‘Honkai: Star Rail’ in ‘FINAL FANTASY VII Remake’ Series Collab, Set for Q3 ’27",
+   "url": "https://playday.one/2026/12/11/tifa-makes-her-way-to-honkai-star-rail-in-final-fantasy-vii-remake-series-collab-set-for-q3-27/",
    "source": "XboxEra",
    "source_id": "xboxera",
-   "published": "2026-12-11T04:24:44Z",
+   "published": "2026-12-11T19:43:51Z",
    "also": [],
-   "image": "https://i0.wp.com/playday.one/wp-content/uploads/2026/12/marvel-rivals-doctor-doom-season-12.jpg?fit=1237%2C589&ssl=1"
+   "image": "https://i0.wp.com/playday.one/wp-content/uploads/2026/12/EN-2-scaled.jpg?fit=2048%2C1152&ssl=1"
   },
   {
-   "id": "5cc688397572",
-   "title": "\"Cancelad vuestra suscripción a Game Pass\". El boicot contra XBOX se ha colado en los Game Awards en pleno discurso de agradecimiento",
-   "url": "https://www.3djuegos.com/juegos/big-walk/noticias/cancelad-vuestra-suscripcion-a-game-pass-boicot-xbox-se-ha-colado-game-awards-pleno-discurso-agradecimiento",
-   "source": "3DJuegos",
-   "source_id": "3djuegos",
-   "published": "2026-12-11T04:10:00Z",
+   "id": "c18695cee397",
+   "title": "TMNT Shine Under Asphalt’s Spotlight",
+   "url": "https://news.xbox.com/en-us/2026/12/11/tmnt-shine-under-asphalts-spotlight/",
+   "source": "Xbox Wire",
+   "source_id": "xboxwire",
+   "published": "2026-12-11T18:30:00Z",
    "also": [],
-   "image": "https://i.blogs.es/098730/big-walk/1024_2000.jpeg"
+   "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/AL_UP16_BCNA9-38370_TMNT_Keyart_01_Resizes_1920x1080-c2a53fb88b29b60d0456-1024x576.jpg"
   },
   {
-   "id": "f2756dfff99f",
-   "title": "'Cancel Your Game Pass, Boycott Xbox Games' - Big Walk Developer Speaks Out At TGA 2026",
-   "url": "https://www.purexbox.com/news/2026/12/cancel-your-game-pass-boycott-xbox-games-big-walk-developer-speaks-out-at-tga-2026",
+   "id": "a58e7e8455e6",
+   "title": "How Community Tournaments Inspired Super Animal Royale’s Competitive Mode",
+   "url": "https://news.xbox.com/en-us/2026/12/11/how-community-tournaments-inspired-super-animal-royale/",
+   "source": "Xbox Wire",
+   "source_id": "xboxwire",
+   "published": "2026-12-11T18:00:00Z",
+   "also": [],
+   "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Super-Animal-Royale-Tundra-Tumble-992089482e7d85a40d67.jpg"
+  },
+  {
+   "id": "bbffdaf0d72c",
+   "title": "Microsoft CFO Delivers Statement On The Future Of Xbox At Annual Shareholders Meeting",
+   "url": "https://www.purexbox.com/news/2026/12/microsoft-cfo-delivers-statement-on-the-future-of-xbox-at-annual-shareholders-meeting",
    "source": "Pure Xbox",
    "source_id": "purexbox",
-   "published": "2026-12-11T02:51:00Z",
+   "published": "2026-12-11T15:30:00Z",
    "also": [],
-   "image": "https://images.purexbox.com/33f9d0ed2f556/large.jpg"
+   "image": "https://images.purexbox.com/638b86f3b6b02/large.jpg"
   },
   {
-   "id": "204d9fa70449",
-   "title": "How the Umbral Grapple is Evolving Combat for Lords of the Fallen II",
-   "url": "https://news.xbox.com/en-us/2026/12/10/how-the-umbral-grapple-is-evolving-combat-for-lords-of-the-fallen-ii/",
-   "source": "Xbox Wire",
-   "source_id": "xboxwire",
-   "published": "2026-12-11T02:40:00Z",
+   "id": "559104a982ad",
+   "title": "Dying Light 2 Has Just Received Its Biggest Xbox Reduction Of All Time",
+   "url": "https://www.purexbox.com/news/2026/12/dying-light-2-has-just-received-its-biggest-xbox-reduction-of-all-time",
+   "source": "Pure Xbox",
+   "source_id": "purexbox",
+   "published": "2026-12-11T14:00:00Z",
    "also": [],
-   "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/GIF1-12d20f9aec2e1c342e74.gif"
+   "image": "https://images.purexbox.com/2b3170aebf8f9/large.jpg"
   },
   {
-   "id": "d9462ce07cef",
-   "title": "The Dark and Vast Lands of The Witcher 4",
-   "url": "https://news.xbox.com/en-us/2026/12/10/the-dark-and-vast-lands-of-the-witcher-4/",
-   "source": "Xbox Wire",
-   "source_id": "xboxwire",
-   "published": "2026-12-11T02:35:00Z",
+   "id": "c2e60507d640",
+   "title": "El estudio de Left 4 Dead vuelve con la secuela de su éxito en Game Pass. El nuevo Back 4 Blood se deshace de todo lo que no gustó y confirma fecha",
+   "url": "https://www.3djuegos.com/juegos/back-4-blood-2/noticias/estudio-left-4-dead-vuelve-secuela-su-exito-game-pass-nuevo-back-4-blood-se-deshace-todo-que-no-gusto-confirma-fecha",
+   "source": "3DJuegos",
+   "source_id": "3djuegos",
+   "published": "2026-12-11T13:17:05Z",
    "also": [],
-   "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/TW4_TGA2026_Ciri_Foglets_3840x2160_CLEAN-bc31535a4b88db57d40d-1024x576.jpg"
+   "image": "https://i.blogs.es/243cff/back-4-blood-12/1024_2000.jpeg"
   },
   {
-   "id": "26e43a6dc87f",
-   "title": "El sucesor espiritual de Mass Effect ya se puede jugar gratis: Exodus estrena una demo de más de una hora",
-   "url": "https://vandal.elespanol.com/noticia/2026345013/el-sucesor-espiritual-de-mass-effect-ya-se-puede-jugar-gratis-exodus-estrena-una-demo-de-mas-de-una-hora/",
+   "id": "f16480bbaf7b",
+   "title": "Lords of the Fallen 2 confirma su fecha de lanzamiento con un nuevo tráiler y anuncia su primera expansión",
+   "url": "https://vandal.elespanol.com/noticia/2026345041/lords-of-the-fallen-2-confirma-su-fecha-de-lanzamiento-con-un-nuevo-trailer-y-anuncia-su-primera-expansion/",
    "source": "Vandal",
    "source_id": "vandal",
-   "published": "2026-12-11T02:18:00Z",
+   "published": "2026-12-11T12:47:00Z",
    "also": [],
-   "image": "https://media.vandal.net/m/12-2026/9/202612917554198_1.jpg"
+   "image": "https://media.vandal.net/m/12-2026/11/2026121113271718_1.jpg"
   }
  ],
  "summary": null

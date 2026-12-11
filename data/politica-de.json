@@ -3,8 +3,8 @@
  "tab": "politica-de",
  "title": "Política de Alemania",
  "description": "Bundesregierung, Bundestag y partidos",
- "generated": "2026-12-11T06:14:25Z",
- "checked": "2026-12-11T06:14:25Z",
+ "generated": "2026-12-11T20:06:35Z",
+ "checked": "2026-12-11T20:06:35Z",
  "status": "ok",
  "sources": [
   {
@@ -13,7 +13,7 @@
    "home": "https://www.tagesschau.de/inland/",
    "status": "ok",
    "items": 49,
-   "newest": "2026-12-11T04:15:21Z",
+   "newest": "2026-12-11T18:55:34Z",
    "error": null
   },
   {
@@ -22,7 +22,7 @@
    "home": "https://www.spiegel.de/politik/",
    "status": "ok",
    "items": 20,
-   "newest": "2026-12-11T05:15:00Z",
+   "newest": "2026-12-11T19:26:00Z",
    "error": null
   },
   {
@@ -30,8 +30,8 @@
    "name": "FAZ",
    "home": "https://www.faz.net/aktuell/politik/",
    "status": "ok",
-   "items": 45,
-   "newest": "2026-12-11T05:49:51Z",
+   "items": 43,
+   "newest": "2026-12-11T18:59:24Z",
    "error": null
   },
   {
@@ -40,7 +40,7 @@
    "home": "https://www.zeit.de/politik/",
    "status": "ok",
    "items": 15,
-   "newest": "2026-12-11T05:51:44Z",
+   "newest": "2026-12-11T19:50:28Z",
    "error": null
   },
   {
@@ -48,21 +48,93 @@
    "name": "DW",
    "home": "https://www.dw.com/en/germany/s-1432",
    "status": "ok",
-   "items": 9,
-   "newest": "2026-12-10T15:11:00Z",
+   "items": 12,
+   "newest": "2026-12-11T18:14:00Z",
    "error": null
   }
  ],
  "highlights": [
   {
-   "id": "a2d67bc27b89",
-   "title": "Deutschland Liveblog: Hubig wirbt für Arbeitsgruppe zu AfD-Verbotsverfahren",
-   "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-hubig-wirbt-fuer-arbeitsgruppe-zu-afd-verbotsverfahren-faz-110093143.html",
+   "id": "696e4bd6be58",
+   "title": "Kühnert: \"Glaube nicht mehr an Zauberfaktor des Personalwechsels\"",
+   "url": "https://www.tagesschau.de/inland/spd-kuehnert-interview-100.html",
+   "source": "tagesschau",
+   "source_id": "tagesschau",
+   "published": "2026-12-11T16:43:48Z",
+   "also": [],
+   "image": "https://images.tagesschau.de/image/a55dc327-e476-4d93-8332-e310b25beba3/AAABomXFZJI/AAABnSSvrFg/16x9-big/kuehnert-186.jpg?width=1920"
+  },
+  {
+   "id": "7f6b805c69ed",
+   "title": "Deutschland Liveblog: Siegmunds Innenminister hat AfD-Akten des Verfassungsschutzes angefordert",
+   "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-siegmunds-innenminister-hat-afd-akten-des-verfassungsschutzes-angefordert-faz-110093143.html",
    "source": "FAZ",
    "source_id": "faz",
-   "published": "2026-12-11T05:49:51Z",
+   "published": "2026-12-11T17:13:43Z",
    "also": [],
-   "image": "https://media0.faz.net/image/d736a3c010db/w3798h2136x0y0/202612/56e14f56-0a70-4902-a47c-fba83a900ec9/10-12-2026-berlin-stefanie.webp"
+   "image": "https://media0.faz.net/image/766ee47c79d2/w3744h2106x0y195/202612/468b69a3-d3bd-4556-8037-044758147e65/der-neue-innenminister-von.webp"
+  },
+  {
+   "id": "8b6ecc72a146",
+   "title": "Israel: Friedrich Merz setzt auf enge Beziehungen zu Gadi Eisenkot",
+   "url": "https://www.spiegel.de/politik/israel-friedrich-merz-setzt-auf-enge-beziehungen-zu-gadi-eisenkot-a-99675859-ad74-41c4-a1ff-77dec2865228",
+   "source": "Spiegel",
+   "source_id": "spiegel",
+   "published": "2026-12-11T17:08:00Z",
+   "also": [],
+   "image": "https://cdn.prod.www.spiegel.de/images/33c84896-efad-4790-a121-79b2cbcda473_w520_r2.08_fpx39.31_fpy44.99.jpg"
+  }
+ ],
+ "items": [
+  {
+   "id": "4cc39bbe5d71",
+   "title": "Lars Klingbeil: Er macht den Weg frei",
+   "url": "https://www.zeit.de/politik/deutschland/2026-12/spd-partei-vorsitz-lars-klingbeil-manuela-schwesig",
+   "source": "Zeit",
+   "source_id": "zeit",
+   "published": "2026-12-11T19:50:28Z",
+   "also": [],
+   "image": "https://img.zeit.de/politik/deutschland/2026-12/lars-klingbeil-spd-koalition-bild-2/original__640x360"
+  },
+  {
+   "id": "b4b63e9986a2",
+   "title": "Sachsen-Anhalt: Staatssekretärin Flora Höner zu Altenschildesche tritt Amt nicht an",
+   "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-staatssekretaerin-flora-hoener-zu-altenschildesche-tritt-amt-nicht-an-a-66ef0cc8-17b4-4c34-b483-1118426391ff",
+   "source": "Spiegel",
+   "source_id": "spiegel",
+   "published": "2026-12-11T19:26:00Z",
+   "also": [],
+   "image": "https://cdn.prod.www.spiegel.de/images/3cb57bcd-f074-43b4-9d70-a222985711da_w520_r2.08_fpx36_fpy50.jpg"
+  },
+  {
+   "id": "68f38d9ed1ac",
+   "title": "Bosnien-Hercegovina: Ein Dodik geht, ein Dodik kommt",
+   "url": "https://www.faz.net/aktuell/politik/ausland/milorad-dodik-baut-sohn-igor-in-bosnien-hercegovina-als-nachfolger-auf-201767093.html",
+   "source": "FAZ",
+   "source_id": "faz",
+   "published": "2026-12-11T18:59:24Z",
+   "also": [],
+   "image": "https://media0.faz.net/image/e85deeb9aed3/w6000h3375x0y42/202610/49110854-65ef-4038-9a51-cc93b0d07c49/der-separatistenfuehrer.webp"
+  },
+  {
+   "id": "f84c81b58c96",
+   "title": "SPD-Vorsitz: Klingbeils pragmatischer Kurs ist gescheitert",
+   "url": "https://www.faz.net/aktuell/politik/inland/lars-klingbeil-gibt-spd-vorsitz-ab-sein-pragmatischer-kurs-ist-gescheitert-201768623.html",
+   "source": "FAZ",
+   "source_id": "faz",
+   "published": "2026-12-11T18:46:59Z",
+   "also": [],
+   "image": "https://media0.faz.net/image/b3bace550eb7/w5000h2812x0y261/202612/f790b1bf-fb3d-423b-bd97-d25183b81977/klingbeil-im-november-in.webp"
+  },
+  {
+   "id": "1a5e97ac6f51",
+   "title": "Zentralrat der Juden: Präsident Schuster kritisiert antisemitische Äußerungen der AfD",
+   "url": "https://www.spiegel.de/politik/deutschland/zentralrat-der-juden-praesident-schuster-kritisiert-antisemitische-aeusserungen-der-afd-a-8754e320-4973-4ae3-b3ce-82b4cf4307dc",
+   "source": "Spiegel",
+   "source_id": "spiegel",
+   "published": "2026-12-11T18:15:00Z",
+   "also": [],
+   "image": "https://cdn.prod.www.spiegel.de/images/6c3abd52-f4a5-4c31-935b-ce330459f1a6_w520_r2.08_fpx37.99_fpy45.jpg"
   },
   {
    "id": "01c1a5d96eef",
@@ -70,91 +142,21 @@
    "url": "https://www.tagesschau.de/inland/innenpolitik/was-sich-bei-der-pflege-aendert-bundestag-100.html",
    "source": "tagesschau",
    "source_id": "tagesschau",
-   "published": "2026-12-11T04:15:21Z",
+   "published": "2026-12-11T16:40:45Z",
    "also": [],
    "image": "https://images.tagesschau.de/image/09c64a56-8d1c-4a9f-afca-c43cfb1c1a21/AAABm-RL5mk/AAABnSSvrFg/16x9-big/pflegekosten-104.jpg?width=1920"
   },
   {
-   "id": "1260d95105e3",
-   "title": "Ministerpräsidentenkonferenz in Berlin: Das erste Treffen",
-   "url": "https://www.zeit.de/politik/2026-12/ministerpraesidentenkonferenz-berlin-ulrich-siegmund-nachrichtenpodcast",
-   "source": "Zeit",
-   "source_id": "zeit",
-   "published": "2026-12-11T04:55:46Z",
-   "also": [],
-   "image": "https://img.zeit.de/politik/2026-12/was-jetzt-isegmund-ministerpraesident/original__640x360"
-  }
- ],
- "items": [
-  {
-   "id": "a4283d3f7f00",
-   "title": "Parteiverbote in Europa: Feuer mit Feuer bekämpfen. Oder: Ist es klug, die AfD zu verbieten?",
-   "url": "https://www.zeit.de/politik/2026-12/parteiverbote-europa-erkenntnisse-zweiter-weltkrieg",
-   "source": "Zeit",
-   "source_id": "zeit",
-   "published": "2026-12-11T05:51:44Z",
-   "also": [],
-   "image": "https://img.zeit.de/politik/2026-12/parteiverbote-europa-erkenntnisse/original__640x360"
-  },
-  {
-   "id": "1f8f9e561aeb",
-   "title": "Nur vier Krankenkassen haben einen Beauftragten bei Behandlungsfehlern",
-   "url": "https://www.spiegel.de/politik/deutschland/nur-vier-krankenkassen-haben-einen-beauftragten-bei-behandlungsfehlern-a-63ceed12-61d3-4f14-afc4-b5caa2c6a4c4",
-   "source": "Spiegel",
-   "source_id": "spiegel",
-   "published": "2026-12-11T05:15:00Z",
-   "also": [],
-   "image": "https://cdn.prod.www.spiegel.de/images/5b3900e3-67d2-484a-a07f-af0359a945f2_w520_r2.08_fpx31.63_fpy54.99.jpg"
-  },
-  {
-   "id": "7f00933504ec",
-   "title": "Rechtsruck in Deutschland: Beginnt jetzt die Operation Aufräumen von rechts?",
-   "url": "https://www.zeit.de/politik/2026-12/rechtsruck-deutschland-afd-ulrich-siegmund-politikpodcast",
-   "source": "Zeit",
-   "source_id": "zeit",
-   "published": "2026-12-11T05:00:08Z",
-   "also": [],
-   "image": "https://img.zeit.de/politik/deutschland/2026-12/politikteil-sachsen-anhalt-ulrich-siegmund/original__640x360"
-  },
-  {
-   "id": "38e87336e133",
-   "title": "News: AfD-Pläne in Sachsen-Anhalt, Nvidia-Chips in China, Wort des Jahres",
-   "url": "https://www.spiegel.de/politik/deutschland/news-afd-plaene-in-sachsen-anhalt-nvidia-chips-in-china-wort-des-jahres-a-c4769c20-f008-47b6-a6d1-544140eb8bc9",
-   "source": "Spiegel",
-   "source_id": "spiegel",
-   "published": "2026-12-11T04:43:00Z",
-   "also": [],
-   "image": "https://cdn.prod.www.spiegel.de/images/be0195d3-55e3-403a-82a3-d12805d54835_w520_r2.08_fpx61.82_fpy49.99.jpg"
-  },
-  {
-   "id": "0c9b51e26dc0",
-   "title": "Liveblog Nahost: EU-Spitze hofft nach Machtwechsel in Israel auf Neuanfang",
-   "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-eu-spitze-hofft-nach-machtwechsel-in-israel-auf-neuanfang-faz-200583539.html",
-   "source": "FAZ",
-   "source_id": "faz",
-   "published": "2026-12-11T03:22:00Z",
-   "also": [],
-   "image": "https://media0.faz.net/image/418388a50bf9/w5472h3078x0y285/202612/7584f1f3-3cba-456e-9fbf-470a38eff3ed/gadi-eisenkot-ist-neuer.webp"
-  },
-  {
-   "id": "05d0d84f1b5d",
-   "title": "Bundestag beschließt mehr Lärmschutz an Flughäfen",
-   "url": "https://www.tagesschau.de/inland/innenpolitik/schutz-fluglaerm-100.html",
+   "id": "082326095383",
+   "title": "Bundestag beschließt schwarz-rote Pflegereform",
+   "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-pflegereform-100.html",
    "source": "tagesschau",
    "source_id": "tagesschau",
-   "published": "2026-12-11T02:10:00Z",
-   "also": [],
-   "image": "https://images.tagesschau.de/image/678720f9-3034-4120-ac15-95a8b7e27ba4/AAABomLdTRo/AAABnSSvrFg/16x9-big/flugzeug-flughafen-frankfurt-100.jpg?width=1920"
-  },
-  {
-   "id": "93a54262bf5f",
-   "title": "Friedrich Merz: Erstes Treffen mit Siegmund wird zur Belastungsprobe",
-   "url": "https://www.spiegel.de/politik/friedrich-merz-erstes-treffen-mit-siegmund-wird-zur-belastungsprobe-a-85bcd5c4-f7ec-4d39-9608-18ae7c12adce",
-   "source": "Spiegel",
-   "source_id": "spiegel",
-   "published": "2026-12-10T21:01:00Z",
-   "also": [],
-   "image": "https://cdn.prod.www.spiegel.de/images/3c7db3fb-3a4c-4510-9b23-a9b46550c11f_w520_r2.08_fpx48_fpy50.jpg"
+   "published": "2026-12-11T11:27:09Z",
+   "also": [
+    "Zeit"
+   ],
+   "image": "https://images.tagesschau.de/image/23f1f0e3-70c4-44aa-a04a-62be32032bbc/AAABomS5cpA/AAABnSSvrFg/16x9-big/merz-abstimmung-100.jpg?width=1920"
   }
  ],
  "summary": null

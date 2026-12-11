@@ -3,8 +3,8 @@
  "tab": "politica-es",
  "title": "Política de España",
  "description": "Gobierno, Congreso y partidos",
- "generated": "2026-12-11T06:14:26Z",
- "checked": "2026-12-11T06:14:26Z",
+ "generated": "2026-12-11T20:06:34Z",
+ "checked": "2026-12-11T20:06:34Z",
  "status": "ok",
  "sources": [
   {
@@ -13,7 +13,7 @@
    "home": "https://elpais.com/espana/",
    "status": "ok",
    "items": 19,
-   "newest": "2026-12-11T04:30:01Z",
+   "newest": "2026-12-11T18:00:00Z",
    "error": null
   },
   {
@@ -21,8 +21,8 @@
    "name": "El Mundo",
    "home": "https://www.elmundo.es/espana.html",
    "status": "ok",
-   "items": 56,
-   "newest": "2026-12-10T23:03:02Z",
+   "items": 54,
+   "newest": "2026-12-11T17:08:23Z",
    "error": null
   },
   {
@@ -31,7 +31,7 @@
    "home": "https://www.abc.es/espana/",
    "status": "ok",
    "items": 25,
-   "newest": "2026-12-11T06:05:52Z",
+   "newest": "2026-12-11T19:45:27Z",
    "error": null
   },
   {
@@ -40,7 +40,7 @@
    "home": "https://www.eldiario.es/politica/",
    "status": "ok",
    "items": 20,
-   "newest": "2026-12-11T05:02:25Z",
+   "newest": "2026-12-11T18:03:28Z",
    "error": null
   },
   {
@@ -49,112 +49,116 @@
    "home": "https://www.elconfidencial.com/espana/",
    "status": "ok",
    "items": 15,
-   "newest": "2026-12-11T06:00:00Z",
+   "newest": "2026-12-11T16:39:00Z",
    "error": null
   }
  ],
  "highlights": [
   {
-   "id": "1094f06ca2b9",
-   "title": "PP y Vox avanzan en la negociación mientras Abascal presiona para marcar perfil",
-   "url": "https://elpais.com/espana/2026-12-11/pp-y-vox-avanzan-en-la-negociacion-mientras-abascal-presiona-para-marcar-perfil.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-11T04:30:01Z",
-   "also": [],
-   "image": "https://imagenes.elpais.com/resizer/v2/NUHWRQK36BCY5OPPTPDQXTKX7U.jpg?auth=d89b5b968a4e04627cc7d15d21f12fe640c09d9c00ad7a079de14f9c8158183f"
-  },
-  {
-   "id": "c7d1989db8b8",
-   "title": "La oposición rechaza el reconocimiento al concebido no nacido por ir contra los derechos de las mujeres",
-   "url": "https://www.abc.es/espana/andalucia/oposicion-rechaza-reconocimiento-concebido-nacido-derechos-mujeres-20261211190908-nts.html",
-   "source": "ABC",
-   "source_id": "abc",
-   "published": "2026-12-11T06:05:52Z",
-   "also": [],
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/11/montero-maillo-RyKlF6g0okUy1MmPgyS59gI-1200x840@diario_abc.jpg"
-  },
-  {
-   "id": "5eff5e134917",
-   "title": "Óscar Puente afirma que ningún miembro del PSOE “de los que desfilan estos días por los medios” será el sucesor de Sánchez",
-   "url": "https://www.eldiario.es/politica/oscar-puente-afirma-miembro-psoe-desfilan-dias-medios-sera-sucesor-sanchez_1_13726741.html",
+   "id": "550df782d9df",
+   "title": "La Fiscalía se opone a la retirada del pasaporte a Begoña Gómez ante la petición de HazteOir tras las elecciones",
+   "url": "https://www.eldiario.es/politica/fiscalia-opone-retirada-pasaporte-begona-gomez-elecciones-peticion-hazteoir_1_13731220.html",
    "source": "elDiario.es",
    "source_id": "eldiario",
-   "published": "2026-12-11T05:02:25Z",
+   "published": "2026-12-11T18:03:28Z",
+   "also": [
+    "ABC"
+   ],
+   "image": "https://static.eldiario.es/clip/0e6b6bf5-6b2b-42a2-8dd2-089c3996e54b_16-9-discover-aspect-ratio_default_0_x1054y498.jpg"
+  },
+  {
+   "id": "86ec3abe0fd0",
+   "title": "La Audiencia Nacional da la razón a la Fundación Franco y suspende la ejecución del procedimiento previo para instar a su extinción",
+   "url": "https://elpais.com/espana/2026-12-11/la-audiencia-nacional-da-la-razon-a-la-fundacion-franco-y-suspende-la-ejecucion-del-procedimiento-previo-para-instar-a-su-extincion.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-11T17:56:02Z",
    "also": [],
-   "image": "https://static.eldiario.es/clip/ba9179fb-48cd-42ae-a10a-25b5e775e6fc_16-9-discover-aspect-ratio_default_0_x999y428.jpg"
+   "image": "https://imagenes.elpais.com/resizer/v2/EOIUELFJAVH2JIDQYN4NYCETEU.jpg?auth=96c81c34aa328b187ae16fd18a402af08caddf024bc23f73879acabc3a06a798"
+  },
+  {
+   "id": "2efa721f52e0",
+   "title": "Ayuso, proclamada candidata única ante el congreso del PP de Madrid de enero",
+   "url": "https://www.abc.es/espana/madrid/ayuso-proclamada-candidata-unica-ante-congreso-pp-20261211203646-nt.html",
+   "source": "ABC",
+   "source_id": "abc",
+   "published": "2026-12-11T19:36:47Z",
+   "also": [],
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/11/ayuso-pp-RAnGdtNqDNhbUSgTMjgk0TJ-1200x840@diario_abc.jpg"
   }
  ],
  "items": [
   {
-   "id": "c97117f5df9a",
-   "title": "El reconocimiento al concebido no nacido entra en la legislatura andaluza",
-   "url": "https://www.abc.es/espana/andalucia/reconocimiento-concebido-nacido-entra-legislatura-andaluza-20261211070540-nts.html",
+   "id": "425b4c5000a2",
+   "title": "Las sanciones a Delcy agrietan todavía más el traspaso de poderes de Sánchez a Feijóo",
+   "url": "https://www.abc.es/espana/moncloa-advierte-pp-mantener-sanciones-delcy-rodriguez-20261211141736-nt.html",
    "source": "ABC",
    "source_id": "abc",
-   "published": "2026-12-11T06:05:41Z",
+   "published": "2026-12-11T19:24:23Z",
    "also": [],
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/11/concebido-no-nacido-R0lo3VHtZPRJIZSwaSTMsVN-1200x840@diario_abc.jpg"
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/11/1517708666-RvEFVj5w6P23MI6zEzAs7pN-1200x840@diario_abc.jpg"
   },
   {
-   "id": "8f3e123bdeea",
-   "title": "Los letrados de la Junta Electoral Central proponen rechazar el recurso de Vox y PP para repetir las elecciones en Melilla",
-   "url": "https://www.eldiario.es/politica/letrados-junta-electoral-central-proponen-rechazar-recurso-vox-pp-repetir-elecciones-melilla_1_13728626.html",
-   "source": "elDiario.es",
-   "source_id": "eldiario",
-   "published": "2026-12-11T05:00:20Z",
-   "also": [],
-   "image": "https://static.eldiario.es/clip/61abc430-05f3-4969-81a6-6f779d4d5566_16-9-discover-aspect-ratio_default_1157724.jpg"
-  },
-  {
-   "id": "0d7a42a497f2",
-   "title": "Xavier García Albiol, tajante sobre si dejará la alcaldía de Badalona para ser ministro de Feijóo: «No, no seré ministro con toda seguridad»",
-   "url": "https://www.abc.es/espana/cataluna/xavier-garcia-albiol-tajante-sobre-dejara-alcaldia-20261211054500-nt.html",
+   "id": "10b4bc5fe980",
+   "title": "El PSIB elige por unanimidad a Amanda Fernández para disputar el Govern a Prohens",
+   "url": "https://www.abc.es/espana/baleares/amanda-fernandez-favorita-relevar-rosario-sanchez-psoe-20261211102309-nt.html",
    "source": "ABC",
    "source_id": "abc",
-   "published": "2026-12-11T04:45:15Z",
+   "published": "2026-12-11T19:05:53Z",
    "also": [],
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/11/1-RFEpjkx6ygssswLMBfq3O2J-1200x840@diario_abc.PNG"
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/11/armengol%20y%20amanda%20-RSm6bMhpIUWKyPu1yFOXCKK-1200x840@diario_abc.jpeg"
   },
   {
-   "id": "e593fbdfb6fc",
-   "title": "Álvarez de Toledo presenta las credenciales de Feijóo en el exterior: un giro radical respecto a Sánchez",
-   "url": "https://elpais.com/espana/elecciones-generales/2026-12-11/alvarez-de-toledo-presenta-las-credenciales-de-feijoo-en-el-exterior-un-giro-radical-respecto-a-sanchez.html",
+   "id": "08ff497e1361",
+   "title": "El Gobierno pide que se posponga la votación europea sobre las sanciones a dirigentes venezolanos tras el choque con el PP",
+   "url": "https://elpais.com/espana/2026-12-11/feijoo-pide-a-sanchez-que-el-gobierno-en-funciones-se-oponga-al-levantamiento-de-sanciones-a-delcy-rodriguez.html",
    "source": "El País",
    "source_id": "elpais",
-   "published": "2026-12-11T04:30:01Z",
+   "published": "2026-12-11T17:16:16Z",
    "also": [],
-   "image": "https://imagenes.elpais.com/resizer/v2/QDRD5U5FZNKVLLNL4CX73YIRII.jpg?auth=e777366d9d1289f1ff7a01863245a9aa4d01226e66dc05548c4e41984b30fdcd"
+   "image": "https://imagenes.elpais.com/resizer/v2/CWHP776B7NGPVLAE6J5PUEOJ3M.jpeg?auth=0cde5f5b78bb08e95a5fdb040b9c67e7f3946b9f78723758e85693ca274b6b3b"
   },
   {
-   "id": "e8711f54b1f5",
-   "title": "Illa no quiere tener su \"procés\" con el Gobierno de Feijóo",
-   "url": "https://www.elmundo.es/cataluna/2026/12/11/6b1afda2e9cf4a10788b4596.html",
+   "id": "e7cdd7826092",
+   "title": "Feijóo exige a Sánchez rechazar que se levanten las sanciones a Delcy Rodríguez y Moncloa se niega a cambiar su posición y pide aplazar la votación en la UE",
+   "url": "https://www.elmundo.es/espana/2026/12/11/6b1be19ee85ece7e1f8b45a8.html",
    "source": "El Mundo",
    "source_id": "elmundo",
-   "published": "2026-12-10T23:03:02Z",
+   "published": "2026-12-11T16:42:49Z",
    "also": [],
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969312671735.jpg"
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969903787782.jpg"
   },
   {
-   "id": "fe076c61d249",
-   "title": "PP y Vox blindarán la apertura de fosas en una nueva Ley de Concordia: \"Basta ya de bandos\"",
-   "url": "https://www.elmundo.es/espana/2026/12/10/6b1ae7a2fdddff381e8b459e.html",
+   "id": "a497bba784e2",
+   "title": "El gobierno de Milei le impide la entrada al diputado español Enrique Santiago acusándolo de \"falso turismo\"",
+   "url": "https://www.elmundo.es/espana/2026/12/11/6b1c1a2ce4d4d898048b4571.html",
    "source": "El Mundo",
    "source_id": "elmundo",
-   "published": "2026-12-10T21:45:33Z",
+   "published": "2026-12-11T15:43:45Z",
    "also": [],
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969339336893.jpg"
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970032169697.jpg"
   },
   {
-   "id": "13753394fdb2",
-   "title": "La última maniobra de Sánchez en Bruselas para regalarle a Feijóo una cumbre endiablada: \"¿No sabía hasta ahora que no podría votar? Es malo para Europa\"",
-   "url": "https://www.elmundo.es/espana/2026/12/10/6b1ab8b1e85ece337e8b4590.html",
+   "id": "e77ab425b75f",
+   "title": "La Junta Electoral Central rechaza los recursos del PP y Vox contra el resultado de la votación del 29-N en Melilla",
+   "url": "https://www.elmundo.es/espana/2026/12/11/6b1bee83fc6c83034e8b456e.html",
    "source": "El Mundo",
    "source_id": "elmundo",
-   "published": "2026-12-10T21:45:24Z",
+   "published": "2026-12-11T14:57:36Z",
    "also": [],
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969300922091.jpg"
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/04/17964105963172.jpg"
+  },
+  {
+   "id": "55fa31232c64",
+   "title": "La Junta Electoral rechaza por unanimidad el recurso de Vox y PP para repetir las elecciones en Melilla",
+   "url": "https://www.eldiario.es/politica/junta-electoral-rechaza-unanimidad-recurso-vox-pp-repetir-elecciones-melilla_1_13730201.html",
+   "source": "elDiario.es",
+   "source_id": "eldiario",
+   "published": "2026-12-11T12:44:20Z",
+   "also": [
+    "ABC"
+   ],
+   "image": "https://static.eldiario.es/clip/79fe0a32-544d-49aa-a0fa-9000df99affc_16-9-discover-aspect-ratio_default_0.jpg"
   }
  ],
  "summary": null

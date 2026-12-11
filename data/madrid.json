@@ -3,8 +3,8 @@
  "tab": "madrid",
  "title": "Noticias de Madrid",
  "description": "Ciudad y Comunidad de Madrid",
- "generated": "2026-12-11T06:14:26Z",
- "checked": "2026-12-11T06:14:26Z",
+ "generated": "2026-12-11T20:06:35Z",
+ "checked": "2026-12-11T20:06:35Z",
  "status": "ok",
  "sources": [
   {
@@ -12,8 +12,8 @@
    "name": "Telemadrid",
    "home": "https://www.telemadrid.es/",
    "status": "ok",
-   "items": 33,
-   "newest": "2026-12-11T05:43:02Z",
+   "items": 32,
+   "newest": "2026-12-11T19:41:16Z",
    "error": null
   },
   {
@@ -22,7 +22,7 @@
    "home": "https://elpais.com/espana/madrid/",
    "status": "ok",
    "items": 33,
-   "newest": "2026-12-11T04:30:01Z",
+   "newest": "2026-12-11T17:23:21Z",
    "error": null
   },
   {
@@ -30,8 +30,8 @@
    "name": "El Mundo Madrid",
    "home": "https://www.elmundo.es/madrid.html",
    "status": "ok",
-   "items": 49,
-   "newest": "2026-12-10T23:06:18Z",
+   "items": 50,
+   "newest": "2026-12-11T17:45:25Z",
    "error": null
   },
   {
@@ -40,7 +40,7 @@
    "home": "https://www.abc.es/espana/madrid/",
    "status": "ok",
    "items": 25,
-   "newest": "2026-12-11T05:46:29Z",
+   "newest": "2026-12-11T19:36:47Z",
    "error": null
   },
   {
@@ -49,7 +49,7 @@
    "home": "https://www.eldiario.es/madrid/",
    "status": "ok",
    "items": 64,
-   "newest": "2026-12-10T21:40:30Z",
+   "newest": "2026-12-11T15:57:31Z",
    "error": null
   },
   {
@@ -58,7 +58,7 @@
    "home": "https://www.europapress.es/madrid/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-10T17:08:13Z",
+   "newest": "2026-12-11T16:59:30Z",
    "error": null
   },
   {
@@ -66,113 +66,113 @@
    "name": "20minutos Madrid",
    "home": "https://www.20minutos.es/madrid/",
    "status": "ok",
-   "items": 48,
-   "newest": "2026-12-11T03:55:00Z",
+   "items": 49,
+   "newest": "2026-12-11T19:47:10Z",
    "error": null
   }
  ],
  "highlights": [
   {
-   "id": "97c38a7ee4d1",
-   "title": "Temperaturas negativas y heladas débiles este viernes en Madrid",
-   "url": "https://www.telemadrid.es/noticias/madrid/temperaturas-negativas-heladas-debiles-viernes_1_2868718.html",
-   "source": "Telemadrid",
-   "source_id": "telemadrid",
-   "published": "2026-12-11T05:43:02Z",
-   "also": [],
-   "image": "https://static.telemadrid.es/clip/0514e0d8-50f7-4aa9-9c05-fbd963b81467_source-aspect-ratio_default_0.jpg"
-  },
-  {
-   "id": "f3d5e8aa636c",
-   "title": "PP y Vox impiden que Madrid homenajee a Marisa Manchado, Premio Nacional de Música en 2024, víctima del accidente ferroviario de Urda",
-   "url": "https://elpais.com/espana/madrid/2026-12-11/pp-y-vox-impiden-que-madrid-homenajee-a-marisa-manchado-premio-nacional-de-musica-en-2024-victima-del-accidente-ferroviario-de-urda.html",
-   "source": "El País Madrid",
-   "source_id": "elpais",
-   "published": "2026-12-11T04:30:01Z",
-   "also": [],
-   "image": "https://imagenes.elpais.com/resizer/v2/NGRJL5VBKBGOVFQHHALIQ3UHAU.JPG?auth=b070f64ce6dc7bec4005155e73415e8299a2a340b5fe6ecf4f182c301b80e1de"
-  },
-  {
-   "id": "0ce39c3cf0b5",
-   "title": "El negocio del ejército de estafadores que compraba coches con DNI robados",
-   "url": "https://www.abc.es/espana/madrid/banda-pelos-estafadores-coches-20261211012822-nt.html",
+   "id": "2efa721f52e0",
+   "title": "Ayuso, proclamada candidata única ante el congreso del PP de Madrid de enero",
+   "url": "https://www.abc.es/espana/madrid/ayuso-proclamada-candidata-unica-ante-congreso-pp-20261211203646-nt.html",
    "source": "ABC Madrid",
    "source_id": "abc",
-   "published": "2026-12-11T05:46:29Z",
+   "published": "2026-12-11T19:36:47Z",
    "also": [],
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/10/foto%202-Rs0mDFL5y9StTHqvnMFAWZP-1200x840@diario_abc.jpg"
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/11/ayuso-pp-RAnGdtNqDNhbUSgTMjgk0TJ-1200x840@diario_abc.jpg"
+  },
+  {
+   "id": "417f10413dfe",
+   "title": "Ayuso, proclamada candidata única para revalidar la presidencia del PP de Madrid",
+   "url": "https://www.telemadrid.es/noticias/madrid/ayuso-proclamada-candidata-unica-presidencia-pp-madrid_1_2870796.html",
+   "source": "Telemadrid",
+   "source_id": "telemadrid",
+   "published": "2026-12-11T19:41:16Z",
+   "also": [],
+   "image": "https://static.telemadrid.es/clip/28dfe03a-ef0b-480c-9711-a362e3f24fd4_source-aspect-ratio_default_0.jpg"
+  },
+  {
+   "id": "4ac966356081",
+   "title": "Salvar a Julieta, una operación solo posible en la sanidad pública y con un coste de 500.000 euros: “En otro país mi hija estaría muerta”",
+   "url": "https://elpais.com/espana/madrid/2026-12-11/salvar-a-julieta-una-operacion-solo-posible-en-la-sanidad-publica-y-con-un-coste-de-500000-euros-en-otro-pais-mi-hija-estaria-muerta.html",
+   "source": "El País Madrid",
+   "source_id": "elpais",
+   "published": "2026-12-11T17:23:21Z",
+   "also": [],
+   "image": "https://imagenes.elpais.com/resizer/v2/PMA2HHCXJNFBFIS2GDSCJAHV54.jpg?auth=fdffd0cec67768532bd6e4e287490cb26682d6914a9ccc2978b763adc29c42bc"
   }
  ],
  "items": [
   {
-   "id": "f2c38933bb73",
-   "title": "La transformación de Ermita del Santo, en imágenes: torres con azoteas verdes, un corredor peatonal y vistas a la ciudad",
-   "url": "https://www.20minutos.es/madrid/transformacion-ermita-santo-torres-con-azoteas-verdes-un-corredor-peatonal-vistas-ciudad_7071872_1.html",
+   "id": "0d21a9b4757d",
+   "title": "La cruz proyectada junto al Bernabéu para recordar la visita del Papa a Madrid rebaja su altura a 20 metros y eliminarán las luces",
+   "url": "https://www.20minutos.es/madrid/cruz-proyectada-junto-bernabeu-para-recordar-visita-papa-madrid-rebaja-su-altura-20-metros-eliminaran-las-luces_7072505_0.html",
    "source": "20minutos Madrid",
    "source_id": "20minutos",
-   "published": "2026-12-11T03:55:00Z",
+   "published": "2026-12-11T19:47:10Z",
    "also": [],
-   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/10/6b1acaf89ba132-13099810.jpeg"
+   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/09/6b198757105466-86708527.png"
   },
   {
-   "id": "f800e3a6737e",
-   "title": "El Ayuntamiento de Madrid abordará en 2027 con la nueva Delegación la alerta vecinal por drogas y armas tras los asesinatos en Tetuán",
-   "url": "https://www.20minutos.es/madrid/ayuntamiento-madrid-abordara-2027-con-nueva-delegacion-alerta-vecinal-por-drogas-armas-tras-los-asesinatos-tetuan_7071854_0.html",
+   "id": "3bb458857dcb",
+   "title": "Lotería de Navidad: claves para encontrar el número con el que sueñas",
+   "url": "https://www.telemadrid.es/sorteo-loteria-navidad/Loteria-de-Navidad-2025-como-buscar-el-numero-de-tus-suenos-0-2829617044--20251029055906.html",
+   "source": "Telemadrid",
+   "source_id": "telemadrid",
+   "published": "2026-12-11T19:38:00Z",
+   "also": [],
+   "image": "https://static.telemadrid.es/clip/456228c3-95ce-40c6-a456-4f3b36c3870d_source-aspect-ratio_default_0.jpg"
+  },
+  {
+   "id": "25391f4dafda",
+   "title": "Ayuso defiende que el cambio de Gobierno acaba con las broncas \"estériles\" Madrid-Cataluña",
+   "url": "https://www.20minutos.es/madrid/ayuso-defiende-que-cambio-gobierno-acaba-con-las-broncas-esteriles-madrid-cataluna_7072495_0.html",
    "source": "20minutos Madrid",
    "source_id": "20minutos",
-   "published": "2026-12-11T03:55:00Z",
+   "published": "2026-12-11T19:13:44Z",
    "also": [],
-   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2023/09/20/sanz-acompanada-de-policia-nacional.jpeg"
+   "image": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/12/11/6b1c4af3030a65-97001994.r_d.960-640-13545.jpeg"
   },
   {
-   "id": "8be4f7d44cf9",
-   "title": "La vuelta de los conciertos al Bernabéu dependerá de una autorización municipal",
-   "url": "https://www.abc.es/espana/madrid/vuelta-conciertos-bernabeu-dependera-autorizacion-municipal-20261210135648-nt.html",
+   "id": "b29f21b82484",
+   "title": "Ayuso aboga por derogar la Ley de Memoria Histórica \"redactada por Bildu\"",
+   "url": "https://www.elmundo.es/madrid/2026/12/11/6b1c2e85e9cf4ade428b4582.html",
+   "source": "El Mundo Madrid",
+   "source_id": "elmundo",
+   "published": "2026-12-11T17:45:25Z",
+   "also": [],
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970091018575.jpg"
+  },
+  {
+   "id": "8c1fd02bd748",
+   "title": "Matute, en las quinielas como ministra de Sanidad: «Ahora estamos en este río, cuando venga ese puente lo pensaremos»",
+   "url": "https://www.abc.es/espana/madrid/matute-quinielas-ministra-sanidad-rio-venga-puente-20261211101818-nt.html",
    "source": "ABC Madrid",
    "source_id": "abc",
-   "published": "2026-12-10T23:35:15Z",
+   "published": "2026-12-11T17:37:05Z",
    "also": [],
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/10/1481807132-U20609936686kBE-RJ7ULKn5JdZ1DqdeUfw6AgK-1200x840@diario_abc.JPG"
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/11/fatima-matute-RhwFfPzpo0oCU17evQrZJtJ-1200x840@diario_abc.jpg"
   },
   {
-   "id": "860b7b7dcf9f",
-   "title": "Ayuso y Vox, un tira y afloja de 24 meses con la inmigración que vuelve en días \"vitales\" (y que ya mira a mayo)",
-   "url": "https://www.elmundo.es/madrid/2026/12/11/6b1ab223fdddff10528b4583.html",
-   "source": "El Mundo Madrid",
-   "source_id": "elmundo",
-   "published": "2026-12-10T23:06:08Z",
-   "also": [],
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969117617278.jpg"
-  },
-  {
-   "id": "a7a9c10efae5",
-   "title": "Nuevas medidas para controlar a los tuk-tuk en las calles de Madrid: las empresas que los usen tendrán un mes para inscribirse en un registro municipal",
-   "url": "https://www.elmundo.es/madrid/2026/12/11/6b1ae09121efa0da648b459d.html",
-   "source": "El Mundo Madrid",
-   "source_id": "elmundo",
-   "published": "2026-12-10T23:06:06Z",
-   "also": [],
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969236427289.jpg"
-  },
-  {
-   "id": "628bd722939b",
-   "title": "Julieta recibió los pulmones más pequeños del mundo, de apenas ocho centímetros",
-   "url": "https://elpais.com/espana/madrid/2026-12-11/julieta-recibio-los-pulmones-mas-pequenos-del-mundo-de-apenas-ocho-centimetros.html",
-   "source": "El País Madrid",
-   "source_id": "elpais",
-   "published": "2026-12-10T23:05:00Z",
-   "also": [],
-   "image": "https://imagenes.elpais.com/resizer/v2/S6RBTB2AGRA4TONSWRIYL7C7ZY.jpg?auth=c34660821e85c0930405b9132ff07095615d8286a95beeaeba13de9b8c945ad7"
-  },
-  {
-   "id": "7edd41e1b9b3",
-   "title": "Almeida tropieza tres veces con los buses de hidrógeno y fía ahora la apuesta verde de EMT a los vehículos eléctricos",
-   "url": "https://www.eldiario.es/madrid/somos/almeida-tropieza-tres-veces-buses-hidrogeno-fia-ahora-apuesta-verde-emt-vehiculos-electricos_1_13723312.html",
+   "id": "e46bb1b8c8cc",
+   "title": "Robe Iniesta por fin tiene su placa en Madrid, colocada donde Extremoduro celebró \"su gran concierto\"",
+   "url": "https://www.eldiario.es/madrid/somos/robe-iniesta-placa-madrid-colocada-extremoduro-celebro-gran-concierto_1_13729859.html",
    "source": "elDiario.es Madrid",
    "source_id": "eldiario",
-   "published": "2026-12-10T21:40:30Z",
+   "published": "2026-12-11T15:57:31Z",
    "also": [],
-   "image": "https://static.eldiario.es/clip/d3d76b50-828e-41a5-9a0e-73e3037d87b0_16-9-discover-aspect-ratio_default_0.jpg"
+   "image": "https://static.eldiario.es/clip/4bf25758-780c-43c5-974e-30999c688a99_16-9-discover-aspect-ratio_default_0_x382y282.jpg"
+  },
+  {
+   "id": "75bc8c06fc9b",
+   "title": "La cruz gigante que Almeida quiere instalar en la Castellana sale aprobada en comisión pese a obtener 6 votos en contra",
+   "url": "https://www.eldiario.es/madrid/somos/cruz-gigante-almeida-quiere-instalar-castellana-sale-aprobada-comision-pese-obtener-6-votos_1_13729871.html",
+   "source": "elDiario.es Madrid",
+   "source_id": "eldiario",
+   "published": "2026-12-11T12:02:47Z",
+   "also": [],
+   "image": "https://static.eldiario.es/clip/8014bc06-db01-4f4c-83e2-3698e2984711_16-9-discover-aspect-ratio_default_0.jpg"
   }
  ],
  "summary": null

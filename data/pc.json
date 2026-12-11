@@ -3,8 +3,8 @@
  "tab": "pc",
  "title": "PC",
  "description": "Juegos de PC, Steam y Steam Deck",
- "generated": "2026-12-11T06:14:38Z",
- "checked": "2026-12-11T06:14:38Z",
+ "generated": "2026-12-11T20:06:34Z",
+ "checked": "2026-12-11T20:06:34Z",
  "status": "ok",
  "sources": [
   {
@@ -13,7 +13,7 @@
    "home": "https://www.pcgamer.com/",
    "status": "ok",
    "items": 50,
-   "newest": "2026-12-11T06:04:45Z",
+   "newest": "2026-12-11T19:51:47Z",
    "error": null
   },
   {
@@ -22,7 +22,7 @@
    "home": "https://www.rockpapershotgun.com/",
    "status": "ok",
    "items": 100,
-   "newest": "2026-12-10T22:52:10Z",
+   "newest": "2026-12-11T18:27:20Z",
    "error": null
   },
   {
@@ -31,7 +31,7 @@
    "home": "https://www.pcgamesn.com/",
    "status": "ok",
    "items": 75,
-   "newest": "2026-12-11T04:10:31Z",
+   "newest": "2026-12-11T15:57:19Z",
    "error": null
   },
   {
@@ -40,7 +40,7 @@
    "home": "https://store.steampowered.com/news/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-11T05:38:40Z",
+   "newest": "2026-12-11T19:51:02Z",
    "error": null
   },
   {
@@ -49,7 +49,7 @@
    "home": "https://vandal.elespanol.com/",
    "status": "ok",
    "items": 30,
-   "newest": "2026-12-11T04:33:00Z",
+   "newest": "2026-12-11T18:00:00Z",
    "error": null
   },
   {
@@ -58,7 +58,7 @@
    "home": "https://www.3djuegos.com/",
    "status": "ok",
    "items": 27,
-   "newest": "2026-12-11T05:45:23Z",
+   "newest": "2026-12-11T19:15:23Z",
    "error": null
   },
   {
@@ -67,112 +67,112 @@
    "home": "https://www.eurogamer.es/",
    "status": "ok",
    "items": 100,
-   "newest": "2026-12-11T04:09:30Z",
+   "newest": "2026-12-11T10:21:50Z",
    "error": null
   }
  ],
  "highlights": [
   {
-   "id": "6b8e0d156784",
-   "title": "Big Walk developer sounds off at The Game Awards: 'Free Palestine. Cancel your Game Pass subscription, boycott Xbox games'",
-   "url": "https://www.pcgamer.com/games/puzzle/big-walk-developer-sounds-off-at-the-game-awards-free-palestine-cancel-your-game-pass-subscription-boycott-xbox-games/",
+   "id": "ee609d037ad7",
+   "title": "How to reach Gamorga in Silksong",
+   "url": "https://www.pcgamer.com/games/action/silksong-gamorga-bugs-adrift/",
    "source": "PC Gamer",
    "source_id": "pcgamer",
-   "published": "2026-12-11T02:44:00Z",
+   "published": "2026-12-11T19:51:47Z",
    "also": [],
-   "image": "https://cdn.mos.cms.futurecdn.net/phCfLGu7pwPELiwbWc6ax9-1920-80.png"
+   "image": "https://cdn.mos.cms.futurecdn.net/NxRyfrkHH9Jf5ySF4K6fEf-1920-80.png"
   },
   {
-   "id": "26e43a6dc87f",
-   "title": "El sucesor espiritual de Mass Effect ya se puede jugar gratis: Exodus estrena una demo de más de una hora",
-   "url": "https://vandal.elespanol.com/noticia/2026345013/el-sucesor-espiritual-de-mass-effect-ya-se-puede-jugar-gratis-exodus-estrena-una-demo-de-mas-de-una-hora/",
+   "id": "6b51ece5cc28",
+   "title": "Ahorra en los juegos de PC del momento con Instant Gaming y podrás ganar una Steam Machine",
+   "url": "https://vandal.elespanol.com/noticia/2026345049/ahorra-en-los-juegos-de-pc-del-momento-con-instant-gaming-y-podras-ganar-una-steam-machine/",
    "source": "Vandal",
    "source_id": "vandal",
-   "published": "2026-12-11T02:18:00Z",
+   "published": "2026-12-11T15:49:00Z",
    "also": [],
-   "image": "https://media.vandal.net/m/12-2026/9/202612917554198_1.jpg"
+   "image": "https://media.vandal.net/m/12-2026/11/202612111538715_1.jpg"
   },
   {
-   "id": "aeae701f279d",
-   "title": "Blazing Pass Duel 4: World Ablaze, Launches!",
-   "url": "https://store.steampowered.com/news/app/1384160/view/698783859690438696",
-   "source": "Steam",
-   "source_id": "steam",
-   "published": "2026-12-11T05:38:40Z",
+   "id": "a51c1eaa598b",
+   "title": "Amplitude reveal Humankind 2's early access release date with a trailer about that meddling oaf, Mother Nature",
+   "url": "https://www.rockpapershotgun.com/amplitude-reveal-humankind-2s-early-access-release-date-with-a-trailer-about-that-meddling-oaf-mother-nature",
+   "source": "Rock Paper Shotgun",
+   "source_id": "rps",
+   "published": "2026-12-11T18:27:20Z",
    "also": [],
-   "image": "https://clan.akamai.steamstatic.com/images/39827373/1da080178a989a6e2cd4720c112dbd6590f6225a.png"
+   "image": "https://assetsio.gnwcdn.com/humankind-2-ice_T9NXsri.jpg?width=690&quality=85&format=jpg&auto=webp"
   }
  ],
  "items": [
   {
-   "id": "050f4ae2879c",
-   "title": "How to get the Devil's Rope Gauntlet in GTA 6",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-devils-rope-gauntlet/",
+   "id": "ba0fe32a074c",
+   "title": "World of Warcraft: Forever Officially Nerfs New Raids, Doesn't Fix Major Issue",
+   "url": "https://store.steampowered.com/news/group/1450625/view/714546370169538033",
+   "source": "Steam",
+   "source_id": "steam",
+   "published": "2026-12-11T19:38:06Z",
+   "also": [],
+   "image": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/yxlzy2ib88lb1792099381075-1.jpg"
+  },
+  {
+   "id": "744377ba3d75",
+   "title": "All Silksong Squib Jig locations",
+   "url": "https://www.pcgamer.com/games/action/silksong-squib-jig-locations/",
    "source": "PC Gamer",
    "source_id": "pcgamer",
-   "published": "2026-12-11T06:04:45Z",
+   "published": "2026-12-11T19:10:15Z",
    "also": [],
-   "image": "https://cdn.mos.cms.futurecdn.net/FQofS4w9o95QSrhuscMkLA-1920-80.jpg"
+   "image": "https://cdn.mos.cms.futurecdn.net/BdtLiDCnsKkspuBdH7nDyb-1920-80.png"
   },
   {
-   "id": "365ad3bbce07",
-   "title": "Ace Attorney vuelve: Capcom recupera su saga con una nueva entrega para consolas y PC",
-   "url": "https://vandal.elespanol.com/noticia/2026345025/ace-attorney-vuelve-capcom-recupera-su-saga-con-una-nueva-entrega-para-consolas-y-pc/",
-   "source": "Vandal",
-   "source_id": "vandal",
-   "published": "2026-12-11T04:16:00Z",
-   "also": [],
-   "image": "https://media.vandal.net/m/12-2026/11/202612115141877_1.jpg"
-  },
-  {
-   "id": "2452c66ab5e0",
-   "title": "The founders of Games From Beyond, the developers of Dawnfire, are building a studio that focuses on \"providing opportunities to the next generation of developers\"",
-   "url": "https://www.pcgamesn.com/dawnfire/games-from-beyond-interview",
-   "source": "PCGamesN",
-   "source_id": "pcgamesn",
-   "published": "2026-12-11T04:10:31Z",
-   "also": [],
-   "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/Untitled-Design-26.jpg"
-  },
-  {
-   "id": "d978251d612c",
-   "title": "Judas, del creador de Bioshock, saldrá en 2027 y muestra la importancia de las decisiones en este gameplay",
-   "url": "https://vandal.elespanol.com/noticia/2026345022/judas-del-creador-de-bioshock-saldra-en-2027-y-muestra-la-importancia-de-las-decisiones-en-este-gameplay/",
-   "source": "Vandal",
-   "source_id": "vandal",
-   "published": "2026-12-11T03:47:00Z",
-   "also": [],
-   "image": "https://media.vandal.net/m/12-2026/11/202612114464773_1.jpg"
-  },
-  {
-   "id": "acc9e1937068",
-   "title": "You can play an hour of Exodus right now on Steam",
-   "url": "https://www.pcgamer.com/games/rpg/you-can-play-an-hour-of-exodus-right-now-on-steam/",
+   "id": "c606ad580ba3",
+   "title": "Exodus might not be the Mass Effect successor I'm looking for",
+   "url": "https://www.pcgamer.com/games/rpg/exodus-might-not-be-the-mass-effect-successor-im-looking-for/",
    "source": "PC Gamer",
    "source_id": "pcgamer",
-   "published": "2026-12-11T02:09:10Z",
+   "published": "2026-12-11T18:23:25Z",
    "also": [],
-   "image": "https://cdn.mos.cms.futurecdn.net/kcSfHbRAR4G3mSuxcTAmR7-1920-80.jpg"
+   "image": "https://cdn.mos.cms.futurecdn.net/uQ3bqNsxMaQ5PwRyf8DC7C-1920-80.jpg"
   },
   {
-   "id": "5bd9861c250c",
-   "title": "Uno de los mejores juegos medievales de Steam tiene secuela y promete ser una auténtica salvajada de destrucción, físicas realistas y caos",
-   "url": "https://www.3djuegos.com/juegos/besiege-together/noticias/uno-mejores-juegos-medievales-steam-tiene-secuela-promete-ser-autentica-salvajada-destruccion-fisicas-realistas-caos",
-   "source": "3DJuegos",
-   "source_id": "3djuegos",
-   "published": "2026-12-11T00:59:15Z",
-   "also": [],
-   "image": "https://i.blogs.es/930802/ss_b0790c936016bc14dadfa2db6ef5a/1024_2000.jpeg"
-  },
-  {
-   "id": "fbed90c80444",
-   "title": "Boomer shooter turned dungeon crawler Dungeons of DUSK sets its bloody sights on an early access release window",
-   "url": "https://www.rockpapershotgun.com/boomer-shooter-turned-dungeon-crawler-dungeons-of-dusk-sets-its-bloody-sights-on-an-early-access-release-window",
+   "id": "7e7ae2e9e502",
+   "title": "Ask a talking frog youth to turn his bangin' choons down in Exodus' demo, which feels as Mass Effecty as you'd think",
+   "url": "https://www.rockpapershotgun.com/ask-a-talking-frog-youth-to-turn-his-bangin-choons-down-in-exodus-demo-which-feels-as-mass-effecty-as-youd-think",
    "source": "Rock Paper Shotgun",
    "source_id": "rps",
-   "published": "2026-12-10T22:52:10Z",
+   "published": "2026-12-11T17:25:30Z",
    "also": [],
-   "image": "https://assetsio.gnwcdn.com/dungeons-of-dusk.jpg?width=690&quality=85&format=jpg&auto=webp"
+   "image": "https://assetsio.gnwcdn.com/EXODUS-Demo-11_12_2026-16_07_37.jpg?width=690&quality=85&format=jpg&auto=webp"
+  },
+  {
+   "id": "0ae1af5e9bee",
+   "title": "Armored Core Prisoner's Vigil is a bigger, gloomier mech game set in a cocooned world, with new co-op and manual aiming features",
+   "url": "https://www.rockpapershotgun.com/armored-core-prisoners-vigil-is-a-bigger-gloomier-mech-game-set-in-a-cocooned-world-with-new-co-op-and-manual-aiming-features",
+   "source": "Rock Paper Shotgun",
+   "source_id": "rps",
+   "published": "2026-12-11T17:09:40Z",
+   "also": [],
+   "image": "https://assetsio.gnwcdn.com/armored-core-prisoner-vigil.jpg?width=690&quality=85&format=jpg&auto=webp"
+  },
+  {
+   "id": "4897c6be1354",
+   "title": "KCD 2's lead designer thinks GTA 6 \"proves that even very high-budget games can be successful\"",
+   "url": "https://www.pcgamesn.com/grand-theft-auto-vi/kcd-2-lead-designer-high-budget-games-interview",
+   "source": "PCGamesN",
+   "source_id": "pcgamesn",
+   "published": "2026-12-11T15:57:19Z",
+   "also": [],
+   "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-roger-craig-smith.jpg"
+  },
+  {
+   "id": "e4684d18125f",
+   "title": "Monopoly Go free dice links (December 2026)",
+   "url": "https://www.pcgamesn.com/monopoly-go/dice-links-free",
+   "source": "PCGamesN",
+   "source_id": "pcgamesn",
+   "published": "2026-12-11T14:13:26Z",
+   "also": [],
+   "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2024/04/monopoly-go-dice-links-free-11.jpg"
   }
  ],
  "summary": null

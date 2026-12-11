@@ -3,8 +3,8 @@
  "tab": "xataka",
  "title": "Xataka",
  "description": "Xataka y VidaExtra, su web de videojuegos",
- "generated": "2026-12-11T06:14:35Z",
- "checked": "2026-12-11T06:14:35Z",
+ "generated": "2026-12-11T20:06:35Z",
+ "checked": "2026-12-11T20:06:35Z",
  "status": "ok",
  "sources": [
   {
@@ -13,7 +13,7 @@
    "home": "https://www.xataka.com/",
    "status": "ok",
    "items": 30,
-   "newest": "2026-12-10T21:01:20Z",
+   "newest": "2026-12-11T19:17:50Z",
    "error": null
   },
   {
@@ -22,112 +22,112 @@
    "home": "https://www.vidaextra.com/",
    "status": "ok",
    "items": 20,
-   "newest": "2026-12-11T05:20:17Z",
+   "newest": "2026-12-11T19:33:08Z",
    "error": null
   }
  ],
  "highlights": [
   {
-   "id": "3281f31f3372",
-   "title": "\"Cancelad vuestra suscripción a Game Pass\": el creador de Big Walk llama al boicot contra Xbox al recoger su premio en TGA",
-   "url": "https://www.vidaextra.com/eventos/cancelad-vuestra-suscripcion-a-game-pass-creador-big-walk-llama-al-boicot-xbox-al-recoger-su-premio-tga",
-   "source": "VidaExtra",
-   "source_id": "vidaextra",
-   "published": "2026-12-11T03:03:55Z",
-   "also": [],
-   "image": "https://i.blogs.es/0a39a5/hzoyjtywgaau1r5/1024_2000.jpeg"
-  },
-  {
-   "id": "83f66d02e46d",
-   "title": "Injustice 3: Superman volverá a tomar la justicia por su mano en el clímax superheroico de los creadores de Mortal Kombat",
-   "url": "https://www.vidaextra.com/accion/injustice-3-superman-volvera-a-tomar-justicia-su-mano-climax-superheroico-creadores-mortal-kombat",
-   "source": "VidaExtra",
-   "source_id": "vidaextra",
-   "published": "2026-12-11T03:54:13Z",
-   "also": [],
-   "image": "https://i.blogs.es/e1ad29/image-7-1-/1024_2000.jpeg"
-  },
-  {
-   "id": "55164157ade4",
-   "title": "Linus Torvalds llevaba años sufriendo cortes en el WiFi de su portátil. Lo ha arreglado tocando una línea de código",
-   "url": "https://www.xataka.com/aplicaciones/linus-torvalds-llevaba-anos-sufriendo-cortes-wifi-su-portatil-ha-arreglado-tocando-linea-codigo",
+   "id": "0c104b958ece",
+   "title": "Encontrar una consola para jugar a ‘GTA VI’ es misión (casi) imposible, pero no la necesitas si tienes una tele compatible",
+   "url": "https://www.xataka.com/seleccion/encontrar-consola-para-jugar-a-gta-vi-mision-casi-imposible-no-necesitas-tienes-tele-compatible",
    "source": "Xataka",
    "source_id": "xataka",
-   "published": "2026-12-10T21:01:20Z",
+   "published": "2026-12-11T18:31:23Z",
    "also": [],
-   "image": "https://i.blogs.es/5f7ede/linux-torvalds/1024_2000.jpeg"
+   "image": "https://i.blogs.es/151c12/gta-vi-portada-teles-samsung/1024_2000.jpeg"
+  },
+  {
+   "id": "5f829c725660",
+   "title": "\"Nos tomamos muy en serio los derechos humanos\": Microsoft se defiende tras la llamada al boicot del creador de Big Walk",
+   "url": "https://www.vidaextra.com/xbox-series/nos-tomamos-muy-serio-derechos-humanos-microsoft-se-defiende-llamada-al-boicot-creador-big-walk",
+   "source": "VidaExtra",
+   "source_id": "vidaextra",
+   "published": "2026-12-11T19:33:08Z",
+   "also": [],
+   "image": "https://i.blogs.es/62c7b2/big-walk-developer-jake-strasser-accepts-the-games-for-impac_ud5z.1400/1024_2000.jpeg"
+  },
+  {
+   "id": "d09b9c466c4c",
+   "title": "Mejores tarjetas gráficas gaming 2026: Cuál comprar y 6 modelos recomendados",
+   "url": "https://www.xataka.com/seleccion/mejores-tarjetas-graficas-gaming",
+   "source": "Xataka",
+   "source_id": "xataka",
+   "published": "2026-12-11T17:31:27Z",
+   "also": [],
+   "image": "https://i.blogs.es/32b4ef/tarjeta-grafica-en-un-pc/1024_2000.jpeg"
   }
  ],
  "items": [
   {
-   "id": "25ce0b733f89",
-   "title": "Resumen de The Game Awards 2026 con todo lo anunciado: The Witcher 4, BioShock Memento Mori y KOTOR Remake",
-   "url": "https://www.vidaextra.com/industria/resumen-the-game-awards-2026-todo-anunciado-the-witcher-4-bioshock-memento-mori-kotor-remake",
-   "source": "VidaExtra",
-   "source_id": "vidaextra",
-   "published": "2026-12-11T05:20:17Z",
-   "also": [],
-   "image": "https://i.blogs.es/264084/legolas/1024_2000.jpeg"
-  },
-  {
-   "id": "e4143d6a3074",
-   "title": "GTA 6 arrasa en los The Game Awards 2026 al convertirse en el mejor juego del año: aquí tienes todos los ganadores",
-   "url": "https://www.vidaextra.com/eventos/gta-6-arrasa-the-game-awards-2026-al-convertirse-mejor-juego-ano-aqui-tienes-todos-ganadores",
-   "source": "VidaExtra",
-   "source_id": "vidaextra",
-   "published": "2026-12-11T04:47:02Z",
-   "also": [],
-   "image": "https://i.blogs.es/8983d8/gta-6-jason-lucia/1024_2000.jpeg"
-  },
-  {
-   "id": "3c841cac158f",
-   "title": "¡Mosquis! El remake de The Simpsons: Hit & Run es real como la vida misma y nos devuelve a Springfield 23 años después",
-   "url": "https://www.vidaextra.com/conduccion/mosquis-remake-the-simpsons-hit-run-real-como-vida-nos-devuelve-a-springfield-23-anos-despues",
-   "source": "VidaExtra",
-   "source_id": "vidaextra",
-   "published": "2026-12-11T02:32:39Z",
-   "also": [],
-   "image": "https://i.blogs.es/ad4765/the-simpsons-hit-and-run-remake-pc-cover/1024_2000.jpeg"
-  },
-  {
-   "id": "a7948a62c1c1",
-   "title": "El próximo gran viaje de BioShock nos llevará a un mundo congelado con el alucinante anuncio de BioShock: Memento Mori",
-   "url": "https://www.vidaextra.com/fps/proximo-gran-viaje-bioshock-nos-llevara-a-mundo-congelado-alucinante-anuncio-bioshock-memento-mori",
-   "source": "VidaExtra",
-   "source_id": "vidaextra",
-   "published": "2026-12-11T01:25:00Z",
-   "also": [],
-   "image": "https://i.blogs.es/c33f72/bioshock-memento-mori-1-/1024_2000.jpeg"
-  },
-  {
-   "id": "6bedd0e14f99",
-   "title": "Una gran empresa de software ha dejado de admitir nuevos alumnos de programación: ahora quiere enseñar a diseñar chips",
-   "url": "https://www.xataka.com/empresas-y-economia/gran-empresa-software-ha-dejado-admitir-nuevos-alumnos-programacion-ahora-quiere-ensenar-a-disenar-chips",
+   "id": "a11dc0feb28b",
+   "title": "La UE da luz verde al euro digital y prepara el camino para su entrada en vigor",
+   "url": "https://www.xataka.com/empresas-y-economia/ue-da-luz-verde-al-euro-digital-prepara-camino-para-su-entrada-vigor",
    "source": "Xataka",
    "source_id": "xataka",
-   "published": "2026-12-10T20:01:23Z",
+   "published": "2026-12-11T19:17:50Z",
    "also": [],
-   "image": "https://i.blogs.es/7906e2/diseno-chips-1/1024_2000.jpeg"
+   "image": "https://i.blogs.es/ec6c34/gemini_generated_image_k5y73dk5y73dk5y7/1024_2000.jpeg"
   },
   {
-   "id": "80725fb8ab86",
-   "title": "España recortó las ayudas a las renovables hace una década y ahora tres empresas le persiguen para cobrar 49 millones",
-   "url": "https://www.xataka.com/energia/espana-recorto-ayudas-a-renovables-hace-decada-ahora-tres-empresas-persiguen-estados-unidos-para-cobrar-49-millones",
+   "id": "8250e9fb57ce",
+   "title": "Escocia quiere construir el mayor parque eólico flotante del mundo: 265 aerogeneradores en mitad del mar",
+   "url": "https://www.xataka.com/energia/escocia-quiere-construir-mayor-parque-eolico-flotante-mundo-265-aerogeneradores-mitad-mar-electricidad-para-seis-millones-hogares",
    "source": "Xataka",
    "source_id": "xataka",
-   "published": "2026-12-10T18:45:25Z",
+   "published": "2026-12-11T19:01:20Z",
    "also": [],
-   "image": "https://i.blogs.es/046091/tim-mossholder-3xl3li5gjqg-unsplash/1024_2000.jpeg"
+   "image": "https://i.blogs.es/69e74c/tim-van-der-kuip-8gvj_nyycww-unsplash/1024_2000.jpeg"
   },
   {
-   "id": "13f90fb86dda",
-   "title": "PlayStation Pulse, análisis: Sony saca nota con unos planares de audio 3D sin disparar el precio",
-   "url": "https://www.xataka.com/auriculares/playstation-pulse-analisis-sony-saca-nota-unos-planares-audio-3d-conexion-inmediata-ps5-pc-ps-portal-99-99-euros",
+   "id": "075c69709163",
+   "title": "Unos investigadores andaluces han desarrollado un fluido derivado de cáscaras de cítricos para mejorar los sistemas de refrigeración",
+   "url": "https://www.xataka.com/investigacion/unos-investigadores-andaluces-han-desarrollado-fluido-derivado-cascaras-citricos-para-mejorar-sistemas-refrigeracion",
    "source": "Xataka",
    "source_id": "xataka",
-   "published": "2026-12-10T15:01:23Z",
+   "published": "2026-12-11T17:03:20Z",
    "also": [],
-   "image": "https://i.blogs.es/5b91bf/img_1405/1024_2000.jpeg"
+   "image": "https://i.blogs.es/9de122/cientifico/1024_2000.jpeg"
+  },
+  {
+   "id": "ef367fb242b4",
+   "title": "Amazon vuelve a los cortos de videojuegos con Secret Level: Halo y Warcraft protagonizarán la segunda temporada de Prime Video",
+   "url": "https://www.vidaextra.com/series/amazon-vuelve-a-cortos-videojuegos-secret-level-halo-warcraft-protagonizaran-segunda-temporada-prime-video",
+   "source": "VidaExtra",
+   "source_id": "vidaextra",
+   "published": "2026-12-11T17:01:22Z",
+   "also": [],
+   "image": "https://i.blogs.es/a635e8/halo/1024_2000.jpeg"
+  },
+  {
+   "id": "9ab67b209466",
+   "title": "Tras el enorme éxito de la película de Zach Cregger, Resident Evil anuncia una nueva adaptación animada que repasará al completo la saga de Capcom",
+   "url": "https://www.vidaextra.com/series/enorme-exito-pelicula-zach-cregger-resident-evil-anuncia-nueva-adaptacion-animada-que-repasara-al-completo-saga-capcom",
+   "source": "VidaExtra",
+   "source_id": "vidaextra",
+   "published": "2026-12-11T15:01:25Z",
+   "also": [],
+   "image": "https://i.blogs.es/1bf5c8/resident-evil/1024_2000.jpeg"
+  },
+  {
+   "id": "588066c65fee",
+   "title": "FromSoftware ha vuelto y no con The Duskbloods: nos deslumbra con Armored Core Prisoner's Vigil, el juego más enorme de toda la franquicia",
+   "url": "https://www.vidaextra.com/rpg/fromsoftware-ha-vuelto-no-the-duskbloods-nos-deslumbra-armored-core-prisoner-s-vigil-juego-enorme-toda-franquicia",
+   "source": "VidaExtra",
+   "source_id": "vidaextra",
+   "published": "2026-12-11T14:33:21Z",
+   "also": [],
+   "image": "https://i.blogs.es/c646e4/armored-core/1024_2000.jpeg"
+  },
+  {
+   "id": "79780c0b9c98",
+   "title": "Regalos misteriosos y descuentazos de hasta el 75%: así son las ofertas navideñas 2026 de Epic Games en videojuegos para PC",
+   "url": "https://www.xataka.com/seleccion/regalos-misteriosos-descuentazos-75-asi-ofertas-navidenas-2026-epic-games-videojuegos-para-pc",
+   "source": "Xataka",
+   "source_id": "xataka",
+   "published": "2026-12-11T12:45:21Z",
+   "also": [],
+   "image": "https://i.blogs.es/390c4c/epic-games-ofertas-navidad/1024_2000.jpeg"
   }
  ],
  "summary": null

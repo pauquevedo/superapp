@@ -3,8 +3,8 @@
  "tab": "ign",
  "title": "IGN",
  "description": "IGN España e IGN",
- "generated": "2026-12-11T06:14:31Z",
- "checked": "2026-12-11T06:14:31Z",
+ "generated": "2026-12-11T20:06:36Z",
+ "checked": "2026-12-11T20:06:36Z",
  "status": "ok",
  "sources": [
   {
@@ -13,7 +13,7 @@
    "home": "https://es.ign.com/",
    "status": "ok",
    "items": 40,
-   "newest": "2026-12-11T04:58:20Z",
+   "newest": "2026-12-11T19:04:47Z",
    "error": null
   },
   {
@@ -22,112 +22,112 @@
    "home": "https://www.ign.com/",
    "status": "ok",
    "items": 20,
-   "newest": "2026-12-11T04:34:51Z",
+   "newest": "2026-12-11T18:32:10Z",
    "error": null
   }
  ],
  "highlights": [
   {
-   "id": "f8a642b53a46",
-   "title": "FromSoftware prepara algo grande con Armored Core: Prisoner's Vigil: así lo demuestra con su primer tráiler",
-   "url": "https://es.ign.com/armored-core-prisoners-vigil/236448/fromsoftware-prepara-algo-grande-con-armored-core-prisoners-vigil-asi-lo-demuestra-con-su-primer-tra",
+   "id": "59fce15e088c",
+   "title": "Path of Exile 2 gamescom ONL 2026 Full Release Trailer - Screenshots",
+   "url": "https://es.ign.com/path-of-exile-2/236498/path-of-exile-2-gamescom-onl-2026-full-release-trailer-screenshots",
    "source": "IGN España",
    "source_id": "ign-es",
-   "published": "2026-12-11T03:43:32Z",
+   "published": "2026-12-11T19:04:47Z",
    "also": [],
-   "image": "https://sm.ign.com/ign_es/screenshot/default/armored-core-prisoners-vigil_t7p6.jpg"
+   "image": "https://sm.ign.com/ign_es/gallery/p/path-of-ex/path-of-exile-2-gamescom-onl-2026-full-release-trailer-scree_nzwd.jpg"
   },
   {
-   "id": "b0a2d57388aa",
-   "title": "Spyro: A Realm Beyond nos ofrece el mejor vistazo hasta ahora del juego y revela la fecha de lanzamiento",
-   "url": "https://es.ign.com/spyro-a-realm-beyond/236445/spyro-a-realm-beyond-nos-ofrece-el-mejor-vistazo-hasta-ahora-del-juego-y-revela-la-fecha-de-lanzamie",
+   "id": "97dcde45ff37",
+   "title": "Ni siquiera había comenzado su lanzamiento y Path of Exile 2 ya estaba poniendo a prueba la paciencia de cientos de miles de jugadores",
+   "url": "https://es.ign.com/path-of-exile-2/236497/ni-siquiera-habia-comenzado-su-lanzamiento-y-path-of-exile-2-ya-estaba-poniendo-a-prueba-la-pacienci",
    "source": "IGN España",
    "source_id": "ign-es",
-   "published": "2026-12-11T03:07:25Z",
+   "published": "2026-12-11T19:04:47Z",
    "also": [],
-   "image": "https://sm.ign.com/ign_es/screenshot/default/spyro-a-realm-beyond_4brb.jpg"
+   "image": "https://sm.ign.com/ign_es/news/p/path-of-ex/path-of-exile-2-servers-arent-even-up-yet-but-it-already-has_1wua.png"
   },
   {
-   "id": "8d1257c27e78",
-   "title": "Sword & Fairy: The Twin Blades Coming to PlayStation and PC in 2027",
-   "url": "https://www.ign.com/articles/sword-fairy-the-twin-blades-coming-to-playstation-and-pc-in-2027",
+   "id": "bf02632bdb59",
+   "title": "Today’s Best Deals: GTA 6 for Xbox, Nex Playground, and Marvel’s Wolverine",
+   "url": "https://www.ign.com/articles/best-deals-for-december-11-2026",
    "source": "IGN",
    "source_id": "ign",
-   "published": "2026-12-11T04:31:00Z",
+   "published": "2026-12-11T17:55:00Z",
    "also": [],
-   "image": "https://assets-prd.ignimgs.com/2026/12/10/mengli-closeup1-1796941927122.JPEG"
+   "image": "https://assets-prd.ignimgs.com/2026/12/11/untitled-design-23-1797007291548.png"
   }
  ],
  "items": [
   {
-   "id": "41eccce2be35",
-   "title": "The Witcher 4 recupera a uno de los personajes más queridos de la segunda entrega",
-   "url": "https://es.ign.com/the-witcher-4-polaris/236426/the-witcher-4-recupera-a-uno-de-los-personajes-mas-queridos-de-la-segunda-entrega",
+   "id": "49940467d306",
+   "title": "No me esperaba encontrarme a Lady Gaga en The Witcher 4, pero desde luego hay muchas razones para querer conocer a su personaje",
+   "url": "https://es.ign.com/the-witcher-4-polaris/236496/no-me-esperaba-encontrarme-a-lady-gaga-en-the-witcher-4-pero-desde-luego-hay-muchas-razones-para-que",
    "source": "IGN España",
    "source_id": "ign-es",
-   "published": "2026-12-11T04:38:00Z",
+   "published": "2026-12-11T18:55:45Z",
    "also": [],
-   "image": "https://sm.ign.com/ign_es/news/t/the-witche/the-witcher-4-and-all-cd-projekts-upcoming-games-remain-mult_gmux.jpg"
+   "image": "https://sm.ign.com/ign_es/news/c/cd-projekt/cd-projekt-red-on-why-larger-than-life-lady-gaga-is-a-perfec_rtmc.jpg"
   },
   {
-   "id": "2cbd78d6e1dd",
-   "title": "Star Wars: Knights of the Old Republic Remake Officially Revealed With New Trailer",
-   "url": "https://www.ign.com/articles/star-wars-knights-of-the-old-republic-remake-officially-revealed-with-new-trailer",
+   "id": "b0b20e1290a8",
+   "title": "The Lord of the Rings: Legolas - Capturas del tráiler de The Game Awards 2026",
+   "url": "https://es.ign.com/the-lord-of-the-rings-legolas/236494/the-lord-of-the-rings-legolas-capturas-del-trailer-de-the-game-awards-2026",
+   "source": "IGN España",
+   "source_id": "ign-es",
+   "published": "2026-12-11T18:42:01Z",
+   "also": [],
+   "image": "https://sm.ign.com/ign_es/gallery/t/the-lord-o/the-lord-of-the-rings-legolas-teaser-trailer-the-game-awards_25pe.jpg"
+  },
+  {
+   "id": "db1175559cc1",
+   "title": "Ya me convenció el primer tráiler del nuevo juego de El Señor de los Anillos, pero sus nuevos detalles me han atrapado por completo",
+   "url": "https://es.ign.com/the-lord-of-the-rings-legolas/236493/ya-me-convencio-el-primer-trailer-del-nuevo-juego-de-el-senor-de-los-anillos-pero-sus-nuevos-detalle",
+   "source": "IGN España",
+   "source_id": "ign-es",
+   "published": "2026-12-11T18:42:01Z",
+   "also": [],
+   "image": "https://sm.ign.com/ign_es/news/t/the-lord-o/the-lord-of-the-rings-legolas-details-reveal-what-kind-of-ga_jv1x.jpg"
+  },
+  {
+   "id": "e66f52d944c3",
+   "title": "¿Se avecina un nuevo reinicio en Warhammer? El tráiler de Secret Level podría haber revelado la primera pista",
+   "url": "https://es.ign.com/secret-level/236490/se-avecina-un-nuevo-reinicio-en-warhammer-el-trailer-de-secret-level-podria-haber-revelado-la-primer",
+   "source": "IGN España",
+   "source_id": "ign-es",
+   "published": "2026-12-11T18:14:10Z",
+   "also": [],
+   "image": "https://sm.ign.com/ign_es/news/n/new-warham/new-warhammer-age-of-sigmar-logo-hidden-in-secret-level-seas_wc8a.jpg"
+  },
+  {
+   "id": "5f1980d61ad8",
+   "title": "Percy Jackson and the Olympians Season 3 Finale Review",
+   "url": "https://www.ign.com/articles/percy-jackson-and-the-olympians-season-3-episodes-7-and-8-review",
    "source": "IGN",
    "source_id": "ign",
-   "published": "2026-12-11T04:03:07Z",
+   "published": "2026-12-11T17:39:06Z",
    "also": [],
-   "image": "https://assets-prd.ignimgs.com/2026/12/11/kotor-1796961671311.jpg"
+   "image": "https://assets-prd.ignimgs.com/2026/12/11/181271-0157-v3-7d4fff07-1796976511237.jpeg"
   },
   {
-   "id": "ae92970bc556",
-   "title": "Secret Level Season 2 Trailer Reveals Episodes Based on Halo, Warcraft, Slay the Spire, and Many More",
-   "url": "https://www.ign.com/articles/secret-level-season-2-trailer-reveals-episodes-based-on-halo-warcraft-slay-the-spire-and-many-more",
+   "id": "9a3ef58033c0",
+   "title": "Star Wars: Knights of the Old Republic Remake Dev Says It Hasn't Signed Any Xbox Game Pass Day One Deals Yet",
+   "url": "https://www.ign.com/articles/knights-of-the-old-republic-remake-isnt-confirmed-for-game-pass-no-release-date",
    "source": "IGN",
    "source_id": "ign",
-   "published": "2026-12-11T03:58:14Z",
+   "published": "2026-12-11T16:33:41Z",
    "also": [],
-   "image": "https://assets-prd.ignimgs.com/2026/12/11/secret-level-season-2-1796961457795.png"
+   "image": "https://assets-prd.ignimgs.com/2026/12/11/ss-0149670bba93bb0530274bcf61ced5ef11ea3cbe-1920x1080-1797006633262.jpg"
   },
   {
-   "id": "46987003492d",
-   "title": "Los Simpson: Hit & Run vuelve como siempre habíamos soñado: su tráiler me ha devuelto a mi infancia",
-   "url": "https://es.ign.com/the-simpsons-hit-run/236444/los-simpson-hit-run-vuelve-como-siempre-habiamos-sonado-su-trailer-me-ha-devuelto-a-mi-infancia",
+   "id": "624d6fc29e13",
+   "title": "La Mansión Encantada puede convertirse en uno de los grandes aciertos de Kingdom Hearts IV",
+   "url": "https://es.ign.com/kingdom-hearts-iv/236481/la-mansion-encantada-puede-convertirse-en-uno-de-los-grandes-aciertos-de-kingdom-hearts-iv",
    "source": "IGN España",
    "source_id": "ign-es",
-   "published": "2026-12-11T02:50:07Z",
+   "published": "2026-12-11T15:00:40Z",
    "also": [],
-   "image": "https://sm.ign.com/ign_es/news/t/the-simpso/the-simpsons-hit-run-remaster-announced-for-ps5-xbox-series_9kjj.jpg"
-  },
-  {
-   "id": "aef17603d8ba",
-   "title": "God of War Laufey nos prepara para su lanzamiento con nuevas imágenes: así se desenvuelve Faye en el campo de batalla",
-   "url": "https://es.ign.com/god-of-war-laufey/236440/god-of-war-laufey-nos-prepara-para-su-lanzamiento-con-nuevas-imagenes-asi-se-desenvuelve-faye-en-el",
-   "source": "IGN España",
-   "source_id": "ign-es",
-   "published": "2026-12-11T02:35:07Z",
-   "also": [],
-   "image": "https://sm.ign.com/ign_es/screenshot/default/sin-titulo-1_u97m.jpg"
-  },
-  {
-   "id": "75c6cff213d9",
-   "title": "The Duskbloods ya tiene fecha de lanzamiento, y no habrá que esperar tanto como crees",
-   "url": "https://es.ign.com/the-duskbloods/236438/the-duskbloods-ya-tiene-fecha-de-lanzamiento-y-no-habra-que-esperar-tanto-como-crees",
-   "source": "IGN España",
-   "source_id": "ign-es",
-   "published": "2026-12-11T02:24:47Z",
-   "also": [],
-   "image": "https://sm.ign.com/ign_es/news/t/the-duskbl/the-duskbloods-release-date-trailer-reveals-march-2027-launc_zgmq.jpg"
-  },
-  {
-   "id": "e7287f049e7d",
-   "title": "BioShock sorprende con un nuevo juego y un remake: el tráiler nos deja con muchas preguntas",
-   "url": "https://es.ign.com/bioshock/236422/bioshock-sorprende-con-un-nuevo-juego-y-un-remake-el-trailer-nos-deja-con-muchas-preguntas",
-   "source": "IGN España",
-   "source_id": "ign-es",
-   "published": "2026-12-11T01:27:34Z",
-   "also": [],
-   "image": "https://sm.ign.com/ign_es/screenshot/default/bioshock-memento-mori_35vm.jpg"
+   "image": "https://sm.ign.com/ign_es/screenshot/default/sin-titulo-1_q5f3.jpg"
   }
  ],
  "summary": null

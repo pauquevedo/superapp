@@ -3,8 +3,8 @@
  "tab": "entravision",
  "title": "Entravision",
  "description": "Entravision en las noticias: medios, Smadex, resultados y bolsa",
- "generated": "2026-12-11T06:14:27Z",
- "checked": "2026-12-11T06:14:27Z",
+ "generated": "2026-12-11T20:06:34Z",
+ "checked": "2026-12-11T20:06:34Z",
  "status": "ok",
  "sources": [
   {
@@ -31,7 +31,7 @@
    "home": "https://news.google.com/search?q=%22Entravision%22",
    "status": "ok",
    "items": 100,
-   "newest": "2026-12-10T11:05:55Z",
+   "newest": "2026-12-11T03:12:59Z",
    "error": null
   },
   {
@@ -39,7 +39,7 @@
    "name": "Google News ES",
    "home": "https://news.google.com/search?q=%22Entravision%22&hl=es-419",
    "status": "ok",
-   "items": 51,
+   "items": 49,
    "newest": "2026-10-26T07:00:00Z",
    "error": null
   },
@@ -49,7 +49,7 @@
    "home": "https://www.adexchanger.com/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-11T05:35:45Z",
+   "newest": "2026-12-11T19:06:10Z",
    "error": null
   },
   {
@@ -67,7 +67,7 @@
    "home": "https://www.pocketgamer.biz/",
    "status": "ok",
    "items": 50,
-   "newest": "2026-12-10T18:00:00Z",
+   "newest": "2026-12-11T17:25:00Z",
    "error": null
   },
   {
@@ -76,7 +76,7 @@
    "home": "https://mobilegamer.biz/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-10T15:00:00Z",
+   "newest": "2026-12-11T15:00:00Z",
    "error": null
   }
  ],

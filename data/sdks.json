@@ -3,8 +3,8 @@
  "tab": "sdks",
  "title": "SDKs",
  "description": "Android, Apple, Google Ads, IAB Tech Lab, Unity y Godot",
- "generated": "2026-12-11T06:14:27Z",
- "checked": "2026-12-11T06:14:27Z",
+ "generated": "2026-12-11T20:06:36Z",
+ "checked": "2026-12-11T20:06:36Z",
  "status": "ok",
  "sources": [
   {
@@ -21,7 +21,7 @@
    "name": "Apple Developer News",
    "home": "https://developer.apple.com/news/",
    "status": "ok",
-   "items": 147,
+   "items": 146,
    "newest": "2026-12-08T17:00:55Z",
    "error": null
   },
@@ -40,7 +40,7 @@
    "home": "https://iabtechlab.com/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-10T18:57:46Z",
+   "newest": "2026-12-07T18:57:46Z",
    "error": null
   },
   {
@@ -49,7 +49,7 @@
    "home": "https://unity.com/blog",
    "status": "ok",
    "items": 50,
-   "newest": "2026-12-09T00:00:00Z",
+   "newest": "2026-12-11T00:00:00Z",
    "error": null
   },
   {
@@ -84,17 +84,27 @@
    "image": "https://developer.android.com/static/blog/assets/image_7_41c39ddd7d_2uTjPV.webp"
   },
   {
-   "id": "d12c15b34d5b",
-   "title": "Content Taxonomy 3.2 and LLM-Ready Category Descriptions Are Open for Public Comment",
-   "url": "https://iabtechlab.com/content-taxonomy-3-2-and-llm-ready-category-descriptions-are-open-for-public-comment/",
-   "source": "IAB Tech Lab",
-   "source_id": "iabtechlab",
-   "published": "2026-12-10T18:57:46Z",
+   "id": "e74f2109b3fe",
+   "title": "Automate 3D data prep with AI agents and pipelines: Four workflows from Unity experts",
+   "url": "https://unity.com/blog/automate-3d-data-prep-ai-agents-and-pipelines",
+   "source": "Unity",
+   "source_id": "unity",
+   "published": "2026-12-11T00:00:00Z",
    "also": [],
-   "image": "https://iabtechlab.com/wp-content/uploads/2026/12/AdProductTax_1200x628.png"
+   "image": "https://cdn.sanity.io/images/fuvbjjlp/production/7bfd016d43d9a46d35f61b07a170717d4bf265bd-1999x1125.jpg"
   }
  ],
  "items": [
+  {
+   "id": "6e4d17091d50",
+   "title": "How Vespertales uses custom flood fill lighting in Unity",
+   "url": "https://unity.com/blog/vespertales-flood-fill-light",
+   "source": "Unity",
+   "source_id": "unity",
+   "published": "2026-12-11T00:00:00Z",
+   "also": [],
+   "image": "https://cdn.sanity.io/images/fuvbjjlp/production/d95cab5a1d2df424e16d52c409644d178a648d57-2560x1440.png"
+  },
   {
    "id": "1971ece60ad2",
    "title": "UCP checkout expands across Google and more platforms",
@@ -153,16 +163,6 @@
    "published": "2026-12-08T17:00:55Z",
    "also": [],
    "image": "https://devimages-cdn.apple.com/wwdc-services/articles/images/7B544D74-64D5-4486-9ED6-5FA68B45CB7F/1024.png"
-  },
-  {
-   "id": "2539737451c2",
-   "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-   "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-   "source": "Google Ads & Commerce",
-   "source_id": "googleads",
-   "published": "2026-12-08T17:00:00Z",
-   "also": [],
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp"
   }
  ],
  "summary": null

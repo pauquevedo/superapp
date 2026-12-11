@@ -3,8 +3,8 @@
  "tab": "moloco",
  "title": "Moloco",
  "description": "Moloco en las noticias",
- "generated": "2026-12-11T06:14:26Z",
- "checked": "2026-12-11T06:14:26Z",
+ "generated": "2026-12-11T20:06:41Z",
+ "checked": "2026-12-11T20:06:41Z",
  "status": "ok",
  "sources": [
   {
@@ -12,8 +12,8 @@
    "name": "Bing News",
    "home": "https://www.bing.com/news/search?q=%22Moloco%22",
    "status": "ok",
-   "items": 11,
-   "newest": "2026-12-10T10:01:00Z",
+   "items": 12,
+   "newest": "2026-12-11T08:20:00Z",
    "error": null
   },
   {
@@ -22,7 +22,7 @@
    "home": "https://www.bing.com/news/search?q=Moloco",
    "status": "ok",
    "items": 12,
-   "newest": "2026-12-10T10:01:00Z",
+   "newest": "2026-12-11T08:20:00Z",
    "error": null
   },
   {
@@ -40,7 +40,7 @@
    "home": "https://www.adexchanger.com/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-11T05:35:45Z",
+   "newest": "2026-12-11T19:06:10Z",
    "error": null
   },
   {
@@ -58,7 +58,7 @@
    "home": "https://www.pocketgamer.biz/",
    "status": "ok",
    "items": 50,
-   "newest": "2026-12-10T18:00:00Z",
+   "newest": "2026-12-11T17:25:00Z",
    "error": null
   },
   {
@@ -67,11 +67,21 @@
    "home": "https://mobilegamer.biz/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-10T15:00:00Z",
+   "newest": "2026-12-11T15:00:00Z",
    "error": null
   }
  ],
  "highlights": [
+  {
+   "id": "2128d25a3509",
+   "title": "Accueil Culture - Loisirs Le Moloco prêt à vibrer au rythme de Pony Pony Run Run",
+   "url": "https://www.estrepublicain.fr/culture-loisirs/2026/12/11/le-moloco-pret-a-vibrer-au-rythme-de-pony-pony-run-run",
+   "source": "L'Est Républicain",
+   "source_id": "bing:l-est-r-publicain",
+   "published": "2026-12-11T08:20:00Z",
+   "also": [],
+   "image": "https://cdn-s-www.estrepublicain.fr/images/F8929457-0339-4B33-9125-0FCFD665793F/FB1200/photo-1797006030.jpg"
+  },
   {
    "id": "f37cab5a541e",
    "title": "Tanmay Swarup Named Director – New Business (India) at Moloco",
@@ -93,15 +103,6 @@
     "PR Newswire"
    ],
    "image": "https://images.contentstack.io/v3/assets/blt4eb669caa7dc65b2/blta7dd42ebdd7b93b8/61899b34a3c7df383578294c/morningstar-og.png"
-  },
-  {
-   "id": "153ab20b8747",
-   "title": "Bidease hires ex-Moloco revenue leader after two years of 200%+ growth",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRlAxb2lVYmRnYUdGdWZNdUtxbC0tTXRRY1hJWThDWEt5b2JJeGVvNFZ0OW5zaGRUOGxDcTVRSVl1QUtDT2x3WGtPWlBNVHZpRUJxVmdjQ2JmeWFreS1HaE5jWF9NTllwYWpoOTdteUxRcjk0d0RlN0g5T0FCSi16SHBFUjhOelR6aVg2dzM2aw?oc=5",
-   "source": "PPC Land",
-   "source_id": "gnews:ppc-land",
-   "published": "2026-10-24T07:00:00Z",
-   "also": []
   }
  ],
  "items": [
@@ -122,16 +123,6 @@
    "source_id": "gnews:mrweb",
    "published": "2026-10-16T07:00:00Z",
    "also": []
-  },
-  {
-   "id": "201c39401c75",
-   "title": "Moloco gains first ad tech certification in IAB Europe retail media programme",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT2o1SG03djVTYWhFaGtQcldENVRCLUtfeExSSmx6ZTkxUjJLMW1oTE9VMndGSVQ2RzZIemhwSVRoZVdFYlM0RFBLNzhkQ0p4bmVGdk9ieDVjY01hUmhIQl83QjdqUll5LUtmM1E4TUhNYTd4a09tZGtUbWpxSzRBTXBocGExek94bm8ta1dZM0tyM3BLVlNjYWNjbw?oc=5",
-   "source": "PPC Land",
-   "source_id": "gnews:ppc-land",
-   "published": "2026-10-09T07:00:00Z",
-   "also": [],
-   "image": "https://cdn.exchangewire.com/wp-content/uploads/2026/10/IAB-RM-CERT-MOLOCO-1200x6282-1.jpg"
   },
   {
    "id": "3e5fdec37039",
@@ -169,6 +160,15 @@
    "source": "sbcnews.co.uk",
    "source_id": "gnews:sbcnews-co-uk",
    "published": "2026-09-23T07:00:00Z",
+   "also": []
+  },
+  {
+   "id": "a32cd700323d",
+   "title": "Moloco, a lens that collects light to focus",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZW1JVWoyOXo3aGdXempWblVtOXZmU0lkdWxtMWUxdGpyb3ozZ1RCcXo2RWJLSnpFU09TbUhNUm00azB2LWVLVGdfSTk5X1ltV05yQWxrUzhkQTQydHBma3EweWhNOUZVemZTUDlRVjhYa2xGS0xqRlVwQ09FbnpoaVBueVQtWnM?oc=5",
+   "source": "디자인 나침반",
+   "source_id": "gnews:",
+   "published": "2026-09-21T07:00:00Z",
    "also": []
   }
  ],
