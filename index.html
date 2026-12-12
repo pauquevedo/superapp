@@ -12,7 +12,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="assets/icons/icon-180.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<title>La Gaceta de Quevedo</title>
+<title>ファルケンゼー日報</title>
 <link rel="icon" href="assets/icons/icon-192.png" type="image/png">
 <style>
 @font-face {
@@ -24,11 +24,6 @@
   font-family: "Newsreader"; font-style: normal; font-weight: 200 800; font-display: swap;
   src: url("assets/fonts/newsreader-latin-ext-opsz-normal.woff2") format("woff2");
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-@font-face {
-  font-family: "UnifrakturCook"; font-style: normal; font-weight: 700; font-display: swap;
-  src: url("assets/fonts/unifrakturcook-latin-700-normal.woff2") format("woff2");
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122;
 }
 /* Calma Nórdica: light paper, white cards, hairlines. Colour only when it says something.
    Always light; the night palette applies only when chosen with the moon button. */
@@ -87,13 +82,13 @@ details[open] > summary .chev { transform: rotate(90deg); }
 summary { list-style: none; }
 summary::-webkit-details-marker { display: none; }
 
-/* portada: cabecera de periódico del XIX, La Gaceta de Quevedo */
+/* portada: cabecera de periódico del XIX, en japonés (ファルケンゼー日報), en horizontal */
 .masthead { padding-top: calc(env(safe-area-inset-top) + .7rem); padding-bottom: .55rem; text-align: center; }
 .paper-top { display: flex; align-items: center; justify-content: space-between; gap: .75rem; margin: 0; padding-bottom: .35rem;
   border-bottom: 1px solid var(--ink); font-family: var(--serif); font-variant: small-caps; letter-spacing: .06em; font-size: .8125rem; color: var(--ink-2); }
 .paper-top span:nth-child(2) { text-align: center; }
-.brand { margin: .35rem 0 0; font-family: "UnifrakturCook", "Old English Text MT", var(--serif); font-weight: 700; font-size: clamp(2.35rem, 1.2rem + 6.4vw, 4.6rem);
-  line-height: 1.02; letter-spacing: 0; text-wrap: balance; }
+.brand { margin: .35rem 0 0; font-family: "Hiragino Mincho ProN", "Hiragino Mincho Pro", "Yu Mincho", "YuMincho", "Noto Serif JP", "Noto Serif CJK JP", "Source Han Serif JP", "MS Mincho", var(--serif); font-weight: 700; font-size: clamp(2.2rem, 1rem + 5.6vw, 4.2rem);
+  line-height: 1.15; letter-spacing: .04em; writing-mode: horizontal-tb; white-space: nowrap; }
 .motto { margin: .1rem 0 .5rem; font-family: var(--serif); font-style: italic; font-size: clamp(.8125rem, .75rem + .3vw, .95rem); color: var(--ink-2); }
 .paper-bar { display: flex; align-items: center; gap: .75rem; padding: .3rem 0; border-top: 3px double var(--ink); border-bottom: 1px solid var(--ink); }
 .dateline { margin: 0 auto 0 0; font-family: var(--serif); font-size: .95rem; font-weight: 500; color: var(--ink); white-space: nowrap; text-align: left; }
@@ -528,7 +523,7 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
 <body>
 <header class="masthead wrap">
   <p class="paper-top"><span>Año I</span><span>Diario independiente · Falkensee</span><span id="issue-top">Núm. 1</span></p>
-  <h1 class="brand">La Gaceta de Quevedo</h1>
+  <h1 class="brand" lang="ja">ファルケンゼー日報</h1>
   <p class="motto">Noticias, mercados y radio del día · Precio: un vistazo</p>
   <div class="paper-bar">
     <p class="dateline" id="dateline"></p>
