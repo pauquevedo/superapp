@@ -3,8 +3,8 @@
  "tab": "espana",
  "title": "Noticias de España",
  "description": "Lo más importante del día en España",
- "generated": "2026-12-11T23:29:00Z",
- "checked": "2026-12-11T23:29:00Z",
+ "generated": "2026-12-12T05:11:17Z",
+ "checked": "2026-12-12T05:11:17Z",
  "status": "ok",
  "sources": [
   {
@@ -12,8 +12,8 @@
    "name": "El País",
    "home": "https://elpais.com/",
    "status": "ok",
-   "items": 157,
-   "newest": "2026-12-11T22:08:55Z",
+   "items": 136,
+   "newest": "2026-12-12T04:45:00Z",
    "error": null
   },
   {
@@ -21,8 +21,8 @@
    "name": "El Mundo",
    "home": "https://www.elmundo.es/",
    "status": "ok",
-   "items": 27,
-   "newest": "2026-12-11T22:46:12Z",
+   "items": 20,
+   "newest": "2026-12-12T00:20:39Z",
    "error": null
   },
   {
@@ -31,7 +31,7 @@
    "home": "https://www.abc.es/",
    "status": "ok",
    "items": 25,
-   "newest": "2026-12-11T23:00:56Z",
+   "newest": "2026-12-12T01:00:41Z",
    "error": null
   },
   {
@@ -39,8 +39,8 @@
    "name": "elDiario.es",
    "home": "https://www.eldiario.es/",
    "status": "ok",
-   "items": 112,
-   "newest": "2026-12-11T20:33:01Z",
+   "items": 105,
+   "newest": "2026-12-12T05:02:15Z",
    "error": null
   },
   {
@@ -48,8 +48,8 @@
    "name": "La Vanguardia",
    "home": "https://www.lavanguardia.com/",
    "status": "ok",
-   "items": 154,
-   "newest": "2026-12-11T20:44:09Z",
+   "items": 152,
+   "newest": "2026-12-12T03:30:00Z",
    "error": null
   },
   {
@@ -67,118 +67,116 @@
    "home": "https://www.20minutos.es/",
    "status": "ok",
    "items": 190,
-   "newest": "2026-12-11T22:02:04Z",
+   "newest": "2026-12-12T05:00:00Z",
    "error": null
   }
  ],
  "highlights": [
   {
-   "id": "2efa721f52e0",
-   "title": "Ayuso, proclamada candidata única ante el congreso del PP de Madrid de enero",
-   "url": "https://www.abc.es/espana/madrid/ayuso-proclamada-candidata-unica-ante-congreso-pp-20261211203646-nt.html",
-   "source": "ABC",
-   "source_id": "abc",
-   "published": "2026-12-11T20:28:58Z",
+   "id": "f2c241ca0936",
+   "title": "Los 50 mejores libros de 2026",
+   "url": "https://elpais.com/babelia/2026-12-12/los-50-mejores-libros-de-2026.html",
+   "source": "El País",
+   "source_id": "elpais",
+   "published": "2026-12-12T04:30:00Z",
    "also": [
-    "20minutos"
+    "elDiario.es"
    ],
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/11/ayuso-pp-RAnGdtNqDNhbUSgTMjgk0TJ-1200x840@diario_abc.jpg"
+   "image": "https://static.eldiario.es/clip/bedc0340-5a11-4646-b5b5-c2a061ea53ff_16-9-discover-aspect-ratio_default_0.jpg"
   },
   {
-   "id": "57f19c166276",
-   "title": "El gobierno de Delcy Rodríguez responde ante los \"condicionamientos externos\" de Feijóo",
-   "url": "https://www.elmundo.es/espana/2026/12/11/6b1c78c5fdddff90038b457a.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-11T22:27:19Z",
-   "also": [],
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970267365317.jpg"
-  },
-  {
-   "id": "550df782d9df",
-   "title": "La Fiscalía se opone a la retirada del pasaporte a Begoña Gómez ante la petición de HazteOir tras las elecciones",
-   "url": "https://www.eldiario.es/politica/fiscalia-opone-retirada-pasaporte-begona-gomez-elecciones-peticion-hazteoir_1_13731220.html",
+   "id": "aed6f8d5cbb2",
+   "title": "El tiempo este fin de semana en España: las nieblas y las heladas mantendrán el frío en el interior peninsular",
+   "url": "https://www.eldiario.es/sociedad/el-tiempo/tiempo-semana-espana-nieblas-heladas-mantendran-frio-interior-peninsular-pm_1_13730725.html",
    "source": "elDiario.es",
    "source_id": "eldiario",
-   "published": "2026-12-11T18:03:28Z",
+   "published": "2026-12-12T05:02:14Z",
    "also": [],
-   "image": "https://static.eldiario.es/clip/0e6b6bf5-6b2b-42a2-8dd2-089c3996e54b_16-9-discover-aspect-ratio_default_0_x1054y498.jpg"
+   "image": "https://static.eldiario.es/clip/8ebadbca-7ffc-4460-af79-46a157ddb96d_16-9-discover-aspect-ratio_default_0.jpg"
+  },
+  {
+   "id": "4e7f3d5e56e5",
+   "title": "Feijóo pone en marcha su agenda internacional: contactos con Milei, Meloni y Burnham",
+   "url": "https://www.abc.es/espana/feijoo-pone-marcha-agenda-internacional-contactos-milei-20261212012034-nt.html",
+   "source": "ABC",
+   "source_id": "abc",
+   "published": "2026-12-12T00:59:41Z",
+   "also": [],
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/11/1521073810-k6sH-RIeolqjMrhdpztbZHexpwRO-1200x840@diario_abc.jpg"
   }
  ],
  "items": [
   {
-   "id": "d9847ab50b03",
-   "title": "Diez pescadores brasileños rescatados y 15 desaparecidos al naufragar un pesquero en el sur de Brasil",
-   "url": "https://elpais.com/america/2026-12-11/diez-pescadores-brasilenos-rescatados-y-15-desaparecidos-al-naufragar-un-pesquero-en-el-sur-de-brasil.html",
-   "source": "El País",
-   "source_id": "elpais",
-   "published": "2026-12-11T22:08:55Z",
-   "also": [],
-   "image": "https://imagenes.elpais.com/resizer/v2/AMVNLTKCMZJNTPZEMLWVWEPXTQ.jpg?auth=c18856e3e31f0945b4b3ddee3c8c18183ef4d741b2ead2a36bf34c9787fbad10"
-  },
-  {
-   "id": "0b0e7b31b429",
-   "title": "El Gobierno de Aragón cede y cesa al jefe de la Inspección Educativa de Huesca tras dos años de conflicto con el profesorado",
-   "url": "https://www.eldiario.es/aragon/sociedad/gobierno-aragon-cede-cesa-jefe-inspeccion-educativa-huesca-anos-conflicto-profesorado_1_13731400.html",
+   "id": "2e918c3e9085",
+   "title": "Temperaturas estables y heladas débiles marcarán el fin de semana en Madrid",
+   "url": "https://www.eldiario.es/madrid/somos/temperaturas-estables-heladas-debiles-marcaran-semana-madrid-pm_1_13730758.html",
    "source": "elDiario.es",
    "source_id": "eldiario",
-   "published": "2026-12-11T20:33:01Z",
+   "published": "2026-12-12T05:02:15Z",
    "also": [],
-   "image": "https://static.eldiario.es/clip/a0c397bf-335d-45c7-a19a-651a7bc56f91_16-9-discover-aspect-ratio_default_0.jpg"
+   "image": "https://static.eldiario.es/clip/0cbf23d2-f785-49ae-8f90-f99a50e01963_16-9-discover-aspect-ratio_default_0.jpg"
   },
   {
-   "id": "111ba846b338",
-   "title": "Medio millón de clientes de Ryanair afectados por una filtración de datos personales",
-   "url": "https://www.elmundo.es/economia/2026/12/11/6b1c5de7fc6c83d0398b4584.html",
-   "source": "El Mundo",
-   "source_id": "elmundo",
-   "published": "2026-12-11T20:32:52Z",
-   "also": [
-    "20minutos"
-   ],
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970210950532.jpg"
-  },
-  {
-   "id": "6e882dae7efa",
-   "title": "La Junta Electoral rechaza repetir las elecciones en Melilla como pedían PP y Vox",
-   "url": "https://www.abc.es/espana/junta-electoral-rechaza-repetir-elecciones-melilla-pedian-20261211140138-nt.html",
-   "source": "ABC",
-   "source_id": "abc",
-   "published": "2026-12-11T20:21:42Z",
-   "also": [],
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/11/1520981201-U20658988615V9D-RY6hEP18paJszTqK3JBqwQP-1200x840@diario_abc.jpg"
-  },
-  {
-   "id": "7e681add72a7",
-   "title": "La OBC reactiva su huelga y cancela el 'Cascanueces' de este fin de semana",
-   "url": "https://www.lavanguardia.com/cultura/20261211/11706425/obc-reactiva-huelga-cancela-cascanueces-semana.html",
-   "source": "La Vanguardia",
-   "source_id": "lavanguardia",
-   "published": "2026-12-11T19:58:38Z",
-   "also": [],
-   "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/11/6b1c50d478bfe.jpeg"
-  },
-  {
-   "id": "26ce4deaa2a5",
-   "title": "Armengol recibe a la ciudadanía en su última jornada de puertas abiertas como presidenta del Congreso: “Es un cierre de etapa”",
-   "url": "https://elpais.com/espana/2026-12-11/armengol-recibe-a-la-ciudadania-en-su-ultima-jornada-de-puertas-abiertas-como-presidenta-del-congreso-es-un-cierre-de-etapa.html",
+   "id": "3fb161b2373b",
+   "title": "La industria química reclama al nuevo Gobierno aplazar el fin de las nucleares para abaratar el precio de la energía",
+   "url": "https://cincodias.elpais.com/companias/2026-12-12/la-industria-quimica-reclama-al-nuevo-gobierno-aplazar-el-fin-de-las-nucleares-para-abaratar-el-precio-de-la-energia.html",
    "source": "El País",
    "source_id": "elpais",
-   "published": "2026-12-11T19:04:38Z",
+   "published": "2026-12-12T04:45:00Z",
    "also": [],
-   "image": "https://imagenes.elpais.com/resizer/v2/HN2CBR76RNBZ7AAVGSPYCJOHIM.JPG?auth=b4bd31f7871f081cc6fc3e6fc0bed87a7d7e314a11274d8aeb73578e59fb72c0"
+   "image": "https://imagenes.elpais.com/resizer/v2/5QXRMXBVLRFNPGPGLYIM3U2V4M.jpg?auth=a757bd45b458b0a318340cec30d96d7dd2a83d11c5f8e7f020be0199f8b63e5d"
   },
   {
-   "id": "986494f6a51a",
-   "title": "Carmen Iglesias deja la dirección de la Real Academia de la Historia tras doce años al frente",
-   "url": "https://www.lavanguardia.com/cultura/20261211/11706395/carmen-iglesias-deja-direccion-real-academia-historia-doce-anos-frente.html",
+   "id": "bd2b4d921d3b",
+   "title": "¿Eres capaz de ver el milano real en menos de 30 segundos?",
+   "url": "https://www.lavanguardia.com/participacion/retos/20261212/11705814/reto-visual-capaz-ver-milano-real-30-segundos.html",
    "source": "La Vanguardia",
    "source_id": "lavanguardia",
-   "published": "2026-12-11T18:38:26Z",
+   "published": "2026-12-12T03:30:00Z",
+   "also": [],
+   "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/11/6b1bbe4da33b9.jpeg"
+  },
+  {
+   "id": "172ba527e52b",
+   "title": "El espíritu navideño impregna Tarragona",
+   "url": "https://www.lavanguardia.com/participacion/las-fotos-de-los-lectores/20261212/11703882/espiritu-navideno-impregna-tarragona.html",
+   "source": "La Vanguardia",
+   "source_id": "lavanguardia",
+   "published": "2026-12-12T03:00:00Z",
+   "also": [],
+   "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/09/6b193db9b7645.r_d.542-327-0.jpeg"
+  },
+  {
+   "id": "13293728aaf4",
+   "title": "Puigdemont vuelve a una Cataluña sin mayoría independentista y con el soberanismo fragmentado",
+   "url": "https://www.abc.es/espana/cataluna/puigdemont-vuelve-cataluna-mayoria-independentista-soberanismo-fragmentado-20261212012219-nt.html",
+   "source": "ABC",
+   "source_id": "abc",
+   "published": "2026-12-12T00:22:19Z",
+   "also": [],
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/12/image_20261211173147-RugnAyPFqBILEo7KwNIAY9J-1200x840@diario_abc.png"
+  },
+  {
+   "id": "e83d3c64a08c",
+   "title": "'Juicio' a Maíllo en IU con sus peores números en el Congreso y sin representación en el feudo andaluz",
+   "url": "https://www.elmundo.es/espana/2026/12/11/6b1c4a57fdddffcf2d8b4586.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-11T21:52:51Z",
+   "also": [],
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970150922585.jpg"
+  },
+  {
+   "id": "018287fcc022",
+   "title": "Las mejores series internacionales de 2026",
+   "url": "https://www.elmundo.es/la-lectura/2026/12/11/6b1bfa90e4d4d889288b4590.html",
+   "source": "El Mundo",
+   "source_id": "elmundo",
+   "published": "2026-12-11T21:50:43Z",
    "also": [
-    "ABC"
+    "La Vanguardia"
    ],
-   "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2024/05/22/664db692e055d.r_d.1920-1278-0.jpeg"
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970064325849.jpg"
   }
  ],
  "summary": null

@@ -3,9 +3,9 @@
  "tab": "xbox",
  "title": "Xbox",
  "description": "Xbox, Game Pass y lanzamientos de Microsoft",
- "generated": "2026-12-11T23:28:57Z",
- "checked": "2026-12-11T23:28:57Z",
- "status": "partial",
+ "generated": "2026-12-12T05:11:16Z",
+ "checked": "2026-12-12T05:11:16Z",
+ "status": "ok",
  "sources": [
   {
    "id": "xboxwire",
@@ -38,10 +38,10 @@
    "id": "xboxera",
    "name": "XboxEra",
    "home": "https://www.xboxera.com/",
-   "status": "error",
-   "items": 0,
-   "newest": null,
-   "error": "HTTP 403"
+   "status": "ok",
+   "items": 10,
+   "newest": "2026-12-11T20:54:16Z",
+   "error": null
   },
   {
    "id": "vandal",
@@ -58,7 +58,7 @@
    "home": "https://www.3djuegos.com/",
    "status": "ok",
    "items": 27,
-   "newest": "2026-12-11T19:15:23Z",
+   "newest": "2026-12-12T05:05:24Z",
    "error": null
   },
   {
@@ -115,6 +115,16 @@
    "image": "https://images.purexbox.com/d89071f874a8a/large.jpg"
   },
   {
+   "id": "ec3e1310a328",
+   "title": "BioShock Developer Explains Name Change, Promises More Details for Series’ 20th Anniversary",
+   "url": "https://playday.one/2026/12/11/bioshock-developer-explains-name-change-promises-more-details-for-series-20th-anniversary/",
+   "source": "XboxEra",
+   "source_id": "xboxera",
+   "published": "2026-12-11T20:54:16Z",
+   "also": [],
+   "image": "https://i0.wp.com/playday.one/wp-content/uploads/2026/12/bioshock-remake-announce.jpg?fit=1600%2C900&ssl=1"
+  },
+  {
    "id": "c18695cee397",
    "title": "TMNT Shine Under Asphalt’s Spotlight",
    "url": "https://news.xbox.com/en-us/2026/12/11/tmnt-shine-under-asphalts-spotlight/",
@@ -163,16 +173,6 @@
    "published": "2026-12-11T12:47:00Z",
    "also": [],
    "image": "https://media.vandal.net/m/12-2026/11/2026121113271718_1.jpg"
-  },
-  {
-   "id": "1969aeb67403",
-   "title": "BioShock returns with a remake, new game, and a collection for Game Pass",
-   "url": "https://www.windowscentral.com/gaming/bioshock-remake-memento-mori-legacy-collection-announced",
-   "source": "Windows Central",
-   "source_id": "windowscentral",
-   "published": "2026-12-11T12:46:32Z",
-   "also": [],
-   "image": "https://cdn.mos.cms.futurecdn.net/TVbcSJx4vc5uY6kKZjTy9f-1920-80.jpg"
   }
  ],
  "summary": null

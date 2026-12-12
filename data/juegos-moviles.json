@@ -3,8 +3,8 @@
  "tab": "juegos-moviles",
  "title": "Juegos móviles",
  "description": "Juegos para iPhone y Android, lanzamientos y noticias del sector móvil",
- "generated": "2026-12-11T23:29:00Z",
- "checked": "2026-12-11T23:29:00Z",
+ "generated": "2026-12-12T05:11:17Z",
+ "checked": "2026-12-12T05:11:17Z",
  "status": "partial",
  "sources": [
   {
@@ -67,7 +67,7 @@
    "home": "https://www.3djuegos.com/",
    "status": "ok",
    "items": 27,
-   "newest": "2026-12-11T19:15:23Z",
+   "newest": "2026-12-12T05:05:24Z",
    "error": null
   }
  ],

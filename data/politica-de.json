@@ -3,8 +3,8 @@
  "tab": "politica-de",
  "title": "Política de Alemania",
  "description": "Bundesregierung, Bundestag y partidos",
- "generated": "2026-12-11T23:28:58Z",
- "checked": "2026-12-11T23:28:58Z",
+ "generated": "2026-12-12T05:11:16Z",
+ "checked": "2026-12-12T05:11:16Z",
  "status": "ok",
  "sources": [
   {
@@ -22,7 +22,7 @@
    "home": "https://www.spiegel.de/politik/",
    "status": "ok",
    "items": 20,
-   "newest": "2026-12-11T19:26:00Z",
+   "newest": "2026-12-12T04:24:00Z",
    "error": null
   },
   {
@@ -31,7 +31,7 @@
    "home": "https://www.faz.net/aktuell/politik/",
    "status": "ok",
    "items": 43,
-   "newest": "2026-12-11T18:59:24Z",
+   "newest": "2026-12-12T02:13:00Z",
    "error": null
   },
   {
@@ -40,7 +40,7 @@
    "home": "https://www.zeit.de/politik/",
    "status": "ok",
    "items": 15,
-   "newest": "2026-12-11T22:50:02Z",
+   "newest": "2026-12-12T05:00:29Z",
    "error": null
   },
   {
@@ -48,83 +48,73 @@
    "name": "DW",
    "home": "https://www.dw.com/en/germany/s-1432",
    "status": "ok",
-   "items": 12,
-   "newest": "2026-12-11T21:22:00Z",
+   "items": 13,
+   "newest": "2026-12-12T03:30:00Z",
    "error": null
   }
  ],
  "highlights": [
   {
-   "id": "696e4bd6be58",
-   "title": "Kühnert: \"Glaube nicht mehr an Zauberfaktor des Personalwechsels\"",
-   "url": "https://www.tagesschau.de/inland/spd-kuehnert-interview-100.html",
-   "source": "tagesschau",
-   "source_id": "tagesschau",
-   "published": "2026-12-11T16:43:48Z",
-   "also": [],
-   "image": "https://images.tagesschau.de/image/a55dc327-e476-4d93-8332-e310b25beba3/AAABomXFZJI/AAABnSSvrFg/16x9-big/kuehnert-186.jpg?width=1920"
-  },
-  {
-   "id": "7f6b805c69ed",
-   "title": "Deutschland Liveblog: Siegmunds Innenminister hat AfD-Akten des Verfassungsschutzes angefordert",
-   "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-siegmunds-innenminister-hat-afd-akten-des-verfassungsschutzes-angefordert-faz-110093143.html",
-   "source": "FAZ",
-   "source_id": "faz",
-   "published": "2026-12-11T17:13:43Z",
-   "also": [],
-   "image": "https://media0.faz.net/image/766ee47c79d2/w3744h2106x0y195/202612/468b69a3-d3bd-4556-8037-044758147e65/der-neue-innenminister-von.webp"
-  },
-  {
-   "id": "8b6ecc72a146",
-   "title": "Israel: Friedrich Merz setzt auf enge Beziehungen zu Gadi Eisenkot",
-   "url": "https://www.spiegel.de/politik/israel-friedrich-merz-setzt-auf-enge-beziehungen-zu-gadi-eisenkot-a-99675859-ad74-41c4-a1ff-77dec2865228",
+   "id": "8af21abe353d",
+   "title": "AfD-Regierung in Sachsen-Anhalt: DGB kündigt Widerstand gegen AfD-Politik an",
+   "url": "https://www.spiegel.de/politik/afd-regierung-in-sachsen-anhalt-dgb-kuendigt-widerstand-gegen-afd-politik-an-a-706e0368-3404-435e-bff3-400afbfea94f",
    "source": "Spiegel",
    "source_id": "spiegel",
-   "published": "2026-12-11T17:08:00Z",
+   "published": "2026-12-12T04:24:00Z",
    "also": [],
-   "image": "https://cdn.prod.www.spiegel.de/images/33c84896-efad-4790-a121-79b2cbcda473_w520_r2.08_fpx39.31_fpy44.99.jpg"
+   "image": "https://cdn.prod.www.spiegel.de/images/480a3936-b92c-4ded-a449-b45806764e16_w520_r2.08_fpx60.7_fpy48.98.jpg"
+  },
+  {
+   "id": "a48ad4357a82",
+   "title": "Sachsen-Anhalt: SPD will kritische Debatten in Schulen vor AfD schützen",
+   "url": "https://www.zeit.de/politik/deutschland/2026-12/neutralitaetsgebot-afd-sachsen-anhalt-schulen-lehrkraefte-spd",
+   "source": "Zeit",
+   "source_id": "zeit",
+   "published": "2026-12-12T02:28:14Z",
+   "also": [],
+   "image": "https://img.zeit.de/politik/deutschland/2026-12/neutralitaetsgebot-afd-sachsen-anhalt-schulen-lehrkraefte-spd-foto-1/original__640x360"
+  },
+  {
+   "id": "ca58dc74e780",
+   "title": "USA unter Trump: Auch Senat billigt Übergangsetat: Shutdown in Washington abgewendet",
+   "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-auch-senat-billigt-uebergangsetat-shutdown-in-washington-abgewendet-i-faz-19444916.html",
+   "source": "FAZ",
+   "source_id": "faz",
+   "published": "2026-12-12T02:13:00Z",
+   "also": [],
+   "image": "https://media0.faz.net/image/c018819b10b8/w6000h3375x0y313/202612/4f251a65-2603-463b-aa3e-b6f345166a9b/washington-nach-dem-us.webp"
   }
  ],
  "items": [
   {
-   "id": "4cc39bbe5d71",
-   "title": "Lars Klingbeil: Er macht den Weg frei",
-   "url": "https://www.zeit.de/politik/deutschland/2026-12/spd-partei-vorsitz-lars-klingbeil-manuela-schwesig",
+   "id": "a71cd20f57e3",
+   "title": "Pflegereform: Warum die Pflegereform die Probleme nur aufschiebt",
+   "url": "https://www.zeit.de/politik/2026-12/pflegereform-bundestag-carsten-linnemann-nachrichtenpodcast",
    "source": "Zeit",
    "source_id": "zeit",
-   "published": "2026-12-11T19:50:28Z",
+   "published": "2026-12-12T05:00:29Z",
    "also": [],
-   "image": "https://img.zeit.de/politik/deutschland/2026-12/lars-klingbeil-spd-koalition-bild-2/original__640x360"
+   "image": "https://img.zeit.de/politik/deutschland/2026-12/pflegereform-bundestag-carsten-linnemann-nachrichtenpodcast-bild/original__640x360"
   },
   {
-   "id": "b4b63e9986a2",
-   "title": "Sachsen-Anhalt: Staatssekretärin Flora Höner zu Altenschildesche tritt Amt nicht an",
-   "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-staatssekretaerin-flora-hoener-zu-altenschildesche-tritt-amt-nicht-an-a-66ef0cc8-17b4-4c34-b483-1118426391ff",
-   "source": "Spiegel",
-   "source_id": "spiegel",
-   "published": "2026-12-11T19:26:00Z",
+   "id": "428c150d2567",
+   "title": "AfD-Verbot: Bonus: Was Parteiverbote wirklich bringen",
+   "url": "https://www.zeit.de/politik/2026-12/afd-verbot-wirkung-geschichte-nachrichtenpodcast",
+   "source": "Zeit",
+   "source_id": "zeit",
+   "published": "2026-12-12T05:00:06Z",
    "also": [],
-   "image": "https://cdn.prod.www.spiegel.de/images/3cb57bcd-f074-43b4-9d70-a222985711da_w520_r2.08_fpx36_fpy50.jpg"
+   "image": "https://img.zeit.de/politik/2017-09/illu-podcast-news/original__8ed8a6__640x360"
   },
   {
-   "id": "68f38d9ed1ac",
-   "title": "Bosnien-Hercegovina: Ein Dodik geht, ein Dodik kommt",
-   "url": "https://www.faz.net/aktuell/politik/ausland/milorad-dodik-baut-sohn-igor-in-bosnien-hercegovina-als-nachfolger-auf-201767093.html",
+   "id": "ec027886d377",
+   "title": "Liveblog Ukrainekrieg: Selenskyj lädt Trump nach Waffenruhe-Verkündung in Ukraine ein",
+   "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-selenskyj-laedt-trump-nach-waffenruhe-verkuendung-in-die-ukraine-ein-i-faz-110683325.html",
    "source": "FAZ",
    "source_id": "faz",
-   "published": "2026-12-11T18:59:24Z",
+   "published": "2026-12-12T00:52:00Z",
    "also": [],
-   "image": "https://media0.faz.net/image/e85deeb9aed3/w6000h3375x0y42/202610/49110854-65ef-4038-9a51-cc93b0d07c49/der-separatistenfuehrer.webp"
-  },
-  {
-   "id": "f84c81b58c96",
-   "title": "SPD-Vorsitz: Klingbeils pragmatischer Kurs ist gescheitert",
-   "url": "https://www.faz.net/aktuell/politik/inland/lars-klingbeil-gibt-spd-vorsitz-ab-sein-pragmatischer-kurs-ist-gescheitert-201768623.html",
-   "source": "FAZ",
-   "source_id": "faz",
-   "published": "2026-12-11T18:46:59Z",
-   "also": [],
-   "image": "https://media0.faz.net/image/b3bace550eb7/w5000h2812x0y261/202612/f790b1bf-fb3d-423b-bd97-d25183b81977/klingbeil-im-november-in.webp"
+   "image": "https://media0.faz.net/image/37b8975be5c8/w4096h2304x0y214/202612/90b59ee4-8634-4f2d-b809-815884ee24ab/am-donnerstagabend-donald.webp"
   },
   {
    "id": "97b295d8e055",
@@ -137,14 +127,24 @@
    "image": "https://images.tagesschau.de/image/c6e13094-5432-406b-9649-3788c92e75a5/AAABomXjQ3k/AAABnSSvrFg/16x9-big/klingbeil-494.jpg?width=1920"
   },
   {
-   "id": "1a5e97ac6f51",
-   "title": "Zentralrat der Juden: Präsident Schuster kritisiert antisemitische Äußerungen der AfD",
-   "url": "https://www.spiegel.de/politik/deutschland/zentralrat-der-juden-praesident-schuster-kritisiert-antisemitische-aeusserungen-der-afd-a-8754e320-4973-4ae3-b3ce-82b4cf4307dc",
-   "source": "Spiegel",
-   "source_id": "spiegel",
-   "published": "2026-12-11T18:15:00Z",
+   "id": "7f6b805c69ed",
+   "title": "Deutschland Liveblog: Siegmunds Innenminister hat AfD-Akten des Verfassungsschutzes angefordert",
+   "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-siegmunds-innenminister-hat-afd-akten-des-verfassungsschutzes-angefordert-faz-110093143.html",
+   "source": "FAZ",
+   "source_id": "faz",
+   "published": "2026-12-11T17:13:43Z",
    "also": [],
-   "image": "https://cdn.prod.www.spiegel.de/images/6c3abd52-f4a5-4c31-935b-ce330459f1a6_w520_r2.08_fpx37.99_fpy45.jpg"
+   "image": "https://media0.faz.net/image/766ee47c79d2/w3744h2106x0y195/202612/468b69a3-d3bd-4556-8037-044758147e65/der-neue-innenminister-von.webp"
+  },
+  {
+   "id": "696e4bd6be58",
+   "title": "Kühnert: \"Glaube nicht mehr an Zauberfaktor des Personalwechsels\"",
+   "url": "https://www.tagesschau.de/inland/spd-kuehnert-interview-100.html",
+   "source": "tagesschau",
+   "source_id": "tagesschau",
+   "published": "2026-12-11T16:43:48Z",
+   "also": [],
+   "image": "https://images.tagesschau.de/image/a55dc327-e476-4d93-8332-e310b25beba3/AAABomXFZJI/AAABnSSvrFg/16x9-big/kuehnert-186.jpg?width=1920"
   },
   {
    "id": "01c1a5d96eef",

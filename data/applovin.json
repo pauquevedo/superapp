@@ -3,8 +3,8 @@
  "tab": "applovin",
  "title": "AppLovin",
  "description": "AppLovin en las noticias",
- "generated": "2026-12-11T23:29:00Z",
- "checked": "2026-12-11T23:29:00Z",
+ "generated": "2026-12-12T05:11:16Z",
+ "checked": "2026-12-12T05:11:16Z",
  "status": "ok",
  "sources": [
   {
@@ -13,7 +13,7 @@
    "home": "https://www.bing.com/news/search?q=%22AppLovin%22",
    "status": "ok",
    "items": 12,
-   "newest": "2026-12-11T13:15:00Z",
+   "newest": "2026-12-11T15:59:00Z",
    "error": null
   },
   {
@@ -22,7 +22,7 @@
    "home": "https://www.bing.com/news/search?q=AppLovin",
    "status": "ok",
    "items": 12,
-   "newest": "2026-12-11T08:14:00Z",
+   "newest": "2026-12-11T15:59:00Z",
    "error": null
   },
   {
@@ -30,8 +30,8 @@
    "name": "Google News",
    "home": "https://news.google.com/search?q=%22AppLovin%22",
    "status": "ok",
-   "items": 100,
-   "newest": "2026-12-11T20:00:00Z",
+   "items": 95,
+   "newest": "2026-12-12T03:29:15Z",
    "error": null
   },
   {
@@ -85,16 +85,6 @@
    "image": "https://www.bing.com/th?id=ONUT.cEBdy2E9NG4PtOkl2rqbnQ&pid=News"
   },
   {
-   "id": "bc8abf6754c1",
-   "title": "AppLovin, Duolingo, and Roblox among JPMorgan's upgraded stock picks",
-   "url": "https://seekingalpha.com/news/4681552-applovin-duolingo-and-roblox-among-jpmorgans-upgraded-stock-picks",
-   "source": "Seeking Alpha",
-   "source_id": "bing:seeking-alpha",
-   "published": "2026-12-11T04:24:00Z",
-   "also": [],
-   "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1425189649/image_1425189649.jpg?io=getty-c-og"
-  },
-  {
    "id": "6407e30f4af0",
    "title": "AppLovin stock adds to rebound rally after JPMorgan upgrade",
    "url": "https://www.msn.com/en-us/money/top-stocks/applovin-stock-adds-to-rebound-rally-after-jpmorgan-upgrade/ar-AA2jmQsz",
@@ -103,9 +93,29 @@
    "published": "2026-12-11T08:21:00Z",
    "also": [],
    "image": "https://www.bing.com/th?id=ONUT.AkRIR6dZSGFKi60QNFH96Q&pid=News"
+  },
+  {
+   "id": "b8deac14d355",
+   "title": "AppLovin (APP) Wins Fresh Analyst Support, Is It Still A Bargain?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/applovin-app-wins-fresh-analyst-161442426.html",
+   "source": "Yahoo Finance",
+   "source_id": "bing:yahoo-finance",
+   "published": "2026-12-11T08:14:00Z",
+   "also": [],
+   "image": "https://s.yimg.com/lo/mysterio/api/a6b236a3431453041cc7bbde0bc5b12728fef71924d0afc27ebba7875a06c8da/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F0979ad47e9a3c62cfd56683251ca8f65.jpg"
   }
  ],
  "items": [
+  {
+   "id": "e07b4afda103",
+   "title": "17% Upside for AppLovin? JPMorgan Thinks So, and Here’s How",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/17-upside-applovin-jpmorgan-thinks-003530630.html",
+   "source": "TIKR.com",
+   "source_id": "gnews:tikr-com",
+   "published": "2026-12-12T01:07:38Z",
+   "also": [],
+   "image": "https://s.yimg.com/lo/mysterio/api/b4521f229b5b2c6e1fc5290a61e1eb3204132b808445bf63547bdaaec6b9c196/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F759400350f96f586e8e58c26349ae1ea"
+  },
   {
    "id": "49e0bbb3940d",
    "title": "Adobe, IBM, AppLovin, Chewy and more analyst calls of the week",
@@ -124,16 +134,6 @@
    "published": "2026-12-11T13:15:00Z",
    "also": [],
    "image": "https://www.businessinsider.com/public/assets/logos/og-image-logo-social.png?v=2023-11"
-  },
-  {
-   "id": "b8deac14d355",
-   "title": "AppLovin (APP) Wins Fresh Analyst Support, Is It Still A Bargain?",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/applovin-app-wins-fresh-analyst-161442426.html",
-   "source": "Yahoo Finance",
-   "source_id": "bing:yahoo-finance",
-   "published": "2026-12-11T08:14:00Z",
-   "also": [],
-   "image": "https://www.bing.com/th?id=ONUT._NQUWmhiLqOdNmu8sCoBiA&pid=News"
   },
   {
    "id": "c8cdb67b2910",
@@ -156,6 +156,16 @@
    "image": "https://www.bing.com/th?id=ONUT.67i1jbpX_zZbiLf_-ydtSw&pid=News"
   },
   {
+   "id": "bc8abf6754c1",
+   "title": "AppLovin, Duolingo, and Roblox among JPMorgan's upgraded stock picks",
+   "url": "https://seekingalpha.com/news/4681552-applovin-duolingo-and-roblox-among-jpmorgans-upgraded-stock-picks",
+   "source": "Seeking Alpha",
+   "source_id": "bing:seeking-alpha",
+   "published": "2026-12-11T04:24:00Z",
+   "also": [],
+   "image": "https://www.bing.com/th?id=ONUT.Po5abdasToRu44EbD1GAEQ&pid=News"
+  },
+  {
    "id": "5d2d7aaf8cb4",
    "title": "AppLovin’s Next Big AI Act Has Yet to Be Priced Into the Stock",
    "url": "https://www.barrons.com/articles/applovin-stock-ai-mobile-gaming-advertising-bd27d940",
@@ -164,16 +174,6 @@
    "published": "2026-12-10T09:05:00Z",
    "also": [],
    "image": "https://www.bing.com/th?id=ONUT.-AAiioRytZsCLZCHSQpXmQ&pid=News"
-  },
-  {
-   "id": "c647d0fda3b9",
-   "title": "Wall Street Shrugs Off Short Seller Report on AppLovin as Stock Surges 11%",
-   "url": "https://247wallst.com/investing/2026/12/09/wall-street-shrugs-off-short-seller-report-on-applovin-as-stock-surges-11/",
-   "source": "24/7 Wall St.",
-   "source_id": "bing-week:24-7-wall-st",
-   "published": "2026-12-09T06:52:00Z",
-   "also": [],
-   "image": "https://www.bing.com/th?id=ONUT.UvF8NHRC1kR7YQ_-BDTE6w&pid=News"
   }
  ],
  "summary": null

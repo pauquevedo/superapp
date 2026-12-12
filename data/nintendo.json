@@ -3,8 +3,8 @@
  "tab": "nintendo",
  "title": "Nintendo",
  "description": "Switch 2, lanzamientos y noticias de Nintendo",
- "generated": "2026-12-11T23:28:58Z",
- "checked": "2026-12-11T23:28:58Z",
+ "generated": "2026-12-12T05:11:21Z",
+ "checked": "2026-12-12T05:11:21Z",
  "status": "ok",
  "sources": [
   {
@@ -13,7 +13,7 @@
    "home": "https://www.nintenderos.com/",
    "status": "ok",
    "items": 9,
-   "newest": "2026-12-11T21:50:02Z",
+   "newest": "2026-12-12T03:45:00Z",
    "error": null
   },
   {
@@ -49,7 +49,7 @@
    "home": "https://www.3djuegos.com/",
    "status": "ok",
    "items": 27,
-   "newest": "2026-12-11T19:15:23Z",
+   "newest": "2026-12-12T05:05:24Z",
    "error": null
   },
   {
@@ -64,14 +64,14 @@
  ],
  "highlights": [
   {
-   "id": "8364fa5a79bf",
-   "title": "Dónde reservar Spyro: A Realm Beyond en Nintendo Switch 2 al mejor precio",
-   "url": "https://www.nintenderos.com/2026/12/donde-reservar-spyro-a-realm-beyond-en-nintendo-switch-2-al-mejor-precio/",
+   "id": "578092b0f58d",
+   "title": "Reservar The Duskbloods y Switch 2 especial al mejor precio",
+   "url": "https://www.nintenderos.com/2026/12/reservar-the-duskbloods-y-switch-2-especial-al-mejor-precio/",
    "source": "Nintenderos",
    "source_id": "nintenderos",
-   "published": "2026-12-11T20:07:30Z",
+   "published": "2026-12-12T03:45:00Z",
    "also": [],
-   "image": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/Spyro-A-Realm-Beyond-aparece-en-The-Game-Awards-para-anunciar-su-fecha-de-lanzamiento-Skin-Digital-Edition.jpg"
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/the-duskbloods-nintendo-direct-6-9-2026-0-18-screenshot.jpg?&fit=crop&w=1600&h=900"
   },
   {
    "id": "9b0aa5481051",
@@ -96,14 +96,24 @@
  ],
  "items": [
   {
-   "id": "375e5d640afa",
-   "title": "Ninjala lanza el episodio 245 de su anime oficial",
-   "url": "https://www.nintenderos.com/nintendo-switch-2/ninjala-lanza-el-episodio-245-de-su-anime-oficial/",
+   "id": "57305f3c4963",
+   "title": "007 First Light ya supera los 5 millones de copias vendidas",
+   "url": "https://www.nintenderos.com/nintendo-switch-2/007-first-light-ya-supera-los-5-millones-de-copias-vendidas/",
    "source": "Nintenderos",
    "source_id": "nintenderos",
-   "published": "2026-12-11T21:50:02Z",
+   "published": "2026-12-11T23:50:05Z",
    "also": [],
-   "image": "https://i.ytimg.com/vi/Kh6kdOnLhYA/hqdefault.jpg"
+   "image": "https://pbs.twimg.com/media/HZRVyB8aoAAwHW0?format=jpg&name=large"
+  },
+  {
+   "id": "8364fa5a79bf",
+   "title": "Dónde reservar Spyro: A Realm Beyond en Nintendo Switch 2 al mejor precio",
+   "url": "https://www.nintenderos.com/2026/12/donde-reservar-spyro-a-realm-beyond-en-nintendo-switch-2-al-mejor-precio/",
+   "source": "Nintenderos",
+   "source_id": "nintenderos",
+   "published": "2026-12-11T20:07:30Z",
+   "also": [],
+   "image": "https://ultimasnoticias.com.ve/wp-content/uploads/2026/12/Spyro-A-Realm-Beyond-aparece-en-The-Game-Awards-para-anunciar-su-fecha-de-lanzamiento-Skin-Digital-Edition.jpg"
   },
   {
    "id": "166f3761029d",
@@ -114,16 +124,6 @@
    "published": "2026-12-11T18:00:00Z",
    "also": [],
    "image": "https://images.nintendolife.com/67e152578d869/large.jpg"
-  },
-  {
-   "id": "8efc02adeafc",
-   "title": "The Duskbloods detalla los precios de sus diferentes ediciones en Nintendo Switch 2",
-   "url": "https://www.nintenderos.com/nintendo-switch-2/the-duskbloods-detalla-los-precios-de-sus-diferentes-ediciones-en-nintendo-switch-2/",
-   "source": "Nintenderos",
-   "source_id": "nintenderos",
-   "published": "2026-12-11T15:59:19Z",
-   "also": [],
-   "image": "https://pbs.twimg.com/media/HZRFJVuXkAA-dWF?format=jpg&name=large"
   },
   {
    "id": "59eeb94bd59e",

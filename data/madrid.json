@@ -3,8 +3,8 @@
  "tab": "madrid",
  "title": "Noticias de Madrid",
  "description": "Ciudad y Comunidad de Madrid",
- "generated": "2026-12-11T23:29:03Z",
- "checked": "2026-12-11T23:29:03Z",
+ "generated": "2026-12-12T05:11:17Z",
+ "checked": "2026-12-12T05:11:17Z",
  "status": "ok",
  "sources": [
   {
@@ -22,7 +22,7 @@
    "home": "https://elpais.com/espana/madrid/",
    "status": "ok",
    "items": 33,
-   "newest": "2026-12-11T17:23:21Z",
+   "newest": "2026-12-12T04:30:01Z",
    "error": null
   },
   {
@@ -31,7 +31,7 @@
    "home": "https://www.elmundo.es/madrid.html",
    "status": "ok",
    "items": 49,
-   "newest": "2026-12-11T23:06:13Z",
+   "newest": "2026-12-12T00:24:36Z",
    "error": null
   },
   {
@@ -40,7 +40,7 @@
    "home": "https://www.abc.es/espana/madrid/",
    "status": "ok",
    "items": 25,
-   "newest": "2026-12-11T20:28:58Z",
+   "newest": "2026-12-12T00:26:28Z",
    "error": null
   },
   {
@@ -49,7 +49,7 @@
    "home": "https://www.eldiario.es/madrid/",
    "status": "ok",
    "items": 64,
-   "newest": "2026-12-11T20:23:53Z",
+   "newest": "2026-12-12T05:00:05Z",
    "error": null
   },
   {
@@ -73,6 +73,16 @@
  ],
  "highlights": [
   {
+   "id": "16914c0bed62",
+   "title": "Una testigo del ‘caso FP’ que salpica al Gobierno de Ayuso afirma que recibió la orden de acelerar una transferencia de fondos",
+   "url": "https://elpais.com/espana/madrid/2026-12-12/un-testigo-del-caso-fp-que-salpica-al-gobierno-de-ayuso-afirma-que-recibio-la-orden-de-acelerar-una-transferencia-de-fondos.html",
+   "source": "El País Madrid",
+   "source_id": "elpais",
+   "published": "2026-12-12T04:30:01Z",
+   "also": [],
+   "image": "https://imagenes.elpais.com/resizer/v2/AVSF36QTJFHQND6Z6NHOSQVQ2A.jpg?auth=bcd354158fc50aa497e194cc3e544cb64613f13aa08ae900821be4dba7aed03c"
+  },
+  {
    "id": "2efa721f52e0",
    "title": "Ayuso, proclamada candidata única ante el congreso del PP de Madrid de enero",
    "url": "https://www.abc.es/espana/madrid/ayuso-proclamada-candidata-unica-ante-congreso-pp-20261211203646-nt.html",
@@ -83,6 +93,68 @@
     "20minutos Madrid"
    ],
    "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/11/ayuso-pp-RAnGdtNqDNhbUSgTMjgk0TJ-1200x840@diario_abc.jpg"
+  },
+  {
+   "id": "e188085702a7",
+   "title": "Mírala, mírala, mírala, mírala",
+   "url": "https://www.eldiario.es/madrid/somos/blogs/stories-matritenses/mirala-mirala-mirala-mirala_132_13730118.html",
+   "source": "elDiario.es Madrid",
+   "source_id": "eldiario",
+   "published": "2026-12-12T05:00:05Z",
+   "also": [],
+   "image": "https://static.eldiario.es/clip/d3a11361-e5b1-4a28-a99c-8ccc71cc2cbd_16-9-discover-aspect-ratio_default_0_x1214y909.jpg"
+  }
+ ],
+ "items": [
+  {
+   "id": "a7627ea54718",
+   "title": "El Escorial organiza por cuarto año seguido un desfile de Navidad con renos a pesar de las denuncias por maltrato animal",
+   "url": "https://elpais.com/espana/madrid/2026-12-12/el-escorial-organiza-por-cuarto-ano-seguido-un-desfile-de-navidad-con-renos-a-pesar-de-las-denuncias-por-maltrato-animal.html",
+   "source": "El País Madrid",
+   "source_id": "elpais",
+   "published": "2026-12-12T04:30:01Z",
+   "also": [],
+   "image": "https://imagenes.elpais.com/resizer/v2/6X3T55ZGBNH6XGJW6K7WBANUU4.jpg?auth=378a1319659fca7a19c1e89665d163295a4f2415cb69c6d3eab4dfa9e8a65349"
+  },
+  {
+   "id": "867553aff37c",
+   "title": "Tres detenidos saliendo de un piso turístico de Centro con 6.700 euros, numerosas joyas y 3,3 kilos de droga",
+   "url": "https://www.elmundo.es/madrid/2026/12/12/6b1c9400fdddff1b498b4595.html",
+   "source": "El Mundo Madrid",
+   "source_id": "elmundo",
+   "published": "2026-12-12T00:24:36Z",
+   "also": [],
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970349689439.jpg"
+  },
+  {
+   "id": "dfc71b8ff92c",
+   "title": "Los delitos suben un 3,2% en Madrid por el aumento de las estafas, los homicidios y las agresiones sexuales pese al descenso de los robos",
+   "url": "https://www.elmundo.es/madrid/2026/12/12/6b1c389fe9cf4ade5b8b45bb.html",
+   "source": "El Mundo Madrid",
+   "source_id": "elmundo",
+   "published": "2026-12-12T00:10:06Z",
+   "also": [],
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970135796551.jpg"
+  },
+  {
+   "id": "206dbf62e88d",
+   "title": "Cibeles abre una pista de hielo ambientada en Hogwarts y Almeida confiesa que le apodaban Harry Potter",
+   "url": "https://www.abc.es/espana/madrid/cibeles-abre-pista-hielo-ambientada-hogwarts-almeida-20261211141258-nt.html",
+   "source": "ABC Madrid",
+   "source_id": "abc",
+   "published": "2026-12-12T00:04:52Z",
+   "also": [],
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/11/1521503420-RMUSJfOl3rQCAKhngrDI4EP-1200x840@diario_abc.jpg"
+  },
+  {
+   "id": "a4c2ad934b4c",
+   "title": "El Gobierno recurrirá la suspensión de la extinción de la Fundación Francisco Franco",
+   "url": "https://www.telemadrid.es/noticias/nacional/gobierno-recurrira-suspension-extincion-fundacion_1_2870853.html",
+   "source": "Telemadrid",
+   "source_id": "telemadrid",
+   "published": "2026-12-11T21:13:12Z",
+   "also": [],
+   "image": "https://static.telemadrid.es/clip/45a118bb-ff5a-47d8-9f35-426872d7f7ee_source-aspect-ratio_default_0.jpg"
   },
   {
    "id": "e0b1e1555307",
@@ -103,78 +175,6 @@
    "published": "2026-12-11T19:41:16Z",
    "also": [],
    "image": "https://static.telemadrid.es/clip/28dfe03a-ef0b-480c-9711-a362e3f24fd4_source-aspect-ratio_default_0.jpg"
-  }
- ],
- "items": [
-  {
-   "id": "0d5e640a9c96",
-   "title": "De espectadores a protagonistas: 927 aficionados cantarán 'El Mesías' de Händel en el Auditorio Nacional",
-   "url": "https://www.elmundo.es/madrid/2026/12/12/6b1c38ace85eceda4e8b4592.html",
-   "source": "El Mundo Madrid",
-   "source_id": "elmundo",
-   "published": "2026-12-11T23:06:13Z",
-   "also": [],
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970117693158.jpg"
-  },
-  {
-   "id": "8696a938ffbb",
-   "title": "Los músicos que habitan en la mejor ópera del mundo: \"No tenemos los recursos de la Orquesta Nacional ni se nos ve por la tele, pero nos pasa como a la catedral de Palencia, somos la bella desconocida\"",
-   "url": "https://www.elmundo.es/madrid/2026/12/12/6b1c02affdddff10528b45a4.html",
-   "source": "El Mundo Madrid",
-   "source_id": "elmundo",
-   "published": "2026-12-11T23:06:12Z",
-   "also": [],
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970001450327.jpg"
-  },
-  {
-   "id": "a4c2ad934b4c",
-   "title": "El Gobierno recurrirá la suspensión de la extinción de la Fundación Francisco Franco",
-   "url": "https://www.telemadrid.es/noticias/nacional/gobierno-recurrira-suspension-extincion-fundacion_1_2870853.html",
-   "source": "Telemadrid",
-   "source_id": "telemadrid",
-   "published": "2026-12-11T21:13:12Z",
-   "also": [],
-   "image": "https://static.telemadrid.es/clip/45a118bb-ff5a-47d8-9f35-426872d7f7ee_source-aspect-ratio_default_0.jpg"
-  },
-  {
-   "id": "0d21a9b4757d",
-   "title": "La cruz proyectada junto al Bernabéu para recordar la visita del Papa a Madrid rebaja su altura a 20 metros y eliminarán las luces",
-   "url": "https://www.20minutos.es/madrid/cruz-proyectada-junto-bernabeu-para-recordar-visita-papa-madrid-rebaja-su-altura-20-metros-eliminaran-las-luces_7072505_0.html",
-   "source": "20minutos Madrid",
-   "source_id": "20minutos",
-   "published": "2026-12-11T19:47:10Z",
-   "also": [],
-   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/09/6b198757105466-86708527.png"
-  },
-  {
-   "id": "8c1fd02bd748",
-   "title": "Matute, en las quinielas como ministra de Sanidad: «Ahora estamos en este río, cuando venga ese puente lo pensaremos»",
-   "url": "https://www.abc.es/espana/madrid/matute-quinielas-ministra-sanidad-rio-venga-puente-20261211101818-nt.html",
-   "source": "ABC Madrid",
-   "source_id": "abc",
-   "published": "2026-12-11T17:37:05Z",
-   "also": [],
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/11/fatima-matute-RhwFfPzpo0oCU17evQrZJtJ-1200x840@diario_abc.jpg"
-  },
-  {
-   "id": "4ac966356081",
-   "title": "Salvar a Julieta, una operación solo posible en la sanidad pública y con un coste de 500.000 euros: “En otro país mi hija estaría muerta”",
-   "url": "https://elpais.com/espana/madrid/2026-12-11/salvar-a-julieta-una-operacion-solo-posible-en-la-sanidad-publica-y-con-un-coste-de-500000-euros-en-otro-pais-mi-hija-estaria-muerta.html",
-   "source": "El País Madrid",
-   "source_id": "elpais",
-   "published": "2026-12-11T17:23:21Z",
-   "also": [],
-   "image": "https://imagenes.elpais.com/resizer/v2/PMA2HHCXJNFBFIS2GDSCJAHV54.jpg?auth=fdffd0cec67768532bd6e4e287490cb26682d6914a9ccc2978b763adc29c42bc"
-  },
-  {
-   "id": "e46bb1b8c8cc",
-   "title": "Robe Iniesta por fin tiene su placa en Madrid, colocada donde Extremoduro celebró \"su gran concierto\"",
-   "url": "https://www.eldiario.es/madrid/somos/robe-iniesta-placa-madrid-colocada-extremoduro-celebro-gran-concierto_1_13729859.html",
-   "source": "elDiario.es Madrid",
-   "source_id": "eldiario",
-   "published": "2026-12-11T15:57:31Z",
-   "also": [],
-   "image": "https://static.eldiario.es/clip/4bf25758-780c-43c5-974e-30999c688a99_16-9-discover-aspect-ratio_default_0_x382y282.jpg"
   }
  ],
  "summary": null

@@ -3,8 +3,8 @@
  "tab": "playstation",
  "title": "PlayStation",
  "description": "PS5, PS Plus y lanzamientos de PlayStation",
- "generated": "2026-12-11T23:28:58Z",
- "checked": "2026-12-11T23:28:58Z",
+ "generated": "2026-12-12T05:11:19Z",
+ "checked": "2026-12-12T05:11:19Z",
  "status": "ok",
  "sources": [
   {
@@ -13,7 +13,7 @@
    "home": "https://blog.es.playstation.com/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-11T16:07:32Z",
+   "newest": "2026-12-12T04:56:30Z",
    "error": null
   },
   {
@@ -22,7 +22,7 @@
    "home": "https://www.pushsquare.com/",
    "status": "ok",
    "items": 25,
-   "newest": "2026-12-11T19:30:00Z",
+   "newest": "2026-12-12T02:00:00Z",
    "error": null
   },
   {
@@ -31,7 +31,7 @@
    "home": "https://blog.playstation.com/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-11T17:00:32Z",
+   "newest": "2026-12-12T04:08:37Z",
    "error": null
   },
   {
@@ -49,7 +49,7 @@
    "home": "https://www.3djuegos.com/",
    "status": "ok",
    "items": 27,
-   "newest": "2026-12-11T19:15:23Z",
+   "newest": "2026-12-12T05:05:24Z",
    "error": null
   },
   {
@@ -64,46 +64,56 @@
  ],
  "highlights": [
   {
-   "id": "1057e0ae044d",
-   "title": "Resident Evil Fragments Is an Anthology Anime from Different Studios and Directors",
-   "url": "https://www.pushsquare.com/news/2026/12/resident-evil-fragments-is-an-anthology-anime-from-different-studios-and-directors",
-   "source": "Push Square",
-   "source_id": "pushsquare",
-   "published": "2026-12-11T19:30:00Z",
-   "also": [],
-   "image": "https://images.pushsquare.com/6d5a027962c0c/large.jpg"
-  },
-  {
-   "id": "7ca6426479ce",
-   "title": "Lo más destacado de los The Game Awards 2026: 26 juegos que llegarán a PlayStation",
-   "url": "https://blog.es.playstation.com/2026/12/11/lo-mas-destacado-de-los-the-game-awards-2026-26-juegos-que-llegaran-a-playstation/",
+   "id": "5ebb9c56f611",
+   "title": "Música de Until Dawn 2: desvelamos al compositor y detalles de la banda sonora",
+   "url": "https://blog.es.playstation.com/2026/12/12/musica-de-until-dawn-2-desvelamos-al-compositor-y-detalles-de-la-banda-sonora/",
    "source": "PlayStation Blog ES",
    "source_id": "psblog-es",
-   "published": "2026-12-11T16:07:32Z",
+   "published": "2026-12-12T04:56:30Z",
    "also": [],
    "image": "https://blog.es.playstation.com/content/themes/playstation-2018/images/placeholder.svg"
   },
   {
-   "id": "f16480bbaf7b",
-   "title": "Lords of the Fallen 2 confirma su fecha de lanzamiento con un nuevo tráiler y anuncia su primera expansión",
-   "url": "https://vandal.elespanol.com/noticia/2026345041/lords-of-the-fallen-2-confirma-su-fecha-de-lanzamiento-con-un-nuevo-trailer-y-anuncia-su-primera-expansion/",
-   "source": "Vandal",
-   "source_id": "vandal",
-   "published": "2026-12-11T12:47:00Z",
+   "id": "5d285b2ed18c",
+   "title": "PS Plus Version of Ratchet & Clank Adding Suprise Gameplay Tweak on PS5, PS4",
+   "url": "https://www.pushsquare.com/news/2026/12/ps-plus-version-of-ratchet-and-clank-adding-suprise-gameplay-tweak-on-ps5-ps4",
+   "source": "Push Square",
+   "source_id": "pushsquare",
+   "published": "2026-12-12T01:00:00Z",
    "also": [],
-   "image": "https://media.vandal.net/m/12-2026/11/2026121113271718_1.jpg"
+   "image": "https://images.pushsquare.com/f02b6eb9b93e1/large.jpg"
+  },
+  {
+   "id": "83226b48db82",
+   "title": "The music of Until Dawn 2: composer revealed, soundtrack detailed",
+   "url": "https://blog.playstation.com/2026/12/11/the-music-of-until-dawn-2-composer-revealed-soundtrack-detailed/",
+   "source": "PlayStation Blog",
+   "source_id": "psblog",
+   "published": "2026-12-12T04:08:37Z",
+   "also": [],
+   "image": "https://blog.playstation.com/content/themes/playstation-2018/images/placeholder.svg"
   }
  ],
  "items": [
   {
-   "id": "63801753b6b0",
-   "title": "Poll: What Was the Best PS5 Announcement at The Game Awards 2026?",
-   "url": "https://www.pushsquare.com/features/poll-what-was-the-best-ps5-announcement-at-the-game-awards-2026",
+   "id": "d5fca446feda",
+   "title": "Guide: Injustice 3 Roster: All Confirmed Characters & Rumours",
+   "url": "https://www.pushsquare.com/news/2026/12/injustice-3-roster-all-confirmed-characters-and-rumours",
    "source": "Push Square",
    "source_id": "pushsquare",
-   "published": "2026-12-11T18:30:00Z",
+   "published": "2026-12-12T02:00:00Z",
    "also": [],
-   "image": "https://images.pushsquare.com/2be75296e8466/large.jpg"
+   "image": "https://images.pushsquare.com/9d55458a85324/large.jpg"
+  },
+  {
+   "id": "a1f297a6395f",
+   "title": "Talking Point: What Are You Playing This Weekend? - Issue 662",
+   "url": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-662",
+   "source": "Push Square",
+   "source_id": "pushsquare",
+   "published": "2026-12-12T00:00:00Z",
+   "also": [],
+   "image": "https://images.pushsquare.com/5a059122d1fa2/large.jpg"
   },
   {
    "id": "ac07f4869e07",
@@ -116,6 +126,16 @@
    "image": "https://live.staticflickr.com/65535/55700814703_882d0471d0_k.jpg"
   },
   {
+   "id": "7ca6426479ce",
+   "title": "Lo más destacado de los The Game Awards 2026: 26 juegos que llegarán a PlayStation",
+   "url": "https://blog.es.playstation.com/2026/12/11/lo-mas-destacado-de-los-the-game-awards-2026-26-juegos-que-llegaran-a-playstation/",
+   "source": "PlayStation Blog ES",
+   "source_id": "psblog-es",
+   "published": "2026-12-11T16:07:32Z",
+   "also": [],
+   "image": "https://blog.es.playstation.com/content/themes/playstation-2018/images/placeholder.svg"
+  },
+  {
    "id": "2801e8e665d1",
    "title": "Sony se convierte en el mayor accionista de GungHo, la compañía japonesa responsable de Puzzle & Dragons",
    "url": "https://vandal.elespanol.com/noticia/2026345051/sony-se-convierte-en-el-mayor-accionista-de-gungho-la-compania-japonesa-responsable-de-puzzle-dragons/",
@@ -126,24 +146,14 @@
    "image": "https://media.vandal.net/m/12-2026/11/202612111657521_1.jpg"
   },
   {
-   "id": "0fda565f25f4",
-   "title": "Detective RPG Silver Palace Can Be Pre-Loaded Now on PS5, Launches Next Week",
-   "url": "https://www.pushsquare.com/news/2026/12/detective-rpg-silver-palace-can-be-pre-loaded-now-on-ps5-launches-next-week",
-   "source": "Push Square",
-   "source_id": "pushsquare",
-   "published": "2026-12-11T15:00:00Z",
-   "also": [],
-   "image": "https://images.pushsquare.com/ebdf6c030b11b/large.jpg"
-  },
-  {
-   "id": "035ad989140e",
-   "title": "Confirmado: Vindictus tendrá beta abierta en PS5 y PC en enero de 2027",
-   "url": "https://vandal.elespanol.com/noticia/2026345029/confirmado-vindictus-tendra-beta-abierta-en-ps5-y-pc-en-enero-de-2027/",
+   "id": "f16480bbaf7b",
+   "title": "Lords of the Fallen 2 confirma su fecha de lanzamiento con un nuevo tráiler y anuncia su primera expansión",
+   "url": "https://vandal.elespanol.com/noticia/2026345041/lords-of-the-fallen-2-confirma-su-fecha-de-lanzamiento-con-un-nuevo-trailer-y-anuncia-su-primera-expansion/",
    "source": "Vandal",
    "source_id": "vandal",
-   "published": "2026-12-11T09:00:00Z",
+   "published": "2026-12-11T12:47:00Z",
    "also": [],
-   "image": "https://media.vandal.net/m/12-2026/9/202612917305947_1.jpg"
+   "image": "https://media.vandal.net/m/12-2026/11/2026121113271718_1.jpg"
   },
   {
    "id": "61500673039e",
@@ -154,16 +164,6 @@
    "published": "2026-12-11T03:41:23Z",
    "also": [],
    "image": "https://blog.es.playstation.com/content/themes/playstation-2018/images/placeholder.svg"
-  },
-  {
-   "id": "bbdf6cf354ff",
-   "title": "God of War Laufey’s new Story Trailer showcases Faye’s deadly magic",
-   "url": "https://blog.playstation.com/2026/12/10/god-of-war-laufeys-new-story-trailer-showcases-fayes-deadly-magic/",
-   "source": "PlayStation Blog",
-   "source_id": "psblog",
-   "published": "2026-12-11T02:22:13Z",
-   "also": [],
-   "image": "https://blog.playstation.com/content/themes/playstation-2018/images/placeholder.svg"
   }
  ],
  "summary": null

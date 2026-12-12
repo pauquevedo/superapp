@@ -3,8 +3,8 @@
  "tab": "sdks",
  "title": "SDKs",
  "description": "Android, Apple, Google Ads, IAB Tech Lab, Unity y Godot",
- "generated": "2026-12-11T23:28:58Z",
- "checked": "2026-12-11T23:28:58Z",
+ "generated": "2026-12-12T05:11:17Z",
+ "checked": "2026-12-12T05:11:17Z",
  "status": "ok",
  "sources": [
   {
@@ -155,14 +155,14 @@
    "image": "https://developer.android.com/static/blog/assets/ABL_176_Opinionated_Build_Guidance_for_Large_Projects_02_63ea297b64_23TU4i.webp"
   },
   {
-   "id": "8b8b8aeea2c7",
-   "title": "Unity 6.7 LTS: The best Unity to date, and a bridge to Unity 7",
-   "url": "https://unity.com/blog/unity-6.7-lts-is-now-available",
-   "source": "Unity",
-   "source_id": "unity",
-   "published": "2026-12-09T00:00:00Z",
+   "id": "28ef97eb43ae",
+   "title": "Hello Developer: December 2026",
+   "url": "https://developer.apple.com/news/?id=z7a901rb",
+   "source": "Apple Developer News",
+   "source_id": "apple",
+   "published": "2026-12-08T17:00:55Z",
    "also": [],
-   "image": "https://cdn.sanity.io/images/fuvbjjlp/production/abeb475cfcd8c4468f4b364bdb71920d545b830f-1920x1080.png"
+   "image": "https://devimages-cdn.apple.com/wwdc-services/articles/images/7B544D74-64D5-4486-9ED6-5FA68B45CB7F/1024.png"
   }
  ],
  "summary": null

@@ -3,8 +3,8 @@
  "tab": "ign",
  "title": "IGN",
  "description": "IGN España e IGN",
- "generated": "2026-12-11T23:28:58Z",
- "checked": "2026-12-11T23:28:58Z",
+ "generated": "2026-12-12T05:11:16Z",
+ "checked": "2026-12-12T05:11:16Z",
  "status": "ok",
  "sources": [
   {
@@ -22,11 +22,21 @@
    "home": "https://www.ign.com/",
    "status": "ok",
    "items": 20,
-   "newest": "2026-12-11T21:29:49Z",
+   "newest": "2026-12-12T02:01:55Z",
    "error": null
   }
  ],
  "highlights": [
+  {
+   "id": "5d7fedd7a886",
+   "title": "Professor Layton and the New World of Steam Review So Far",
+   "url": "https://www.ign.com/articles/professor-layton-and-the-new-world-of-steam-review",
+   "source": "IGN",
+   "source_id": "ign",
+   "published": "2026-12-12T01:01:26Z",
+   "also": [],
+   "image": "https://assets-prd.ignimgs.com/2026/12/12/layton-br-1797036824394.jpg"
+  },
   {
    "id": "59fce15e088c",
    "title": "Path of Exile 2 gamescom ONL 2026 Full Release Trailer - Screenshots",
@@ -46,38 +56,28 @@
    "published": "2026-12-11T19:04:47Z",
    "also": [],
    "image": "https://sm.ign.com/ign_es/news/p/path-of-ex/path-of-exile-2-servers-arent-even-up-yet-but-it-already-has_1wua.png"
-  },
-  {
-   "id": "bf02632bdb59",
-   "title": "Today’s Best Deals: GTA 6 for Xbox, Nex Playground, and Marvel’s Wolverine",
-   "url": "https://www.ign.com/articles/best-deals-for-december-11-2026",
-   "source": "IGN",
-   "source_id": "ign",
-   "published": "2026-12-11T17:55:00Z",
-   "also": [],
-   "image": "https://assets-prd.ignimgs.com/2026/12/11/untitled-design-23-1797007291548.png"
   }
  ],
  "items": [
   {
-   "id": "853b965b3880",
-   "title": "This Awesome Duskbloods-Themed Switch 2 Is Now Available to Preorder",
-   "url": "https://www.ign.com/articles/this-awesome-duskbloods-themed-switch-2-is-now-available-to-preorder",
+   "id": "7f4aae216d47",
+   "title": "Avengers: Doomsday Fans Stunned After Marvel Actually Uses MF DOOM Song in Official Teaser",
+   "url": "https://www.ign.com/articles/avengers-doomsday-fans-stunned-after-marvel-actually-uses-mf-doom-song-in-official-teaser",
    "source": "IGN",
    "source_id": "ign",
-   "published": "2026-12-11T20:57:41Z",
+   "published": "2026-12-12T02:01:55Z",
    "also": [],
-   "image": "https://assets-prd.ignimgs.com/2026/12/11/switch-2-duskbloods-limited-edition-preorder-1797021326563.jpeg"
+   "image": "https://assets-prd.ignimgs.com/2026/12/12/avengers-doomsday-mf-doom-1797040852169.png"
   },
   {
-   "id": "7392f82aa4d6",
-   "title": "Bad Day Review",
-   "url": "https://www.ign.com/articles/bad-day-review-netflix-cameron-diaz",
+   "id": "c8098cbd7703",
+   "title": "Not Sure What Game to Get For a Switch 2 Gamer? Gift a Memory Card Instead and Save 38% Off",
+   "url": "https://www.ign.com/articles/samsung-nintendo-switch-2-memory-card-deal-holiday-gift-idea-2026",
    "source": "IGN",
    "source_id": "ign",
-   "published": "2026-12-11T20:26:42Z",
+   "published": "2026-12-11T22:35:00Z",
    "also": [],
-   "image": "https://assets-prd.ignimgs.com/2026/12/11/bad-day-thumb-1797020586364.jpg"
+   "image": "https://assets-prd.ignimgs.com/2026/12/07/samsungp9512-1796666771929.jpg"
   },
   {
    "id": "49940467d306",

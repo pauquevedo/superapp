@@ -3,8 +3,8 @@
  "tab": "cerca",
  "title": "Cerca de mí",
  "description": "Ocio, cultura y planes en Berlín y Potsdam",
- "generated": "2026-12-11T23:29:00Z",
- "checked": "2026-12-11T23:29:00Z",
+ "generated": "2026-12-12T05:11:25Z",
+ "checked": "2026-12-12T05:11:25Z",
  "status": "ok",
  "sources": [
   {
@@ -31,7 +31,7 @@
    "home": "https://www.morgenpost.de/kultur/",
    "status": "ok",
    "items": 100,
-   "newest": "2026-12-11T17:46:04Z",
+   "newest": "2026-12-12T05:00:00Z",
    "error": null
   },
   {
@@ -57,8 +57,8 @@
    "name": "MAZ Potsdam",
    "home": "https://www.maz-online.de/lokales/potsdam/",
    "status": "ok",
-   "items": 23,
-   "newest": "2026-12-11T19:26:45Z",
+   "items": 21,
+   "newest": "2026-12-12T03:28:01Z",
    "error": null
   }
  ],
@@ -96,14 +96,24 @@
  ],
  "items": [
   {
-   "id": "e3eda3b65374",
-   "title": "Die Berlinische Galerie zeigt Lovis Corinth in seinen glücklichen Jahren",
-   "url": "https://www.morgenpost.de/kultur/article413926123/die-berlinische-galerie-zeigt-lovis-corinth-in-seinen-gluecklichen-jahren.html",
+   "id": "6844f046c689",
+   "title": "Joy Luna Schenk-Delgado geht akrobatisch durchs Leben",
+   "url": "https://www.morgenpost.de/kultur/article413896338/joy-luna-schenk-delgado-geht-akrobatisch-durchs-leben.html",
    "source": "Berliner Morgenpost Kultur",
    "source_id": "morgenpost",
-   "published": "2026-12-11T17:46:04Z",
+   "published": "2026-12-12T05:00:00Z",
    "also": [],
-   "image": "https://img.sparknews.funkemedien.de/413926176/413926176_1797011162_v16_9_600.jpeg"
+   "image": "https://img.sparknews.funkemedien.de/413896341/413896341_1796823036_v16_9_600.jpeg"
+  },
+  {
+   "id": "37ddeb540a80",
+   "title": "Roncalli-Gründer Bernhard Paul: „Ich mache weiter, solange ich laufen kann“",
+   "url": "https://www.morgenpost.de/kultur/article413906121/roncalli-gruender-bernhard-paul-ich-mache-weiter-solange-ich-laufen-kann.html",
+   "source": "Berliner Morgenpost Kultur",
+   "source_id": "morgenpost",
+   "published": "2026-12-12T05:00:00Z",
+   "also": [],
+   "image": "https://img.sparknews.funkemedien.de/413908295/413908295_1796894179_v16_9_600.jpeg"
   },
   {
    "id": "2d018cb26973",
@@ -134,16 +144,6 @@
    "published": "2026-12-11T12:44:11Z",
    "also": [],
    "image": "https://www.tagesspiegel.de/images/16357515/alternates/BASE_4_3_W220/1796217884000/das-eichhornchen.jpeg"
-  },
-  {
-   "id": "f2f9a240d8d1",
-   "title": "Die Miettinen Collection erinnert an ein gestohlenes Bild",
-   "url": "https://www.morgenpost.de/kultur/article413906159/die-miettinen-collection-erinnert-an-ein-gestohlenes-bild.html",
-   "source": "Berliner Morgenpost Kultur",
-   "source_id": "morgenpost",
-   "published": "2026-12-11T12:09:58Z",
-   "also": [],
-   "image": "https://img.sparknews.funkemedien.de/413921425/413921425_1796990998_v16_9_600.jpeg"
   },
   {
    "id": "a12ada240b7b",

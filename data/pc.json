@@ -3,8 +3,8 @@
  "tab": "pc",
  "title": "PC",
  "description": "Juegos de PC, Steam y Steam Deck",
- "generated": "2026-12-11T23:29:01Z",
- "checked": "2026-12-11T23:29:01Z",
+ "generated": "2026-12-12T05:11:20Z",
+ "checked": "2026-12-12T05:11:20Z",
  "status": "ok",
  "sources": [
   {
@@ -40,7 +40,7 @@
    "home": "https://store.steampowered.com/news/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-11T23:27:50Z",
+   "newest": "2026-12-12T05:08:06Z",
    "error": null
   },
   {
@@ -58,7 +58,7 @@
    "home": "https://www.3djuegos.com/",
    "status": "ok",
    "items": 27,
-   "newest": "2026-12-11T19:15:23Z",
+   "newest": "2026-12-12T05:05:24Z",
    "error": null
   },
   {
@@ -83,14 +83,14 @@
    "image": "https://cdn.mos.cms.futurecdn.net/inSHUPok7bizf6z55GfDGW-1920-80.jpg"
   },
   {
-   "id": "5959b96128db",
-   "title": "Path of Exile 2 Review So Far",
-   "url": "https://store.steampowered.com/news/group/9869/view/693154271938479797",
+   "id": "ac5206fb71bf",
+   "title": "Professor Layton and the New World of Steam Review So Far",
+   "url": "https://store.steampowered.com/news/group/9869/view/693154271938479819",
    "source": "Steam",
    "source_id": "steam",
-   "published": "2026-12-11T22:27:45Z",
+   "published": "2026-12-12T01:27:59Z",
    "also": [],
-   "image": "https://assets-prd.ignimgs.com/2026/12/11/path-of-exile-2-review-blogroll-1797023942382.jpg"
+   "image": "https://assets-prd.ignimgs.com/2026/12/12/layton-br-1797036824394.jpg"
   },
   {
    "id": "6b51ece5cc28",
@@ -105,14 +105,24 @@
  ],
  "items": [
   {
-   "id": "44c81ad2b550",
-   "title": "Lady Gaga Films Her Witcher 4 Debut in Perfectly Creepy New Behind-the-Scenes Video",
-   "url": "https://store.steampowered.com/news/group/9869/view/693154271938479814",
+   "id": "7aa3af576c55",
+   "title": "Brandon Sanderson's Elantris Officially Returns In 2028",
+   "url": "https://store.steampowered.com/news/group/38666666/view/677391786182706733",
    "source": "Steam",
    "source_id": "steam",
-   "published": "2026-12-11T23:27:50Z",
+   "published": "2026-12-12T05:08:06Z",
    "also": [],
-   "image": "https://assets-prd.ignimgs.com/2026/12/11/lady-gaga-in-the-witcher-4-1797030995147.png"
+   "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/sanderson-elantris-cover.jpg"
+  },
+  {
+   "id": "7d2020bd0fbc",
+   "title": "Screenshot Competition – Streets of History!",
+   "url": "https://store.steampowered.com/news/app/236390/view/681895385810077005",
+   "source": "Steam",
+   "source_id": "steam",
+   "published": "2026-12-12T04:15:08Z",
+   "also": [],
+   "image": "https://clan.fastly.steamstatic.com/images/4649813/d66fbf64694823ff8108572f51a5f97fb097c0db.png"
   },
   {
    "id": "a12fdb65fe39",
@@ -121,9 +131,7 @@
    "source": "PC Gamer",
    "source_id": "pcgamer",
    "published": "2026-12-11T22:48:52Z",
-   "also": [
-    "Steam"
-   ],
+   "also": [],
    "image": "https://cdn.mos.cms.futurecdn.net/EoA6aXVDkq2KzRBv9Pkqcj-1920-80.jpg"
   },
   {
@@ -165,16 +173,6 @@
    "published": "2026-12-11T17:09:40Z",
    "also": [],
    "image": "https://assetsio.gnwcdn.com/armored-core-prisoner-vigil.jpg?width=690&quality=85&format=jpg&auto=webp"
-  },
-  {
-   "id": "e4684d18125f",
-   "title": "Monopoly Go free dice links (December 2026)",
-   "url": "https://www.pcgamesn.com/monopoly-go/dice-links-free",
-   "source": "PCGamesN",
-   "source_id": "pcgamesn",
-   "published": "2026-12-11T14:13:26Z",
-   "also": [],
-   "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2024/04/monopoly-go-dice-links-free-11.jpg"
   }
  ],
  "summary": null

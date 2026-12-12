@@ -3,8 +3,8 @@
  "tab": "gaming-pro",
  "title": "Gaming profesional",
  "description": "Negocio, móvil, monetización y desarrollo de juegos",
- "generated": "2026-12-11T23:29:02Z",
- "checked": "2026-12-11T23:29:02Z",
+ "generated": "2026-12-12T05:11:21Z",
+ "checked": "2026-12-12T05:11:21Z",
  "status": "ok",
  "sources": [
   {
@@ -49,7 +49,7 @@
    "home": "https://gamesbeat.com/",
    "status": "ok",
    "items": 10,
-   "newest": "2026-12-11T18:40:00Z",
+   "newest": "2026-12-12T00:00:00Z",
    "error": null
   },
   {
@@ -102,19 +102,37 @@
    "image": "https://assetsio.gnwcdn.com/network-n_93dnx7U.jpg?width=690&quality=85&format=jpg&auto=webp"
   },
   {
-   "id": "944232593e70",
-   "title": "Grand Theft Auto VI dominates the 2026 Game Awards",
-   "url": "https://www.gamedeveloper.com/console/untitled",
-   "source": "Game Developer",
-   "source_id": "gamedeveloper",
-   "published": "2026-12-11T16:52:12Z",
-   "also": [
-    "GamesBeat"
-   ],
-   "image": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt3ee3fae644ddfd7b/6a43b5a9327edd6b0d6abe0e/GTA_VI.png?width=720&quality=80&disable=upscale"
+   "id": "aa26d4454303",
+   "title": "ProbablyMonsters unveils Dawnfire and promos Nekome: Nazi Hunter at The Game Awards",
+   "url": "https://gamesbeat.com/probablymonsters-unveils-dawnfire-and-promos-nekome-nazi-hunter-at-the-game-awards/",
+   "source": "GamesBeat",
+   "source_id": "gamesbeat",
+   "published": "2026-12-12T00:00:00Z",
+   "also": [],
+   "image": "https://gamesbeat.com/wp-content/uploads/2026/12/dawnfire-Flurry-Attack-Rune-1-1024x576.png"
   }
  ],
  "items": [
+  {
+   "id": "3d6b1da22370",
+   "title": "007: First Light crosses 5M copies sold",
+   "url": "https://gamesbeat.com/007-first-light-crosses-5m-copies-sold/",
+   "source": "GamesBeat",
+   "source_id": "gamesbeat",
+   "published": "2026-12-11T23:04:00Z",
+   "also": [],
+   "image": "https://gamesbeat.com/wp-content/uploads/2026/12/DLC-g2glasses-ghostpaths-4k-jpg-1024x576.png"
+  },
+  {
+   "id": "88e6826e89f2",
+   "title": "GamesBeat Hollywood & Games opening speech on GTA’s impact | The DeanBeat",
+   "url": "https://gamesbeat.com/gamesbeat-hollywood-games-opening-speech-on-gtas-impact-the-deanbeat/",
+   "source": "GamesBeat",
+   "source_id": "gamesbeat",
+   "published": "2026-12-11T23:00:00Z",
+   "also": [],
+   "image": "https://gamesbeat.com/wp-content/uploads/2026/08/GB-Max-White-crop-300x60.webp"
+  },
   {
    "id": "d77f83873547",
    "title": "Multiple devs call for free Palestine at Game Awards, bucking years-long trend",
@@ -136,6 +154,16 @@
    "image": "https://media.pocketgamer.biz/images/134572/90472/coin-master-board-adventure-header_l660.jpg"
   },
   {
+   "id": "944232593e70",
+   "title": "Grand Theft Auto VI dominates the 2026 Game Awards",
+   "url": "https://www.gamedeveloper.com/console/untitled",
+   "source": "Game Developer",
+   "source_id": "gamedeveloper",
+   "published": "2026-12-11T16:52:12Z",
+   "also": [],
+   "image": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt3ee3fae644ddfd7b/6a43b5a9327edd6b0d6abe0e/GTA_VI.png?width=720&quality=80&disable=upscale"
+  },
+  {
    "id": "9c915a3f9e7b",
    "title": "AI-powered games platform Astrocade raises $60m",
    "url": "https://www.pocketgamer.biz/ai-powered-games-platform-astrocade-raises-60m/",
@@ -146,16 +174,6 @@
    "image": "https://media.pocketgamer.biz/images/139187/90470/astrocade-raises-56m-to-expand-ai-powered-game-creation-platform_l660.jpg"
   },
   {
-   "id": "6659be713177",
-   "title": "End-of-year reflections on 2026, ft. Mark DeLoura",
-   "url": "https://www.gamedeveloper.com/business/end-of-year-reflections-on-2026-ft-mark-deloura",
-   "source": "Game Developer",
-   "source_id": "gamedeveloper",
-   "published": "2026-12-11T15:30:00Z",
-   "also": [],
-   "image": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt551adeec2d4527ac/6b1b08a0dce80c668da936bf/markdeloura.png?width=720&quality=80&disable=upscale"
-  },
-  {
    "id": "7cad1ff48bae",
    "title": "Voting closes in our 2026 community awards TODAY",
    "url": "https://mobilegamer.biz/nominate-your-work-heroes-in-our-2026-community-awards/",
@@ -164,26 +182,6 @@
    "published": "2026-12-11T15:00:00Z",
    "also": [],
    "image": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/11/mobilegamerbiz-community-awards-2026.jpg?fit=1200%2C592&ssl=1"
-  },
-  {
-   "id": "3c6b10f7230e",
-   "title": "Women-Led Games platform launches grant program for women-led and majority-women studios",
-   "url": "https://www.gamesindustry.biz/women-led-games-platform-launches-grant-program-for-women-led-and-majority-women-studios",
-   "source": "GamesIndustry.biz",
-   "source_id": "gamesindustry",
-   "published": "2026-12-11T14:59:40Z",
-   "also": [],
-   "image": "https://assetsio.gnwcdn.com/women-led-games-grant.jpg?width=690&quality=85&format=jpg&auto=webp"
-  },
-  {
-   "id": "efda407e09ad",
-   "title": "The Game Awards showcased an industry taking no risks | Opinion",
-   "url": "https://www.gamesindustry.biz/the-game-awards-showcased-an-industry-taking-no-risks-opinion",
-   "source": "GamesIndustry.biz",
-   "source_id": "gamesindustry",
-   "published": "2026-12-11T14:44:20Z",
-   "also": [],
-   "image": "https://assetsio.gnwcdn.com/56601a04-2026_tga_keyart_16x9-copy-scaled-1-(1).webp?width=690&quality=85&format=jpg&auto=webp"
   }
  ],
  "summary": null

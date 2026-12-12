@@ -3,8 +3,8 @@
  "tab": "xataka",
  "title": "Xataka",
  "description": "Xataka y VidaExtra, su web de videojuegos",
- "generated": "2026-12-11T23:28:58Z",
- "checked": "2026-12-11T23:28:58Z",
+ "generated": "2026-12-12T05:11:17Z",
+ "checked": "2026-12-12T05:11:17Z",
  "status": "ok",
  "sources": [
   {
@@ -13,7 +13,7 @@
    "home": "https://www.xataka.com/",
    "status": "ok",
    "items": 30,
-   "newest": "2026-12-11T19:17:50Z",
+   "newest": "2026-12-12T04:01:22Z",
    "error": null
   },
   {
@@ -27,6 +27,16 @@
   }
  ],
  "highlights": [
+  {
+   "id": "6cdf89035a74",
+   "title": "Hoy No Circula sabatino: qué autos pueden circular y cuáles descansan el 5 de diciembre",
+   "url": "https://www.xataka.com/mexico/hoy-no-circula-sabatino-que-autos-pueden-circular-cuales-descansan-5-diciembre-1",
+   "source": "Xataka",
+   "source_id": "xataka",
+   "published": "2026-12-12T04:01:22Z",
+   "also": [],
+   "image": "https://i.blogs.es/6b400e/stephan-louis-c647ilvvmpo-unsplash/1024_2000.jpeg"
+  },
   {
    "id": "0c104b958ece",
    "title": "Encontrar una consola para jugar a ‘GTA VI’ es misión (casi) imposible, pero no la necesitas si tienes una tele compatible",
@@ -46,16 +56,6 @@
    "published": "2026-12-11T19:33:08Z",
    "also": [],
    "image": "https://i.blogs.es/62c7b2/big-walk-developer-jake-strasser-accepts-the-games-for-impac_ud5z.1400/1024_2000.jpeg"
-  },
-  {
-   "id": "d09b9c466c4c",
-   "title": "Mejores tarjetas gráficas gaming 2026: Cuál comprar y 6 modelos recomendados",
-   "url": "https://www.xataka.com/seleccion/mejores-tarjetas-graficas-gaming",
-   "source": "Xataka",
-   "source_id": "xataka",
-   "published": "2026-12-11T17:31:27Z",
-   "also": [],
-   "image": "https://i.blogs.es/32b4ef/tarjeta-grafica-en-un-pc/1024_2000.jpeg"
   }
  ],
  "items": [
@@ -80,14 +80,14 @@
    "image": "https://i.blogs.es/69e74c/tim-van-der-kuip-8gvj_nyycww-unsplash/1024_2000.jpeg"
   },
   {
-   "id": "075c69709163",
-   "title": "Unos investigadores andaluces han desarrollado un fluido derivado de cáscaras de cítricos para mejorar los sistemas de refrigeración",
-   "url": "https://www.xataka.com/investigacion/unos-investigadores-andaluces-han-desarrollado-fluido-derivado-cascaras-citricos-para-mejorar-sistemas-refrigeracion",
+   "id": "d09b9c466c4c",
+   "title": "Mejores tarjetas gráficas gaming 2026: Cuál comprar y 6 modelos recomendados",
+   "url": "https://www.xataka.com/seleccion/mejores-tarjetas-graficas-gaming",
    "source": "Xataka",
    "source_id": "xataka",
-   "published": "2026-12-11T17:03:20Z",
+   "published": "2026-12-11T17:31:27Z",
    "also": [],
-   "image": "https://i.blogs.es/9de122/cientifico/1024_2000.jpeg"
+   "image": "https://i.blogs.es/32b4ef/tarjeta-grafica-en-un-pc/1024_2000.jpeg"
   },
   {
    "id": "ef367fb242b4",
