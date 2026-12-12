@@ -12,6 +12,8 @@ Actualizado el 12 de diciembre de 2026: foto del día, personas del día y signi
 | Orden | Foto · Hoy es / Tal día como hoy · Personas, palabra ES, palabra DE (3 en fila en escritorio) · Tiempo… |
 | Service worker | `superapp-v15` |
 
+El despliegue del PR #32 falló en GitHub Pages (artefacto no encontrado, error transitorio de Actions) y se volvió a publicar con este cambio.
+
 Decisión abierta: la traducción del alemán es automática y gratuita; si no te convence, se puede cambiar por un resumen de IA barato (pide confirmación de coste antes).
 
 Actualizado el 11 de diciembre de 2026 a las 23:50: portada reordenada y palabra del día (rama `hoy-orden-palabras`).
