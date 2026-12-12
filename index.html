@@ -324,6 +324,27 @@ main:focus { outline: none; }
 .word__name { margin: .3rem 0 0; font-family: var(--serif); font-size: 1.9rem; font-weight: 500; line-height: 1.1; letter-spacing: -.01em; overflow-wrap: anywhere; }
 .word__kind { margin: 0; color: var(--ink-2); font-size: .875rem; }
 .bento > .card--today { grid-column: 1 / -1; }
+@media (min-width: 1100px) { .bento > .card--people, .bento > .card--word { grid-column: span 4; } }
+/* foto del día, personas del día y significado de las palabras (12 Dec 2026) */
+.bento > .card--photo { grid-column: 1 / -1; margin: 0; padding: 0; overflow: hidden; display: grid; }
+.card--photo img { display: block; width: 100%; height: auto; max-height: 20rem; object-fit: cover; background: var(--rule); }
+.card--photo figcaption { display: grid; gap: .25rem; padding: .7rem 1.1rem .8rem; }
+.photo__cap { font-size: .9rem; line-height: 1.4; }
+.photo__credit { color: var(--ink-3); font-size: .78rem; }
+.people { list-style: none; margin: 0; padding: 0; display: grid; gap: .9rem; }
+.person { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: .1rem .8rem; align-items: baseline; }
+.person__verb { color: var(--ink-2); font-size: .78rem; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+.person__year { grid-column: 1; font-family: var(--serif); font-size: 1.5rem; line-height: 1; color: var(--sec-text); font-variant-numeric: tabular-nums; }
+.person__name { grid-column: 2; grid-row: 1 / span 2; margin: 0; font-family: var(--serif); font-size: 1.15rem; line-height: 1.3; overflow-wrap: anywhere; }
+.person__desc { color: var(--ink-2); font-family: var(--sans, inherit); font-size: .875rem; }
+.word__meaning { margin-top: .5rem; border-top: 1px solid var(--rule); padding-top: .55rem; }
+.word__meaning > summary { cursor: pointer; display: flex; align-items: center; gap: .4rem; font-size: .875rem; font-weight: 600; color: var(--sec-text); }
+.word__def, .word__cat { margin: .5rem 0 0; line-height: 1.45; }
+.word__cat { color: var(--ink-2); font-size: .8rem; font-style: italic; margin-bottom: 0; }
+.word__defs { margin: .4rem 0 0; padding-left: 1.2rem; line-height: 1.45; }
+.word__def--src { color: var(--ink-2); font-size: .85rem; }
+.word__mt { margin: .2rem 0 0; color: var(--ink-3); font-size: .72rem; }
+
 
 /* Euro */
 .fx { margin: 0; }
@@ -1084,14 +1105,29 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
       alerts);
   }
 
-  // Palabra del día: castellano (RAE) y alemán (Duden), una al lado de la otra.
+  // Palabra del día: castellano (RAE) y alemán (Duden), una al lado de la otra; el significado se abre con un clic.
+  function meaningOf(word, de) {
+    const m = word.meaning;
+    if (!m) return null;
+    const rows = [];
+    if (de) {
+      if (m.es) rows.push(el("p", { class: "word__def", lang: "es", text: m.es }),
+        el("p", { class: "word__mt", text: "Traducción automática del significado de Duden." }));
+      if (m.de) rows.push(el("p", { class: "word__def word__def--src", lang: "de", text: m.de }));
+    } else if (Array.isArray(m.definitions) && m.definitions.length) {
+      if (m.category) rows.push(el("p", { class: "word__cat", text: m.category }));
+      rows.push(el("ol", { class: "word__defs", lang: "es" }, m.definitions.map((d) => el("li", { text: d }))));
+    }
+    return rows.length ? el("details", { class: "word__meaning" }, el("summary", {}, chevron(), "Ver significado"), rows) : null;
+  }
   function wordBlock(word, title, label, source, text) {
     if (!word || !word.word) return emptyCard("card--word", label, title, text);
     const de = /Deutsch/.test(title);
     return el("section", { class: "card card--word", "aria-label": `${label}: ${word.word}` },
       cardHead(title, word.link, source),
       el("p", { class: "word__name", text: word.word, lang: de ? "de" : "es" }),
-      word.kind ? el("p", { class: "word__kind", text: word.kind }) : null);
+      word.kind ? el("p", { class: "word__kind", text: word.kind }) : null,
+      meaningOf(word, de));
   }
   function wordsBlocks(words) {
     const w = words || {};
@@ -1218,6 +1254,41 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
       items.length ? headlineList(items, false) : el("p", { class: "card__empty", text: "Sin titulares recientes." }));
   }
 
+  // La foto del día (Wikipedia, imagen del día), arriba del todo (Pau, 12 Dec 2026).
+  function photoBlock(ph) {
+    if (!ph || typeof ph.url !== "string" || !PHOTO_URL.test(ph.url) || !ph.caption) return null;
+    const img = el("img", { src: ph.url, alt: ph.caption, loading: "eager", decoding: "async", referrerpolicy: "no-referrer", draggable: "false" });
+    if (ph.width > 0 && ph.height > 0) { img.setAttribute("width", String(ph.width)); img.setAttribute("height", String(ph.height)); }
+    const href = safeHref(ph.link);
+    const credit = [ph.credit, ph.license].filter(Boolean).join(" · ");
+    const card = el("figure", { class: "card card--photo" }, img,
+      el("figcaption", {}, el("span", { class: "photo__cap", text: ph.caption }),
+        el("span", { class: "photo__credit" }, credit ? `${credit} · ` : "",
+          href ? el("a", { href, target: "_blank", rel: "noopener noreferrer" }, ph.source || "Wikipedia", el("span", { "aria-hidden": "true", text: " ↗" })) : (ph.source || "Wikipedia"))));
+    img.addEventListener("error", () => card.remove(), { once: true });
+    return card;
+  }
+
+  // Quién nace y quién muere hoy: sin retratos, solo nombre, año y qué hizo.
+  function peopleBlock(p) {
+    const row = (verb, x) => {
+      if (!x || !x.name) return null;
+      const href = safeHref(x.link);
+      const desc = String(x.description || "").replace(/\s*\([^)]*\d{4}[^)]*\)\s*$/, "");
+      return el("li", { class: "person" },
+        el("span", { class: "person__verb", text: verb }),
+        el("span", { class: "person__year", text: String(x.year || "") }),
+        el("p", { class: "person__name" }, href
+          ? el("a", { href, target: "_blank", rel: "noopener noreferrer", text: x.name }) : x.name,
+          desc ? el("span", { class: "person__desc", text: ` · ${desc}` }) : null));
+    };
+    const rows = [row("Nace", p && p.born), row("Muere", p && p.died)].filter(Boolean);
+    if (!rows.length) return null;
+    return el("section", { class: "card card--people", "aria-label": "Quién nace y quién muere hoy" },
+      cardHead("Tal día como hoy · personas", null, "Wikipedia"),
+      el("ul", { class: "people" }, rows));
+  }
+
   function todayBlock(w, past) {
     const today = w && Array.isArray(w.today) ? w.today.filter(Boolean) : [];
     const next = w && w.next && Array.isArray(w.next.names) && w.next.names.length ? w.next : null;
@@ -1250,8 +1321,9 @@ body.has-player { padding-bottom: var(--player-h, 0px); }
         // La portada (Pau, 10 Dec 2026): bolsa arriba; el tiempo | festivos y días especiales;
         // Autobahn | euro; Alemania | Berlín-Brandemburgo; España | Madrid; Real Madrid.
         // Arriba del todo, el día internacional y la efeméride (Pau, 10 Dec 2026).
+        photoBlock(doc.photo),
         todayBlock(doc.world_days, doc.on_this_day),
-        wordsBlocks(doc.words),
+        peopleBlock(doc.people), wordsBlocks(doc.words),
         weatherBlock(doc.weather), holidayBlock(doc.holiday, doc.special),
         stocksBlock(doc.markets),
         roadsBlock(doc.roads, doc.generated), moneyBlock(doc.markets),

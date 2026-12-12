@@ -1,5 +1,19 @@
 # Estado de la Superapp
 
+Actualizado el 12 de diciembre de 2026: foto del día, personas del día y significados (rama `hoy-foto-personas-significados`).
+
+## Hecho: portada de Hoy con foto, personas y significados
+
+| Pieza | Qué |
+|---|---|
+| Foto | Arriba del todo: imagen del día de Wikipedia (es), con pie, autor y licencia. Si el pie delata un retrato de persona, no se muestra |
+| Personas | «Nace» y «Muere» hoy (Wikipedia es): el más conocido de cada lista por visitas de 30 días, ponderado a favor de nombres de toda la vida. Sin fotos de personas |
+| Palabras | Castellano: definiciones de la RAE al pulsar «Ver significado». Alemán: significado de Duden en alemán y traducción automática al castellano (MyMemory, gratis, sin IA) |
+| Orden | Foto · Hoy es / Tal día como hoy · Personas, palabra ES, palabra DE (3 en fila en escritorio) · Tiempo… |
+| Service worker | `superapp-v15` |
+
+Decisión abierta: la traducción del alemán es automática y gratuita; si no te convence, se puede cambiar por un resumen de IA barato (pide confirmación de coste antes).
+
 Actualizado el 11 de diciembre de 2026 a las 23:50: portada reordenada y palabra del día (rama `hoy-orden-palabras`).
 
 ## Hecho: portada de Hoy y palabra del día (rama `hoy-orden-palabras`)

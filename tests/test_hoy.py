@@ -227,6 +227,26 @@ DUDEN_PAGE = ("<h2>Wort des Tages</h2><p>Jeden Tag präsentiert Duden ein Wort.<
               "<span>Wort des Tages</span><h1>satt&shy;se&shy;hen</h1><div>starkes Verb</div>")
 
 
+def _person(title, desc, year):
+    return {"year": year, "text": title, "pages": [{"title": title.replace(" ", "_"), "normalizedtitle": title, "description": desc,
+                                                   "extract": "x" * 200}]}
+
+
+BIRTHS = {"births": [_person("Frank Sinatra", "cantante y actor estadounidense", 1915), _person("Joven Actor", "actor", 2001)]}
+DEATHS = {"deaths": [_person("Vicente Fernández", "cantante mexicano (1940-2021)", 2021)]}
+PAGEVIEWS = {"query": {"pages": {"1": {"title": "Frank Sinatra", "pageviews": {"2026-12-01": 500}},
+                                 "2": {"title": "Joven Actor", "pageviews": {"2026-12-01": 900}},
+                                 "3": {"title": "Vicente Fernández", "pageviews": {"2026-12-01": 800}}}}}
+FEATURED = {"image": {"title": "File:X.jpg", "thumbnail": {"source": "https://upload.wikimedia.org/x.jpg", "width": 640, "height": 427},
+                      "description": {"text": "Un avión sobre el Atlántico."}, "artist": {"text": "NASA"},
+                      "license": {"type": "Public domain"}, "file_page": "https://commons.wikimedia.org/wiki/File:X.jpg"}}
+RAE_WORD_PAGE = ('<li id="S1" class="j"><div class="c-definitions__item"><div><abbr title="adjetivo" class="cat">adj.</abbr> '
+                 '<span class="dle24-definition"><span>Dicho</span> de un color, <span>verde</span> claro.</span>'
+                 '<div class="e1">U. t. c. s. m.</div></div><div class="c-definitions__item-footer">Sinónimos</div></div></li>'
+                 '<li id="S2" class="j1"><div class="c-definitions__item"><div><span class="dle24-definition">De color <a>verde</a> (➝ 1a).</span></div>'
+                 '<div class="c-definitions__item-footer">x</div></div></li>')
+
+
 def fake_fetch(url):
     if "brightsky.dev/weather" in url:
         return json.dumps(weather_payload()).encode()
@@ -246,12 +266,24 @@ def fake_fetch(url):
         raise RuntimeError("blocked")
     if "openholidaysapi.org" in url:
         return b"[]"
+    if "es.wikipedia.org" in url and "onthisday/births" in url:
+        return json.dumps(BIRTHS).encode()
+    if "es.wikipedia.org" in url and "onthisday/deaths" in url:
+        return json.dumps(DEATHS).encode()
+    if "es.wikipedia.org" in url and "prop=pageviews" in url:
+        return json.dumps(PAGEVIEWS).encode()
+    if "es.wikipedia.org" in url and "feed/featured" in url:
+        return json.dumps(FEATURED).encode()
+    if "mymemory" in url:
+        return json.dumps({"responseStatus": 200, "responseData": {"translatedText": "Mirar algo hasta saciarse."}}).encode()
     if "es.wikipedia.org" in url and "onthisday" in url:
         return json.dumps(ON_THIS_DAY).encode()
     if "en.wikipedia.org" in url and "onthisday" in url:
         return json.dumps({"selected": [{"year": 1948, "text": "x"}]}).encode()
     if "dle.rae.es" in url:
         return RAE_PAGE.encode()
+    if "duden.de/rechtschreibung" in url:
+        return b"<div>Bedeutung</div><div>\xe2\x93\x98</div><div>sich etwas so oft ansehen, dass es reicht</div><div>Beispiel</div>"
     if "duden.de" in url:
         return DUDEN_PAGE.encode()
     return (b"<rss><channel><item><title>Titular de prueba</title><link>https://example.org/" + url.encode()[-8:]
@@ -381,3 +413,45 @@ def test_whole_tab_has_both_words_and_a_failed_one_is_only_marked():
     failing = lambda url, **kw: (_ for _ in ()).throw(RuntimeError("caído")) if "dle.rae.es" in url else fake_fetch(url, **kw)
     doc = hoy.build({"id": "hoy", "title": "Hoy"}, NOW, ROOT, fetch=failing)
     assert doc["words"]["es"] is None and doc["words"]["de"]["word"] == "sattsehen"
+
+
+def test_rae_meaning_keeps_category_and_cuts_notes_and_footers():
+    m = hoy.parse_rae_meaning(RAE_WORD_PAGE)
+    assert m == {"category": "adjetivo", "definitions": ["Dicho de un color, verde claro.", "De color verde (➝ 1a)."]}
+    with pytest.raises(ValueError):
+        hoy.parse_rae_meaning("<p>nada</p>")
+
+
+def test_duden_meaning_is_the_line_after_bedeutung():
+    page = "<div>Bedeutung</div><div>ⓘ</div><div>sich etwas so oft ansehen, dass es reicht</div><div>Beispiel</div><div>x</div>"
+    assert hoy.parse_duden_meaning(page) == "sich etwas so oft ansehen, dass es reicht"
+    with pytest.raises(ValueError):
+        hoy.parse_duden_meaning("<p>nada</p>")
+
+
+def test_translation_rejects_quota_warnings_and_echoes():
+    ok = lambda u: {"responseStatus": 200, "responseData": {"translatedText": "Mirar algo."}}
+    assert hoy.translate_de_es("etwas ansehen", ok) == "Mirar algo."
+    warn = lambda u: {"responseStatus": 200, "responseData": {"translatedText": "MYMEMORY WARNING: YOU USED ALL"}}
+    assert hoy.translate_de_es("etwas ansehen", warn) is None
+
+
+def test_photo_of_the_day_skips_portraits():
+    assert hoy.pick_photo(FEATURED)["caption"].startswith("Un avión")
+    portrait = json.loads(json.dumps(FEATURED))
+    portrait["image"]["description"]["text"] = "Retrato de Ana (1850–1920), pintora."
+    assert hoy.pick_photo(portrait) is None
+    assert hoy.pick_photo({}) is None
+
+
+def test_people_of_the_day_prefers_long_known_names_over_news_of_the_month():
+    p = hoy.people_of_the_day(BIRTHS, DEATHS, lambda u: PAGEVIEWS)
+    assert p["born"]["name"] == "Frank Sinatra" and p["born"]["year"] == 1915
+    assert p["died"]["name"] == "Vicente Fernández"
+    assert hoy.people_of_the_day({}, {}, lambda u: {}) is None
+
+
+def test_whole_tab_has_photo_people_and_meanings():
+    doc = hoy.build({"id": "hoy", "title": "Hoy"}, NOW, ROOT, fetch=fake_fetch)
+    assert doc["photo"]["credit"] == "NASA" and doc["people"]["born"]["name"] == "Frank Sinatra"
+    assert doc["words"]["de"]["meaning"]["es"] == "Mirar algo hasta saciarse."
