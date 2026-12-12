@@ -1,9 +1,9 @@
 // Superapp service worker: the app opens without a connection, with the last data it read.
 // Only this site's own files are handled; audio streams, logos and the radar go straight to the network.
-const VERSION = "superapp-v14";
+const VERSION = "superapp-v15";
 const SHELL = ["./", "index.html", "tabs.json", "manifest.webmanifest",
   "assets/fonts/newsreader-latin-opsz-normal.woff2", "assets/fonts/newsreader-latin-ext-opsz-normal.woff2",
-  "assets/fonts/unifrakturcook-latin-700-normal.woff2", "assets/icons/icon-192.png"];
+  "assets/icons/icon-192.png"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(VERSION).then((cache) => cache.addAll(SHELL)).then(() => self.skipWaiting()));
