@@ -156,6 +156,118 @@ def parse_duden(markup: str) -> dict:
     raise ValueError("Duden: no encuentro el Wort des Tages")
 
 
+# --- significados, foto del día y personas del día (Pau, 12 Dec 2026) ---
+
+MAX_MEANINGS = 3
+PERSON_CAPTION = re.compile(r"\(\s*\d{4}\s*[–-]\s*\d{4}\s*\)|retrato|portrait|\bnació\b|\bnacido\b|\bfallec", re.IGNORECASE)
+WIKI_UA_LINK = "https://es.wikipedia.org/wiki/"
+
+
+def _text_of(markup: str) -> str:
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", markup))).replace("\xad", "").strip()
+
+
+def parse_rae_meaning(markup: str) -> dict:
+    """RAE word page: the first definitions (category + text). Raises if the page has none."""
+    defs = []
+    category = None
+    for item in re.findall(r'<li[^>]*class="j\d*"[^>]*>(.*?)</li>', markup, flags=re.S):
+        body = item.split('<div class="c-definitions__item-footer"')[0].split('<div class="e1"')[0]
+        match = re.search(r'class="dle24-definition"[^>]*>(.*)', body, flags=re.S)
+        text = _text_of(match.group(1)) if match else ""
+        text = re.sub(r"\s+([,.;:)])", r"\1", text)
+        if not text:
+            continue
+        if category is None:
+            cat = re.search(r'<abbr title="([^"]+)" class="cat"', body)
+            category = cat.group(1) if cat else None
+        defs.append(text)
+        if len(defs) == MAX_MEANINGS:
+            break
+    if not defs:
+        raise ValueError("RAE: no encuentro la definición")
+    return {"category": category, "definitions": defs}
+
+
+def parse_duden_meaning(markup: str) -> str:
+    """Duden spelling page: the first "Bedeutung" line, in German."""
+    lines = _lines(markup)
+    for i, line in enumerate(lines[:-2]):
+        if line in ("Bedeutung", "Bedeutungen") and lines[i + 1] == "ⓘ":
+            text = lines[i + 2]
+            if text not in ("Beispiel", "Beispiele", "Anzeige", "Grammatik") and len(text) > 5:
+                return text
+    raise ValueError("Duden: no encuentro la Bedeutung")
+
+
+def translate_de_es(text: str, get_json) -> str | None:
+    """Free machine translation (MyMemory) of one short definition. None if it does not answer properly."""
+    data = get_json("https://api.mymemory.translated.net/get?langpair=de%7Ces&q=" + quote(text[:400]))
+    out = str((data.get("responseData") or {}).get("translatedText") or "").strip()
+    if not out or "MYMEMORY" in out.upper() or out.lower() == text.lower() or data.get("responseStatus") not in (200, "200"):
+        return None
+    return out
+
+
+def pick_photo(payload: dict) -> dict | None:
+    """Wikipedia's picture of the day. People's portraits are skipped: the caption tells."""
+    image = (payload or {}).get("image") or {}
+    thumb = (image.get("thumbnail") or {}).get("source")
+    caption = str((image.get("description") or {}).get("text") or "").strip()
+    if not thumb or not str(thumb).startswith("https://") or not caption or PERSON_CAPTION.search(caption):
+        return None
+    license_ = image.get("license") or {}
+    return {"url": thumb, "width": (image.get("thumbnail") or {}).get("width"), "height": (image.get("thumbnail") or {}).get("height"),
+            "caption": caption[:400], "credit": str((image.get("artist") or {}).get("text") or "").strip()[:120] or None,
+            "license": license_.get("type") or None, "link": image.get("file_page") or None, "source": "Wikipedia"}
+
+
+def pick_person(entries: list[dict], views: dict | None = None) -> dict | None:
+    """The best-known person of a born/died list: most page views in the last 30 days (or the longest summary)."""
+    views = views or {}
+    best, best_score = None, -1.0
+    for entry in entries or []:
+        pages = entry.get("pages") or []
+        if not pages or not isinstance(entry.get("year"), int):
+            continue
+        page = pages[0]
+        title = str(page.get("normalizedtitle") or page.get("title") or "").replace("_", " ")
+        if not title or not page.get("description"):
+            continue
+        # a name that is known for decades beats one that is only in the news this month
+        score = float(views.get(title, 0)) * (0.25 if entry["year"] > 1985 and entry["year"] >= datetime.now().year - 40 else 1) \
+            + len(str(page.get("extract") or "")) / 1000
+        if score > best_score:
+            best, best_score = {"name": title, "year": entry["year"], "description": str(page["description"]).strip(),
+                                "link": WIKI_UA_LINK + quote(str(page.get("title") or title).replace(" ", "_"))}, score
+    return best
+
+
+def page_views(titles: list[str], get_json) -> dict:
+    """30-day page views for up to ~150 titles, 50 per request. A failed chunk only costs its titles."""
+    views: dict[str, int] = {}
+    unique = list(dict.fromkeys(titles))
+    for i in range(0, len(unique), 50):
+        chunk = unique[i:i + 50]
+        try:
+            data = get_json("https://es.wikipedia.org/w/api.php?action=query&prop=pageviews&pvipdays=30&format=json&titles="
+                            + quote("|".join(chunk)))
+        except Exception:
+            continue
+        for page in ((data.get("query") or {}).get("pages") or {}).values():
+            views[str(page.get("title"))] = sum(v or 0 for v in (page.get("pageviews") or {}).values())
+    return views
+
+
+def people_of_the_day(births: dict, deaths: dict, get_json) -> dict | None:
+    b_list, d_list = (births or {}).get("births") or [], (deaths or {}).get("deaths") or []
+    titles = [str((e["pages"][0].get("normalizedtitle") or e["pages"][0].get("title")) or "").replace("_", " ")
+              for e in b_list + d_list if e.get("pages")]
+    views = page_views(titles, get_json)
+    born, died = pick_person(b_list, views), pick_person(d_list, views)
+    return {"born": born, "died": died} if (born or died) else None
+
+
 # --- Autobahn (Autobahn GmbH open data) ---
 
 EVENTS_ES = {"unfall": "Accidente", "stau": "Atasco", "im stillstand": "Tráfico parado", "stockender verkehr": "Tráfico lento",
@@ -526,6 +638,23 @@ def build(tab: dict, now: datetime, root: Path, fetch=fetch_bytes) -> dict:
         "de": attempt("duden", "Duden (Wort des Tages)", "https://www.duden.de/", lambda: parse_duden(
             fetch(DUDEN_URL).decode("utf-8", "replace"))),
     }
+    # El significado de cada palabra (Pau, 12 Dec 2026): si falla, la tarjeta sigue con la palabra y el enlace.
+    if words["es"]:
+        try:
+            words["es"]["meaning"] = parse_rae_meaning(fetch(words["es"]["link"]).decode("utf-8", "replace"))
+        except Exception:
+            pass
+    if words["de"]:
+        try:
+            de_text = parse_duden_meaning(fetch("https://www.duden.de/rechtschreibung/" + quote(words["de"]["word"].replace("\xad", ""))
+                                                ).decode("utf-8", "replace"))
+            words["de"]["meaning"] = {"de": de_text, "es": None}
+            try:
+                words["de"]["meaning"]["es"] = translate_de_es(de_text, get_json)
+            except Exception:
+                pass
+        except Exception:
+            pass
 
     days_table = yaml.safe_load(WORLD_DAYS_FILE.read_text(encoding="utf-8")) or {}
     world = world_days(today, days_table)
@@ -536,6 +665,12 @@ def build(tab: dict, now: datetime, root: Path, fetch=fetch_bytes) -> dict:
         picked = set()
     on_this_day = attempt("wikipedia", "Wikipedia (efemérides)", "https://es.wikipedia.org/", lambda: pick_event(get_json(
         f"https://es.wikipedia.org/api/rest_v1/feed/onthisday/events/{md}"), today, world["today"], picked))
+
+    photo = attempt("wikipedia-foto", "Wikipedia (imagen del día)", "https://es.wikipedia.org/", lambda: pick_photo(get_json(
+        f"https://es.wikipedia.org/api/rest_v1/feed/featured/{today.year}/{md.replace('/', '/')}")))
+    people = attempt("wikipedia-personas", "Wikipedia (nacimientos y muertes)", "https://es.wikipedia.org/", lambda: people_of_the_day(
+        get_json(f"https://es.wikipedia.org/api/rest_v1/feed/onthisday/births/{md}"),
+        get_json(f"https://es.wikipedia.org/api/rest_v1/feed/onthisday/deaths/{md}"), get_json))
 
     # Front page order (Pau, 10 Dec 2026): Alemania | Berlín-Brandemburgo, then España | Madrid, then Real Madrid.
     # España and Madrid reuse their tabs' sources, cut down to five headlines with no lead stories.
@@ -561,4 +696,4 @@ def build(tab: dict, now: datetime, root: Path, fetch=fetch_bytes) -> dict:
             "title": tab.get("title") or "Hoy", "description": "La bolsa, el tiempo, el calendario, la Autobahn y las noticias",
             "generated": stamp, "checked": stamp, "status": status, "sources": sources,
             "weather": weather, "roads": roads, "markets": markets, "holiday": holiday, "special": special,
-            "words": words, "world_days": world, "on_this_day": on_this_day, "news": news, "summary": None}
+            "words": words, "photo": photo, "people": people, "world_days": world, "on_this_day": on_this_day, "news": news, "summary": None}
